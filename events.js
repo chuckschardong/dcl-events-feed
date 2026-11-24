@@ -1,0 +1,6475 @@
+window.HUB_EVENTS = {
+  "dcl_events": [
+    {
+      "id": "evt-001",
+      "type": "recurring",
+      "name": "Garrett County Farmers Market",
+      "description": "Fresh produce, baked goods, local honey, handmade crafts, and artisan vendors from across Garrett County. One of the best Saturday morning traditions at Deep Creek Lake.",
+      "category": "Market",
+      "location": "Oakland Fairgrounds",
+      "address": "Oakland Fairgrounds, Oakland, MD 21550",
+      "town": "Oakland",
+      "website": "https://garrettcountyfarmersmarket.com",
+      "phone": null,
+      "lat": 39.408,
+      "lng": -79.388,
+      "schedule": {
+        "frequency": "weekly",
+        "dayOfWeek": "Saturday",
+        "time": "9:00 AM – 1:00 PM",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September",
+          "October"
+        ]
+      },
+      "dates": [],
+      "tags": [
+        "Food",
+        "Market",
+        "Local",
+        "Family",
+        "Outdoor"
+      ],
+      "seasons": [
+        "Spring",
+        "Summer",
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-002",
+      "type": "recurring",
+      "name": "Wisp Resort — Friday Night Skiing",
+      "description": "Extended evening skiing and snowboarding at Wisp Resort every Friday and Saturday night through the ski season. Night skiing under the lights with fewer crowds than daytime.",
+      "category": "Sports & Fitness",
+      "location": "Wisp Resort",
+      "address": "296 Marsh Hill Rd, McHenry, MD 21541",
+      "town": "McHenry",
+      "website": "https://wispresort.com",
+      "phone": "301-387-4911",
+      "lat": 39.585,
+      "lng": -79.379,
+      "schedule": {
+        "frequency": "weekly",
+        "dayOfWeek": "Friday & Saturday",
+        "time": "4:00 PM – 9:00 PM",
+        "months": [
+          "December",
+          "January",
+          "February",
+          "March"
+        ]
+      },
+      "dates": [],
+      "tags": [
+        "Skiing",
+        "Winter",
+        "Night Life",
+        "Resort"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-003",
+      "type": "recurring",
+      "name": "Sunday Brunch at the Lake",
+      "description": "Many lake area restaurants offer special Sunday brunch menus Memorial Day through Labor Day. Check individual restaurants for availability — a beloved Deep Creek tradition.",
+      "category": "Food & Drink",
+      "location": "Various restaurants",
+      "address": "Deep Creek Lake area",
+      "town": "McHenry",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": {
+        "frequency": "weekly",
+        "dayOfWeek": "Sunday",
+        "time": "10:00 AM – 2:00 PM",
+        "months": [
+          "May",
+          "June",
+          "July",
+          "August",
+          "September"
+        ]
+      },
+      "dates": [],
+      "tags": [
+        "Dining",
+        "Brunch",
+        "Summer",
+        "Weekend"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-004",
+      "type": "recurring",
+      "name": "Yough Whitewater Festival",
+      "description": "Annual spring festival celebrating whitewater paddling on the Youghiogheny River near Friendsville. Includes races, clinics for beginners and experts, vendor expo, and live music along the riverbank.",
+      "category": "Festival",
+      "location": "Friendsville, MD",
+      "address": "Friendsville, MD 21531",
+      "town": "Friendsville",
+      "website": "https://youghfest.com",
+      "phone": null,
+      "lat": 39.667,
+      "lng": -79.397,
+      "schedule": {
+        "frequency": "annual",
+        "dayOfWeek": null,
+        "time": "Weekend event",
+        "months": [
+          "April",
+          "May"
+        ]
+      },
+      "dates": [],
+      "tags": [
+        "Whitewater",
+        "Festival",
+        "Outdoor",
+        "Annual",
+        "Spring"
+      ],
+      "seasons": [
+        "Spring"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-005",
+      "type": "recurring",
+      "name": "Autumn Glory Festival",
+      "description": "Western Maryland's premier fall festival celebrating the stunning Garrett County foliage. Five days of parades, live music, craft shows, antiques, and maple syrup demonstrations in downtown Oakland. One of Maryland's oldest and most beloved festivals.",
+      "category": "Festival",
+      "location": "Downtown Oakland",
+      "address": "Oakland, MD 21550",
+      "town": "Oakland",
+      "website": "https://garrettchamber.com",
+      "phone": "301-334-1948",
+      "lat": 39.407,
+      "lng": -79.396,
+      "schedule": {
+        "frequency": "annual",
+        "dayOfWeek": null,
+        "time": "5-day event",
+        "months": [
+          "October"
+        ]
+      },
+      "dates": [],
+      "tags": [
+        "Fall",
+        "Festival",
+        "Annual",
+        "Foliage",
+        "Parade",
+        "Music",
+        "Family"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-006",
+      "type": "recurring",
+      "name": "WinterFest at Wisp",
+      "description": "Annual winter celebration at Wisp Resort with tubing, ice skating, s'mores stations, holiday decorations, and special event weekends through December and January. Great for families.",
+      "category": "Festival",
+      "location": "Wisp Resort",
+      "address": "296 Marsh Hill Rd, McHenry, MD 21541",
+      "town": "McHenry",
+      "website": "https://wispresort.com",
+      "phone": "301-387-4911",
+      "lat": 39.585,
+      "lng": -79.379,
+      "schedule": {
+        "frequency": "annual",
+        "dayOfWeek": null,
+        "time": "Throughout winter season",
+        "months": [
+          "December",
+          "January"
+        ]
+      },
+      "dates": [],
+      "tags": [
+        "Winter",
+        "Family",
+        "Holiday",
+        "Resort",
+        "Annual"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-008",
+      "type": "recurring",
+      "name": "Mountain Maryland Craft Beer Festival",
+      "description": "Annual craft beer festival celebrating local and regional breweries in the mountains of western Maryland. Features tastings, food vendors, live music, and a competition for best local brew.",
+      "category": "Festival",
+      "location": "Garrett County Fairgrounds",
+      "address": "Oakland, MD 21550",
+      "town": "Oakland",
+      "website": null,
+      "phone": null,
+      "lat": 39.408,
+      "lng": -79.388,
+      "schedule": {
+        "frequency": "annual",
+        "dayOfWeek": "Saturday",
+        "time": "12:00 PM – 6:00 PM",
+        "months": [
+          "June",
+          "July"
+        ]
+      },
+      "dates": [],
+      "tags": [
+        "Beer",
+        "Festival",
+        "Annual",
+        "Summer",
+        "Music"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-009",
+      "type": "dated",
+      "name": "July 4th Fireworks over Deep Creek Lake",
+      "description": "The biggest event of the summer season — spectacular fireworks display launched over Deep Creek Lake visible from docks, boats, and shorelines across the lake. Arrive early for prime spots; boat traffic is heavy.",
+      "category": "Holiday",
+      "location": "Deep Creek Lake",
+      "address": "Deep Creek Lake, MD",
+      "town": "McHenry",
+      "website": null,
+      "phone": null,
+      "lat": 39.54,
+      "lng": -79.345,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-07-04",
+          "time": "9:00 PM",
+          "notes": "Fireworks at dusk — typically 9–9:30 PM"
+        }
+      ],
+      "tags": [
+        "Holiday",
+        "Fireworks",
+        "July 4th",
+        "Summer",
+        "Family",
+        "Boats"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-010",
+      "type": "dated",
+      "name": "Labor Day Weekend Boat Parade",
+      "description": "Beloved end-of-summer tradition — decorated boats parade across Deep Creek Lake on Labor Day weekend. Spectators line the docks and shorelines to cheer. The unofficial closing ceremony of the lake season.",
+      "category": "Holiday",
+      "location": "Deep Creek Lake",
+      "address": "Deep Creek Lake, MD",
+      "town": "McHenry",
+      "website": null,
+      "phone": null,
+      "lat": 39.54,
+      "lng": -79.345,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-09-06",
+          "time": "Afternoon",
+          "notes": "Labor Day Sunday — verify exact time each year"
+        }
+      ],
+      "tags": [
+        "Holiday",
+        "Boats",
+        "Parade",
+        "Summer",
+        "Family",
+        "Lake"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-011",
+      "type": "dated",
+      "name": "Memorial Day Weekend — Lake Season Opens",
+      "description": "The unofficial start of summer at Deep Creek Lake. Boat launches open, beaches are staffed, and the lake comes alive with the season's first weekend crowd. Book dining reservations early — this weekend fills fast.",
+      "category": "Holiday",
+      "location": "Deep Creek Lake",
+      "address": "Deep Creek Lake, MD",
+      "town": "McHenry",
+      "website": null,
+      "phone": null,
+      "lat": 39.54,
+      "lng": -79.345,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-05-29",
+          "time": "All weekend",
+          "notes": "Memorial Day weekend — Sat-Mon"
+        },
+        {
+          "date": "2027-05-30",
+          "time": "All weekend",
+          "notes": null
+        },
+        {
+          "date": "2027-05-31",
+          "time": "All weekend",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Holiday",
+        "Summer",
+        "Lake",
+        "Family",
+        "Boating"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-012",
+      "type": "dated",
+      "name": "Wisp Resort Opening Day — Ski Season",
+      "description": "The first day of skiing and snowboarding at Wisp Resort — typically mid-December when snowmaking and natural conditions align. Opening day draws locals and loyal regulars. Check the resort's snow report for the official date.",
+      "category": "Sports & Fitness",
+      "location": "Wisp Resort",
+      "address": "296 Marsh Hill Rd, McHenry, MD 21541",
+      "town": "McHenry",
+      "website": "https://wispresort.com",
+      "phone": "301-387-4911",
+      "lat": 39.585,
+      "lng": -79.379,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-15",
+          "time": "9:00 AM",
+          "notes": "Approximate — depends on snowmaking conditions"
+        }
+      ],
+      "tags": [
+        "Skiing",
+        "Winter",
+        "Resort",
+        "Opening Day"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-013",
+      "type": "dated",
+      "name": "Garrett Pumpkin Festival",
+      "description": "Family-friendly fall festival with pumpkin picking, hayrides, apple cider, costume contests, and live bluegrass music. A warm autumn tradition in the Garrett County countryside.",
+      "category": "Festival",
+      "location": "Garrett County Fairgrounds",
+      "address": "Oakland, MD 21550",
+      "town": "Oakland",
+      "website": null,
+      "phone": null,
+      "lat": 39.408,
+      "lng": -79.388,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-10-09",
+          "time": "10:00 AM – 5:00 PM",
+          "notes": "Weekend event — check for updated dates"
+        },
+        {
+          "date": "2027-10-10",
+          "time": "10:00 AM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Fall",
+        "Festival",
+        "Family",
+        "Pumpkin",
+        "Halloween",
+        "Autumn"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-014",
+      "type": "dated",
+      "name": "New Year's Eve Party at Wisp Resort",
+      "description": "Ringing in the New Year in the mountains — Wisp Resort typically hosts special New Year's Eve events with fireworks, live entertainment, and late-night skiing. A popular alternative to city celebrations for lake area visitors.",
+      "category": "Holiday",
+      "location": "Wisp Resort",
+      "address": "296 Marsh Hill Rd, McHenry, MD 21541",
+      "town": "McHenry",
+      "website": "https://wispresort.com",
+      "phone": "301-387-4911",
+      "lat": 39.585,
+      "lng": -79.379,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "8:00 PM – 1:00 AM",
+          "notes": "Check wispresort.com for specific programming"
+        }
+      ],
+      "tags": [
+        "New Year",
+        "Winter",
+        "Resort",
+        "Holiday",
+        "Fireworks",
+        "Music",
+        "New Year's Eve",
+        "party",
+        "Wisp"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-015",
+      "type": "dated",
+      "name": "Deep Creek Artisan & Craft Festival",
+      "description": "Annual juried arts and crafts show featuring regional artisans selling handmade pottery, jewelry, woodwork, paintings, and textiles. Set against the backdrop of the mountains in peak summer season.",
+      "category": "Festival",
+      "location": "McHenry area",
+      "address": "McHenry, MD 21541",
+      "town": "McHenry",
+      "website": null,
+      "phone": null,
+      "lat": 39.558,
+      "lng": -79.354,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-08-14",
+          "time": "10:00 AM – 5:00 PM",
+          "notes": "Approximate — verify each year"
+        },
+        {
+          "date": "2027-08-15",
+          "time": "10:00 AM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Art",
+        "Crafts",
+        "Festival",
+        "Summer",
+        "Shopping",
+        "Local"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "type": "dated",
+      "name": "Children's Story Time",
+      "description": "Welcome to Story Time at the Kitzmiller Library! Come join us as we look, listen, sing, and play while learning through stories, crafts, and other fun activities. This program is intended for children ages 3-5.  Disclaimers: The library cannot guarantee that food served at this program has not come into contact with tree nuts, soy, or other allergens. Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission to use any photos they take of you. Please speak to a librarian at the event if you would p",
+      "category": "Family & Kids",
+      "location": "Ruth Enlow Library – Kitzmiller",
+      "address": "Ruth Enlow Library – Kitzmiller, 288 W Main St, Kitzmiller, MD, 21538",
+      "town": "Kitzmiller",
+      "website": "https://deepcreektimes.com/event/childrens-story-time-4/2026-11-10/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-10",
+          "time": "10:30 AM – 11:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-017"
+    },
+    {
+      "type": "dated",
+      "name": "Story Time @ Oakland for Ages 6-36 months",
+      "description": "Join Oakland Library for a story time designed especially for babies and toddlers.  This program stimulates children’s language development and social skills through stories, music, rhymes, and other activities.  Disclaimers: This program is designed for children and accompanying adults. Please plan to attend and be engaged with your child in this program. Drop-offs will not be permitted. Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please",
+      "category": "Family & Kids",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/story-time-oakland-for-ages-6-36-months-2/2026-11-10/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-10",
+          "time": "10:30 AM – 11:30 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-018"
+    },
+    {
+      "type": "dated",
+      "name": "Lunch, Learn and Leave a Legacy",
+      "description": "Garrett College Foundation invites you to a complimentary estate planning seminar, “Lunch, Learn & Leave a Legacy,” on Tuesday, November 10, 2026, from 11:30 AM – 1:30 PM at the PAC Conference Center, Room 805. Enjoy lunch while learning how to plan for the future and create a lasting impact.  When: Tuesday, November 10, 2026 | 11:30 AM – 1:30 PM  Where: PAC Conference Center, Room 805  RSVP: Free to attend, but registration is required by Tuesday, November 3. Contact Janet Kepple at 301-387-3023 or janet.kepple@garrettcollege.edu.",
+      "category": "Community",
+      "location": "Performing Arts Center at Garrett College",
+      "address": "Performing Arts Center at Garrett College, 687 Mosser Road, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/lunch-learn-and-leave-a-legacy/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-10",
+          "time": "11:30 AM – 1:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-019"
+    },
+    {
+      "type": "dated",
+      "name": "Tuesday Burger & Beers at Last Chair Bar + Bistro",
+      "description": "Take 50% off any burger and enjoy a 1.99 PBR beer at Last Chair Bar + Bistro.",
+      "category": "Food & Drink",
+      "location": "Last Chair Bar + Bistro",
+      "address": "Last Chair Bar + Bistro, Wisp Resort - 296 Marsh Hill Road, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/tuesday-burger-beers-at-last-chair-bar-bistro/2026-11-10/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-10",
+          "time": "12:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-020"
+    },
+    {
+      "type": "dated",
+      "name": "Board of Education Meeting: November 10, 2026",
+      "description": "The Garrett County Board of Education will hold its regular monthly meeting on Tuesday, November 10, 2026. The Board will meet at the Dennett Road Education Complex in the Community Room. The meeting is open to the public and will be live-streamed for public review.  Public comment for the November 10, 2026, Board Meeting will begin at 3:30 p.m., after which time the Board will go into executive session in the Instructional Directors’ Conference Room until 5:30 p.m. to discuss personnel matters. The Board of Education will reconvene for the public session from 6:00 p.m. to 7:15 p.m. in the com",
+      "category": "Community",
+      "location": "Dennett Road Educational Complex",
+      "address": "Dennett Road Educational Complex, Dennett Road Educational Complex, Oakland, MD, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/board-of-education-meeting-november-10-2026/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-10",
+          "time": "3:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-021"
+    },
+    {
+      "type": "dated",
+      "name": "High School Lullaby Red Carpet Event at Garrett 8 Cinemas",
+      "description": "Get ready for a red carpet night out at Garrett 8 Cinemas!  We are SO excited to present High School Lullaby, a special red carpet event exploring a story where one last Battle of the Bands could mean everything, or cost Hayley the friends she can’t bear to lose!  Come meet some of the local talent behind the film, including Southern High graduate, Jaydason Miller!  What to Wear: Dress to impress!When: Tuesday, Nov. 10. Doors open at 6:30 p.m.Where: Garrett 8 Cinemas, 19741 Garrett Hwy, Oakland, MD 21550  Ticket Tiers   General Admission, $5: Entrance at 7:15 p.m. Premiere Pass, $10: Entrance",
+      "category": "Arts & Theater",
+      "location": "Garrett 8 Cinemas",
+      "address": "Garrett 8 Cinemas, 19741 Garrett Hwy, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/high-school-lullaby-red-carpet-event-at-garrett-8-cinemas/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-10",
+          "time": "6:30 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Entertainment"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-022"
+    },
+    {
+      "type": "dated",
+      "name": "Wedgie Wednesday",
+      "description": "Take $2-off any Large Wedgie at Fox’s Pizza Den in Oakland!    STEAK Steak, cheese, mushrooms, sweet peppers, onions, lettuce, tomatoes & mayo.  ITALIAN Ham, salami, pepperoni, cheese, onions, lettuce, tomatoes & Italian dressing.  MEATBALL Meatballs, cheese & signature sauce.  TURKEY Turkey, cheese, lettuce, tomatoes & mayo.  TURKEY, BACON & CHEDDAR Name says it all plus lettuce, tomatoes & mayo.  CLUB Ham, turkey, bacon, cheese, lettuce, tomatoes & mayo.  CHICKEN Chicken breast strips, cheese, lettuce, tomatoes & mayo.  BUFFALO CHICKEN Chicken breast strips, buffalo sauce, cheese, lettuce, t",
+      "category": "Food & Drink",
+      "location": "Fox’s Pizza Den (Oakland)",
+      "address": "Fox’s Pizza Den (Oakland), 259 N 3rd Street, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/wedgie-wednesday/2026-11-11/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-11",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Dining",
+        "Dining Specials",
+        "Locals Day"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-023"
+    },
+    {
+      "type": "dated",
+      "name": "VIRTUAL: Garrett County Child & Adolescent Wellness Workgroup",
+      "description": "Agendas are posted to the GCHD website (https://garretthealth.org/). Thank you! MDH Notice of Recording & Transcription  \"This meeting will be transcribed and recorded using Gemini AI. Maryland law prohibits recording conversations without “all” participants’ informed consent. This is notice that the call or meeting will berecorded and/or transcribed by an AI-powered service, if applicable, and provides participants the ability to consent or object. If a participant objects to the recording or transcription, it shall not be used.Acceptance of this meeting invitation is consent, if you do not a",
+      "category": "Community",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/virtual-garrett-county-child-adolescent-wellness-workgroup-7/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-11",
+          "time": "8:30 AM – 9:30 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-024"
+    },
+    {
+      "type": "dated",
+      "name": "Mountain Fresh Farmers Market",
+      "description": "The Mountain Fresh Producers Association is a non-profit group of farmers, artisans, cooks, and bakers in the beautiful Appalachian Mountains of western Maryland and northeastern West Virginia.  Learn more about our vendors:",
+      "category": "Market",
+      "location": "Mountain Fresh Pavilion",
+      "address": "Mountain Fresh Pavilion, 2nd Street, Downtown Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/mountain-fresh-farmers-market-2/2026-11-11/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-11",
+          "time": "10:00 AM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-025"
+    },
+    {
+      "type": "dated",
+      "name": "Story Time @ Oakland for Ages 3 & up",
+      "description": "Join Oakland Library for a story time designed for children ages 3 and up. This program promotes creative expression, social skills, listening comprehension, and school readiness through stories, STEM activities, games, music, and crafts.  Disclaimers: This program is designed for children and accompanying adults. Please plan to attend and be engaged with your child in this program. Drop-offs will not be permitted. Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos t",
+      "category": "Family & Kids",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/story-time-oakland-for-ages-3-up/2026-11-11/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-11",
+          "time": "10:30 AM – 11:30 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-026"
+    },
+    {
+      "type": "dated",
+      "name": "Wednesday Yuengs & Wings at Last Chair Bar + Bistro",
+      "description": "50% off wings with choice of sauce (7.99) and enjoy 2.49 Yuengling at Last Chair Bar + Bistro.",
+      "category": "Food & Drink",
+      "location": "Last Chair Bar + Bistro",
+      "address": "Last Chair Bar + Bistro, Wisp Resort - 296 Marsh Hill Road, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/wednesday-yuengs-wings-at-last-chair-bar-bistro/2026-11-11/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-11",
+          "time": "12:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-027"
+    },
+    {
+      "type": "dated",
+      "name": "OWL: Oakland Writers' and Literature",
+      "description": "The Oakland Writers’ & Literature (OWL) Club is a group of 18 years and older writing enthusiasts, tackling a common feeling among writers: the need for some encouragement to write. The focus of OWL is to provide a community for writers to share and workshop their own work, and sometimes the work of published authors. The group uses tools of analysis to identify the literal meanings and themes of all genres of writing, while also discussing the things that most stand out in the work.  The OWL club meets Wednesdays at 6:30 at the Main (Oakland) Library, and is an open community where writers ca",
+      "category": "Community",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/owl-oakland-writers-and-literature-3/2026-11-11/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-11",
+          "time": "6:30 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-028"
+    },
+    {
+      "type": "dated",
+      "name": "Adult Book Club",
+      "description": "Join Accident Library on the second Thursday of each month as our Adult Book Club gathers to discuss our latest read. This month’s book is The Boston Girl by Anita Diamant.  Newcomers are always welcome!!!  Please contact the Accident Branch Library at 301-746-8792 or email Maya at maya@relib.net for details.  Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Accident",
+      "address": "Ruth Enlow Library – Accident, 106 S. North Street, Accident, MD, 21520, United States",
+      "town": "Accident",
+      "website": "https://deepcreektimes.com/event/adult-book-club-2/2026-11-12/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-12",
+          "time": "11:30 AM – 12:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-029"
+    },
+    {
+      "type": "dated",
+      "name": "Thursday 50% off Pizza at Wisp Resort",
+      "description": "Take 50% off a whole pizza or slice at any eligible dining outlet.",
+      "category": "Food & Drink",
+      "location": "Wisp Resort",
+      "address": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/thursday-50-off-pizza-at-wisp-resort/2026-11-12/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-12",
+          "time": "12:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-030"
+    },
+    {
+      "type": "dated",
+      "name": "Needlework",
+      "description": "Every Thursday of the month.  Bring your own needlework projects to work on with fellow crafters!  Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not to be taken.",
+      "category": "Community",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/needlework-2/2026-11-12/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-12",
+          "time": "1:00 PM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-031"
+    },
+    {
+      "type": "dated",
+      "name": "Mah-Jongg",
+      "description": "Please join Grantsville Library to play Mah-Jongg at the Ruth Enlow Library in Grantsville, MD on Thursdays from 1:00 PM 4:00 PM. Meet new friends and exercise your brain! If you don’t know how to play, we’ll teach you! For more information, please ask staff at the desk.  Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not to be taken.",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Grantsville",
+      "address": "Ruth Enlow Library – Grantsville, 102 Parkside Drive, Grantsville, Maryland, 21536",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/mah-jongg-4/2026-11-12/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-12",
+          "time": "1:00 PM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-032"
+    },
+    {
+      "type": "dated",
+      "name": "Team Trivia at Mountain State Brewing Co in Deep Creek Lake",
+      "description": "Team Trivia takes place every Thursday at 6:30 PM.",
+      "category": "Community",
+      "location": "Mountain State Brewing Co. (Deep Creek Lake)",
+      "address": "Mountain State Brewing Co. (Deep Creek Lake), 6690 Sang Run Rd, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/team-trivia-at-mountain-state-brewing-co-in-deep-creek-lake/2026-11-12/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-12",
+          "time": "6:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-033"
+    },
+    {
+      "type": "dated",
+      "name": "Pink Floyd Laser Light Show Scheduled at Hickory",
+      "description": "A laser light show set to the music of Pink Floyd will take place in the planetarium at the Hickory Environmental Education Center on Friday, November 13, 2026. The show begins at 6:00 p.m. and will last approximately two hours. All seats must be reserved in advance by contacting planetarium director Jason Shank at jason.shank@gcps.net.  This show is for adults only. There is no charge, but donations are greatly appreciated. Hickory is part of Garrett County Public Schools. No alcohol, drugs, or tobacco are permitted.",
+      "category": "Music",
+      "location": "Hickory Environmental Education Center",
+      "address": "Hickory Environmental Education Center, 604 Pride Parkway, Accident, MD, 21520, United States",
+      "town": "Accident",
+      "website": "https://deepcreektimes.com/event/pink-floyd-laser-light-show-scheduled-at-hickory/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-13",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-034"
+    },
+    {
+      "type": "dated",
+      "name": "Beyond the Stage Presents Dear Evan Hansen",
+      "description": "Dear Evan Hansen Tickets Are Open Performing Arts Center at Garrett College • November 13th–15th  Beyond the Stage is bringing the Tony Award-winning musical Dear Evan Hansen to the Performing Arts Center at Garrett College for three performances, November 13–15. It’s a story about connection, belonging and how much it matters to feel seen, told through powerful music and an honest, sometimes complicated story.  Beyond the Stage is the local nonprofit behind Mountain City Creative Academy and its Outreach and Pathways programs, dedicated to creating connection, creativity and community through",
+      "category": "Arts & Theater",
+      "location": "Performing Arts Center at Garrett College",
+      "address": "Performing Arts Center at Garrett College, 687 Mosser Road, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/beyond-the-stage-presents-dear-evan-hansen/2026-11-13/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-13",
+          "time": "7:00 PM – 9:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Entertainment"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-035"
+    },
+    {
+      "type": "dated",
+      "name": "LAFF (Life After 45) Dinner",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/laff-life-after-45-dinner-11-10-2026-42293",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-10",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-036"
+    },
+    {
+      "type": "dated",
+      "name": "Tableland Trails Veterans Day Hike: Remembering Major Robert Lee Payne",
+      "description": "Join Tableland Trails November 11 at noon for a six-mile Veterans Day hike on Poplar Lick Run Trail to Major Robert Lee Payne’s memorial.",
+      "category": "Outdoors & Nature",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/tableland-trails-veterans-day-hike-remembering-major-robert-lee-payne-47309",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-11",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-037"
+    },
+    {
+      "type": "dated",
+      "name": "Friends of the Library",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/friends-of-the-library-11-11-2026-25061",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-11",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-038"
+    },
+    {
+      "type": "dated",
+      "name": "Manta Ray Swim Team Fall Swim Clinic",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/manta-ray-swim-team-fall-swim-clinic-11-11-2026-47276",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-11",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-039"
+    },
+    {
+      "type": "dated",
+      "name": "Team Trivia with Thomas Vose at The Green Room",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/team-trivia-with-thomas-vose-at-the-green-room-11-13-2026-47321",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-13",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-041"
+    },
+    {
+      "id": "evt-044",
+      "type": "dated",
+      "name": "Campfire Gypsies at Honi-Honi Bar",
+      "description": "A live music performance by Campfire Gypsies at Honi-Honi Bar in Oakland. It is a nightlife show featuring a local band.",
+      "category": "Music",
+      "location": "19745 Garrett Highway, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-13",
+          "time": "8:00 PM",
+          "notes": "Date inferred from listing order; listing did not state a specific date."
+        }
+      ],
+      "tags": [
+        "live music",
+        "nightlife",
+        "bar",
+        "Oakland"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-045",
+      "type": "dated",
+      "name": "Girls Basketball – Midnight Madness",
+      "description": "A midnight kickoff event for the girls basketball season at Deep Creek Lake. It is a family-friendly sports event.",
+      "category": "Sports & Fitness",
+      "location": "Deep Creek Lake",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "12:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "basketball",
+        "sports",
+        "family",
+        "midnight madness",
+        "Deep Creek Lake"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-046",
+      "type": "dated",
+      "name": "Christmas List Party at Flipside Sounds!",
+      "description": "A holiday-themed party with music and food at Flipside Sounds in Oakland. Attendees can enjoy a festive night out.",
+      "category": "Holiday",
+      "location": "121 South 2nd Street, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "holiday",
+        "party",
+        "music",
+        "food",
+        "Oakland",
+        "Christmas"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-047",
+      "type": "dated",
+      "name": "Bill Ali Band at Honi-Honi Bar",
+      "description": "A live music performance by the Bill Ali Band at Honi-Honi Bar in Oakland. It is a nightlife show.",
+      "category": "Music",
+      "location": "19745 Garrett Highway, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "band",
+        "nightlife",
+        "bar",
+        "Oakland"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-048",
+      "type": "dated",
+      "name": "Team Bingo at Mountain State Brewing Co",
+      "description": "A bingo game for teams at Mountain State Brewing Co in Deep Creek Lake. It is a social event with food and drink available.",
+      "category": "Food & Drink",
+      "location": "6690 Sang Run Road, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-15",
+          "time": "1:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "bingo",
+        "brewery",
+        "team event",
+        "games",
+        "Deep Creek Lake"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-049",
+      "type": "dated",
+      "name": "Silent Book Club of Oakland at the Green Room Lounge",
+      "description": "A social book club where members read silently together at The Green Room Lounge in Oakland. It is a relaxed community gathering for readers.",
+      "category": "Community",
+      "location": "The Green Room Lounge",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-15",
+          "time": "1:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "book club",
+        "reading",
+        "community",
+        "social",
+        "Oakland"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-050",
+      "type": "dated",
+      "name": "Open Mic Jam at The Green Room",
+      "description": "An open mic night where performers can share music and other acts at The Green Room in Oakland. Audience members are welcome to attend.",
+      "category": "Music",
+      "location": "119 South 2nd Street, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-15",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "open mic",
+        "live music",
+        "performance",
+        "community",
+        "Oakland"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "type": "dated",
+      "name": "Woodcock Season",
+      "description": "2026-2027 Woodcock Season: Oct. 24-Nov. 27; Jan. 11-27. Learn more about local regulations and bag limits before heading out:",
+      "category": "Outdoors & Nature",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/woodcock-season/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-10-24",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-051",
+      "sourceUrl": "https://deepcreektimes.com/event/woodcock-season/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Fox Hunting and Trapping Season",
+      "description": "2026-2027 Fox Hunting and Trapping Season in Garrett County: Oct. 31-Feb. 15.  Learn more about local regulations and bag limits before heading out:",
+      "category": "Outdoors & Nature",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/fox-hunting-and-trapping-season/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-10-31",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-052",
+      "sourceUrl": "https://deepcreektimes.com/event/fox-hunting-and-trapping-season/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Coyote Trapping Season",
+      "description": "2026-2027 Coyote Trapping Season (west of the Bay, including Garrett County): Oct. 31-Feb. 15.  Learn more about local regulations and bag limits before heading out:",
+      "category": "Outdoors & Nature",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/coyote-trapping-season/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-10-31",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-053",
+      "sourceUrl": "https://deepcreektimes.com/event/coyote-trapping-season/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Pheasant Season",
+      "description": "2026-2027 Pheasant Season: Nov. 7-Feb. 28  Learn more about local regulations and bag limits before heading out:",
+      "category": "Outdoors & Nature",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/pheasant-season/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-07",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-054",
+      "sourceUrl": "https://deepcreektimes.com/event/pheasant-season/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Eastern Cottontail Rabbit Season",
+      "description": "2026-2027 Eastern Cottontail Rabbit Season: Nov. 7-Feb. 28.  Learn more about local regulations and bag limits before heading out:",
+      "category": "Outdoors & Nature",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/eastern-cottontail-rabbit-season/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-07",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-055",
+      "sourceUrl": "https://deepcreektimes.com/event/eastern-cottontail-rabbit-season/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Volleyball Region Championship - Home vs. Fort Hill",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-volleyball-region-championship-home-vs-fort-hill/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-11",
+          "time": "6:00 PM – 7:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-056",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-volleyball-region-championship-home-vs-fort-hill/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Track - Weight Room",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-track-weight-room-3/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-12",
+          "time": "3:30 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-057",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-track-weight-room-3/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Library Board of Trustees Meeting",
+      "description": "The Board of Library Trustees meets once a month, on the second Thursday at 4:00 pm. Meetings are open to the public, save for closed session periods.  The location and time can vary – check out the Calendar of Events to find out where each meeting will be held, or call 301-334-3996.",
+      "category": "Community",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/library-board-of-trustees-meeting/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-12",
+          "time": "4:00 PM – 5:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-058",
+      "sourceUrl": "https://deepcreektimes.com/event/library-board-of-trustees-meeting/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Puzzle Club",
+      "description": "Join fellow puzzle lovers for an afternoon of puzzles and light refreshments!  Disclaimers: The library cannot guarantee that food served at this program has not come into contact with tree nuts, soy, or other allergens. Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission to use any photos they take of you. Please speak to a librarian at the event if you would prefer your photo not to be taken.",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Grantsville",
+      "address": "Ruth Enlow Library – Grantsville, 102 Parkside Drive, Grantsville, Maryland, 21536",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/puzzle-club-2/2026-11-13/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-13",
+          "time": "3:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-059",
+      "sourceUrl": "https://deepcreektimes.com/event/puzzle-club-2/2026-11-13/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Live Music with Andrew Tuck at The Green Room",
+      "description": "Live Music with Andrew Tuck",
+      "category": "Music",
+      "location": "The Green Room Lounge",
+      "address": "119 S. 2nd Street Oakland, MD. 21550",
+      "town": "Oakland",
+      "website": "https://business.visitdeepcreek.com/events/details/live-music-with-andrew-tuck-at-the-green-room-11-14-2026-47532",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-061",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/live-music-with-andrew-tuck-at-the-green-room-11-14-2026-47532",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Friendsville Girl Scout Troop 10249 Toy Drive",
+      "description": "Let’s spread some local Christmas cheer!   Herbal Earth Apothecary is proud to partner with Friendsville Girl Scout Troop 10249 again this year to bring Christmas joy to children and families right here in Friendsville and Garrett County!   We’ll have a donation box at the shop November 1–30. Drop off new, unwrapped toys during our business hours:   Monday: 12:00 PM – 6:00 PMThursday: 9:00 AM – 3:00 PMFriday: 9:00 AM – 4:00 PMSaturday: 10:00 AM – 2:00 PM   Herbal Earth Apothecary253 Maple StreetFriendsville, MD 21531  You can also drop off toys at the Friendsville Library, located at 315 Chest",
+      "category": "Holiday",
+      "location": "Herbal Earth Apothecary & Gardens at Yorkie Acres Farm",
+      "address": "Herbal Earth Apothecary & Gardens at Yorkie Acres Farm, 253 Maple Street, Friendsville, MD, 21531, United States",
+      "town": "Friendsville",
+      "website": "https://deepcreektimes.com/event/friendsville-girl-scout-troop-10249-toy-drive-4/2026-11-12/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-12",
+          "time": "9:00 AM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-062",
+      "sourceUrl": "https://deepcreektimes.com/event/friendsville-girl-scout-troop-10249-toy-drive-4/2026-11-12/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Locals' Night at Dutch's at SilverTree",
+      "description": "Locals’ Night is every Thursday from 4 to 9 p.m. at Dutch’s at SilverTree. Year-round residents are invited to take their receipts to the hostess stand after dinner to receive a gift card back for 20% of the subtotal to use next time.  For more information, call 301-387-0525.",
+      "category": "Food & Drink",
+      "location": "Dutch’s At Silver Tree",
+      "address": "Dutch’s At Silver Tree, 567 Glendale Rd, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/locals-night-at-dutchs-at-silvertree/2026-11-12/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-12",
+          "time": "4:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-063",
+      "sourceUrl": "https://deepcreektimes.com/event/locals-night-at-dutchs-at-silvertree/2026-11-12/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Waterfowl ID",
+      "description": "Grab your binoculars if you have them and join a ranger to observe and identify migratory waterfowl currently residing at Herrington Lake. We also have spotting scopes for participants to use. Dress warmly; these birds like it cold! Meet at the Herrington Manor Boat Launch. If the road to the Boat Launch is closed, meet at the Herrington Manor Lake House.",
+      "category": "Outdoors & Nature",
+      "location": "Herrington Manor State Park",
+      "address": "Herrington Manor State Park, 222 Herrington Ln, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/waterfowl-id/2026-11-14/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "10:30 AM – 11:30 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Outdoor",
+        "State Park"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-064",
+      "sourceUrl": "https://deepcreektimes.com/event/waterfowl-id/2026-11-14/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Super Smash Bros. Ultimate Tournament",
+      "description": "Join Grantsville Library for an awesome Super Smash Bros. Ultimate Tournament for Nintendo Switch 2 – free entry, and everyone is welcome! Prizes are available for winners as well!  Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not to be taken.",
+      "category": "Family & Kids",
+      "location": "Ruth Enlow Library – Grantsville",
+      "address": "Ruth Enlow Library – Grantsville, 102 Parkside Drive, Grantsville, Maryland, 21536",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/super-smash-bros-ultimate-tournament/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "11:00 AM – 1:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-065",
+      "sourceUrl": "https://deepcreektimes.com/event/super-smash-bros-ultimate-tournament/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "5th Annual Classic Holiday Workshop",
+      "description": "Discover a Garrett County of the past and consider how centuries of change have shaped the forests, habitats, and ecosystems we see today.",
+      "category": "Holiday",
+      "location": "Performing Arts Center at Garrett College",
+      "address": "687 Mosser Road in McHenry MD",
+      "town": "McHenry",
+      "website": "https://business.visitdeepcreek.com/events/details/5th-annual-classic-holiday-workshop-47305",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "2:00 PM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-066",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/5th-annual-classic-holiday-workshop-47305",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "The Most Wonderful Crime of The Year",
+      "description": "This holiday party includes appetizers, dinner, dessert, and a night full of unforgettable entertainment... if you make it out alive.",
+      "category": "Arts & Theater",
+      "location": "Wisp Resort",
+      "address": "296 Marsh Hill Road McHenry, MD 21541",
+      "town": "McHenry",
+      "website": "https://business.visitdeepcreek.com/events/details/the-most-wonderful-crime-of-the-year-47318",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-067",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/the-most-wonderful-crime-of-the-year-47318",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Oakland Elks Cash Bash",
+      "description": "Oakland Elks Lodge #2481 hosts its Cash Bash on Saturday, November 14, with $7,950 in cash drawings every 15 minutes from 1:00 to 4:45 PM — capped by a $3,000 final prize. Doors open at noon.  Tickets are $30 each, and only 500 will be sold. Each ticket carries two numbers, and the winner need not be present to win. A ticket is required to enter, and wings and draft beer are included. Must be 21 or older to attend.  Tickets are available at the Elks Lodge or from any Elks member.  Drawing Schedule  1:00 PM – $500 1:15 PM – $100 1:30 PM – $250 1:45 PM – $100 2:00 PM – $500 2:15 PM – $100 2:30 P",
+      "category": "Community",
+      "location": "Oakland Elks Lodge #2481",
+      "address": "Oakland Elks Lodge #2481, 100 Elk St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/oakland-elks-cash-bash/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "12:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-069",
+      "sourceUrl": "https://deepcreektimes.com/event/oakland-elks-cash-bash/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Reptile Feeding",
+      "description": "Visit our nature center to watch the weekly feeding of our resident rat snake, eastern painted turtle, and juvenile common snapping turtle. Meet at the Herrington Manor Ranger Station.",
+      "category": "Outdoors & Nature",
+      "location": "Herrington Manor State Park",
+      "address": "Herrington Manor State Park, 222 Herrington Ln, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/reptile-feeding-3/2026-11-14/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "12:30 PM – 1:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Outdoor",
+        "State Park"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-070",
+      "sourceUrl": "https://deepcreektimes.com/event/reptile-feeding-3/2026-11-14/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Winter Tree ID",
+      "description": "Join Ranger Beau for a gentle walk in the park and learn some tips for how to identify trees by their bark, growth habits, and buds. This program will include a 6-page dendrology guide to take home. All ages are welcome.",
+      "category": "Outdoors & Nature",
+      "location": "New Germany Lake House",
+      "address": "New Germany Lake House, 403 McAndrews Hill Road, Grantsville, MD, 21536, United States",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/winter-tree-id/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "1:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Outdoor",
+        "State Park"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-071",
+      "sourceUrl": "https://deepcreektimes.com/event/winter-tree-id/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Crafternoon",
+      "description": "Saturday, November 14, 2026, from 1:00 PM – 3:00 PM.  Come to the Oakland Library to create your own Ping Pong Ball Snowman! All materials will be provided.  *Registration required. Contact Andrew Miller at andrew@relib.net or come in to the Oakland Library to register.  Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not to be taken.",
+      "category": "Arts & Theater",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/crafternoon-3/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "1:00 PM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-072",
+      "sourceUrl": "https://deepcreektimes.com/event/crafternoon-3/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Salamander 101 Craft",
+      "description": "Design your own salamander based on the many unique kinds found in the region or what you discovered during the previous Salamander 101 walk. This program has a $5 fee to participate (for supplies), payable at the front desk of the Herrington Manor Ranger Station.",
+      "category": "Outdoors & Nature",
+      "location": "Herrington Manor State Park",
+      "address": "Herrington Manor State Park, 222 Herrington Ln, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/salamander-101-craft-3/2026-11-14/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "3:00 PM – 3:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "State Park"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-073",
+      "sourceUrl": "https://deepcreektimes.com/event/salamander-101-craft-3/2026-11-14/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Quarter Auction Hosted by SGCRS Auxiliary",
+      "description": "Bring your quarters! The Southern Garrett County Rescue Squad (SGCRS) Auxiliary is hosting a Quarter Auction on Saturday, November 14, at SGCRS, 200 Baltimore Avenue in Oakland, MD.  Doors open at 4:30 PM, and paddles go up at 6:00 PM.  Tickets are $20 each, and each ticket gets you a paddle for a chance at 40 baskets valued at $40 each. Extra paddles are available at the door, and bonus baskets and tips will be available too. Refreshments will be available for purchase.  All proceeds benefit the Southern Garrett County Rescue Squad.",
+      "category": "Community",
+      "location": "Southern Garrett County Rescue Squad",
+      "address": "Southern Garrett County Rescue Squad, 200 Baltimore Avenue, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/quarter-auction-hosted-by-sgcrs-auxiliary/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "4:30 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-074",
+      "sourceUrl": "https://deepcreektimes.com/event/quarter-auction-hosted-by-sgcrs-auxiliary/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "recurring",
+      "name": "Free Gentle Yoga at The Green Room at 11:30AM",
+      "description": "Free, donations accepted",
+      "category": "Sports & Fitness",
+      "location": "The Green Room Lounge",
+      "address": "119 S. 2nd Street Oakland, MD. 21550",
+      "town": "Oakland",
+      "website": "https://business.visitdeepcreek.com/events/details/free-gentle-yoga-at-the-green-room-at-11-30am-11-14-2026-44020",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": {
+        "frequency": "weekly",
+        "dayOfWeek": "Saturday",
+        "time": "11:30 AM",
+        "months": []
+      },
+      "dates": [],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-076",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/free-gentle-yoga-at-the-green-room-at-11-30am-11-14-2026-44020",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "A Very Flipside Christmas List Party",
+      "description": "Pop in to Flipside Sounds on November 15 to make your Christmas List! This is the perfect opportunity to browse our inventory, chat with the crew about special",
+      "category": "Holiday",
+      "location": "Flipside Sounds",
+      "address": "121 S. Second Street Oakland MD 21550",
+      "town": "Oakland",
+      "website": "https://business.visitdeepcreek.com/events/details/a-very-flipside-christmas-list-party-47543",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-15",
+          "time": "10:00 AM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-077",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/a-very-flipside-christmas-list-party-47543",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "id": "evt-078",
+      "type": "dated",
+      "name": "Mike Whitehead & Co. at Honi Honi Bar",
+      "description": "Live music performance by Mike Whitehead & Co. at Honi Honi Bar at Deep Creek Lake.",
+      "category": "Music",
+      "location": "Honi Honi Bar, Deep Creek Lake, Garrett County, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": "8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "Deep Creek Lake",
+        "Honi Honi Bar",
+        "Oakland",
+        "Honi-Honi Bar"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "type": "dated",
+      "name": "Trae Buckner of the Hillbilly Biscuits at MoonShadow",
+      "description": "Trae Buckner of the Hillbilly Biscuits performs live at MoonShadow in McHenry on Friday, November 20 at 7:00 PM. Real food, real music, real people.  Call (240) 442-5542 for reservations.",
+      "category": "Entertainment",
+      "location": "MoonShadow",
+      "address": "MoonShadow, 145 Bumblebee Road, McHenry, MD, 21520, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/trae-buckner-at-moonshadow/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": "7:00 PM – 10:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "Deep Creek Lake",
+        "MoonShadow",
+        "Entertainment"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-079",
+      "sourceUrl": "https://deepcreektimes.com/event/trae-buckner-at-moonshadow/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-080",
+      "type": "dated",
+      "name": "Josh Folmsbee at The Greene Turtle",
+      "description": "Live music performance by Josh Folmsbee at The Greene Turtle at Deep Creek Lake.",
+      "category": "Music",
+      "location": "The Greene Turtle, Deep Creek Lake, Garrett County, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "Deep Creek Lake",
+        "The Greene Turtle"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "type": "dated",
+      "name": "The Minor Fall at Honi Honi Bar",
+      "description": "The Minor Fall is an original band that also has a wide range of covers in their repertoire.",
+      "category": "Community",
+      "location": "Honi-Honi Bar",
+      "address": "Honi-Honi Bar, 19745 Garrett Hwy, Oakland, Maryland, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/minor-fall-at-honi-honi-bar/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": "8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "Deep Creek Lake",
+        "Honi Honi Bar",
+        "Community",
+        "Entertainment"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-081",
+      "sourceUrl": "https://deepcreektimes.com/event/minor-fall-at-honi-honi-bar/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-082",
+      "type": "dated",
+      "name": "Kenny Zara at MoonShadow",
+      "description": "Live music performance by Kenny Zara at MoonShadow at Deep Creek Lake.",
+      "category": "Music",
+      "location": "MoonShadow, Deep Creek Lake, Garrett County, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": "7:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "Deep Creek Lake",
+        "MoonShadow"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-083",
+      "type": "dated",
+      "name": "Heart 2 Heart at Black Bear Tavern",
+      "description": "Live music performance by Heart 2 Heart at Black Bear Tavern at Deep Creek Lake.",
+      "category": "Music",
+      "location": "Black Bear Tavern, Deep Creek Lake, Garrett County, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "Deep Creek Lake",
+        "Black Bear Tavern"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-084",
+      "type": "dated",
+      "name": "Cosmic Spirit Night Fundraiser at Caddyshack!",
+      "description": "A spirit night fundraiser held at Caddyshack in Oakland, MD. Check with the venue for details on how proceeds are supported.",
+      "category": "Community",
+      "location": "433 North Bradley Lane, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": "5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "fundraiser",
+        "spirit night",
+        "Oakland",
+        "Caddyshack"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "type": "dated",
+      "name": "Broad Ford Broadway Bobcats to Present \"Shrek The Musical, Kids\" November 20-22, 2026",
+      "description": "Join the Broad Ford Broadway Bobcats for Shrek The Musical KIDS, a fun-filled theatrical adventure for the whole family!",
+      "category": "Community",
+      "location": "687 Mosser Road, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://business.visitdeepcreek.com/events/details/broad-ford-broadway-bobcats-to-present-shrek-the-musical-kids-november-20-22-2026-47535",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": "7:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-11-21",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "musical",
+        "theater",
+        "kids",
+        "McHenry",
+        "Broad Ford Broadway Bobcats"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-085",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/broad-ford-broadway-bobcats-to-present-shrek-the-musical-kids-november-20-22-2026-47535",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "id": "evt-086",
+      "type": "dated",
+      "name": "Live Music with Buck Walt Carey at The Green Room",
+      "description": "Live music performance by Buck Walt Carey at The Green Room in Oakland, MD.",
+      "category": "Music",
+      "location": "119 South 2nd Street, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://business.visitdeepcreek.com/events/details/live-music-with-buck-walt-carey-at-the-green-room-11-21-2026-47533",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": "7:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-11-21",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "Oakland",
+        "The Green Room"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/live-music-with-buck-walt-carey-at-the-green-room-11-21-2026-47533",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Yard Sale to Benefit GC 1st Time Home Buyer Fund",
+      "description": "A community yard sale in McHenry, MD, with proceeds benefiting the Garrett County First Time Home Buyer Fund.",
+      "category": "Community",
+      "location": "1550 Deep Creek Drive, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://business.visitdeepcreek.com/events/details/yard-sale-to-benefit-gc-1st-time-home-buyer-fund-47545",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": "9:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "yard sale",
+        "fundraiser",
+        "charity",
+        "McHenry"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-088",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/yard-sale-to-benefit-gc-1st-time-home-buyer-fund-47545",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "id": "evt-090",
+      "type": "dated",
+      "name": "Ullr Celebration at Wisp Resort",
+      "description": "Celebrate Ullr, god of Snow, with festive brews, a live DJ, the Teton Gravity Research film \"Actually, It Is Rocket Science!\", a bonfire lighting at 5:50 PM, and a costume contest and raffle at 8:00 PM. Doors open at 5 PM with last call at 10 PM; dress warmly.",
+      "category": "Festival",
+      "location": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/3578596958980339/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": "5:00 PM – 10:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Ullr",
+        "snow",
+        "bonfire",
+        "live DJ",
+        "costume contest",
+        "raffle",
+        "Wisp",
+        "beer"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-091",
+      "type": "dated",
+      "name": "19th Annual Festival of Trees, Garrett County",
+      "description": "Annual Festival of Trees held at the Garrett County Fairgrounds. Admission is a $5 donation.",
+      "category": "Holiday",
+      "location": "Garrett County Fairgrounds, Garrett County, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1158432420500498/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": "9:00 AM – 4:00 PM (runs through Sat Nov 28)",
+          "notes": "Multi-day event: Fri Nov 27, 9:00 AM – Sat Nov 28, 4:00 PM"
+        },
+        {
+          "date": "2026-11-28",
+          "time": "9:00 AM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "holiday",
+        "trees",
+        "donation",
+        "fairgrounds"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-092",
+      "type": "dated",
+      "name": "Season Passholder Appreciation Party",
+      "description": "A party thanking Wisp Resort season passholders.",
+      "category": "Community",
+      "location": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/4214369622028911/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Wisp",
+        "season pass",
+        "party"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-093",
+      "type": "dated",
+      "name": "DCL Live Music Events Weekend of 11/20",
+      "description": "Live music events around Deep Creek Lake during the weekend of November 20. No venue listed in the source.",
+      "category": "Music",
+      "location": null,
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1453741456199064/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": "6:00 PM",
+          "notes": "No end time stated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "Deep Creek Lake"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-094",
+      "type": "recurring",
+      "name": "Wednesday Wing Night at MoonShadow",
+      "description": "Weekly wing night: 10 all-natural wings for $10, with any sauce you like, served with house-made ranch or blue cheese, and maybe a craft cocktail. Reservations at 240-442-5542; to-go orders via moonshadow145.com.",
+      "category": "Food & Drink",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1689627346280913/1689627349614246/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": {
+        "frequency": "weekly",
+        "dayOfWeek": "Wednesday",
+        "time": "4:00 PM – 9:00 PM",
+        "months": []
+      },
+      "dates": [],
+      "tags": [
+        "wings",
+        "specials",
+        "MoonShadow",
+        "weekly"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-095",
+      "type": "dated",
+      "name": "Sip N Dip with Angelina – Painting Party (Cosmic Studios Fundraiser)",
+      "description": "A Sip N Dip painting party hosted by Angelina Alissa, raising funds for Cosmic Studios.",
+      "category": "Arts & Theater",
+      "location": "The Greene Turtle, 75 Visitors Center Dr, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1181010501129324/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "time": "6:00 PM",
+          "notes": "No end time stated"
+        }
+      ],
+      "tags": [
+        "painting",
+        "fundraiser",
+        "Cosmic Studios",
+        "Angelina Alissa"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-096",
+      "type": "dated",
+      "name": "Christmas in the Village at Spruce Forest Artisan Village",
+      "description": "Holiday weekend at Spruce Forest Artisan Village with artisan studios open both days and a Friday chapel music lineup ending with the town tree lighting at 6:45 PM. Friday hours 4–8 PM; Saturday noon–8 PM.",
+      "category": "Holiday",
+      "location": "Spruce Forest Artisan Village, 177 Casselman Rd, Grantsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1110743435119622/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "4:00 PM – 8:00 PM",
+          "notes": "Friday chapel music: 4 PM Mtn. Friends Homeschool Group, 5 PM Loretta Hummel, 6:30 PM Grantsville & Route 40 Elementary School; Town Tree Lighting 6:45 PM"
+        },
+        {
+          "date": "2026-12-05",
+          "time": "12:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas",
+        "artisans",
+        "tree lighting",
+        "chapel music",
+        "Grantsville"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-097",
+      "type": "dated",
+      "name": "Discovery Center Holiday Open House",
+      "description": "Holiday open house at the Discovery Center in Swanton, MD.",
+      "category": "Family & Kids",
+      "location": "Discovery Center, 898 State Park Rd, Swanton, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1145681197909847/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "time": "12:30 PM – 2:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "holiday",
+        "open house",
+        "Discovery Center"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-099",
+      "type": "dated",
+      "name": "Highlands Fat Bike Community Ride – McHenry",
+      "description": "Community fat bike ride starting at the Deep Creek Lake Lion's Club.",
+      "category": "Sports & Fitness",
+      "location": "Deep Creek Lake Lion's Club, 1249 Bumble Bee Rd, Accident, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1847971743175740/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "time": "10:00 AM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "fat bike",
+        "cycling",
+        "community ride",
+        "winter"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-100",
+      "type": "dated",
+      "name": "Highlands Fat Bike Community Ride – Accident",
+      "description": "Community fat bike ride in Accident, MD.",
+      "category": "Sports & Fitness",
+      "location": "Accident, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/29204885815840761/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-24",
+          "time": "10:00 AM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "fat bike",
+        "cycling",
+        "community ride",
+        "winter"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-101",
+      "type": "dated",
+      "name": "Highlands Fat Bike Community Ride – Oakland",
+      "description": "Community fat bike ride at Herrington Manor State Park in Oakland, MD.",
+      "category": "Sports & Fitness",
+      "location": "Herrington Manor State Park, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/4531305880471963/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-21",
+          "time": "10:00 AM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "fat bike",
+        "cycling",
+        "community ride",
+        "winter",
+        "Herrington Manor"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-102",
+      "type": "dated",
+      "name": "Boat Auction",
+      "description": "Boat auction held at the Deep Creek Lake Lion's Club.",
+      "category": "Community",
+      "location": "Deep Creek Lake Lion's Club, 1249 Bumble Bee Rd, Accident, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/2001560113872200/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-06-05",
+          "time": "9:00 AM",
+          "notes": "No end time stated"
+        }
+      ],
+      "tags": [
+        "auction",
+        "boats",
+        "Lion's Club"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-103",
+      "type": "dated",
+      "name": "Dubs at the Lake 2027 – Show Day!",
+      "description": "Show day for Dubs at the Lake 2027 at Wisp Resort.",
+      "category": "Community",
+      "location": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1508833254475559/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-06-05",
+          "time": "12:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "car show",
+        "Dubs",
+        "Wisp"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-104",
+      "type": "dated",
+      "name": "DATL Cars & Coffee 2027",
+      "description": "Morning cars and coffee gathering at Wisp Resort.",
+      "category": "Community",
+      "location": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1128247376588864/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-06-06",
+          "time": "8:00 AM – 10:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "cars",
+        "coffee",
+        "car show",
+        "Wisp"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-105",
+      "type": "dated",
+      "name": "Accident Elementary Husky Pups Spirit Night",
+      "description": "A spirit night at Harvest House benefiting Accident Elementary's Husky Pups. Part of the school community's fundraising and social calendar.",
+      "category": "Community",
+      "location": "Harvest House",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/3577959812375483/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-19",
+          "time": "4:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "spirit night",
+        "school",
+        "community",
+        "fundraiser"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-106",
+      "type": "dated",
+      "name": "Black Bear Tavern Karaoke",
+      "description": "Karaoke night at The Black Bear Tavern & Restaurant. Come sing your favorites with friends.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/3653037688193136/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-19",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "karaoke",
+        "nightlife",
+        "live entertainment"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-107",
+      "type": "dated",
+      "name": "THINK & DRINK Fall League Trivia – Final Week",
+      "description": "The final week of the fall trivia league at High Ground Brewing. Test your knowledge over a drink.",
+      "category": "Food & Drink",
+      "location": "High Ground Brewing",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1464619885619743/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-19",
+          "time": "6:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "trivia",
+        "brewery",
+        "league",
+        "games"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-108",
+      "type": "dated",
+      "name": "Redd & the Paper Flowers",
+      "description": "Live music performance at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, Thomas, WV",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1801425421106333/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-19",
+          "time": "8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "concert"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-109",
+      "type": "dated",
+      "name": "The Suitcase Junket",
+      "description": "Live music performance at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, Thomas, WV",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1875366776813582/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": "8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "concert"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-110",
+      "type": "dated",
+      "name": "KW Collective Charity Yard Sale",
+      "description": "A charity yard sale hosted by KW Collective at The Fort, with proceeds supporting a good cause.",
+      "category": "Community",
+      "location": "The Fort",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1713544083724364/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": "9:00 AM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "yard sale",
+        "charity",
+        "shopping"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "type": "dated",
+      "name": "Benefit Dinner for SGHS Football",
+      "description": "Benefit Dinner for SGHS Football Saturday, Nov. 21, 2026, 4 to 7 p.m.  A benefit dinner for Southern Garrett High School football is set for Saturday, Nov. 21, from 4 to 7 p.m. at the Southern Rescue Squad Hall. Admission is by donation.  On the menu: buckwheat cakes, pancakes, French toast, bacon, sausage, sausage gravy and biscuits, drinks and dessert.  All proceeds go toward SGHS Football.",
+      "category": "Community",
+      "location": "Southern Garrett County Rescue Squad",
+      "address": "Southern Garrett County Rescue Squad, 200 Baltimore Avenue, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/benefit-dinner-for-sghs-football/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": "4:00 PM – 7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "dinner",
+        "fundraiser",
+        "football",
+        "high school sports",
+        "Community",
+        "Dining",
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-111",
+      "sourceUrl": "https://deepcreektimes.com/event/benefit-dinner-for-sghs-football/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-112",
+      "type": "dated",
+      "name": "Trailhead Brewing Oyster Night",
+      "description": "An oyster night at Trailhead Brewing Company featuring fresh oysters and craft beer.",
+      "category": "Food & Drink",
+      "location": "Trailhead Brewing Company",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1961957641441815/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": "4:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "oysters",
+        "brewery",
+        "seafood",
+        "beer"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-113",
+      "type": "dated",
+      "name": "The Heavy Heavy",
+      "description": "Live music performance at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, Thomas, WV",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1123174943835129/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": "8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "concert"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-114",
+      "type": "dated",
+      "name": "Brodak's Holiday Craft and Vendor Show",
+      "description": "A holiday craft and vendor show at Brodak's Banquet Hall running two days, offering shopping from local crafters and vendors.",
+      "category": "Market",
+      "location": "Brodak's Banquet Hall",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1033938923056834/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": "10:00 AM",
+          "notes": "Runs through Sat Nov 28, 3 PM"
+        },
+        {
+          "date": "2026-11-28",
+          "time": "Until 3:00 PM",
+          "notes": "Second day of show"
+        }
+      ],
+      "tags": [
+        "craft show",
+        "vendors",
+        "holiday shopping",
+        "handmade"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-115",
+      "type": "dated",
+      "name": "Ronald Debski",
+      "description": "Live performance by Ronald Debski at The Black Bear Tavern & Restaurant.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1678452214002750/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "performance"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-116",
+      "type": "dated",
+      "name": "Pawn Run Wreath Workshop",
+      "description": "A hands-on wreath-making workshop at Pawn Run Bar + Kitchen, a fun holiday craft night.",
+      "category": "Arts & Theater",
+      "location": "Pawn Run Bar + Kitchen",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/2671739029926459/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-02",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "workshop",
+        "wreath",
+        "holiday craft",
+        "DIY"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-117",
+      "type": "dated",
+      "name": "Dutch's Ugly Sweater Party",
+      "description": "An ugly sweater party at Dutch's at Silver Tree, a festive holiday night out.",
+      "category": "Holiday",
+      "location": "Dutch's at Silver Tree",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1835884084393274/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "party",
+        "ugly sweater",
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-118",
+      "type": "dated",
+      "name": "Ben Benson LIVE",
+      "description": "Live music by Ben Benson at The Greene Turtle.",
+      "category": "Music",
+      "location": "The Greene Turtle",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1660289249156093/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "performance"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-119",
+      "type": "dated",
+      "name": "Heart 2 Heart at The Greene Turtle",
+      "description": "Live music performance by Heart 2 Heart at The Greene Turtle.",
+      "category": "Music",
+      "location": "The Greene Turtle",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/3615307811957088/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "band"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-120",
+      "type": "dated",
+      "name": "Soup Spectacular Workshop",
+      "description": "A hands-on cooking workshop from Garrett College Continuing Education & Workforce Development teaching comforting soup classics such as French onion and broccoli cheese, plus budget-friendly quick meal ideas, followed by a mystery basket cooking challenge. Registration required by November 27; enroll via the provided link.",
+      "category": "Food & Drink",
+      "location": "Career Technology Training Center, Accident, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://bit.ly/3WTD77E",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "5:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "cooking class",
+        "workshop",
+        "soup",
+        "Garrett College",
+        "registration required"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-121",
+      "type": "dated",
+      "name": "Local Book Swap",
+      "description": "A community book swap where attendees can bring and trade books. Held at The Black Bear Tavern & Restaurant.",
+      "category": "Community",
+      "location": "The Black Bear Tavern & Restaurant",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/2349815572482565/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-13",
+          "time": "1:00 PM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "books",
+        "community",
+        "swap"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-122",
+      "type": "dated",
+      "name": "Juels Bland",
+      "description": "Live music performance by Juels Bland at The Purple Fiddle in Thomas, WV. Admission is free, with tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, Thomas, WV",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1452105976446024/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "1:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "free"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-123",
+      "type": "dated",
+      "name": "Griffin William Sherry",
+      "description": "Live music performance by Griffin William Sherry at The Purple Fiddle in Thomas, WV. Tickets are $15.",
+      "category": "Music",
+      "location": "The Purple Fiddle, Thomas, WV",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/2326231278167922/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-03-04",
+          "time": "8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-124",
+      "type": "dated",
+      "name": "Trivia Night",
+      "description": "A trivia night event at Screech Owl Brewing. Test your knowledge with friends.",
+      "category": "Food & Drink",
+      "location": "Screech Owl Brewing",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1632864831145392/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "5:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "trivia",
+        "brewery",
+        "games"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-125",
+      "type": "dated",
+      "name": "Paint N Sip with Marcia O'Connor",
+      "description": "A painting and sipping session led by Marcia O'Connor at Screech Owl Brewing. Tickets are $42.",
+      "category": "Arts & Theater",
+      "location": "Screech Owl Brewing",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1935729301125259/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "time": "5:30 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "painting",
+        "art class",
+        "brewery"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-126",
+      "type": "dated",
+      "name": "Secrets of a Restaurant Chef",
+      "description": "An educational session offering insights into the work of a restaurant chef, held at the Career Technology Training Center in Accident. Enrollment is required by December 5.",
+      "category": "Other",
+      "location": "Career Technology Training Center, Accident",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1668564367979498/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "5:30 PM – 8:30 PM",
+          "notes": "Enroll by Dec 5"
+        }
+      ],
+      "tags": [
+        "cooking",
+        "culinary",
+        "workshop"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-127",
+      "type": "recurring",
+      "name": "Take-a-Hike Tuesday",
+      "description": "A challenging 4-mile hike led by Ranger Hannah at New Germany Lake House in Grantsville, MD.",
+      "category": "Outdoors & Nature",
+      "location": "New Germany Lake House, 403 McAndrews Hill Road, Grantsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": {
+        "frequency": "weekly",
+        "dayOfWeek": "Tuesday",
+        "time": "10:00 AM",
+        "months": []
+      },
+      "dates": [],
+      "tags": [
+        "hiking",
+        "ranger-led",
+        "Grantsville",
+        "outdoors"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-128",
+      "type": "recurring",
+      "name": "Children's Story Time",
+      "description": "Story time for children ages 3–5 at the Ruth Enlow Library in Kitzmiller, MD.",
+      "category": "Family & Kids",
+      "location": "Ruth Enlow Library, Kitzmiller, 288 W Main St, Kitzmiller, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": {
+        "frequency": "weekly",
+        "dayOfWeek": "Tuesday",
+        "time": "10:30 AM – 11:00 AM",
+        "months": []
+      },
+      "dates": [],
+      "tags": [
+        "story time",
+        "kids",
+        "library",
+        "Kitzmiller"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-129",
+      "type": "recurring",
+      "name": "Story Time @ Oakland for Ages 6-36 months",
+      "description": "Story time for babies and toddlers ages 6 to 36 months at the Oakland Ruth Enlow Library in Oakland, MD.",
+      "category": "Family & Kids",
+      "location": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": {
+        "frequency": "weekly",
+        "dayOfWeek": "Tuesday",
+        "time": "10:30 AM – 11:30 AM",
+        "months": []
+      },
+      "dates": [],
+      "tags": [
+        "story time",
+        "toddlers",
+        "infants",
+        "library",
+        "Oakland"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-130",
+      "type": "dated",
+      "name": "Friendsville PTO Spirit Day",
+      "description": "A spirit day at Friendsville Public House where 10% of all sales go to the Friendsville PTO.",
+      "category": "Community",
+      "location": "Friendsville Public House, 246 Maple Street, Friendsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-24",
+          "time": "11:00 AM – 10:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "fundraiser",
+        "PTO",
+        "Friendsville",
+        "community"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-131",
+      "type": "recurring",
+      "name": "Tuesday Burger & Beers",
+      "description": "Weekly burger and beer special at Last Chair Bar + Bistro at Wisp Resort in McHenry, MD.",
+      "category": "Food & Drink",
+      "location": "Last Chair Bar + Bistro, Wisp Resort, 296 Marsh Hill Road, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": {
+        "frequency": "weekly",
+        "dayOfWeek": "Tuesday",
+        "time": "12:00 PM – 8:00 PM",
+        "months": []
+      },
+      "dates": [],
+      "tags": [
+        "burgers",
+        "beer",
+        "Wisp Resort",
+        "McHenry"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-132",
+      "type": "dated",
+      "name": "Full Moon Hike",
+      "description": "A 1-mile hike under the Beaver Moon at New Germany Lake House in Grantsville, MD. Bring a flashlight or headlamp.",
+      "category": "Outdoors & Nature",
+      "location": "New Germany Lake House, 403 McAndrews Hill Road, Grantsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-24",
+          "time": "5:30 PM",
+          "notes": "Beaver Moon hike"
+        }
+      ],
+      "tags": [
+        "hiking",
+        "full moon",
+        "night hike",
+        "Grantsville"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-133",
+      "type": "dated",
+      "name": "November Full Moon Sound Bath",
+      "description": "A full moon sound bath at Herbal Earth Apothecary & Gardens at Yorkie Acres Farm in Friendsville, MD. Costs $25; reservations required. Bring a yoga mat, blanket, and pillow.",
+      "category": "Other",
+      "location": "Herbal Earth Apothecary & Gardens at Yorkie Acres Farm, 253 Maple Street, Friendsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-24",
+          "time": "6:00 PM",
+          "notes": "$25; reservations required"
+        }
+      ],
+      "tags": [
+        "sound bath",
+        "wellness",
+        "full moon",
+        "Friendsville"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "type": "dated",
+      "name": "Patriot Passport Program",
+      "description": "Visit a branch of the Ruth Enlow Library in Garrett County. Pick up a Passport Card. Visit each library find the Patriot unique to that town. Get a sticker for your passport. Make the Garrett County Historical Society Museum your last stop. Read about an Oakland Patriot. Get a sticker. And deposit your passport to be entered into a drawing on Aug 24th for a great prize.  Event by Youghiogheny Glades Chapter, NSDAR",
+      "category": "Community",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/patriot-passport-program-2/2026-11-14/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "History"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-134",
+      "sourceUrl": "https://deepcreektimes.com/event/patriot-passport-program-2/2026-11-14/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Town of Friendsville Fall Leaf Pick-Up",
+      "description": "The Town of Friendsville will conduct its Fall Leaf Pick-Up starting Monday, September 28, through Monday, November 23, 2026.  Please follow these collection guidelines:   Place all leaves at the edge of your property along the roadway in a pile, not a row. Ensure piles are free of sticks, branches, flowers, and other debris. Note that collection dates are weather permitting.  Help keep Friendsville clean and beautiful this autumn!",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/town-of-friendsville-fall-leaf-pick-up/2026-11-14/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-135",
+      "sourceUrl": "https://deepcreektimes.com/event/town-of-friendsville-fall-leaf-pick-up/2026-11-14/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Winter Job Fair at Wisp Resort",
+      "description": "Jump into a career you’ll love! Wisp Resort is looking for motivated, enthusiastic, team-oriented candidates to join the team this winter. Enjoy perks such as free skiing and riding.  This Winter Job Fair takes place at McHenry Lodge at Wisp Resort on Saturday, November 14, from 9 a.m. to 12 p.m.  More info: wispresort.com",
+      "category": "Community",
+      "location": "Wisp Resort",
+      "address": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/winter-job-fair-at-wisp-resort/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "9:00 AM – 12:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Outdoor",
+        "Wisp Events"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-136",
+      "sourceUrl": "https://deepcreektimes.com/event/winter-job-fair-at-wisp-resort/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Cross Country - State Meet at Hereford - TBD",
+      "description": "",
+      "category": "Local High School Event",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-cross-country-state-meet-at-hereford-tbd/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-14",
+          "time": "12:00 PM – 1:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-137",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-cross-country-state-meet-at-hereford-tbd/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "GCPS Elementary Unified Bocce County-Wide Match",
+      "description": "Support GCPS elementary students at the Unified Bocce Countywide Match on November 18 at the Garrett College CARC gym.",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/gcps-elementary-unified-bocce-county-wide-match-47553",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-18",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-138",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/gcps-elementary-unified-bocce-county-wide-match-47553",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "November Business After Hours 2026 - Clear Mountain Bank",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/november-business-after-hours-2026-clear-mountain-bank-43601",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-19",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-139",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/november-business-after-hours-2026-clear-mountain-bank-43601",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Buttons and Blessings",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/buttons-and-blessings-47541",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-19",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-140",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/buttons-and-blessings-47541",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Town of Kitzmiller Community Leaf Collection 2026",
+      "description": "The Town of Kitzmiller will hold its Community Leaf Collection from Monday, November 16, through Thursday, November 19, 2026.  Reminders:   Place leaves in a pile at the edge of your property, and as close to the road as possible. No sticks or rocks should be in the piles. Collection will begin on Oak Street on Monday, and they will work their way down the hill, ending at Kitzmiller Community Center by Thursday.",
+      "category": "Community",
+      "location": "Town of Kitzmiller",
+      "address": "Town of Kitzmiller, Kitzmiller, MD, 21538",
+      "town": "Kitzmiller",
+      "website": "https://deepcreektimes.com/event/town-of-kitzmiller-community-leaf-collection-2026/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-16",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-141",
+      "sourceUrl": "https://deepcreektimes.com/event/town-of-kitzmiller-community-leaf-collection-2026/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "GCHD (Oakland) Flu Clinic",
+      "description": "",
+      "category": "Community",
+      "location": "West Virginia",
+      "address": "West Virginia",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/gchd-oakland-flu-clinic-4/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-16",
+          "time": "10:00 AM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-142",
+      "sourceUrl": "https://deepcreektimes.com/event/gchd-oakland-flu-clinic-4/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Jigsaw Puzzle Competition",
+      "description": "Do you enjoy cozy afternoons working on jigsaw puzzles? Let’s turn it up a notch! Bring a friend and your competitive spirit to our jigsaw puzzle competition! Each team will get a 500-piece puzzle to solve (puzzles will be identical), and you’ll have 2 hours to finish. The first team to complete their puzzle wins! If no one finishes, the team with the fewest pieces left will be named the winner.  Space is limited to 3 teams, so register now! Teams will consist of 4 people per team. If you don’t have a team, you can join a team before the tournament begins. Call the Grantsville Branch at 301-89",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Grantsville",
+      "address": "Ruth Enlow Library – Grantsville, 102 Parkside Drive, Grantsville, Maryland, 21536",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/jigsaw-puzzle-competition/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-16",
+          "time": "4:00 PM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-143",
+      "sourceUrl": "https://deepcreektimes.com/event/jigsaw-puzzle-competition/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Page Turners Book Club",
+      "description": "Join Oakland Library for its book club geared towards readers of fantasy, sci-fi, and adventure!  Our discussion this month will be on Red Moon by Kim Stanley Robinson on Monday, November 16, 2026 at the Oakland Library from 6:00pm to 7:00pm. Please register at the Oakland Library or contact Andrew Miller at andrew@relib.net for more information.   “It is thirty years from now, and we have colonized the moon.  American Fred Fredericks is making his first trip, his purpose to install a communications system for China’s Lunar Science Foundation. But hours after his arrival he witnesses a murder",
+      "category": "Community",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/page-turners-book-club/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-16",
+          "time": "6:00 PM – 7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-144",
+      "sourceUrl": "https://deepcreektimes.com/event/page-turners-book-club/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Garrett College International Student Celebration: An Evening Abroad",
+      "description": "Join Garrett College for An Evening Abroad, a special Joan Crawford Lecture Series event celebrating the College’s 17 international students representing 12 countries. Guests will enjoy sample tastings of traditional foods from around the world while learning about the cultures, customs, music, and experiences of Garrett College’s international student community.  Location: Morin Family Gymnasium, Edwards Community Aquatic & Recreation Complex, Garrett College  Cost: Free and open to the public.  What to Expect:   Sample international cuisine prepared by students and community partners. Learn",
+      "category": "Community",
+      "location": "Garrett College",
+      "address": "Garrett College, 687 Mosser Road, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/garrett-college-international-student-celebration-an-evening-abroad/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-16",
+          "time": "6:00 PM – 7:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-145",
+      "sourceUrl": "https://deepcreektimes.com/event/garrett-college-international-student-celebration-an-evening-abroad/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Unified Flag Football - State Tournament - TBD",
+      "description": "",
+      "category": "Local High School Event",
+      "location": "West Virginia",
+      "address": "West Virginia",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-unified-flag-football-state-tournament-tbd/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-17",
+          "time": "10:00 AM – 1:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-146",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-unified-flag-football-state-tournament-tbd/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Garrett County Department of Social Services Assistance Program",
+      "description": "Occurring on the 1st & 3rd Tuesday of the month at the Grantsville branch, representatives from the Garrett County Department of Social Services will be in the library to serve the community through their assistance outreach program.  Customers can come see a DSS staff person at any of these locations to pick up paperwork, drop off paperwork, apply for services like SNAP, CASH Assistance and Medical Assistance, or just to ask questions about the programs and services offered by our agency. Staff can also provide referral to other community agencies if we do not have a program to address the pe",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Grantsville",
+      "address": "Ruth Enlow Library – Grantsville, 102 Parkside Drive, Grantsville, Maryland, 21536",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/garrett-county-department-of-social-services-assistance-program-4/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-17",
+          "time": "12:00 PM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-147",
+      "sourceUrl": "https://deepcreektimes.com/event/garrett-county-department-of-social-services-assistance-program-4/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Mobile Insurance Clinic",
+      "description": "The Garrett County Department of Health is hosting a Mobile Health Insurance Clinic for in-person assistance with Maryland Health Connection every third Tuesday of the month from 1:30 PM – 4:30 PM. They will assist Maryland residents with health insurance needs.",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Accident",
+      "address": "Ruth Enlow Library – Accident, 106 S. North Street, Accident, MD, 21520, United States",
+      "town": "Accident",
+      "website": "https://deepcreektimes.com/event/mobile-insurance-clinic-2/2026-11-17/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-17",
+          "time": "1:30 PM – 4:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-148",
+      "sourceUrl": "https://deepcreektimes.com/event/mobile-insurance-clinic-2/2026-11-17/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Mini & Me Movement Class",
+      "description": "Instructor Jen Virts will be here at 2:00 pm on November 17 for fun-filled movement classes.  You and your child(children) will have a blast.  Disclaimers: This program is designed for children and accompanying adults. Please plan to attend and be engaged with your child in this program. Drop-offs will not be permitted. Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not t",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Grantsville",
+      "address": "Ruth Enlow Library – Grantsville, 102 Parkside Drive, Grantsville, Maryland, 21536",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/mini-me-movement-class/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-17",
+          "time": "2:00 PM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-149",
+      "sourceUrl": "https://deepcreektimes.com/event/mini-me-movement-class/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Bear Creek Traders Holiday Open House",
+      "description": "Deep Creek Lake Souvenirs",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/bear-creek-traders-holiday-open-house-11-20-2026-47551",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": null,
+          "notes": null
+        },
+        {
+          "date": "2026-11-22",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-150",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/bear-creek-traders-holiday-open-house-11-20-2026-47551",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Deer Muzzleloader Season (Region A / Garrett County)",
+      "description": "2026-2027 Deer Muzzleloader Season for Region A, which includes Garrett County: Oct. 22-24; Dec. 19-Jan. 2 (Region A antlerless: Dec. 26-Jan. 2). Check your local regulations and bag limits before heading out.",
+      "category": "Community",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/deer-muzzleloader-season-region-a-garrett-county/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-10-22",
+          "time": "12:00 AM – 11:59 PM",
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-151",
+      "sourceUrl": "https://deepcreektimes.com/event/deer-muzzleloader-season-region-a-garrett-county/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Youth, Veteran and Military Waterfowl Days",
+      "description": "2026-2027 Youth, Veteran and Military Waterfowl Days (Garrett County): Nov. 7, 2026 and Feb. 6, 2027 (two separate special hunt days). Check your local regulations and bag limits before heading out.",
+      "category": "Community",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/youth-veteran-and-military-waterfowl-days/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-07",
+          "time": "12:00 AM – 11:59 PM",
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-152",
+      "sourceUrl": "https://deepcreektimes.com/event/youth-veteran-and-military-waterfowl-days/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Volleyball Final Four vs. Smithsburg (1A State Semifinal)",
+      "description": "The Northern Garrett Huskies girls volleyball team plays Smithsburg in the MPSSAA 1A girls volleyball semifinals at Gov. Thomas Johnson High School, 1501 N. Market St., Frederick, MD 21701.  When: Tuesday, Nov. 17, 2026, at 6:00 PM Matchup: No. 1 Northern Garrett vs. No. 4 Smithsburg Tickets: Sold online only through GoFan. General admission is $9 ($8 plus a $1 fee), and your phone is your ticket.  Buy Tickets on GoFan  You can also visit gofan.co and search MPSSAA (Maryland).  Let’s go, Huskies!",
+      "category": "Local High School Event",
+      "location": "Gov. Thomas Johnson High School",
+      "address": "Gov. Thomas Johnson High School, 1501 N. Market St., Frederick, MD, 21701, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-volleyball-final-four-vs-smithsburg-1a-state-semifinal/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-17",
+          "time": "6:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-153",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-volleyball-final-four-vs-smithsburg-1a-state-semifinal/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Crow Season",
+      "description": "2026-2027 Crow Season: Aug. 15 – Mar. 15, Wed. – Sat. only.  Learn more about local regulations and bag limits before heading out:",
+      "category": "Community",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/crow-season/2026-11-18/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-18",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-154",
+      "sourceUrl": "https://deepcreektimes.com/event/crow-season/2026-11-18/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Maryland Food Bank's Mobile Market/Friendsville Library",
+      "description": "Maryland Food Bank’s Mobile Market is visiting the Friendsville Library!  Welcome to your one-stop shop for free healthy foods and resources with a Full-Shopping Experience. (While Food Supplies Last)",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Friendsville",
+      "address": "Ruth Enlow Library – Friendsville, 315 Chestnut Street, Friendsville,, Maryland, 21531",
+      "town": "Friendsville",
+      "website": "https://deepcreektimes.com/event/maryland-food-banks-mobile-market-friendsville-library/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-18",
+          "time": "2:00 PM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-155",
+      "sourceUrl": "https://deepcreektimes.com/event/maryland-food-banks-mobile-market-friendsville-library/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Brexit: A Political Earthquake in Modern Britain",
+      "description": "More than a decade after the referendum, Brexit remains one of the most consequential political decisions in modern British history. Join linguist and historian Nettah Yoeli-Rimmer as he explores the UK’s long and often-uneasy relationship with the European Union, as well as the social, political and economic forces that led to the 2016 vote. This lecture examines the realities of Brexit as they exist today and considers where Britain–EU relations may be heading next, from pragmatic compromise to deeper realignment. Join Oakland Library on Wednesday, November 18, at 4:00 PM for a virtual lectu",
+      "category": "Community",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/brexit-a-political-earthquake-in-modern-britain/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-18",
+          "time": "4:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-156",
+      "sourceUrl": "https://deepcreektimes.com/event/brexit-a-political-earthquake-in-modern-britain/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Free Farm Food Boxes Available for Pick-Up in Oakland",
+      "description": "The Garrett County Health Department is offering free farm food boxes for pickup Wednesday, Nov. 18, from 4 to 6 p.m. at the 360 Access Hub, 360 West Liberty Street in Oakland, according to posts on the department’s Go!+ community site.  Reservations opened Nov. 12 for 125 boxes, first come, first served while supplies last. To reserve one, log in or create a free account on the Go!+ site, add the box to your cart and check out. The box shows a cost of 0 Plus Points, so there is no charge.  Boxes are limited to one per household and to Maryland residents. Recipients must sign for their box in",
+      "category": "Community",
+      "location": "360 West Liberty Street",
+      "address": "360 West Liberty Street, Oakland, MD 21550, 360 West Liberty Street, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/free-farm-food-boxes-available-for-pick-up-in-oakland/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-18",
+          "time": "4:00 PM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-157",
+      "sourceUrl": "https://deepcreektimes.com/event/free-farm-food-boxes-available-for-pick-up-in-oakland/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Books and Banter",
+      "description": "Want to join a book club, but read what you want? Join Accident Library on the third Wednesday of each month for our new book club called Books and Banter. No assigned reading or deadline, just talk about books you loved (or didn’t!) with good company.  Please contact the Accident Branch Library at 301-746-8792 or email Rilee at rilee@relib.net for details.  Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a libraria",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Accident",
+      "address": "Ruth Enlow Library – Accident, 106 S. North Street, Accident, MD, 21520, United States",
+      "town": "Accident",
+      "website": "https://deepcreektimes.com/event/books-and-banter/2026-11-18/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-18",
+          "time": "5:00 PM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-158",
+      "sourceUrl": "https://deepcreektimes.com/event/books-and-banter/2026-11-18/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Bubble Painting Class at Big Sandy Brews",
+      "description": "It’s time for a fun painting class at Big Sandy Brews! This class will paint bubbles.  Cost: $20 RSVP: 304-441-1973",
+      "category": "Community",
+      "location": "Big Sandy Brews",
+      "address": "Big Sandy Brews, Morgantown Street, Bruceton Mills, WV, 26525, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/bubble-painting-class-at-big-sandy-brews/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-18",
+          "time": "6:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-159",
+      "sourceUrl": "https://deepcreektimes.com/event/bubble-painting-class-at-big-sandy-brews/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Paint Night at the Pub",
+      "description": "A little paint, a little sip, a whole lot of fun   Paint Night is here, and the drinks are ice-cold. Come unwind, get creative, and enjoy the night on November 18 at 6:30 PM.   Only $20 RSVP to Barb: 304-441-1973",
+      "category": "Community",
+      "location": "Big Sandy Brews",
+      "address": "Big Sandy Brews, Morgantown Street, Bruceton Mills, WV, 26525, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/paint-night-at-the-pub-3/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-18",
+          "time": "6:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-160",
+      "sourceUrl": "https://deepcreektimes.com/event/paint-night-at-the-pub-3/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Christmas Coat Drive at David Jochynek State Farm",
+      "description": "Make a difference this holiday season by donating gently used coats, scarves, gloves, and boots to the Christmas Coat Drive! Drop off your winter gear at David Jochynek State Farm from now through December 20th to help keep someone warm during the cold winter months.",
+      "category": "Christmas Holiday",
+      "location": "David Jochynek State Farm",
+      "address": "David Jochynek State Farm, 121 North 3rd Street, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/christmas-coat-drive-at-david-jochynek-state-farm/2026-11-19/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-19",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-161",
+      "sourceUrl": "https://deepcreektimes.com/event/christmas-coat-drive-at-david-jochynek-state-farm/2026-11-19/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Reading Buddies at HART for Animals",
+      "description": "Do you have a young reader in your life looking for a fun and rewarding way to spend their Wednesday and Thursday afternoons? Join HART for Animals for its Reading Buddies program!  Located right in the HART lobby, Enzo’s Library is the perfect place to bring your kids, pick out books and read to HART’s adoptable dogs and cats — and readers can even take the books home with them. Reading Buddies takes place on Wednesday and Thursday afternoons from 3:00 to 5:00 PM.  All readers must be accompanied by a parent or guardian during the program. The program is sponsored by The Bavis Foundation, whi",
+      "category": "Community",
+      "location": "HART for Animals",
+      "address": "HART for Animals, Inc., 1265 Bumble Bee Rd, Accident, MD, 21520, United States",
+      "town": "Accident",
+      "website": "https://deepcreektimes.com/event/reading-buddies-at-hart-for-animals/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-19",
+          "time": "3:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-162",
+      "sourceUrl": "https://deepcreektimes.com/event/reading-buddies-at-hart-for-animals/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Bocce - Cafe",
+      "description": "",
+      "category": "Local High School Event",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-bocce-cafe/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-19",
+          "time": "3:30 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-163",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-bocce-cafe/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Deep Creek Lake Contractor & Public Information Meeting",
+      "description": "Planning or doing work around Deep Creek Lake? The Deep Creek Lake Management Office is holding a contractor and public information meeting on Thursday, Nov. 19, at 5 p.m. at the Deep Creek Lake Discovery Center, 898 State Park Road in Swanton.  The office will go over current regulations and policies for work done on the Buffer Strip and Conservation Easement. The meeting is open to the public, whether you’re a local contractor, a property owner or an interested community member.  Questions? Contact the Lake Management Office at DCL.NRMA@Maryland.gov or 301-387-4112.",
+      "category": "Community",
+      "location": "Discovery Center l Deep Creek Lake State Park",
+      "address": "Discovery Center l Deep Creek Lake State Park, 898 State Park Rd, Swanton, MD, 21561, United States",
+      "town": "Swanton",
+      "website": "https://deepcreektimes.com/event/deep-creek-lake-contractor-public-information-meeting/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-19",
+          "time": "5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "State Park"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-164",
+      "sourceUrl": "https://deepcreektimes.com/event/deep-creek-lake-contractor-public-information-meeting/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Grantsville Senior Center Flu Clinic",
+      "description": "",
+      "category": "Community",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/grantsville-senior-center-flu-clinic-4/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": "10:00 AM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-165",
+      "sourceUrl": "https://deepcreektimes.com/event/grantsville-senior-center-flu-clinic-4/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Dance Party at The Green Room Lounge",
+      "description": "Come dance the night away in a relaxed, fun environment. We're even taking song requests (with veto rights, of course).",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/dance-party-at-the-green-room-lounge-11-25-2026-47566",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-25",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-166",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/dance-party-at-the-green-room-lounge-11-25-2026-47566",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Furs, Feathers, and Skulls!",
+      "description": "Drop by the New Germany Lake House on November 21, from noon to 2:00 PM, for this hands-on program, where Ranger Noah will be displaying a collection of furs, feathers, and skulls. Test your knowledge of local birds and mammals and learn about the unique traits that set these animals apart. This program is a ‘come-and-go’ style display, so visitors are welcome to stop by at any point during the two-hour program window.",
+      "category": "Community",
+      "location": "New Germany Lake House",
+      "address": "New Germany Lake House, 403 McAndrews Hill Road, Grantsville, MD, 21536, United States",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/furs-feathers-and-skulls/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": "12:00 PM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "State Park"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-167",
+      "sourceUrl": "https://deepcreektimes.com/event/furs-feathers-and-skulls/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Ghost Stories",
+      "description": "Join Ranger Hannah for a relaxing evening around the campfire with some classic kid-friendly ghost stories on November 21, 5:00 PM. Free s’mores will be provided by the Friends of New Germany. The program will last about an hour and will be held in the Lake House if it rains.  Photo credit: Jennifer Cashell",
+      "category": "Community",
+      "location": "New Germany Lake House",
+      "address": "New Germany Lake House, 403 McAndrews Hill Road, Grantsville, MD, 21536, United States",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/ghost-stories/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": "5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Outdoor",
+        "State Park"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-168",
+      "sourceUrl": "https://deepcreektimes.com/event/ghost-stories/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Andy Tuck at Big Sandy Brews",
+      "description": "Andy Tuck brings a live performance to Big Sandy Brews on Saturday, November 21, 2026, from 7 PM to 9 PM. Big Sandy Brews says his music and stories are legendary.  Seats fill up fast, so come early to get dinner before the show.  Location: Big Sandy Brews, 207 Morgantown St #2, Bruceton Mills, WV 26525",
+      "category": "Entertainment",
+      "location": "Big Sandy Brews",
+      "address": "Big Sandy Brews, Morgantown Street, Bruceton Mills, WV, 26525, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/andy-tuck-at-big-sandy-brews/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": "7:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Entertainment"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-169",
+      "sourceUrl": "https://deepcreektimes.com/event/andy-tuck-at-big-sandy-brews/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-170",
+      "type": "dated",
+      "name": "Christmas Movie Trivia",
+      "description": "A Christmas-themed movie trivia night at Garrett 8 Cinemas. Free entry with a toy donation; the winning team receives a $50 gift card.",
+      "category": "Community",
+      "location": "Garrett 8 Cinemas",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/4738774513021423/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "time": "7:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "trivia",
+        "movies",
+        "Christmas",
+        "toy drive",
+        "free"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-171",
+      "type": "dated",
+      "name": "Greg Riordan at Blackthorne Cellars",
+      "description": "Live music performance by Greg Riordan at Blackthorne Cellars. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "Blackthorne Cellars",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1591399896349293/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": "1:00 PM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "wine bar",
+        "Deep Creek Lake"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-172",
+      "type": "dated",
+      "name": "The Hillbilly Biscuits at The Purple Fiddle",
+      "description": "Live music show by The Hillbilly Biscuits at The Purple Fiddle in Thomas, WV. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "The Purple Fiddle, Thomas, WV",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/969012555997688/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": "8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "bar",
+        "Thomas WV"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-173",
+      "type": "dated",
+      "name": "Heart 2 Heart at 206 Alder Bistro and Bar",
+      "description": "Live music performance by Heart 2 Heart at 206 Alder Bistro and Bar. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "206 Alder Bistro and Bar",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1679081346933108/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "time": "1:00 PM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "bistro",
+        "Deep Creek Lake"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-174",
+      "type": "dated",
+      "name": "Scott Ross at Blackthorne Cellars",
+      "description": "Live music performance by Scott Ross at Blackthorne Cellars. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "Blackthorne Cellars",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/29540080172274731/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "time": "2:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "wine bar",
+        "Deep Creek Lake"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-175",
+      "type": "dated",
+      "name": "Christian Evans at High Ground Brewing",
+      "description": "Live music performance by Christian Evans at High Ground Brewing. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "High Ground Brewing",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1665662275255367/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "time": "4:00 PM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "brewery",
+        "Deep Creek Lake"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-176",
+      "type": "dated",
+      "name": "Ben Benson at The Rowdy Rooster Bar & Grille",
+      "description": "Live music performance by Ben Benson at The Rowdy Rooster Bar & Grille. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "The Rowdy Rooster Bar & Grille",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1833433014330477/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "time": "5:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "bar and grille",
+        "Deep Creek Lake"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-177",
+      "type": "dated",
+      "name": "Greater Friendsville Winter Market",
+      "description": "A winter market in Friendsville, MD featuring local vendors. Details on the Facebook event page.",
+      "category": "Market",
+      "location": "Friendsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/29616763524625392/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "4:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "winter market",
+        "shopping",
+        "Friendsville"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-178",
+      "type": "dated",
+      "name": "Heart 2 Heart at 206 Alder Bistro and Bar (December)",
+      "description": "Live music performance by Heart 2 Heart at 206 Alder Bistro and Bar. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "206 Alder Bistro and Bar",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1414098361793031/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "2:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "bistro",
+        "Deep Creek Lake"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-179",
+      "type": "dated",
+      "name": "Shelly & Dale at Black Bear Tavern",
+      "description": "Live music performance by Shelly & Dale at The Black Bear Tavern & Restaurant. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/4173311872978499/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "tavern",
+        "Deep Creek Lake"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-180",
+      "type": "dated",
+      "name": "Michelle Anne Fincham at High Ground Brewing",
+      "description": "Live music performance by Michelle Anne Fincham at High Ground Brewing. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "High Ground Brewing",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1851515586179965/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "6:30 PM – 8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "brewery",
+        "Deep Creek Lake"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-181",
+      "type": "dated",
+      "name": "Michelle Anne Fincham at 206 Alder Bistro and Bar (December 12)",
+      "description": "Live music performance by Michelle Anne Fincham at 206 Alder Bistro and Bar. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "206 Alder Bistro and Bar",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/2664606837300975/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "12:00 PM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "bistro",
+        "Deep Creek Lake"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-182",
+      "type": "dated",
+      "name": "Michelle Anne Fincham at 206 Alder Bistro and Bar (December 19)",
+      "description": "Live music performance by Michelle Anne Fincham at 206 Alder Bistro and Bar. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "206 Alder Bistro and Bar",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1006371031906424/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "12:00 PM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "bistro",
+        "Deep Creek Lake"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-183",
+      "type": "dated",
+      "name": "Heart 2 Heart at Blackthorne Cellars",
+      "description": "Live music performance by Heart 2 Heart at Blackthorne Cellars. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "Blackthorne Cellars",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1072639092459393/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "2:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "wine bar",
+        "Deep Creek Lake"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-184",
+      "type": "dated",
+      "name": "Heart 2 Heart at The Last Chair – Wisp Resort",
+      "description": "Live music performance by Heart 2 Heart at The Last Chair at Wisp Resort. Details on the Facebook event page.",
+      "category": "Music",
+      "location": "The Last Chair – Wisp Resort",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1795101858459312/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "time": "4:30 PM – 7:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "ski resort",
+        "Wisp Resort"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-185",
+      "type": "dated",
+      "name": "Rhythm, Rock 'n Pop Film Series",
+      "description": "A film series combining rhythm, rock and pop themes, held at the Performing Arts Center at Garrett College. Details on the Facebook event page.",
+      "category": "Arts & Theater",
+      "location": "Performing Arts Center at Garrett College",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1384284220267489/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-22",
+          "time": "6:00 PM – 8:15 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "film series",
+        "music",
+        "Garrett College"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-186",
+      "type": "dated",
+      "name": "Live with Ed Jones — 70s, 80s and Country",
+      "description": "Live music performance by Ed Jones covering 70s, 80s, and country hits at The Mountain Grape Tavern.",
+      "category": "Music",
+      "location": "The Mountain Grape Tavern",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/2316031459255633/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-25",
+          "time": "6:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "70s",
+        "80s",
+        "country",
+        "Deep Creek Lake"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-187",
+      "type": "dated",
+      "name": "Piano Man Live at Trailhead Brewing Company",
+      "description": "Live piano music performance at Trailhead Brewing Company in Rockwood, PA.",
+      "category": "Music",
+      "location": "Trailhead Brewing Company, Rockwood, PA",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1666369291654083/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "piano",
+        "brewery"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-188",
+      "type": "dated",
+      "name": "Christian Teets at The Rowdy Rooster Bar & Grille",
+      "description": "Live music performance by Christian Teets at The Rowdy Rooster Bar & Grille in Oakland.",
+      "category": "Music",
+      "location": "Rowdy Rooster Bar & Grille, Oakland",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1635338084309179/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-20",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "bar",
+        "Oakland"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-189",
+      "type": "dated",
+      "name": "Jonathan Zinn @ Rowdy Rooster",
+      "description": "Live music performance by Jonathan Zinn at Rowdy Rooster in Oakland. No end time listed.",
+      "category": "Music",
+      "location": "Rowdy Rooster, Oakland",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://www.facebook.com/events/1649347453248057/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-21",
+          "time": "6:00 PM",
+          "notes": "Today; no end time stated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "bar",
+        "Oakland"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-190",
+      "type": "recurring",
+      "name": "Wisp Resort Budget Nights — $19 Night Skiing",
+      "description": "2026–27 Downhill Deals at Wisp: $19 night lift tickets on Wednesdays, $19 college-night lift tickets on Thursdays, $24 4-hour snow tubing on Thursdays, and half-price pizza Thursdays at Wisp restaurants. Limited quantities; holiday blackout dates apply — buy online.",
+      "category": "Specials",
+      "location": "Wisp Resort",
+      "address": "296 Marsh Hill Rd, McHenry, MD 21541",
+      "town": "McHenry",
+      "website": "https://wispresort.com/lift-tickets/",
+      "phone": "855-990-0262",
+      "lat": 39.5581,
+      "lng": -79.3631,
+      "schedule": {
+        "frequency": "weekly",
+        "dayOfWeek": "Wednesday & Thursday",
+        "time": "Evenings",
+        "months": [
+          "December",
+          "January",
+          "February",
+          "March"
+        ]
+      },
+      "dates": [],
+      "tags": [
+        "Skiing",
+        "Winter",
+        "Budget",
+        "Night Life",
+        "Wisp"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "cost": "$"
+    }
+  ]
+};
