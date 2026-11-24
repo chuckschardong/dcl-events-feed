@@ -6470,6 +6470,147 @@
       "status": "active",
       "lastVerified": null,
       "cost": "$"
+    },
+    {
+      "id": "evt-191",
+      "type": "dated",
+      "name": "Ben Benson at Black Bear Tavern",
+      "description": "Ben Benson live at The Black Bear Tavern & Restaurant, Wednesday night, 6:00–9:00 PM.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1149018157532993/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-25",
+          "notes": null,
+          "time": "6:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-192",
+      "type": "dated",
+      "name": "Heart 2 Heart at Honi Honi Bar",
+      "description": "Heart 2 Heart live at Honi Honi Bar, Friday night, 8:00 PM.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1580784590526303/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "notes": null,
+          "time": "8:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-193",
+      "type": "dated",
+      "name": "Annual Tree Lighting at Honi Honi Bar",
+      "description": "Annual Tree Lighting at Honi Honi Bar, Saturday night, 7:00 PM.",
+      "category": "Festivals & Holiday",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2436257430478346/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "notes": null,
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "tree lighting"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-194",
+      "type": "dated",
+      "name": "Eighties Enough at Honi Honi Bar",
+      "description": "Eighties Enough live at Honi Honi Bar, Saturday night, 8:00 PM.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1203295785696534/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "notes": null,
+          "time": "8:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 }
