@@ -6611,6 +6611,522 @@ window.HUB_EVENTS = {
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "JV Girls Basketball - Scrimmage - Away vs. Union",
+      "description": "",
+      "category": "Local High School Event",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/jv-girls-basketball-scrimmage-away-vs-union/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-24",
+          "time": "6:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-195",
+      "sourceUrl": "https://deepcreektimes.com/event/jv-girls-basketball-scrimmage-away-vs-union/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Boys Basketball - Home vs. Hampshire (Scrimmage)",
+      "description": "",
+      "category": "Local High School Event",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-boys-basketball-home-vs-hampshire-scrimmage/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-25",
+          "time": "6:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-196",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-boys-basketball-home-vs-hampshire-scrimmage/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Thanksgiving To Go at Dutch's At Silver Tree",
+      "description": "Check out Dutch’s Annual Thanksgiving ToGo!",
+      "category": "Community",
+      "location": "Dutch’s At Silver Tree",
+      "address": "Dutch’s At Silver Tree, 567 Glendale Rd, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/thanksgiving-to-go-at-dutchs-at-silver-tree/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-26",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials",
+        "Thanksgiving"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-197",
+      "sourceUrl": "https://deepcreektimes.com/event/thanksgiving-to-go-at-dutchs-at-silver-tree/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Thanksgiving Buffet at Penn Alps Restaurant & Craft Shop",
+      "description": "Penn Alps Restaurant & Craft Shop is hosting its Thanksgiving Buffet on Thursday, November 26, serving buffet only from 11 AM to 6 PM.  Featuring: roasted turkey, baked ham, roast beef, fried chicken, mashed potatoes, sweet potato casserole, noodles, homemade stuffing, corn, green beans, creamed peas, soup, salad and dessert bars, and homemade cranberry salad.  Adults: $29.99Children: $12.99  Penn Alps does not take reservations. Your entire party must be present before you can be seated.",
+      "category": "Dining",
+      "location": "Penn Alps Restaurant & Craft Shop",
+      "address": "Penn Alps Restaurant & Craft Shop, 125 Casselman Rd, Grantsville, MD, 21536-2003, United States",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/thanksgiving-buffet-at-penn-alps-restaurant-craft-shop/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-26",
+          "time": "11:00 AM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Dining",
+        "Dining Specials"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-198",
+      "sourceUrl": "https://deepcreektimes.com/event/thanksgiving-buffet-at-penn-alps-restaurant-craft-shop/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Thanksgiving Turkey Dinners at Ace's Run Restaurant & Pub",
+      "description": "All the Thanksgiving traditions, none of the kitchen chaos!  Join them at Ace’s Run and let their team handle the turkey and all the fixings while you enjoy the best part of the holiday: gathering around the table with family and friends. Whether you’re dining in or taking it home, the only thing you should be worrying about on Thanksgiving is whether to save room for dessert!  301-387-6688 for reservations!",
+      "category": "Community",
+      "location": "Ace’s Run Restaurant and Pub",
+      "address": "Ace’s Run Restaurant and Pub, 20160 Garrett Highway, Oakland, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/thanksgiving-turkey-dinners-at-aces-run-restaurant-pub/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-26",
+          "time": "11:00 AM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials",
+        "Thanksgiving"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-199",
+      "sourceUrl": "https://deepcreektimes.com/event/thanksgiving-turkey-dinners-at-aces-run-restaurant-pub/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Thanksgiving Day Buffet 2026 at Dutch's At Silver Tree",
+      "description": "Check out Dutch’s Annual Thanksgiving Day Buffet!",
+      "category": "Community",
+      "location": "Dutch’s At Silver Tree",
+      "address": "Dutch’s At Silver Tree, 567 Glendale Rd, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/thanksgiving-day-buffet-2026-at-dutchs-at-silver-tree/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-26",
+          "time": "11:30 AM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials",
+        "Thanksgiving"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-200",
+      "sourceUrl": "https://deepcreektimes.com/event/thanksgiving-day-buffet-2026-at-dutchs-at-silver-tree/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Record Store Day Black Friday & Small Business Saturday at Flipside Sounds",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/record-store-day-black-friday-small-business-saturday-at-flipside-sounds-11-27-2026-47573",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": null,
+          "notes": null
+        },
+        {
+          "date": "2026-11-28",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-201",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/record-store-day-black-friday-small-business-saturday-at-flipside-sounds-11-27-2026-47573",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "SHOP AND SIP - MUSIC SHOPPING TASTINGS",
+      "description": "Shopping wine tasting",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/shop-and-sip-music-shopping-tastings-47570",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-202",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/shop-and-sip-music-shopping-tastings-47570",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Harvest House Christmas Pop-Up Bar",
+      "description": "Christmas, Bar, Holiday, Festive",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/harvest-house-christmas-pop-up-bar-47575",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-203",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/harvest-house-christmas-pop-up-bar-47575",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "The Light of Christmas Light Show",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/the-light-of-christmas-light-show-47552",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": null,
+          "notes": null
+        },
+        {
+          "date": "2027-01-01",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-204",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/the-light-of-christmas-light-show-47552",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Live Music with Briana Merkel at The Green Room",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/live-music-with-briana-merkel-at-the-green-room-47534",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-205",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/live-music-with-briana-merkel-at-the-green-room-47534",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Small Business Saturday Celebration!",
+      "description": "Deep Creek Lake Souvenirs",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/small-business-saturday-celebration-47574",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "time": null,
+          "notes": null
+        },
+        {
+          "date": "2026-11-29",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-206",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/small-business-saturday-celebration-47574",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Morning Market on 42 - Small Business Saturday",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/morning-market-on-42-small-business-saturday-44227",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-207",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/morning-market-on-42-small-business-saturday-44227",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Winter Igloo Dining Opening Day at Mountain State Brewing Co in Deep Creek Lake",
+      "description": "Winter Igloo Dining returns to Mountain State Brewing Co. in Deep Creek Lake for the 2026–2027 season, with opening day on Friday, November 27 (Black Friday).  Trade the crowded Black Friday stores for craft beer, flatbreads and your very own cozy winter igloo. Igloo season runs through March 1, 2027.  Reservations: exploretock.com/mountain-state-brewing-co–mchenry-mchenry  Source: Mountain State Brewing Co in Deep Creek Lake on Facebook",
+      "category": "Dining",
+      "location": "Mountain State Brewing Co. (Deep Creek Lake)",
+      "address": "Mountain State Brewing Co. (Deep Creek Lake), 6690 Sang Run Rd, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/winter-igloo-dining-opening-day-at-mountain-state-brewing-co-in-deep-creek-lake/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Dining",
+        "Dining Specials"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-208",
+      "sourceUrl": "https://deepcreektimes.com/event/winter-igloo-dining-opening-day-at-mountain-state-brewing-co-in-deep-creek-lake/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 };
