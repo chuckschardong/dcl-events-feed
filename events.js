@@ -7127,6 +7127,530 @@ window.HUB_EVENTS = {
       "id": "evt-208",
       "sourceUrl": "https://deepcreektimes.com/event/winter-igloo-dining-opening-day-at-mountain-state-brewing-co-in-deep-creek-lake/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-209",
+      "type": "dated",
+      "name": "Greg Riordan at La Tavola at Alpine Lake",
+      "description": "Greg Riordan plays live at La Tavola at Alpine Lake on Thanksgiving Eve, Wednesday, November 25, 7:00-10:30 PM. Happy hour all day.",
+      "category": "Music",
+      "location": "La Tavola at Alpine Lake, Terra Alta, WV",
+      "address": null,
+      "town": "Terra Alta",
+      "website": "https://www.facebook.com/events/1142315728443039/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-25",
+          "notes": null,
+          "time": "7:00 PM – 10:30 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-210",
+      "type": "dated",
+      "name": "Nick Dastardly Trio at MoonShadow",
+      "description": "The Nick Dastardly Trio plays at MoonShadow on Saturday, November 28, music starts at 7 PM. Singer-songwriter night; a rock, Americana and country band from Washington, DC. Reservations: 240-442-5542.",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1817606232722364/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "notes": null,
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-211",
+      "type": "dated",
+      "name": "Military Heritage of Garrett County",
+      "description": "Military Heritage of Garrett County: lecture by Chris Nichols, Joan Crawford Lecture Series, Wednesday, December 2, 6 PM, Performing Arts Center at Garrett College. Free, light refreshments.",
+      "category": "Community",
+      "location": "Performing Arts Center at Garrett College, 362 Bumble Bee Road, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1875807450539413",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-02",
+          "notes": null,
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Thanksgiving Menu at Arrowhead Market",
+      "description": "Skip the all-day kitchen marathon and let Arrowhead Market take care of the cooking this Thanksgiving!   10:30 AM – 8:00 PM!",
+      "category": "Community",
+      "location": "Arrowhead Market",
+      "address": "Arrowhead Market, 19746 Garrett Highway, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/thanksgiving-menu-at-arrowhead-market/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-26",
+          "time": "10:30 AM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials",
+        "Thanksgiving"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-212",
+      "sourceUrl": "https://deepcreektimes.com/event/thanksgiving-menu-at-arrowhead-market/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Bear Creek Traders' Small Business Saturday",
+      "description": "Shop Small Business Saturday weekend starts November 27, through Sunday, November 29, at Bear Creek Traders for 25% off all Christmas items and an additional 20% off clearance clothing. Visitors can also enter to win a gift basket, grab a sweet treat for the kids, and drop off a donation in the Toys for Tots collection box.",
+      "category": "Community",
+      "location": "Bear Creek Traders",
+      "address": "Bear Creek Traders, 24586 Garrett Highway, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/bear-creek-traders-small-business-saturday/2026-11-27/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Shopping",
+        "Small Business Saturday"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-213",
+      "sourceUrl": "https://deepcreektimes.com/event/bear-creek-traders-small-business-saturday/2026-11-27/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Heritage Hike at Dans Mountain State Park",
+      "description": "In celebration of American Indian Heritage Day, join Ranger Julia for a 3-mile hike on November 27 at 10:00 AM along a portion of the Lonacona Loop Trail. During this walk, you will explore the landscapes that early pioneers and Indigenous peoples used to hunt and travel, and learn about the trail’s namesake, Lonacona. The trail is moderately difficult, with a natural surface featuring rocks, tree roots, and fallen leaves. The hike is expected to take about 90 minutes.",
+      "category": "Community",
+      "location": "Dans Mountain State Park",
+      "address": "Dans Mountain State Park, 17410 Recreation Area Rd SW, Lonaconing, MD, 21539, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/heritage-hike-at-dans-mountain-state-park/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": "10:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Outdoor",
+        "State Park"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-214",
+      "sourceUrl": "https://deepcreektimes.com/event/heritage-hike-at-dans-mountain-state-park/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Winter Supply Swap at The Gallery Shop",
+      "description": "Back by popular demand! Join the Garrett County Arts Council for a winter arts and crafts supply swap at The Gallery Shop & $MART ART Spaces in Oakland.  Community artists and crafters can bring gently used or unused supplies, such as paints, brushes, paper, canvases and yarn, and trade them for materials for their own hobbies. Items must be clean and in good condition; hardened paint tubes, oil-based solvents, house paint, stained or smoky fabric and non-arts items are not accepted. Take only what you need. Those with nothing to swap are welcome too.  Donors can drop off items ahead of time b",
+      "category": "Community",
+      "location": "The Gallery Shop",
+      "address": "The Gallery Shop, 108 S Second Street, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/winter-supply-swap-at-the-gallery-shop/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": "11:00 AM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-215",
+      "sourceUrl": "https://deepcreektimes.com/event/winter-supply-swap-at-the-gallery-shop/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Half-Hour History Hike",
+      "description": "Gather at the Lake House for a half-hour history hike with Ranger Beau. Take a step back in time and learn about the history of New Germany State Park, from the early German settlers to the park you see today. The hike will end at the Schoolhouse (a short walk from the Lake House).",
+      "category": "Community",
+      "location": "New Germany Lake House",
+      "address": "New Germany Lake House, 403 McAndrews Hill Road, Grantsville, MD, 21536, United States",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/half-hour-history-hike/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": "12:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Outdoor",
+        "State Park"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-216",
+      "sourceUrl": "https://deepcreektimes.com/event/half-hour-history-hike/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Homemade Holiday at the Historic Schoolhouse in New Germany State Park",
+      "description": "Join us for a Homemade Holiday at the Historic Schoolhouse in New Germany State Park, where interpretive guides will help you experience school life in the 1930’s and how students prepared for the holidays. Come make and take a natural holiday craft to hang or share! All activities are drop-in and free, from 1:00 PM to 3:00 PM on November 27, courtesy of the Friends of New Germany. The Schoolhouse is located on McAndrews Hill Road.",
+      "category": "Christmas Holiday",
+      "location": "New Germany Schoolhouse",
+      "address": "New Germany Schoolhouse, McAndrews Hill Road, Grantsville, MD, 21536, United States",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/homemade-holiday-at-the-historic-schoolhouse-in-new-germany-state-park/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": "1:00 PM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community",
+        "State Park"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-217",
+      "sourceUrl": "https://deepcreektimes.com/event/homemade-holiday-at-the-historic-schoolhouse-in-new-germany-state-park/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Varsity Girls Basketball - Scrimmage vs. Bethel Park - at WVU",
+      "description": "",
+      "category": "Local High School Event",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-varsity-girls-basketball-scrimmage-vs-bethel-park-at-wvu/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": "6:00 PM – 8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-218",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-varsity-girls-basketball-scrimmage-vs-bethel-park-at-wvu/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Ullr Fest",
+      "description": "On Friday, November 27th, join Wisp for the ultimate pre-season celebration on Maryland’s Mountaintop. We’ll be celebrating Ullr, the god of Snow, with festive brews, a large bonfire, a DJ set, and more. Be sure to dress warmly and get ready to bring on the snow!  5:00 PM – Doors Open  5:50 PM – Lighting of the Bonfire!  8:00 PM – Costume contest & raffle  10:00 PM – Last Call  Enjoy viewings of the Teton Gravity Research 2026 film, “Actually, It Is Rocket Science,” throughout the whole evening.",
+      "category": "Community",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/ullr-fest/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Entertainment",
+        "Outdoor",
+        "Wisp Events"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-219",
+      "sourceUrl": "https://deepcreektimes.com/event/ullr-fest/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-220",
+      "type": "dated",
+      "name": "Red Barn Christmas Market VIP Night",
+      "description": "Red Barn Christmas Market VIP Night, Friday, December 4, 5–8 PM at Red Barn Inn & Events. Early holiday shopping, festive sips, and exclusive perks. Tickets via TicketLeap; no tickets at the door.",
+      "category": "Festivals & Holiday",
+      "location": "Red Barn Inn & Events, 184 N Glade Rd, Swanton, MD",
+      "address": null,
+      "town": "Swanton",
+      "website": "https://www.facebook.com/events/1471939784297967/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "notes": null,
+          "time": "5:00 PM – 8:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday market"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-221",
+      "type": "dated",
+      "name": "The Addams Family (School Edition)",
+      "description": "\"The Addams Family (School Edition)\" presented by Southern Garrett High School Theatre, Thursday, December 3, 2026 at 7:30 PM, Performing Arts Center at Garrett College. $5 at the door; advance tickets: https://performingartscenteratgarrettc.ticketspice.com/the-addams-family-12326.",
+      "category": "Community",
+      "location": "Performing Arts Center at Garrett College, 362 Bumble Bee Road, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1186144733873263/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-03",
+          "notes": null,
+          "time": "7:30 PM"
+        },
+        {
+          "date": "2026-12-04",
+          "notes": null,
+          "time": "7:30 PM"
+        },
+        {
+          "date": "2026-12-05",
+          "notes": null,
+          "time": "7:30 PM"
+        }
+      ],
+      "tags": [
+        "theatre"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-224",
+      "type": "dated",
+      "name": "Small Business Saturday Holiday Market",
+      "description": "Small Business Saturday Holiday Market at Market on 42 — local vendors, holiday shopping, live music from The Chris'mas Compton Trio, Christmas tree sale, artisans, brunch, farmers, coffee, food trucks, and meat and produce.",
+      "category": "Festivals & Holiday",
+      "location": "Market on 42, 2150 Friendsville Rd, Friendsville, MD",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://www.facebook.com/events/1471813318430817/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-28",
+          "time": "10:00 AM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "holiday market",
+        "small business saturday",
+        "live music"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 };
