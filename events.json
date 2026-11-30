@@ -7651,6 +7651,367 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Santa Claus Makes a Layover at the Visitors Center!",
+      "description": "Santa is making a layover at the Visitors Center! Stop by on Monday, November 30, from 2:00 to 5:00 PM for an afternoon of holiday fun. It’s free to attend.  Here’s what’s in store:   Photos with Santa & The Grinch Cookies & Crafts Goodie Bags Write Letters to Santa Help Spread the Cheer  Sponsored by Deep Creek Shop ‘n Save Fresh, Mountain Flour Baking Co., Hook, Line & Lake Outdoor Store, Christmas Chalet, 1 Real Estate Source and Humberson Homes.",
+      "category": "Christmas Holiday",
+      "location": "GC Visitor Center",
+      "address": "GC Visitor Center, 15 Visitor Center Drive, McHenry, MD, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/santa-makes-a-layover-at-the-visitors-center/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-30",
+          "time": "2:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community",
+        "Santa"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-225",
+      "sourceUrl": "https://deepcreektimes.com/event/santa-makes-a-layover-at-the-visitors-center/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Boys Basketball - Scrimmage - Away vs. Berlin",
+      "description": "",
+      "category": "Local High School Event",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-boys-basketball-scrimmage-away-vs-berlin/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-30",
+          "time": "4:00 PM – 6:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-227",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-boys-basketball-scrimmage-away-vs-berlin/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Author Event with Melissa Collins",
+      "description": "Join local author Melissa Collins for an introduction to her new book, Bless This Mess I’m About to Address. Books will be available for sale and signing!  Life is messy, no matter who you are. We all, at some point, are on the struggle bus. This book is written just to let everyone know it’s okay to be on the struggle bus, just don’t make it your home. Mental health is a raging issue, and there’s no shame in admitting you need a hand up, we all do. We need to spend more time lifting each other up than tearing each other apart.  Disclaimer: Programs, events, and classes may be photographed or",
+      "category": "Community",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/author-event-with-melissa-collins/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-30",
+          "time": "4:30 PM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-228",
+      "sourceUrl": "https://deepcreektimes.com/event/author-event-with-melissa-collins/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Girls Basketball - Scrimmage - Home vs. University",
+      "description": "",
+      "category": "Local High School Event",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-girls-basketball-scrimmage-home-vs-university/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-30",
+          "time": "6:00 PM – 8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-229",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-girls-basketball-scrimmage-home-vs-university/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Polar Express Story Time",
+      "description": "Wear your holiday pajamas and join us for stories, crafts, and fun as the Garrett County Judy Center shares their Polar Express activities with us. We may even visit the train station together after we finish our activities at the library.  Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not to be taken.",
+      "category": "Christmas Holiday",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/polar-express-story-time/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "time": "10:00 AM – 11:30 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-230",
+      "sourceUrl": "https://deepcreektimes.com/event/polar-express-story-time/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Maryland Food Bank's Mobile Market @ Grantsville Library",
+      "description": "Welcome to your one-stop shop for free healthy foods and resources. A selection of boxed dry goods and “pick your own” produce will be offered (while food supplies last). We hope to see you there!   Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not be taken.",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Grantsville",
+      "address": "Ruth Enlow Library – Grantsville, 102 Parkside Drive, Grantsville, Maryland, 21536",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/maryland-food-banks-mobile-market-grantsville-library-3/2026-12-01/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "time": "12:00 PM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-231",
+      "sourceUrl": "https://deepcreektimes.com/event/maryland-food-banks-mobile-market-grantsville-library-3/2026-12-01/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High JV Boys Basketball - Scrimmage - Away vs. Union",
+      "description": "",
+      "category": "Local High School Event",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-jv-boys-basketball-scrimmage-away-vs-union/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-02",
+          "time": "4:00 PM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-232",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-jv-boys-basketball-scrimmage-away-vs-union/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Guys Readin' Stuff",
+      "description": "Join Oakland Library for “Guys Readin’ Stuff” – just a group of dudes who like books! Adults and teens welcome. Meet cool folks, share the stuff you like. Get ideas on what to read next and help other guys get into books.  Guys Readin’ Stuff occurs on the first Wednesday of the month at 5:30 PM in the Community Room of the Main Library.  Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you",
+      "category": "Community",
+      "location": "Oakland Ruth Enlow Library",
+      "address": "Oakland Ruth Enlow Library, 6 N 2nd St, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/guys-readin-stuff-2/2026-12-02/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-02",
+          "time": "5:30 PM – 6:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-233",
+      "sourceUrl": "https://deepcreektimes.com/event/guys-readin-stuff-2/2026-12-02/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Culinary Connections Cookbook Club",
+      "description": "If you enjoy cooking, trying new recipes, and eating with friends…then this is the book club for you! It’s Friendsville Library’s Culinary Connections Cookbook Club!  Join us on the 1st Wednesday of each month at 6 pm. Each participant will choose a recipe from a selection of cookbooks to prepare at home and bring to share at the next meeting. We’ll have fun trying new foods, discussing our culinary successes (or disasters), and sharing cooking techniques and tips. We’ll have a different theme each month, and a door prize will be awarded at each meeting!  Only non-alcoholic beverages, please.",
+      "category": "Community",
+      "location": "Friendsville Senior Center",
+      "address": "Friendsville Senior Center, 947 Community Drive, Friendsville, 21531, United States",
+      "town": "Friendsville",
+      "website": "https://deepcreektimes.com/event/culinary-connections-cookbook-club-3/2026-12-02/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-02",
+          "time": "6:00 PM – 7:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-234",
+      "sourceUrl": "https://deepcreektimes.com/event/culinary-connections-cookbook-club-3/2026-12-02/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Evening with Santa at The Highland Thrift Shop",
+      "description": "Each child who visits with Santa will receive a stocking filled with goodies and a gift!!!",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/evening-with-santa-at-the-highland-thrift-shop-47540",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-235",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/evening-with-santa-at-the-highland-thrift-shop-47540",
+      "sourceLabel": "Visit Deep Creek"
     }
   ]
 }
