@@ -1,0 +1,3361 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Deep Creek Lake Tourism//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Deep Creek Lake Events
+X-WR-TIMEZONE:America/New_York
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:evt-001@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261003T090000
+DTEND;TZID=America/New_York:20261003T130000
+RRULE:FREQ=WEEKLY;BYDAY=SA;BYMONTH=5,6,7,8,9,10
+SUMMARY:Garrett County Farmers Market
+LOCATION:Oakland Fairgrounds\, Oakland\, MD 21550
+DESCRIPTION:Fresh produce\, baked goods\, local honey\, handmade crafts\, a
+ nd artisan vendors from across Garrett County. One of the best Saturday mo
+ rning traditions at Deep Creek Lake.\n\nTime: 9:00 AM – 1:00 PM\nDetails
+ : https://deepcreeklake-tourism.netlify.app/events.html#evt-001
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-001
+CATEGORIES:Market
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-002@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261204T160000
+DTEND;TZID=America/New_York:20261204T210000
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA;BYMONTH=1,2,3,12
+SUMMARY:Wisp Resort — Friday Night Skiing
+LOCATION:Wisp Resort\, 296 Marsh Hill Rd\, McHenry\, MD 21541
+DESCRIPTION:Extended evening skiing and snowboarding at Wisp Resort every F
+ riday and Saturday night through the ski season. Night skiing under the li
+ ghts with fewer crowds than daytime.\n\nTime: 4:00 PM – 9:00 PM\nDetails
+ : https://deepcreeklake-tourism.netlify.app/events.html#evt-002
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-002
+CATEGORIES:Sports & Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-003@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270502T100000
+DTEND;TZID=America/New_York:20270502T140000
+RRULE:FREQ=WEEKLY;BYDAY=SU;BYMONTH=5,6,7,8,9
+SUMMARY:Sunday Brunch at the Lake
+LOCATION:Various restaurants\, Deep Creek Lake area\, McHenry
+DESCRIPTION:Many lake area restaurants offer special Sunday brunch menus Me
+ morial Day through Labor Day. Check individual restaurants for availabilit
+ y — a beloved Deep Creek tradition.\n\nTime: 10:00 AM – 2:00 PM\nDetai
+ ls: https://deepcreeklake-tourism.netlify.app/events.html#evt-003
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-003
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-009-20270704@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270704T210000
+DTEND;TZID=America/New_York:20270704T230000
+SUMMARY:July 4th Fireworks over Deep Creek Lake
+LOCATION:Deep Creek Lake\, MD\, McHenry
+DESCRIPTION:The biggest event of the summer season — spectacular firework
+ s display launched over Deep Creek Lake visible from docks\, boats\, and s
+ horelines across the lake. Arrive early for prime spots; boat traffic is h
+ eavy.\n\nFireworks at dusk — typically 9–9:30 PM\n\nTime: 9:00 PM\nDet
+ ails: https://deepcreeklake-tourism.netlify.app/events.html#evt-009
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-009
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-010-20270906@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day Weekend Boat Parade
+LOCATION:Deep Creek Lake\, MD\, McHenry
+DESCRIPTION:Beloved end-of-summer tradition — decorated boats parade acro
+ ss Deep Creek Lake on Labor Day weekend. Spectators line the docks and sho
+ relines to cheer. The unofficial closing ceremony of the lake season.\n\nL
+ abor Day Sunday — verify exact time each year\n\nTime: Afternoon\nDetail
+ s: https://deepcreeklake-tourism.netlify.app/events.html#evt-010
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-010
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-011-20270529@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Memorial Day Weekend — Lake Season Opens
+LOCATION:Deep Creek Lake\, MD\, McHenry
+DESCRIPTION:The unofficial start of summer at Deep Creek Lake. Boat launche
+ s open\, beaches are staffed\, and the lake comes alive with the season's 
+ first weekend crowd. Book dining reservations early — this weekend fills
+  fast.\n\nMemorial Day weekend — Sat-Mon\n\nTime: All weekend\nDetails: 
+ https://deepcreeklake-tourism.netlify.app/events.html#evt-011
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-011
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-011-20270530@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Memorial Day Weekend — Lake Season Opens
+LOCATION:Deep Creek Lake\, MD\, McHenry
+DESCRIPTION:The unofficial start of summer at Deep Creek Lake. Boat launche
+ s open\, beaches are staffed\, and the lake comes alive with the season's 
+ first weekend crowd. Book dining reservations early — this weekend fills
+  fast.\n\nTime: All weekend\nDetails: https://deepcreeklake-tourism.netlif
+ y.app/events.html#evt-011
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-011
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-011-20270531@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day Weekend — Lake Season Opens
+LOCATION:Deep Creek Lake\, MD\, McHenry
+DESCRIPTION:The unofficial start of summer at Deep Creek Lake. Boat launche
+ s open\, beaches are staffed\, and the lake comes alive with the season's 
+ first weekend crowd. Book dining reservations early — this weekend fills
+  fast.\n\nTime: All weekend\nDetails: https://deepcreeklake-tourism.netlif
+ y.app/events.html#evt-011
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-011
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-012-20261215@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261215T090000
+DTEND;TZID=America/New_York:20261215T110000
+SUMMARY:Wisp Resort Opening Day — Ski Season
+LOCATION:Wisp Resort\, 296 Marsh Hill Rd\, McHenry\, MD 21541
+DESCRIPTION:The first day of skiing and snowboarding at Wisp Resort — typ
+ ically mid-December when snowmaking and natural conditions align. Opening 
+ day draws locals and loyal regulars. Check the resort's snow report for th
+ e official date.\n\nApproximate — depends on snowmaking conditions\n\nTi
+ me: 9:00 AM\nDetails: https://deepcreeklake-tourism.netlify.app/events.htm
+ l#evt-012
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-012
+CATEGORIES:Sports & Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-013-20271009@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20271009T100000
+DTEND;TZID=America/New_York:20271009T170000
+SUMMARY:Garrett Pumpkin Festival
+LOCATION:Garrett County Fairgrounds\, Oakland\, MD 21550
+DESCRIPTION:Family-friendly fall festival with pumpkin picking\, hayrides\,
+  apple cider\, costume contests\, and live bluegrass music. A warm autumn 
+ tradition in the Garrett County countryside.\n\nWeekend event — check fo
+ r updated dates\n\nTime: 10:00 AM – 5:00 PM\nDetails: https://deepcreekl
+ ake-tourism.netlify.app/events.html#evt-013
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-013
+CATEGORIES:Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-013-20271010@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20271010T100000
+DTEND;TZID=America/New_York:20271010T170000
+SUMMARY:Garrett Pumpkin Festival
+LOCATION:Garrett County Fairgrounds\, Oakland\, MD 21550
+DESCRIPTION:Family-friendly fall festival with pumpkin picking\, hayrides\,
+  apple cider\, costume contests\, and live bluegrass music. A warm autumn 
+ tradition in the Garrett County countryside.\n\nTime: 10:00 AM – 5:00 PM
+ \nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-013
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-013
+CATEGORIES:Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-014-20261231@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20270101T010000
+SUMMARY:New Year's Eve Party at Wisp Resort
+LOCATION:Wisp Resort\, 296 Marsh Hill Rd\, McHenry\, MD 21541
+DESCRIPTION:Ringing in the New Year in the mountains — Wisp Resort typica
+ lly hosts special New Year's Eve events with fireworks\, live entertainmen
+ t\, and late-night skiing. A popular alternative to city celebrations for 
+ lake area visitors.\n\nCheck wispresort.com for specific programming\n\nTi
+ me: 8:00 PM – 1:00 AM\nDetails: https://deepcreeklake-tourism.netlify.ap
+ p/events.html#evt-014
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-014
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-015-20270814@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270814T100000
+DTEND;TZID=America/New_York:20270814T170000
+SUMMARY:Deep Creek Artisan & Craft Festival
+LOCATION:McHenry area\, McHenry\, MD 21541
+DESCRIPTION:Annual juried arts and crafts show featuring regional artisans 
+ selling handmade pottery\, jewelry\, woodwork\, paintings\, and textiles. 
+ Set against the backdrop of the mountains in peak summer season.\n\nApprox
+ imate — verify each year\n\nTime: 10:00 AM – 5:00 PM\nDetails: https:/
+ /deepcreeklake-tourism.netlify.app/events.html#evt-015
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-015
+CATEGORIES:Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-015-20270815@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270815T100000
+DTEND;TZID=America/New_York:20270815T160000
+SUMMARY:Deep Creek Artisan & Craft Festival
+LOCATION:McHenry area\, McHenry\, MD 21541
+DESCRIPTION:Annual juried arts and crafts show featuring regional artisans 
+ selling handmade pottery\, jewelry\, woodwork\, paintings\, and textiles. 
+ Set against the backdrop of the mountains in peak summer season.\n\nTime: 
+ 10:00 AM – 4:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/e
+ vents.html#evt-015
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-015
+CATEGORIES:Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-017-20261110@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261110T103000
+DTEND;TZID=America/New_York:20261110T110000
+SUMMARY:Children's Story Time
+LOCATION:Ruth Enlow Library – Kitzmiller\, 288 W Main St\, Kitzmiller\, M
+ D\, 21538
+DESCRIPTION:Welcome to Story Time at the Kitzmiller Library! Come join us a
+ s we look\, listen\, sing\, and play while learning through stories\, craf
+ ts\, and other fun activities. This program is intended for children ages 
+ 3-5.  Disclaimers: The library cannot guarantee that food served at this p
+ rogram has not come into contact with tree nuts\, soy\, or other allergens
+ . Programs\, events\, and classes may be photographed or videotaped for li
+ brary promotional purposes. Your participation in programs signifies your 
+ permission to use any photos they take of you. Please speak to a librarian
+  at the event if you would p\n\nTime: 10:30 AM – 11:00 AM\nDetails: http
+ s://deepcreeklake-tourism.netlify.app/events.html#evt-017
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-017
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-018-20261110@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261110T103000
+DTEND;TZID=America/New_York:20261110T113000
+SUMMARY:Story Time @ Oakland for Ages 6-36 months
+LOCATION:Oakland Ruth Enlow Library\, 6 N 2nd St\, Oakland\, MD\, 21550\, U
+ nited States
+DESCRIPTION:Join Oakland Library for a story time designed especially for b
+ abies and toddlers.  This program stimulates children’s language develo
+ pment and social skills through stories\, music\, rhymes\, and other activ
+ ities.  Disclaimers: This program is designed for children and accompanyin
+ g adults. Please plan to attend and be engaged with your child in this pro
+ gram. Drop-offs will not be permitted. Programs\, events\, and classes may
+  be photographed or videotaped for library promotional purposes. Your part
+ icipation in programs signifies your permission for us to use any photos t
+ hat we take of you. Please\n\nTime: 10:30 AM – 11:30 AM\nDetails: https:
+ //deepcreeklake-tourism.netlify.app/events.html#evt-018
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-018
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-019-20261110@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261110T113000
+DTEND;TZID=America/New_York:20261110T133000
+SUMMARY:Lunch\, Learn and Leave a Legacy
+LOCATION:Performing Arts Center at Garrett College\, 687 Mosser Road\, McHe
+ nry\, MD\, 21541\, United States
+DESCRIPTION:Garrett College Foundation invites you to a complimentary estat
+ e planning seminar\, “Lunch\, Learn & Leave a Legacy\,” on Tuesday\, N
+ ovember 10\, 2026\, from 11:30 AM – 1:30 PM at the PAC Conference Center
+ \, Room 805. Enjoy lunch while learning how to plan for the future and cre
+ ate a lasting impact.  When: Tuesday\, November 10\, 2026 | 11:30 AM – 1
+ :30 PM  Where: PAC Conference Center\, Room 805  RSVP: Free to attend\, bu
+ t registration is required by Tuesday\, November 3. Contact Janet Kepple a
+ t 301-387-3023 or janet.kepple@garrettcollege.edu.\n\nTime: 11:30 AM – 1
+ :30 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt
+ -019
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-019
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-020-20261110@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261110T120000
+DTEND;TZID=America/New_York:20261110T200000
+SUMMARY:Tuesday Burger & Beers at Last Chair Bar + Bistro
+LOCATION:Last Chair Bar + Bistro\, Wisp Resort - 296 Marsh Hill Road\, McHe
+ nry\, MD\, 21541\, United States
+DESCRIPTION:Take 50% off any burger and enjoy a 1.99 PBR beer at Last Chair
+  Bar + Bistro.\n\nTime: 12:00 PM – 8:00 PM\nDetails: https://deepcreekla
+ ke-tourism.netlify.app/events.html#evt-020
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-020
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-021-20261110@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261110T153000
+DTEND;TZID=America/New_York:20261110T173000
+SUMMARY:Board of Education Meeting: November 10\, 2026
+LOCATION:Dennett Road Educational Complex\, Dennett Road Educational Comple
+ x\, Oakland\, MD\, United States
+DESCRIPTION:The Garrett County Board of Education will hold its regular mon
+ thly meeting on Tuesday\, November 10\, 2026. The Board will meet at the D
+ ennett Road Education Complex in the Community Room. The meeting is open t
+ o the public and will be live-streamed for public review.  Public comment 
+ for the November 10\, 2026\, Board Meeting will begin at 3:30 p.m.\, after
+  which time the Board will go into executive session in the Instructional 
+ Directors’ Conference Room until 5:30 p.m. to discuss personnel matters.
+  The Board of Education will reconvene for the public session from 6:00 p.
+ m. to 7:15 p.m. in the com\n\nTime: 3:30 PM\nDetails: https://deepcreeklak
+ e-tourism.netlify.app/events.html#evt-021
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-021
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-022-20261110@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261110T183000
+DTEND;TZID=America/New_York:20261110T210000
+SUMMARY:High School Lullaby Red Carpet Event at Garrett 8 Cinemas
+LOCATION:Garrett 8 Cinemas\, 19741 Garrett Hwy\, Oakland\, MD\, 21550\, Uni
+ ted States
+DESCRIPTION:Get ready for a red carpet night out at Garrett 8 Cinemas!  We 
+ are SO excited to present High School Lullaby\, a special red carpet event
+  exploring a story where one last Battle of the Bands could mean everythin
+ g\, or cost Hayley the friends she can’t bear to lose!  Come meet some o
+ f the local talent behind the film\, including Southern High graduate\, Ja
+ ydason Miller!  What to Wear: Dress to impress!When: Tuesday\, Nov. 10. Do
+ ors open at 6:30 p.m.Where: Garrett 8 Cinemas\, 19741 Garrett Hwy\, Oaklan
+ d\, MD 21550  Ticket Tiers   General Admission\, $5: Entrance at 7:15 p.m.
+  Premiere Pass\, $10: Entrance\n\nTime: 6:30 PM – 9:00 PM\nDetails: http
+ s://deepcreeklake-tourism.netlify.app/events.html#evt-022
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-022
+CATEGORIES:Arts & Theater
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-023-20261111@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Wedgie Wednesday
+LOCATION:Fox’s Pizza Den (Oakland)\, 259 N 3rd Street\, Oakland\, MD\, 21
+ 550\, United States
+DESCRIPTION:Take $2-off any Large Wedgie at Fox’s Pizza Den in Oakland!  
+   STEAK Steak\, cheese\, mushrooms\, sweet peppers\, onions\, lettuce\, to
+ matoes & mayo.  ITALIAN Ham\, salami\, pepperoni\, cheese\, onions\, lettu
+ ce\, tomatoes & Italian dressing.  MEATBALL Meatballs\, cheese & signature
+  sauce.  TURKEY Turkey\, cheese\, lettuce\, tomatoes & mayo.  TURKEY\, BAC
+ ON & CHEDDAR Name says it all plus lettuce\, tomatoes & mayo.  CLUB Ham\, 
+ turkey\, bacon\, cheese\, lettuce\, tomatoes & mayo.  CHICKEN Chicken brea
+ st strips\, cheese\, lettuce\, tomatoes & mayo.  BUFFALO CHICKEN Chicken b
+ reast strips\, buffalo sauce\, cheese\, lettuce\, t\n\nDetails: https://de
+ epcreeklake-tourism.netlify.app/events.html#evt-023
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-023
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-024-20261111@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261111T083000
+DTEND;TZID=America/New_York:20261111T093000
+SUMMARY:VIRTUAL: Garrett County Child & Adolescent Wellness Workgroup
+LOCATION:MD
+DESCRIPTION:Agendas are posted to the GCHD website (https://garretthealth.o
+ rg/). Thank you! MDH Notice of Recording & Transcription  "This meeting w
+ ill be transcribed and recorded using Gemini AI. Maryland law prohibits re
+ cording conversations without “all” participants’ informed consent. 
+ This is notice that the call or meeting will berecorded and/or transcribed
+  by an AI-powered service\, if applicable\, and provides participants the 
+ ability to consent or object. If a participant objects to the recording or
+  transcription\, it shall not be used.Acceptance of this meeting invitatio
+ n is consent\, if you do not a\n\nTime: 8:30 AM – 9:30 AM\nDetails: http
+ s://deepcreeklake-tourism.netlify.app/events.html#evt-024
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-024
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-025-20261111@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261111T100000
+DTEND;TZID=America/New_York:20261111T140000
+SUMMARY:Mountain Fresh Farmers Market
+LOCATION:Mountain Fresh Pavilion\, 2nd Street\, Downtown Oakland\, MD\, 215
+ 50\, United States
+DESCRIPTION:The Mountain Fresh Producers Association is a non-profit group 
+ of farmers\, artisans\, cooks\, and bakers in the beautiful Appalachian Mo
+ untains of western Maryland and northeastern West Virginia.  Learn more ab
+ out our vendors:\n\nTime: 10:00 AM – 2:00 PM\nDetails: https://deepcreek
+ lake-tourism.netlify.app/events.html#evt-025
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-025
+CATEGORIES:Market
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-026-20261111@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261111T103000
+DTEND;TZID=America/New_York:20261111T113000
+SUMMARY:Story Time @ Oakland for Ages 3 & up
+LOCATION:Oakland Ruth Enlow Library\, 6 N 2nd St\, Oakland\, MD\, 21550\, U
+ nited States
+DESCRIPTION:Join Oakland Library for a story time designed for children age
+ s 3 and up. This program promotes creative expression\, social skills\, li
+ stening comprehension\, and school readiness through stories\, STEM activi
+ ties\, games\, music\, and crafts.  Disclaimers: This program is designed 
+ for children and accompanying adults. Please plan to attend and be engaged
+  with your child in this program. Drop-offs will not be permitted. Program
+ s\, events\, and classes may be photographed or videotaped for library pro
+ motional purposes. Your participation in programs signifies your permissio
+ n for us to use any photos t\n\nTime: 10:30 AM – 11:30 AM\nDetails: http
+ s://deepcreeklake-tourism.netlify.app/events.html#evt-026
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-026
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-027-20261111@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261111T120000
+DTEND;TZID=America/New_York:20261111T200000
+SUMMARY:Wednesday Yuengs & Wings at Last Chair Bar + Bistro
+LOCATION:Last Chair Bar + Bistro\, Wisp Resort - 296 Marsh Hill Road\, McHe
+ nry\, MD\, 21541\, United States
+DESCRIPTION:50% off wings with choice of sauce (7.99) and enjoy 2.49 Yuengl
+ ing at Last Chair Bar + Bistro.\n\nTime: 12:00 PM – 8:00 PM\nDetails: ht
+ tps://deepcreeklake-tourism.netlify.app/events.html#evt-027
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-027
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-028-20261111@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261111T183000
+DTEND;TZID=America/New_York:20261111T200000
+SUMMARY:OWL: Oakland Writers' and Literature
+LOCATION:Oakland Ruth Enlow Library\, 6 N 2nd St\, Oakland\, MD\, 21550\, U
+ nited States
+DESCRIPTION:The Oakland Writers’ & Literature (OWL) Club is a group of 18
+  years and older writing enthusiasts\, tackling a common feeling among wri
+ ters: the need for some encouragement to write. The focus of OWL is to pro
+ vide a community for writers to share and workshop their own work\, and so
+ metimes the work of published authors. The group uses tools of analysis to
+  identify the literal meanings and themes of all genres of writing\, while
+  also discussing the things that most stand out in the work.  The OWL club
+  meets Wednesdays at 6:30 at the Main (Oakland) Library\, and is an open c
+ ommunity where writers ca\n\nTime: 6:30 PM – 8:00 PM\nDetails: https://d
+ eepcreeklake-tourism.netlify.app/events.html#evt-028
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-028
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-029-20261112@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261112T113000
+DTEND;TZID=America/New_York:20261112T123000
+SUMMARY:Adult Book Club
+LOCATION:Ruth Enlow Library – Accident\, 106 S. North Street\, Accident\,
+  MD\, 21520\, United States
+DESCRIPTION:Join Accident Library on the second Thursday of each month as o
+ ur Adult Book Club gathers to discuss our latest read. This month’s book
+  is The Boston Girl by Anita Diamant.  Newcomers are always welcome!!!  Pl
+ ease contact the Accident Branch Library at 301-746-8792 or email Maya at 
+ maya@relib.net for details.  Disclaimer: Programs\, events\, and classes m
+ ay be photographed or videotaped for library promotional purposes. Your pa
+ rticipation in programs signifies your permission for us to use any photos
+  that we take of you. Please speak to a librarian at the event if you woul
+ d prefer your photo not\n\nTime: 11:30 AM – 12:30 PM\nDetails: https://d
+ eepcreeklake-tourism.netlify.app/events.html#evt-029
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-029
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-030-20261112@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261112T120000
+DTEND;TZID=America/New_York:20261112T200000
+SUMMARY:Thursday 50% off Pizza at Wisp Resort
+LOCATION:Wisp Resort\, 296 Marsh Hill Rd\, McHenry\, MD\, 21541\, United St
+ ates
+DESCRIPTION:Take 50% off a whole pizza or slice at any eligible dining outl
+ et.\n\nTime: 12:00 PM – 8:00 PM\nDetails: https://deepcreeklake-tourism.
+ netlify.app/events.html#evt-030
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-030
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-031-20261112@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261112T130000
+DTEND;TZID=America/New_York:20261112T150000
+SUMMARY:Needlework
+LOCATION:Oakland Ruth Enlow Library\, 6 N 2nd St\, Oakland\, MD\, 21550\, U
+ nited States
+DESCRIPTION:Every Thursday of the month.  Bring your own needlework project
+ s to work on with fellow crafters!  Disclaimer: Programs\, events\, and cl
+ asses may be photographed or videotaped for library promotional purposes. 
+ Your participation in programs signifies your permission for us to use any
+  photos that we take of you. Please speak to a librarian at the event if y
+ ou would prefer your photo not to be taken.\n\nTime: 1:00 PM – 3:00 PM\n
+ Details: https://deepcreeklake-tourism.netlify.app/events.html#evt-031
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-031
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-032-20261112@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261112T130000
+DTEND;TZID=America/New_York:20261112T160000
+SUMMARY:Mah-Jongg
+LOCATION:Ruth Enlow Library – Grantsville\, 102 Parkside Drive\, Grantsvi
+ lle\, Maryland\, 21536
+DESCRIPTION:Please join Grantsville Library to play Mah-Jongg at the Ruth E
+ nlow Library in Grantsville\, MD on Thursdays from 1:00 PM 4:00 PM. Meet n
+ ew friends and exercise your brain! If you don’t know how to play\, we
+ ’ll teach you! For more information\, please ask staff at the desk.  Dis
+ claimer: Programs\, events\, and classes may be photographed or videotaped
+  for library promotional purposes. Your participation in programs signifie
+ s your permission for us to use any photos that we take of you. Please spe
+ ak to a librarian at the event if you would prefer your photo not to be ta
+ ken.\n\nTime: 1:00 PM – 4:00 PM\nDetails: https://deepcreeklake-tourism.
+ netlify.app/events.html#evt-032
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-032
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-033-20261112@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261112T183000
+DTEND;TZID=America/New_York:20261112T203000
+SUMMARY:Team Trivia at Mountain State Brewing Co in Deep Creek Lake
+LOCATION:Mountain State Brewing Co. (Deep Creek Lake)\, 6690 Sang Run Rd\, 
+ McHenry\, MD\, 21541\, United States
+DESCRIPTION:Team Trivia takes place every Thursday at 6:30 PM.\n\nTime: 6:3
+ 0 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-0
+ 33
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-033
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-034-20261113@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261113T180000
+DTEND;TZID=America/New_York:20261113T200000
+SUMMARY:Pink Floyd Laser Light Show Scheduled at Hickory
+LOCATION:Hickory Environmental Education Center\, 604 Pride Parkway\, Accid
+ ent\, MD\, 21520\, United States
+DESCRIPTION:A laser light show set to the music of Pink Floyd will take pla
+ ce in the planetarium at the Hickory Environmental Education Center on Fri
+ day\, November 13\, 2026. The show begins at 6:00 p.m. and will last appro
+ ximately two hours. All seats must be reserved in advance by contacting pl
+ anetarium director Jason Shank at jason.shank@gcps.net.  This show is for 
+ adults only. There is no charge\, but donations are greatly appreciated. H
+ ickory is part of Garrett County Public Schools. No alcohol\, drugs\, or t
+ obacco are permitted.\n\nTime: 6:00 PM\nDetails: https://deepcreeklake-tou
+ rism.netlify.app/events.html#evt-034
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-034
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-035-20261113@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261113T190000
+DTEND;TZID=America/New_York:20261113T213000
+SUMMARY:Beyond the Stage Presents Dear Evan Hansen
+LOCATION:Performing Arts Center at Garrett College\, 687 Mosser Road\, McHe
+ nry\, MD\, 21541\, United States
+DESCRIPTION:Dear Evan Hansen Tickets Are Open Performing Arts Center at Gar
+ rett College • November 13th–15th  Beyond the Stage is bringing the To
+ ny Award-winning musical Dear Evan Hansen to the Performing Arts Center at
+  Garrett College for three performances\, November 13–15. It’s a story
+  about connection\, belonging and how much it matters to feel seen\, told 
+ through powerful music and an honest\, sometimes complicated story.  Beyon
+ d the Stage is the local nonprofit behind Mountain City Creative Academy a
+ nd its Outreach and Pathways programs\, dedicated to creating connection\,
+  creativity and community through\n\nTime: 7:00 PM – 9:30 PM\nDetails: h
+ ttps://deepcreeklake-tourism.netlify.app/events.html#evt-035
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-035
+CATEGORIES:Arts & Theater
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-036-20261110@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:LAFF (Life After 45) Dinner
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-036
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-036
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-037-20261111@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Tableland Trails Veterans Day Hike: Remembering Major Robert Lee Pa
+ yne
+DESCRIPTION:Join Tableland Trails November 11 at noon for a six-mile Vetera
+ ns Day hike on Poplar Lick Run Trail to Major Robert Lee Payne’s memoria
+ l.\n\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-0
+ 37
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-037
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-038-20261111@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Friends of the Library
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-038
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-038
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-039-20261111@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Manta Ray Swim Team Fall Swim Clinic
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-039
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-039
+CATEGORIES:Sports & Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-041-20261113@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Team Trivia with Thomas Vose at The Green Room
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-041
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-041
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-044-20261113@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261113T200000
+DTEND;TZID=America/New_York:20261113T220000
+SUMMARY:Campfire Gypsies at Honi-Honi Bar
+LOCATION:19745 Garrett Highway\, Oakland\, MD\, Deep Creek Lake
+DESCRIPTION:A live music performance by Campfire Gypsies at Honi-Honi Bar i
+ n Oakland. It is a nightlife show featuring a local band.\n\nDate inferred
+  from listing order; listing did not state a specific date.\n\nTime: 8:00 
+ PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-044
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-044
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-045-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T000000
+DTEND;TZID=America/New_York:20261114T020000
+SUMMARY:Girls Basketball – Midnight Madness
+LOCATION:Deep Creek Lake
+DESCRIPTION:A midnight kickoff event for the girls basketball season at Dee
+ p Creek Lake. It is a family-friendly sports event.\n\nTime: 12:00 AM\nDet
+ ails: https://deepcreeklake-tourism.netlify.app/events.html#evt-045
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-045
+CATEGORIES:Sports & Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-046-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T190000
+DTEND;TZID=America/New_York:20261114T210000
+SUMMARY:Christmas List Party at Flipside Sounds!
+LOCATION:121 South 2nd Street\, Oakland\, MD\, Deep Creek Lake
+DESCRIPTION:A holiday-themed party with music and food at Flipside Sounds i
+ n Oakland. Attendees can enjoy a festive night out.\n\nTime: 7:00 PM\nDeta
+ ils: https://deepcreeklake-tourism.netlify.app/events.html#evt-046
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-046
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-047-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T200000
+DTEND;TZID=America/New_York:20261114T220000
+SUMMARY:Bill Ali Band at Honi-Honi Bar
+LOCATION:19745 Garrett Highway\, Oakland\, MD\, Deep Creek Lake
+DESCRIPTION:A live music performance by the Bill Ali Band at Honi-Honi Bar 
+ in Oakland. It is a nightlife show.\n\nTime: 8:00 PM\nDetails: https://dee
+ pcreeklake-tourism.netlify.app/events.html#evt-047
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-047
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-048-20261115@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261115T130000
+DTEND;TZID=America/New_York:20261115T150000
+SUMMARY:Team Bingo at Mountain State Brewing Co
+LOCATION:6690 Sang Run Road\, McHenry\, MD\, Deep Creek Lake
+DESCRIPTION:A bingo game for teams at Mountain State Brewing Co in Deep Cre
+ ek Lake. It is a social event with food and drink available.\n\nTime: 1:00
+  PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-04
+ 8
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-048
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-049-20261115@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261115T130000
+DTEND;TZID=America/New_York:20261115T150000
+SUMMARY:Silent Book Club of Oakland at the Green Room Lounge
+LOCATION:The Green Room Lounge\, Deep Creek Lake
+DESCRIPTION:A social book club where members read silently together at The 
+ Green Room Lounge in Oakland. It is a relaxed community gathering for read
+ ers.\n\nTime: 1:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/
+ events.html#evt-049
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-049
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-050-20261115@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261115T180000
+DTEND;TZID=America/New_York:20261115T200000
+SUMMARY:Open Mic Jam at The Green Room
+LOCATION:119 South 2nd Street\, Oakland\, MD\, Deep Creek Lake
+DESCRIPTION:An open mic night where performers can share music and other ac
+ ts at The Green Room in Oakland. Audience members are welcome to attend.\n
+ \nTime: 6:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events
+ .html#evt-050
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-050
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-051-20261024@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Woodcock Season
+DESCRIPTION:2026-2027 Woodcock Season: Oct. 24-Nov. 27; Jan. 11-27. Learn m
+ ore about local regulations and bag limits before heading out:\n\nDetails:
+  https://deepcreeklake-tourism.netlify.app/events.html#evt-051
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-051
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-052-20261031@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Fox Hunting and Trapping Season
+DESCRIPTION:2026-2027 Fox Hunting and Trapping Season in Garrett County: Oc
+ t. 31-Feb. 15.  Learn more about local regulations and bag limits before h
+ eading out:\n\nDetails: https://deepcreeklake-tourism.netlify.app/events.h
+ tml#evt-052
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-052
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-053-20261031@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Coyote Trapping Season
+DESCRIPTION:2026-2027 Coyote Trapping Season (west of the Bay\, including G
+ arrett County): Oct. 31-Feb. 15.  Learn more about local regulations and b
+ ag limits before heading out:\n\nDetails: https://deepcreeklake-tourism.ne
+ tlify.app/events.html#evt-053
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-053
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-054-20261107@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Pheasant Season
+DESCRIPTION:2026-2027 Pheasant Season: Nov. 7-Feb. 28  Learn more about loc
+ al regulations and bag limits before heading out:\n\nDetails: https://deep
+ creeklake-tourism.netlify.app/events.html#evt-054
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-054
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-055-20261107@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Eastern Cottontail Rabbit Season
+DESCRIPTION:2026-2027 Eastern Cottontail Rabbit Season: Nov. 7-Feb. 28.  Le
+ arn more about local regulations and bag limits before heading out:\n\nDet
+ ails: https://deepcreeklake-tourism.netlify.app/events.html#evt-055
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-055
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-056-20261111@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261111T180000
+DTEND;TZID=America/New_York:20261111T193000
+SUMMARY:Northern High Volleyball Region Championship - Home vs. Fort Hill
+DESCRIPTION:Time: 6:00 PM – 7:30 PM\nDetails: https://deepcreeklake-touri
+ sm.netlify.app/events.html#evt-056
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-056
+CATEGORIES:Sports & Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-057-20261112@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261112T153000
+DTEND;TZID=America/New_York:20261112T170000
+SUMMARY:Southern High Track - Weight Room
+DESCRIPTION:Time: 3:30 PM – 5:00 PM\nDetails: https://deepcreeklake-touri
+ sm.netlify.app/events.html#evt-057
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-057
+CATEGORIES:Sports & Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-058-20261112@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261112T160000
+DTEND;TZID=America/New_York:20261112T173000
+SUMMARY:Library Board of Trustees Meeting
+LOCATION:Oakland Ruth Enlow Library\, 6 N 2nd St\, Oakland\, MD\, 21550\, U
+ nited States
+DESCRIPTION:The Board of Library Trustees meets once a month\, on the secon
+ d Thursday at 4:00 pm. Meetings are open to the public\, save for closed s
+ ession periods.  The location and time can vary – check out the Calendar
+  of Events to find out where each meeting will be held\, or call 301-334-3
+ 996.\n\nTime: 4:00 PM – 5:30 PM\nDetails: https://deepcreeklake-tourism.
+ netlify.app/events.html#evt-058
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-058
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-059-20261113@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261113T150000
+DTEND;TZID=America/New_York:20261113T170000
+SUMMARY:Puzzle Club
+LOCATION:Ruth Enlow Library – Grantsville\, 102 Parkside Drive\, Grantsvi
+ lle\, Maryland\, 21536
+DESCRIPTION:Join fellow puzzle lovers for an afternoon of puzzles and light
+  refreshments!  Disclaimers: The library cannot guarantee that food served
+  at this program has not come into contact with tree nuts\, soy\, or other
+  allergens. Programs\, events\, and classes may be photographed or videota
+ ped for library promotional purposes. Your participation in programs signi
+ fies your permission to use any photos they take of you. Please speak to a
+  librarian at the event if you would prefer your photo not to be taken.\n\
+ nTime: 3:00 PM – 5:00 PM\nDetails: https://deepcreeklake-tourism.netlify
+ .app/events.html#evt-059
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-059
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-061-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T180000
+DTEND;TZID=America/New_York:20261114T200000
+SUMMARY:Live Music with Andrew Tuck at The Green Room
+LOCATION:The Green Room Lounge\, 119 S. 2nd Street Oakland\, MD. 21550
+DESCRIPTION:Live Music with Andrew Tuck\n\nTime: 6:00 PM\nDetails: https://
+ deepcreeklake-tourism.netlify.app/events.html#evt-061
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-061
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-062-20261112@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261112T090000
+DTEND;TZID=America/New_York:20261112T150000
+SUMMARY:Friendsville Girl Scout Troop 10249 Toy Drive
+LOCATION:Herbal Earth Apothecary & Gardens at Yorkie Acres Farm\, 253 Maple
+  Street\, Friendsville\, MD\, 21531\, United States
+DESCRIPTION:Let’s spread some local Christmas cheer!   Herbal Earth Apoth
+ ecary is proud to partner with Friendsville Girl Scout Troop 10249 again t
+ his year to bring Christmas joy to children and families right here in Fri
+ endsville and Garrett County!   We’ll have a donation box at the shop No
+ vember 1–30. Drop off new\, unwrapped toys during our business hours:   
+ Monday: 12:00 PM – 6:00 PMThursday: 9:00 AM – 3:00 PMFriday: 9:00 AM 
+ – 4:00 PMSaturday: 10:00 AM – 2:00 PM   Herbal Earth Apothecary253 Map
+ le StreetFriendsville\, MD 21531  You can also drop off toys at the Friend
+ sville Library\, located at 315 Chest\n\nTime: 9:00 AM – 3:00 PM\nDetail
+ s: https://deepcreeklake-tourism.netlify.app/events.html#evt-062
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-062
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-063-20261112@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261112T160000
+DTEND;TZID=America/New_York:20261112T210000
+SUMMARY:Locals' Night at Dutch's at SilverTree
+LOCATION:Dutch’s At Silver Tree\, 567 Glendale Rd\, Oakland\, MD\, 21550\
+ , United States
+DESCRIPTION:Locals’ Night is every Thursday from 4 to 9 p.m. at Dutch’s
+  at SilverTree. Year-round residents are invited to take their receipts to
+  the hostess stand after dinner to receive a gift card back for 20% of the
+  subtotal to use next time.  For more information\, call 301-387-0525.\n\n
+ Time: 4:00 PM – 9:00 PM\nDetails: https://deepcreeklake-tourism.netlify.
+ app/events.html#evt-063
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-063
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-064-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T103000
+DTEND;TZID=America/New_York:20261114T113000
+SUMMARY:Waterfowl ID
+LOCATION:Herrington Manor State Park\, 222 Herrington Ln\, Oakland\, MD\, 2
+ 1550\, United States
+DESCRIPTION:Grab your binoculars if you have them and join a ranger to obse
+ rve and identify migratory waterfowl currently residing at Herrington Lake
+ . We also have spotting scopes for participants to use. Dress warmly; thes
+ e birds like it cold! Meet at the Herrington Manor Boat Launch. If the roa
+ d to the Boat Launch is closed\, meet at the Herrington Manor Lake House.\
+ n\nTime: 10:30 AM – 11:30 AM\nDetails: https://deepcreeklake-tourism.net
+ lify.app/events.html#evt-064
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-064
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-065-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T110000
+DTEND;TZID=America/New_York:20261114T130000
+SUMMARY:Super Smash Bros. Ultimate Tournament
+LOCATION:Ruth Enlow Library – Grantsville\, 102 Parkside Drive\, Grantsvi
+ lle\, Maryland\, 21536
+DESCRIPTION:Join Grantsville Library for an awesome Super Smash Bros. Ultim
+ ate Tournament for Nintendo Switch 2 – free entry\, and everyone is welc
+ ome! Prizes are available for winners as well!  Disclaimer: Programs\, eve
+ nts\, and classes may be photographed or videotaped for library promotiona
+ l purposes. Your participation in programs signifies your permission for u
+ s to use any photos that we take of you. Please speak to a librarian at th
+ e event if you would prefer your photo not to be taken.\n\nTime: 11:00 AM 
+ – 1:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.htm
+ l#evt-065
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-065
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-066-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T140000
+DTEND;TZID=America/New_York:20261114T180000
+SUMMARY:5th Annual Classic Holiday Workshop
+LOCATION:Performing Arts Center at Garrett College\, 687 Mosser Road in McH
+ enry MD
+DESCRIPTION:Discover a Garrett County of the past and consider how centurie
+ s of change have shaped the forests\, habitats\, and ecosystems we see tod
+ ay.\n\nTime: 2:00 PM – 6:00 PM\nDetails: https://deepcreeklake-tourism.n
+ etlify.app/events.html#evt-066
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-066
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-067-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T180000
+DTEND;TZID=America/New_York:20261114T210000
+SUMMARY:The Most Wonderful Crime of The Year
+LOCATION:Wisp Resort\, 296 Marsh Hill Road McHenry\, MD 21541
+DESCRIPTION:This holiday party includes appetizers\, dinner\, dessert\, and
+  a night full of unforgettable entertainment... if you make it out alive.\
+ n\nTime: 6:00 PM – 9:00 PM\nDetails: https://deepcreeklake-tourism.netli
+ fy.app/events.html#evt-067
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-067
+CATEGORIES:Arts & Theater
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-069-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T120000
+DTEND;TZID=America/New_York:20261114T170000
+SUMMARY:Oakland Elks Cash Bash
+LOCATION:Oakland Elks Lodge #2481\, 100 Elk St\, Oakland\, MD\, 21550\, Uni
+ ted States
+DESCRIPTION:Oakland Elks Lodge #2481 hosts its Cash Bash on Saturday\, Nove
+ mber 14\, with $7\,950 in cash drawings every 15 minutes from 1:00 to 4:45
+  PM — capped by a $3\,000 final prize. Doors open at noon.  Tickets are 
+ $30 each\, and only 500 will be sold. Each ticket carries two numbers\, an
+ d the winner need not be present to win. A ticket is required to enter\, a
+ nd wings and draft beer are included. Must be 21 or older to attend.  Tick
+ ets are available at the Elks Lodge or from any Elks member.  Drawing Sche
+ dule  1:00 PM – $500 1:15 PM – $100 1:30 PM – $250 1:45 PM – $100 
+ 2:00 PM – $500 2:15 PM – $100 2:30 P\n\nTime: 12:00 PM – 5:00 PM\nDe
+ tails: https://deepcreeklake-tourism.netlify.app/events.html#evt-069
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-069
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-070-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T123000
+DTEND;TZID=America/New_York:20261114T130000
+SUMMARY:Reptile Feeding
+LOCATION:Herrington Manor State Park\, 222 Herrington Ln\, Oakland\, MD\, 2
+ 1550\, United States
+DESCRIPTION:Visit our nature center to watch the weekly feeding of our resi
+ dent rat snake\, eastern painted turtle\, and juvenile common snapping tur
+ tle. Meet at the Herrington Manor Ranger Station.\n\nTime: 12:30 PM – 1:
+ 00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-
+ 070
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-070
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-071-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T130000
+DTEND;TZID=America/New_York:20261114T150000
+SUMMARY:Winter Tree ID
+LOCATION:New Germany Lake House\, 403 McAndrews Hill Road\, Grantsville\, M
+ D\, 21536\, United States
+DESCRIPTION:Join Ranger Beau for a gentle walk in the park and learn some t
+ ips for how to identify trees by their bark\, growth habits\, and buds. Th
+ is program will include a 6-page dendrology guide to take home. All ages a
+ re welcome.\n\nTime: 1:00 PM\nDetails: https://deepcreeklake-tourism.netli
+ fy.app/events.html#evt-071
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-071
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-072-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T130000
+DTEND;TZID=America/New_York:20261114T150000
+SUMMARY:Crafternoon
+LOCATION:Oakland Ruth Enlow Library\, 6 N 2nd St\, Oakland\, MD\, 21550\, U
+ nited States
+DESCRIPTION:Saturday\, November 14\, 2026\, from 1:00 PM – 3:00 PM.  Come
+  to the Oakland Library to create your own Ping Pong Ball Snowman! All mat
+ erials will be provided.  *Registration required. Contact Andrew Miller at
+  andrew@relib.net or come in to the Oakland Library to register.  Disclaim
+ er: Programs\, events\, and classes may be photographed or videotaped for 
+ library promotional purposes. Your participation in programs signifies you
+ r permission for us to use any photos that we take of you. Please speak to
+  a librarian at the event if you would prefer your photo not to be taken.\
+ n\nTime: 1:00 PM – 3:00 PM\nDetails: https://deepcreeklake-tourism.netli
+ fy.app/events.html#evt-072
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-072
+CATEGORIES:Arts & Theater
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-073-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T150000
+DTEND;TZID=America/New_York:20261114T153000
+SUMMARY:Salamander 101 Craft
+LOCATION:Herrington Manor State Park\, 222 Herrington Ln\, Oakland\, MD\, 2
+ 1550\, United States
+DESCRIPTION:Design your own salamander based on the many unique kinds found
+  in the region or what you discovered during the previous Salamander 101 w
+ alk. This program has a $5 fee to participate (for supplies)\, payable at 
+ the front desk of the Herrington Manor Ranger Station.\n\nTime: 3:00 PM 
+ – 3:30 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.htm
+ l#evt-073
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-073
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-074-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T163000
+DTEND;TZID=America/New_York:20261114T210000
+SUMMARY:Quarter Auction Hosted by SGCRS Auxiliary
+LOCATION:Southern Garrett County Rescue Squad\, 200 Baltimore Avenue\, Oakl
+ and\, MD\, 21550\, United States
+DESCRIPTION:Bring your quarters! The Southern Garrett County Rescue Squad (
+ SGCRS) Auxiliary is hosting a Quarter Auction on Saturday\, November 14\, 
+ at SGCRS\, 200 Baltimore Avenue in Oakland\, MD.  Doors open at 4:30 PM\, 
+ and paddles go up at 6:00 PM.  Tickets are $20 each\, and each ticket gets
+  you a paddle for a chance at 40 baskets valued at $40 each. Extra paddles
+  are available at the door\, and bonus baskets and tips will be available 
+ too. Refreshments will be available for purchase.  All proceeds benefit th
+ e Southern Garrett County Rescue Squad.\n\nTime: 4:30 PM – 9:00 PM\nDeta
+ ils: https://deepcreeklake-tourism.netlify.app/events.html#evt-074
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-074
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-076@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261003T113000
+DTEND;TZID=America/New_York:20261003T133000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Free Gentle Yoga at The Green Room at 11:30AM
+LOCATION:The Green Room Lounge\, 119 S. 2nd Street Oakland\, MD. 21550
+DESCRIPTION:Free\, donations accepted\n\nTime: 11:30 AM\nDetails: https://d
+ eepcreeklake-tourism.netlify.app/events.html#evt-076
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-076
+CATEGORIES:Sports & Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-077-20261115@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261115T100000
+DTEND;TZID=America/New_York:20261115T160000
+SUMMARY:A Very Flipside Christmas List Party
+LOCATION:Flipside Sounds\, 121 S. Second Street Oakland MD 21550
+DESCRIPTION:Pop in to Flipside Sounds on November 15 to make your Christmas
+  List! This is the perfect opportunity to browse our inventory\, chat with
+  the crew about special\n\nTime: 10:00 AM – 4:00 PM\nDetails: https://de
+ epcreeklake-tourism.netlify.app/events.html#evt-077
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-077
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-078-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261120T200000
+DTEND;TZID=America/New_York:20261120T220000
+SUMMARY:Mike Whitehead & Co. at Honi Honi Bar
+LOCATION:Honi Honi Bar\, Deep Creek Lake\, Garrett County\, MD
+DESCRIPTION:Live music performance by Mike Whitehead & Co. at Honi Honi Bar
+  at Deep Creek Lake.\n\nTime: 8:00 PM\nDetails: https://deepcreeklake-tour
+ ism.netlify.app/events.html#evt-078
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-078
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-079-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261120T190000
+DTEND;TZID=America/New_York:20261120T220000
+SUMMARY:Trae Buckner of the Hillbilly Biscuits at MoonShadow
+LOCATION:MoonShadow\, 145 Bumblebee Road\, McHenry\, MD\, 21520\, United St
+ ates
+DESCRIPTION:Trae Buckner of the Hillbilly Biscuits performs live at MoonSha
+ dow in McHenry on Friday\, November 20 at 7:00 PM. Real food\, real music\
+ , real people.  Call (240) 442-5542 for reservations.\n\nTime: 7:00 PM –
+  10:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-079
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-079
+CATEGORIES:Entertainment
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-080-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261120T180000
+DTEND;TZID=America/New_York:20261120T210000
+SUMMARY:Josh Folmsbee at The Greene Turtle
+LOCATION:The Greene Turtle\, Deep Creek Lake\, Garrett County\, MD
+DESCRIPTION:Live music performance by Josh Folmsbee at The Greene Turtle at
+  Deep Creek Lake.\n\nTime: 6:00 PM – 9:00 PM\nDetails: https://deepcreek
+ lake-tourism.netlify.app/events.html#evt-080
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-080
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-081-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T200000
+DTEND;TZID=America/New_York:20261121T220000
+SUMMARY:The Minor Fall at Honi Honi Bar
+LOCATION:Honi-Honi Bar\, 19745 Garrett Hwy\, Oakland\, Maryland\, 21550\, U
+ nited States
+DESCRIPTION:The Minor Fall is an original band that also has a wide range o
+ f covers in their repertoire.\n\nTime: 8:00 PM\nDetails: https://deepcreek
+ lake-tourism.netlify.app/events.html#evt-081
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-081
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-082-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T190000
+DTEND;TZID=America/New_York:20261121T210000
+SUMMARY:Kenny Zara at MoonShadow
+LOCATION:MoonShadow\, Deep Creek Lake\, Garrett County\, MD
+DESCRIPTION:Live music performance by Kenny Zara at MoonShadow at Deep Cree
+ k Lake.\n\nTime: 7:00 PM – 9:00 PM\nDetails: https://deepcreeklake-touri
+ sm.netlify.app/events.html#evt-082
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-082
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-083-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Heart 2 Heart at Black Bear Tavern
+LOCATION:Black Bear Tavern\, Deep Creek Lake\, Garrett County\, MD
+DESCRIPTION:Live music performance by Heart 2 Heart at Black Bear Tavern at
+  Deep Creek Lake.\n\nDetails: https://deepcreeklake-tourism.netlify.app/ev
+ ents.html#evt-083
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-083
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-084-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261120T170000
+DTEND;TZID=America/New_York:20261120T190000
+SUMMARY:Cosmic Spirit Night Fundraiser at Caddyshack!
+LOCATION:433 North Bradley Lane\, Oakland\, MD\, Deep Creek Lake
+DESCRIPTION:A spirit night fundraiser held at Caddyshack in Oakland\, MD. C
+ heck with the venue for details on how proceeds are supported.\n\nTime: 5:
+ 00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-
+ 084
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-084
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-085-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261120T190000
+DTEND;TZID=America/New_York:20261120T210000
+SUMMARY:Broad Ford Broadway Bobcats to Present "Shrek The Musical\, Kids" N
+ ovember 20-22\, 2026
+LOCATION:687 Mosser Road\, McHenry\, MD\, Deep Creek Lake
+DESCRIPTION:Join the Broad Ford Broadway Bobcats for Shrek The Musical KIDS
+ \, a fun-filled theatrical adventure for the whole family!\n\nTime: 7:00 P
+ M\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-085
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-085
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-085-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T190000
+DTEND;TZID=America/New_York:20261121T210000
+SUMMARY:Broad Ford Broadway Bobcats to Present "Shrek The Musical\, Kids" N
+ ovember 20-22\, 2026
+LOCATION:687 Mosser Road\, McHenry\, MD\, Deep Creek Lake
+DESCRIPTION:Join the Broad Ford Broadway Bobcats for Shrek The Musical KIDS
+ \, a fun-filled theatrical adventure for the whole family!\n\nTime: 7:00 P
+ M\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-085
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-085
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-086-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261120T190000
+DTEND;TZID=America/New_York:20261120T210000
+SUMMARY:Live Music with Buck Walt Carey at The Green Room
+LOCATION:119 South 2nd Street\, Oakland\, MD\, Deep Creek Lake
+DESCRIPTION:Live music performance by Buck Walt Carey at The Green Room in 
+ Oakland\, MD.\n\nTime: 7:00 PM\nDetails: https://deepcreeklake-tourism.net
+ lify.app/events.html#evt-086
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-086
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-086-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Live Music with Buck Walt Carey at The Green Room
+LOCATION:119 South 2nd Street\, Oakland\, MD\, Deep Creek Lake
+DESCRIPTION:Live music performance by Buck Walt Carey at The Green Room in 
+ Oakland\, MD.\n\nDetails: https://deepcreeklake-tourism.netlify.app/events
+ .html#evt-086
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-086
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-088-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T090000
+DTEND;TZID=America/New_York:20261121T110000
+SUMMARY:Yard Sale to Benefit GC 1st Time Home Buyer Fund
+LOCATION:1550 Deep Creek Drive\, McHenry\, MD\, Deep Creek Lake
+DESCRIPTION:A community yard sale in McHenry\, MD\, with proceeds benefitin
+ g the Garrett County First Time Home Buyer Fund.\n\nTime: 9:00 AM\nDetails
+ : https://deepcreeklake-tourism.netlify.app/events.html#evt-088
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-088
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-090-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T170000
+DTEND;TZID=America/New_York:20261127T220000
+SUMMARY:Ullr Celebration at Wisp Resort
+LOCATION:Wisp Resort\, 296 Marsh Hill Rd\, McHenry\, MD\, Deep Creek Lake
+DESCRIPTION:Celebrate Ullr\, god of Snow\, with festive brews\, a live DJ\,
+  the Teton Gravity Research film "Actually\, It Is Rocket Science!"\, a bo
+ nfire lighting at 5:50 PM\, and a costume contest and raffle at 8:00 PM. D
+ oors open at 5 PM with last call at 10 PM; dress warmly.\n\nTime: 5:00 PM 
+ – 10:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.ht
+ ml#evt-090
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-090
+CATEGORIES:Festival
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-091-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T090000
+DTEND;TZID=America/New_York:20261127T160000
+SUMMARY:19th Annual Festival of Trees\, Garrett County
+LOCATION:Garrett County Fairgrounds\, Garrett County\, MD\, Deep Creek Lake
+DESCRIPTION:Annual Festival of Trees held at the Garrett County Fairgrounds
+ . Admission is a $5 donation.\n\nMulti-day event: Fri Nov 27\, 9:00 AM –
+  Sat Nov 28\, 4:00 PM\n\nTime: 9:00 AM – 4:00 PM (runs through Sat Nov 2
+ 8)\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-091
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-091
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-091-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261128T090000
+DTEND;TZID=America/New_York:20261128T160000
+SUMMARY:19th Annual Festival of Trees\, Garrett County
+LOCATION:Garrett County Fairgrounds\, Garrett County\, MD\, Deep Creek Lake
+DESCRIPTION:Annual Festival of Trees held at the Garrett County Fairgrounds
+ . Admission is a $5 donation.\n\nTime: 9:00 AM – 4:00 PM\nDetails: https
+ ://deepcreeklake-tourism.netlify.app/events.html#evt-091
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-091
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-092-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261128T180000
+DTEND;TZID=America/New_York:20261128T210000
+SUMMARY:Season Passholder Appreciation Party
+LOCATION:Wisp Resort\, 296 Marsh Hill Rd\, McHenry\, MD\, Deep Creek Lake
+DESCRIPTION:A party thanking Wisp Resort season passholders.\n\nTime: 6:00 
+ PM – 9:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.
+ html#evt-092
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-092
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-093-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261120T180000
+DTEND;TZID=America/New_York:20261120T200000
+SUMMARY:DCL Live Music Events Weekend of 11/20
+LOCATION:Deep Creek Lake
+DESCRIPTION:Live music events around Deep Creek Lake during the weekend of 
+ November 20. No venue listed in the source.\n\nNo end time stated\n\nTime:
+  6:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#e
+ vt-093
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-093
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-094@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261007T160000
+DTEND;TZID=America/New_York:20261007T210000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Wednesday Wing Night at MoonShadow
+LOCATION:MoonShadow\, 145 Bumble Bee Rd\, McHenry\, MD\, Deep Creek Lake
+DESCRIPTION:Weekly wing night: 10 all-natural wings for $10\, with any sauc
+ e you like\, served with house-made ranch or blue cheese\, and maybe a cra
+ ft cocktail. Reservations at 240-442-5542; to-go orders via moonshadow145.
+ com.\n\nTime: 4:00 PM – 9:00 PM\nDetails: https://deepcreeklake-tourism.
+ netlify.app/events.html#evt-094
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-094
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-095-20261201@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261201T180000
+DTEND;TZID=America/New_York:20261201T200000
+SUMMARY:Sip N Dip with Angelina – Painting Party (Cosmic Studios Fundrais
+ er)
+LOCATION:The Greene Turtle\, 75 Visitors Center Dr\, McHenry\, MD\, Deep Cr
+ eek Lake
+DESCRIPTION:A Sip N Dip painting party hosted by Angelina Alissa\, raising 
+ funds for Cosmic Studios.\n\nNo end time stated\n\nTime: 6:00 PM\nDetails:
+  https://deepcreeklake-tourism.netlify.app/events.html#evt-095
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-095
+CATEGORIES:Arts & Theater
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-096-20261204@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261204T160000
+DTEND;TZID=America/New_York:20261204T200000
+SUMMARY:Christmas in the Village at Spruce Forest Artisan Village
+LOCATION:Spruce Forest Artisan Village\, 177 Casselman Rd\, Grantsville\, M
+ D\, Deep Creek Lake
+DESCRIPTION:Holiday weekend at Spruce Forest Artisan Village with artisan s
+ tudios open both days and a Friday chapel music lineup ending with the tow
+ n tree lighting at 6:45 PM. Friday hours 4–8 PM; Saturday noon–8 PM.\n
+ \nFriday chapel music: 4 PM Mtn. Friends Homeschool Group\, 5 PM Loretta H
+ ummel\, 6:30 PM Grantsville & Route 40 Elementary School; Town Tree Lighti
+ ng 6:45 PM\n\nTime: 4:00 PM – 8:00 PM\nDetails: https://deepcreeklake-to
+ urism.netlify.app/events.html#evt-096
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-096
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-096-20261205@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261205T120000
+DTEND;TZID=America/New_York:20261205T200000
+SUMMARY:Christmas in the Village at Spruce Forest Artisan Village
+LOCATION:Spruce Forest Artisan Village\, 177 Casselman Rd\, Grantsville\, M
+ D\, Deep Creek Lake
+DESCRIPTION:Holiday weekend at Spruce Forest Artisan Village with artisan s
+ tudios open both days and a Friday chapel music lineup ending with the tow
+ n tree lighting at 6:45 PM. Friday hours 4–8 PM; Saturday noon–8 PM.\n
+ \nTime: 12:00 PM – 8:00 PM\nDetails: https://deepcreeklake-tourism.netli
+ fy.app/events.html#evt-096
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-096
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-097-20261206@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261206T123000
+DTEND;TZID=America/New_York:20261206T143000
+SUMMARY:Discovery Center Holiday Open House
+LOCATION:Discovery Center\, 898 State Park Rd\, Swanton\, MD\, Deep Creek L
+ ake
+DESCRIPTION:Holiday open house at the Discovery Center in Swanton\, MD.\n\n
+ Time: 12:30 PM – 2:30 PM\nDetails: https://deepcreeklake-tourism.netlify
+ .app/events.html#evt-097
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-097
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-099-20270110@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270110T100000
+DTEND;TZID=America/New_York:20270110T140000
+SUMMARY:Highlands Fat Bike Community Ride – McHenry
+LOCATION:Deep Creek Lake Lion's Club\, 1249 Bumble Bee Rd\, Accident\, MD
+DESCRIPTION:Community fat bike ride starting at the Deep Creek Lake Lion's 
+ Club.\n\nTime: 10:00 AM – 2:00 PM\nDetails: https://deepcreeklake-touris
+ m.netlify.app/events.html#evt-099
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-099
+CATEGORIES:Sports & Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-100-20270124@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270124T100000
+DTEND;TZID=America/New_York:20270124T140000
+SUMMARY:Highlands Fat Bike Community Ride – Accident
+LOCATION:Accident\, MD\, Deep Creek Lake
+DESCRIPTION:Community fat bike ride in Accident\, MD.\n\nTime: 10:00 AM –
+  2:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#e
+ vt-100
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-100
+CATEGORIES:Sports & Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-101-20270221@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270221T100000
+DTEND;TZID=America/New_York:20270221T140000
+SUMMARY:Highlands Fat Bike Community Ride – Oakland
+LOCATION:Herrington Manor State Park\, Oakland\, MD\, Deep Creek Lake
+DESCRIPTION:Community fat bike ride at Herrington Manor State Park in Oakla
+ nd\, MD.\n\nTime: 10:00 AM – 2:00 PM\nDetails: https://deepcreeklake-tou
+ rism.netlify.app/events.html#evt-101
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-101
+CATEGORIES:Sports & Fitness
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-102-20270605@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270605T090000
+DTEND;TZID=America/New_York:20270605T110000
+SUMMARY:Boat Auction
+LOCATION:Deep Creek Lake Lion's Club\, 1249 Bumble Bee Rd\, Accident\, MD
+DESCRIPTION:Boat auction held at the Deep Creek Lake Lion's Club.\n\nNo end
+  time stated\n\nTime: 9:00 AM\nDetails: https://deepcreeklake-tourism.netl
+ ify.app/events.html#evt-102
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-102
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-103-20270605@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270605T120000
+DTEND;TZID=America/New_York:20270605T170000
+SUMMARY:Dubs at the Lake 2027 – Show Day!
+LOCATION:Wisp Resort\, 296 Marsh Hill Rd\, McHenry\, MD\, Deep Creek Lake
+DESCRIPTION:Show day for Dubs at the Lake 2027 at Wisp Resort.\n\nTime: 12:
+ 00 PM – 5:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/even
+ ts.html#evt-103
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-103
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-104-20270606@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270606T080000
+DTEND;TZID=America/New_York:20270606T100000
+SUMMARY:DATL Cars & Coffee 2027
+LOCATION:Wisp Resort\, 296 Marsh Hill Rd\, McHenry\, MD\, Deep Creek Lake
+DESCRIPTION:Morning cars and coffee gathering at Wisp Resort.\n\nTime: 8:00
+  AM – 10:00 AM\nDetails: https://deepcreeklake-tourism.netlify.app/event
+ s.html#evt-104
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-104
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-105-20261119@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261119T160000
+DTEND;TZID=America/New_York:20261119T210000
+SUMMARY:Accident Elementary Husky Pups Spirit Night
+LOCATION:Harvest House\, Deep Creek Lake
+DESCRIPTION:A spirit night at Harvest House benefiting Accident Elementary'
+ s Husky Pups. Part of the school community's fundraising and social calend
+ ar.\n\nTime: 4:00 PM – 9:00 PM\nDetails: https://deepcreeklake-tourism.n
+ etlify.app/events.html#evt-105
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-105
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-106-20261119@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261119T190000
+DTEND;TZID=America/New_York:20261119T210000
+SUMMARY:Black Bear Tavern Karaoke
+LOCATION:The Black Bear Tavern & Restaurant\, Deep Creek Lake
+DESCRIPTION:Karaoke night at The Black Bear Tavern & Restaurant. Come sing 
+ your favorites with friends.\n\nTime: 7:00 PM\nDetails: https://deepcreekl
+ ake-tourism.netlify.app/events.html#evt-106
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-106
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-107-20261119@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261119T183000
+DTEND;TZID=America/New_York:20261119T203000
+SUMMARY:THINK & DRINK Fall League Trivia – Final Week
+LOCATION:High Ground Brewing\, Deep Creek Lake
+DESCRIPTION:The final week of the fall trivia league at High Ground Brewing
+ . Test your knowledge over a drink.\n\nTime: 6:30 PM\nDetails: https://dee
+ pcreeklake-tourism.netlify.app/events.html#evt-107
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-107
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-108-20261119@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261119T200000
+DTEND;TZID=America/New_York:20261119T220000
+SUMMARY:Redd & the Paper Flowers
+LOCATION:The Purple Fiddle\, Thomas\, WV\, Deep Creek Lake
+DESCRIPTION:Live music performance at The Purple Fiddle in Thomas\, WV.\n\n
+ Time: 8:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.h
+ tml#evt-108
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-108
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-109-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261120T203000
+DTEND;TZID=America/New_York:20261120T223000
+SUMMARY:The Suitcase Junket
+LOCATION:The Purple Fiddle\, Thomas\, WV\, Deep Creek Lake
+DESCRIPTION:Live music performance at The Purple Fiddle in Thomas\, WV.\n\n
+ Time: 8:30 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.h
+ tml#evt-109
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-109
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-110-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T090000
+DTEND;TZID=America/New_York:20261121T140000
+SUMMARY:KW Collective Charity Yard Sale
+LOCATION:The Fort\, Deep Creek Lake
+DESCRIPTION:A charity yard sale hosted by KW Collective at The Fort\, with 
+ proceeds supporting a good cause.\n\nTime: 9:00 AM – 2:00 PM\nDetails: h
+ ttps://deepcreeklake-tourism.netlify.app/events.html#evt-110
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-110
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-111-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T160000
+DTEND;TZID=America/New_York:20261121T190000
+SUMMARY:Benefit Dinner for SGHS Football
+LOCATION:Southern Garrett County Rescue Squad\, 200 Baltimore Avenue\, Oakl
+ and\, MD\, 21550\, United States
+DESCRIPTION:Benefit Dinner for SGHS Football Saturday\, Nov. 21\, 2026\, 4 
+ to 7 p.m.  A benefit dinner for Southern Garrett High School football is s
+ et for Saturday\, Nov. 21\, from 4 to 7 p.m. at the Southern Rescue Squad 
+ Hall. Admission is by donation.  On the menu: buckwheat cakes\, pancakes\,
+  French toast\, bacon\, sausage\, sausage gravy and biscuits\, drinks and 
+ dessert.  All proceeds go toward SGHS Football.\n\nTime: 4:00 PM – 7:00 
+ PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-111
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-111
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-112-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T160000
+DTEND;TZID=America/New_York:20261121T210000
+SUMMARY:Trailhead Brewing Oyster Night
+LOCATION:Trailhead Brewing Company\, Deep Creek Lake
+DESCRIPTION:An oyster night at Trailhead Brewing Company featuring fresh oy
+ sters and craft beer.\n\nTime: 4:00 PM – 9:00 PM\nDetails: https://deepc
+ reeklake-tourism.netlify.app/events.html#evt-112
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-112
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-113-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T203000
+DTEND;TZID=America/New_York:20261121T223000
+SUMMARY:The Heavy Heavy
+LOCATION:The Purple Fiddle\, Thomas\, WV\, Deep Creek Lake
+DESCRIPTION:Live music performance at The Purple Fiddle in Thomas\, WV.\n\n
+ Time: 8:30 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.h
+ tml#evt-113
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-113
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-114-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T100000
+DTEND;TZID=America/New_York:20261127T120000
+SUMMARY:Brodak's Holiday Craft and Vendor Show
+LOCATION:Brodak's Banquet Hall\, Deep Creek Lake
+DESCRIPTION:A holiday craft and vendor show at Brodak's Banquet Hall runnin
+ g two days\, offering shopping from local crafters and vendors.\n\nRuns th
+ rough Sat Nov 28\, 3 PM\n\nTime: 10:00 AM\nDetails: https://deepcreeklake-
+ tourism.netlify.app/events.html#evt-114
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-114
+CATEGORIES:Market
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-114-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Brodak's Holiday Craft and Vendor Show
+LOCATION:Brodak's Banquet Hall\, Deep Creek Lake
+DESCRIPTION:A holiday craft and vendor show at Brodak's Banquet Hall runnin
+ g two days\, offering shopping from local crafters and vendors.\n\nSecond 
+ day of show\n\nTime: Until 3:00 PM\nDetails: https://deepcreeklake-tourism
+ .netlify.app/events.html#evt-114
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-114
+CATEGORIES:Market
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-115-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261128T180000
+DTEND;TZID=America/New_York:20261128T210000
+SUMMARY:Ronald Debski
+LOCATION:The Black Bear Tavern & Restaurant\, Deep Creek Lake
+DESCRIPTION:Live performance by Ronald Debski at The Black Bear Tavern & Re
+ staurant.\n\nTime: 6:00 PM – 9:00 PM\nDetails: https://deepcreeklake-tou
+ rism.netlify.app/events.html#evt-115
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-115
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-116-20261202@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261202T180000
+DTEND;TZID=America/New_York:20261202T200000
+SUMMARY:Pawn Run Wreath Workshop
+LOCATION:Pawn Run Bar + Kitchen\, Deep Creek Lake
+DESCRIPTION:A hands-on wreath-making workshop at Pawn Run Bar + Kitchen\, a
+  fun holiday craft night.\n\nTime: 6:00 PM\nDetails: https://deepcreeklake
+ -tourism.netlify.app/events.html#evt-116
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-116
+CATEGORIES:Arts & Theater
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-117-20261211@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:Dutch's Ugly Sweater Party
+LOCATION:Dutch's at Silver Tree\, Deep Creek Lake
+DESCRIPTION:An ugly sweater party at Dutch's at Silver Tree\, a festive hol
+ iday night out.\n\nTime: 6:00 PM\nDetails: https://deepcreeklake-tourism.n
+ etlify.app/events.html#evt-117
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-117
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-118-20261212@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261212T180000
+DTEND;TZID=America/New_York:20261212T210000
+SUMMARY:Ben Benson LIVE
+LOCATION:The Greene Turtle\, Deep Creek Lake
+DESCRIPTION:Live music by Ben Benson at The Greene Turtle.\n\nTime: 6:00 PM
+  – 9:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.ht
+ ml#evt-118
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-118
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-119-20261230@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:Heart 2 Heart at The Greene Turtle
+LOCATION:The Greene Turtle\, Deep Creek Lake
+DESCRIPTION:Live music performance by Heart 2 Heart at The Greene Turtle.\n
+ \nTime: 6:00 PM – 9:00 PM\nDetails: https://deepcreeklake-tourism.netlif
+ y.app/events.html#evt-119
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-119
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-120-20261204@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261204T173000
+DTEND;TZID=America/New_York:20261204T193000
+SUMMARY:Soup Spectacular Workshop
+LOCATION:Career Technology Training Center\, Accident\, MD\, Deep Creek Lak
+ e
+DESCRIPTION:A hands-on cooking workshop from Garrett College Continuing Edu
+ cation & Workforce Development teaching comforting soup classics such as F
+ rench onion and broccoli cheese\, plus budget-friendly quick meal ideas\, 
+ followed by a mystery basket cooking challenge. Registration required by N
+ ovember 27; enroll via the provided link.\n\nTime: 5:30 PM\nDetails: https
+ ://deepcreeklake-tourism.netlify.app/events.html#evt-120
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-120
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-121-20261213@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261213T130000
+DTEND;TZID=America/New_York:20261213T150000
+SUMMARY:Local Book Swap
+LOCATION:The Black Bear Tavern & Restaurant\, Deep Creek Lake
+DESCRIPTION:A community book swap where attendees can bring and trade books
+ . Held at The Black Bear Tavern & Restaurant.\n\nTime: 1:00 PM – 3:00 PM
+ \nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-121
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-121
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-122-20261219@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261219T130000
+DTEND;TZID=America/New_York:20261219T150000
+SUMMARY:Juels Bland
+LOCATION:The Purple Fiddle\, Thomas\, WV\, Deep Creek Lake
+DESCRIPTION:Live music performance by Juels Bland at The Purple Fiddle in T
+ homas\, WV. Admission is free\, with tips appreciated.\n\nTime: 1:00 PM\nD
+ etails: https://deepcreeklake-tourism.netlify.app/events.html#evt-122
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-122
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-123-20270304@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270304T200000
+DTEND;TZID=America/New_York:20270304T220000
+SUMMARY:Griffin William Sherry
+LOCATION:The Purple Fiddle\, Thomas\, WV\, Deep Creek Lake
+DESCRIPTION:Live music performance by Griffin William Sherry at The Purple 
+ Fiddle in Thomas\, WV. Tickets are $15.\n\nTime: 8:00 PM\nDetails: https:/
+ /deepcreeklake-tourism.netlify.app/events.html#evt-123
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-123
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-124-20261204@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261204T170000
+DTEND;TZID=America/New_York:20261204T200000
+SUMMARY:Trivia Night
+LOCATION:Screech Owl Brewing\, Deep Creek Lake
+DESCRIPTION:A trivia night event at Screech Owl Brewing. Test your knowledg
+ e with friends.\n\nTime: 5:00 PM – 8:00 PM\nDetails: https://deepcreekla
+ ke-tourism.netlify.app/events.html#evt-124
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-124
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-125-20261217@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261217T173000
+DTEND;TZID=America/New_York:20261217T200000
+SUMMARY:Paint N Sip with Marcia O'Connor
+LOCATION:Screech Owl Brewing\, Deep Creek Lake
+DESCRIPTION:A painting and sipping session led by Marcia O'Connor at Screec
+ h Owl Brewing. Tickets are $42.\n\nTime: 5:30 PM – 8:00 PM\nDetails: htt
+ ps://deepcreeklake-tourism.netlify.app/events.html#evt-125
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-125
+CATEGORIES:Arts & Theater
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-126-20261212@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261212T173000
+DTEND;TZID=America/New_York:20261212T203000
+SUMMARY:Secrets of a Restaurant Chef
+LOCATION:Career Technology Training Center\, Accident\, Deep Creek Lake
+DESCRIPTION:An educational session offering insights into the work of a res
+ taurant chef\, held at the Career Technology Training Center in Accident. 
+ Enrollment is required by December 5.\n\nEnroll by Dec 5\n\nTime: 5:30 PM 
+ – 8:30 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.htm
+ l#evt-126
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-126
+CATEGORIES:Other
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261006T100000
+DTEND;TZID=America/New_York:20261006T120000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Take-a-Hike Tuesday
+LOCATION:New Germany Lake House\, 403 McAndrews Hill Road\, Grantsville\, M
+ D\, Deep Creek Lake
+DESCRIPTION:A challenging 4-mile hike led by Ranger Hannah at New Germany L
+ ake House in Grantsville\, MD.\n\nTime: 10:00 AM\nDetails: https://deepcre
+ eklake-tourism.netlify.app/events.html#evt-127
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-127
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261006T103000
+DTEND;TZID=America/New_York:20261006T110000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Children's Story Time
+LOCATION:Ruth Enlow Library\, Kitzmiller\, 288 W Main St\, Kitzmiller\, MD\
+ , Deep Creek Lake
+DESCRIPTION:Story time for children ages 3–5 at the Ruth Enlow Library in
+  Kitzmiller\, MD.\n\nTime: 10:30 AM – 11:00 AM\nDetails: https://deepcre
+ eklake-tourism.netlify.app/events.html#evt-128
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-128
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-129@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261006T103000
+DTEND;TZID=America/New_York:20261006T113000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Story Time @ Oakland for Ages 6-36 months
+LOCATION:Oakland Ruth Enlow Library\, 6 N 2nd St\, Oakland\, MD\, Deep Cree
+ k Lake
+DESCRIPTION:Story time for babies and toddlers ages 6 to 36 months at the O
+ akland Ruth Enlow Library in Oakland\, MD.\n\nTime: 10:30 AM – 11:30 AM\
+ nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-129
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-129
+CATEGORIES:Family & Kids
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-130-20261124@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261124T110000
+DTEND;TZID=America/New_York:20261124T220000
+SUMMARY:Friendsville PTO Spirit Day
+LOCATION:Friendsville Public House\, 246 Maple Street\, Friendsville\, MD\,
+  Deep Creek Lake
+DESCRIPTION:A spirit day at Friendsville Public House where 10% of all sale
+ s go to the Friendsville PTO.\n\nTime: 11:00 AM – 10:00 PM\nDetails: htt
+ ps://deepcreeklake-tourism.netlify.app/events.html#evt-130
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-130
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-131@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261006T120000
+DTEND;TZID=America/New_York:20261006T200000
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Tuesday Burger & Beers
+LOCATION:Last Chair Bar + Bistro\, Wisp Resort\, 296 Marsh Hill Road\, McHe
+ nry\, MD\, Deep Creek Lake
+DESCRIPTION:Weekly burger and beer special at Last Chair Bar + Bistro at Wi
+ sp Resort in McHenry\, MD.\n\nTime: 12:00 PM – 8:00 PM\nDetails: https:/
+ /deepcreeklake-tourism.netlify.app/events.html#evt-131
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-131
+CATEGORIES:Food & Drink
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-132-20261124@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261124T173000
+DTEND;TZID=America/New_York:20261124T193000
+SUMMARY:Full Moon Hike
+LOCATION:New Germany Lake House\, 403 McAndrews Hill Road\, Grantsville\, M
+ D\, Deep Creek Lake
+DESCRIPTION:A 1-mile hike under the Beaver Moon at New Germany Lake House i
+ n Grantsville\, MD. Bring a flashlight or headlamp.\n\nBeaver Moon hike\n\
+ nTime: 5:30 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.
+ html#evt-132
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-132
+CATEGORIES:Outdoors & Nature
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-133-20261124@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261124T180000
+DTEND;TZID=America/New_York:20261124T200000
+SUMMARY:November Full Moon Sound Bath
+LOCATION:Herbal Earth Apothecary & Gardens at Yorkie Acres Farm\, 253 Maple
+  Street\, Friendsville\, MD\, Deep Creek Lake
+DESCRIPTION:A full moon sound bath at Herbal Earth Apothecary & Gardens at 
+ Yorkie Acres Farm in Friendsville\, MD. Costs $25; reservations required. 
+ Bring a yoga mat\, blanket\, and pillow.\n\n$25; reservations required\n\n
+ Time: 6:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.h
+ tml#evt-133
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-133
+CATEGORIES:Other
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-134-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Patriot Passport Program
+LOCATION:Oakland Ruth Enlow Library\, 6 N 2nd St\, Oakland\, MD\, 21550\, U
+ nited States
+DESCRIPTION:Visit a branch of the Ruth Enlow Library in Garrett County. Pic
+ k up a Passport Card. Visit each library find the Patriot unique to that t
+ own. Get a sticker for your passport. Make the Garrett County Historical S
+ ociety Museum your last stop. Read about an Oakland Patriot. Get a sticker
+ . And deposit your passport to be entered into a drawing on Aug 24th for a
+  great prize.  Event by Youghiogheny Glades Chapter\, NSDAR\n\nDetails: h
+ ttps://deepcreeklake-tourism.netlify.app/events.html#evt-134
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-134
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-135-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Town of Friendsville Fall Leaf Pick-Up
+DESCRIPTION:The Town of Friendsville will conduct its Fall Leaf Pick-Up sta
+ rting Monday\, September 28\, through Monday\, November 23\, 2026.  Please
+  follow these collection guidelines:   Place all leaves at the edge of you
+ r property along the roadway in a pile\, not a row. Ensure piles are free 
+ of sticks\, branches\, flowers\, and other debris. Note that collection da
+ tes are weather permitting.  Help keep Friendsville clean and beautiful th
+ is autumn!\n\nDetails: https://deepcreeklake-tourism.netlify.app/events.ht
+ ml#evt-135
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-135
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-136-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T090000
+DTEND;TZID=America/New_York:20261114T120000
+SUMMARY:Winter Job Fair at Wisp Resort
+LOCATION:Wisp Resort\, 296 Marsh Hill Rd\, McHenry\, MD\, 21541\, United St
+ ates
+DESCRIPTION:Jump into a career you’ll love! Wisp Resort is looking for mo
+ tivated\, enthusiastic\, team-oriented candidates to join the team this wi
+ nter. Enjoy perks such as free skiing and riding.  This Winter Job Fair ta
+ kes place at McHenry Lodge at Wisp Resort on Saturday\, November 14\, from
+  9 a.m. to 12 p.m.  More info: wispresort.com\n\nTime: 9:00 AM – 12:00 P
+ M\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-136
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-136
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-137-20261114@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261114T120000
+DTEND;TZID=America/New_York:20261114T130000
+SUMMARY:Southern High Cross Country - State Meet at Hereford - TBD
+DESCRIPTION:Time: 12:00 PM – 1:00 PM\nDetails: https://deepcreeklake-tour
+ ism.netlify.app/events.html#evt-137
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-137
+CATEGORIES:Local High School Event
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-138-20261118@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:GCPS Elementary Unified Bocce County-Wide Match
+DESCRIPTION:Support GCPS elementary students at the Unified Bocce Countywid
+ e Match on November 18 at the Garrett College CARC gym.\n\nDetails: https:
+ //deepcreeklake-tourism.netlify.app/events.html#evt-138
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-138
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-139-20261119@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:November Business After Hours 2026 - Clear Mountain Bank
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-139
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-139
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-140-20261119@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Buttons and Blessings
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-140
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-140
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-141-20261116@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Town of Kitzmiller Community Leaf Collection 2026
+LOCATION:Town of Kitzmiller\, Kitzmiller\, MD\, 21538
+DESCRIPTION:The Town of Kitzmiller will hold its Community Leaf Collection 
+ from Monday\, November 16\, through Thursday\, November 19\, 2026.  Remind
+ ers:   Place leaves in a pile at the edge of your property\, and as close 
+ to the road as possible. No sticks or rocks should be in the piles. Collec
+ tion will begin on Oak Street on Monday\, and they will work their way dow
+ n the hill\, ending at Kitzmiller Community Center by Thursday.\n\nDetails
+ : https://deepcreeklake-tourism.netlify.app/events.html#evt-141
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-141
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-142-20261116@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261116T100000
+DTEND;TZID=America/New_York:20261116T180000
+SUMMARY:GCHD (Oakland) Flu Clinic
+LOCATION:West Virginia
+DESCRIPTION:Time: 10:00 AM – 6:00 PM\nDetails: https://deepcreeklake-tour
+ ism.netlify.app/events.html#evt-142
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-142
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-143-20261116@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261116T160000
+DTEND;TZID=America/New_York:20261116T180000
+SUMMARY:Jigsaw Puzzle Competition
+LOCATION:Ruth Enlow Library – Grantsville\, 102 Parkside Drive\, Grantsvi
+ lle\, Maryland\, 21536
+DESCRIPTION:Do you enjoy cozy afternoons working on jigsaw puzzles? Let’s
+  turn it up a notch! Bring a friend and your competitive spirit to our jig
+ saw puzzle competition! Each team will get a 500-piece puzzle to solve (pu
+ zzles will be identical)\, and you’ll have 2 hours to finish. The first 
+ team to complete their puzzle wins! If no one finishes\, the team with the
+  fewest pieces left will be named the winner.  Space is limited to 3 teams
+ \, so register now! Teams will consist of 4 people per team. If you don’
+ t have a team\, you can join a team before the tournament begins. Call the
+  Grantsville Branch at 301-89\n\nTime: 4:00 PM – 6:00 PM\nDetails: https
+ ://deepcreeklake-tourism.netlify.app/events.html#evt-143
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-143
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-144-20261116@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261116T180000
+DTEND;TZID=America/New_York:20261116T190000
+SUMMARY:Page Turners Book Club
+LOCATION:Oakland Ruth Enlow Library\, 6 N 2nd St\, Oakland\, MD\, 21550\, U
+ nited States
+DESCRIPTION:Join Oakland Library for its book club geared towards readers o
+ f fantasy\, sci-fi\, and adventure!  Our discussion this month will be on 
+ Red Moon by Kim Stanley Robinson on Monday\, November 16\, 2026 at the Oa
+ kland Library from 6:00pm to 7:00pm. Please register at the Oakland Libr
+ ary or contact Andrew Miller at andrew@relib.net for more information.  
+  “It is thirty years from now\, and we have colonized the moon.  America
+ n Fred Fredericks is making his first trip\, his purpose to install a comm
+ unications system for China’s Lunar Science Foundation. But hours after 
+ his arrival he witnesses a murder\n\nTime: 6:00 PM – 7:00 PM\nDetails: h
+ ttps://deepcreeklake-tourism.netlify.app/events.html#evt-144
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-144
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-145-20261116@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261116T180000
+DTEND;TZID=America/New_York:20261116T193000
+SUMMARY:Garrett College International Student Celebration: An Evening Abroa
+ d
+LOCATION:Garrett College\, 687 Mosser Road\, McHenry\, MD\, 21541\, United 
+ States
+DESCRIPTION:Join Garrett College for An Evening Abroad\, a special Joan Cra
+ wford Lecture Series event celebrating the College’s 17 international st
+ udents representing 12 countries. Guests will enjoy sample tastings of tra
+ ditional foods from around the world while learning about the cultures\, c
+ ustoms\, music\, and experiences of Garrett College’s international stud
+ ent community.  Location: Morin Family Gymnasium\, Edwards Community Aquat
+ ic & Recreation Complex\, Garrett College  Cost: Free and open to the publ
+ ic.  What to Expect:   Sample international cuisine prepared by students a
+ nd community partners. Learn\n\nTime: 6:00 PM – 7:30 PM\nDetails: https:
+ //deepcreeklake-tourism.netlify.app/events.html#evt-145
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-145
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-146-20261117@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261117T100000
+DTEND;TZID=America/New_York:20261117T130000
+SUMMARY:Southern High Unified Flag Football - State Tournament - TBD
+LOCATION:West Virginia
+DESCRIPTION:Time: 10:00 AM – 1:00 PM\nDetails: https://deepcreeklake-tour
+ ism.netlify.app/events.html#evt-146
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-146
+CATEGORIES:Local High School Event
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-147-20261117@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261117T120000
+DTEND;TZID=America/New_York:20261117T140000
+SUMMARY:Garrett County Department of Social Services Assistance Program
+LOCATION:Ruth Enlow Library – Grantsville\, 102 Parkside Drive\, Grantsvi
+ lle\, Maryland\, 21536
+DESCRIPTION:Occurring on the 1st & 3rd Tuesday of the month at the Grantsvi
+ lle branch\, representatives from the Garrett County Department of Social 
+ Services will be in the library to serve the community through their assis
+ tance outreach program.  Customers can come see a DSS staff person at any 
+ of these locations to pick up paperwork\, drop off paperwork\, apply for s
+ ervices like SNAP\, CASH Assistance and Medical Assistance\, or just to as
+ k questions about the programs and services offered by our agency. Staff c
+ an also provide referral to other community agencies if we do not have a p
+ rogram to address the pe\n\nTime: 12:00 PM – 2:00 PM\nDetails: https://d
+ eepcreeklake-tourism.netlify.app/events.html#evt-147
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-147
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-148-20261117@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261117T133000
+DTEND;TZID=America/New_York:20261117T163000
+SUMMARY:Mobile Insurance Clinic
+LOCATION:Ruth Enlow Library – Accident\, 106 S. North Street\, Accident\,
+  MD\, 21520\, United States
+DESCRIPTION:The Garrett County Department of Health is hosting a Mobile Hea
+ lth Insurance Clinic for in-person assistance with Maryland Health Connect
+ ion every third Tuesday of the month from 1:30 PM – 4:30 PM. They will a
+ ssist Maryland residents with health insurance needs.\n\nTime: 1:30 PM –
+  4:30 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#e
+ vt-148
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-148
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-149-20261117@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261117T140000
+DTEND;TZID=America/New_York:20261117T150000
+SUMMARY:Mini & Me Movement Class
+LOCATION:Ruth Enlow Library – Grantsville\, 102 Parkside Drive\, Grantsvi
+ lle\, Maryland\, 21536
+DESCRIPTION:Instructor Jen Virts will be here at 2:00 pm on November 17 for
+  fun-filled movement classes.  You and your child(children) will have a b
+ last.  Disclaimers: This program is designed for children and accompanying
+  adults. Please plan to attend and be engaged with your child in this prog
+ ram. Drop-offs will not be permitted. Programs\, events\, and classes may 
+ be photographed or videotaped for library promotional purposes. Your parti
+ cipation in programs signifies your permission for us to use any photos th
+ at we take of you. Please speak to a librarian at the event if you would p
+ refer your photo not t\n\nTime: 2:00 PM – 3:00 PM\nDetails: https://deep
+ creeklake-tourism.netlify.app/events.html#evt-149
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-149
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-150-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Bear Creek Traders Holiday Open House
+DESCRIPTION:Deep Creek Lake Souvenirs\n\nDetails: https://deepcreeklake-tou
+ rism.netlify.app/events.html#evt-150
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-150
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-150-20261122@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Bear Creek Traders Holiday Open House
+DESCRIPTION:Deep Creek Lake Souvenirs\n\nDetails: https://deepcreeklake-tou
+ rism.netlify.app/events.html#evt-150
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-150
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-151-20261022@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261022T000000
+DTEND;TZID=America/New_York:20261022T235900
+SUMMARY:Deer Muzzleloader Season (Region A / Garrett County)
+LOCATION:MD
+DESCRIPTION:2026-2027 Deer Muzzleloader Season for Region A\, which include
+ s Garrett County: Oct. 22-24; Dec. 19-Jan. 2 (Region A antlerless: Dec. 26
+ -Jan. 2). Check your local regulations and bag limits before heading out.\
+ n\nTime: 12:00 AM – 11:59 PM\nDetails: https://deepcreeklake-tourism.net
+ lify.app/events.html#evt-151
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-151
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-152-20261107@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261107T000000
+DTEND;TZID=America/New_York:20261107T235900
+SUMMARY:Youth\, Veteran and Military Waterfowl Days
+LOCATION:MD
+DESCRIPTION:2026-2027 Youth\, Veteran and Military Waterfowl Days (Garrett 
+ County): Nov. 7\, 2026 and Feb. 6\, 2027 (two separate special hunt days).
+  Check your local regulations and bag limits before heading out.\n\nTime: 
+ 12:00 AM – 11:59 PM\nDetails: https://deepcreeklake-tourism.netlify.app/
+ events.html#evt-152
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-152
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-153-20261117@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261117T180000
+DTEND;TZID=America/New_York:20261117T200000
+SUMMARY:Northern High Volleyball Final Four vs. Smithsburg (1A State Semifi
+ nal)
+LOCATION:Gov. Thomas Johnson High School\, 1501 N. Market St.\, Frederick\,
+  MD\, 21701\, United States
+DESCRIPTION:The Northern Garrett Huskies girls volleyball team plays Smiths
+ burg in the MPSSAA 1A girls volleyball semifinals at Gov. Thomas Johnson H
+ igh School\, 1501 N. Market St.\, Frederick\, MD 21701.  When: Tuesday\, N
+ ov. 17\, 2026\, at 6:00 PM Matchup: No. 1 Northern Garrett vs. No. 4 Smith
+ sburg Tickets: Sold online only through GoFan. General admission is $9 ($8
+  plus a $1 fee)\, and your phone is your ticket.  Buy Tickets on GoFan  Yo
+ u can also visit gofan.co and search MPSSAA (Maryland).  Let’s go\, Husk
+ ies!\n\nTime: 6:00 PM – 8:00 PM\nDetails: https://deepcreeklake-tourism.
+ netlify.app/events.html#evt-153
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-153
+CATEGORIES:Local High School Event
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-154-20261118@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Crow Season
+LOCATION:MD
+DESCRIPTION:2026-2027 Crow Season: Aug. 15 – Mar. 15\, Wed. – Sat. only
+ .  Learn more about local regulations and bag limits before heading out:\n
+ \nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-154
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-154
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-155-20261118@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261118T140000
+DTEND;TZID=America/New_York:20261118T160000
+SUMMARY:Maryland Food Bank's Mobile Market/Friendsville Library
+LOCATION:Ruth Enlow Library – Friendsville\, 315 Chestnut Street\, Friend
+ sville\,\, Maryland\, 21531
+DESCRIPTION:Maryland Food Bank’s Mobile Market is visiting the Friendsvil
+ le Library!  Welcome to your one-stop shop for free healthy foods and reso
+ urces with a Full-Shopping Experience. (While Food Supplies Last)\n\nTime:
+  2:00 PM – 4:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/e
+ vents.html#evt-155
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-155
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-156-20261118@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261118T160000
+DTEND;TZID=America/New_York:20261118T170000
+SUMMARY:Brexit: A Political Earthquake in Modern Britain
+LOCATION:Oakland Ruth Enlow Library\, 6 N 2nd St\, Oakland\, MD\, 21550\, U
+ nited States
+DESCRIPTION:More than a decade after the referendum\, Brexit remains one of
+  the most consequential political decisions in modern British history. Joi
+ n linguist and historian Nettah Yoeli-Rimmer as he explores the UK’s lon
+ g and often-uneasy relationship with the European Union\, as well as the s
+ ocial\, political and economic forces that led to the 2016 vote. This lect
+ ure examines the realities of Brexit as they exist today and considers whe
+ re Britain–EU relations may be heading next\, from pragmatic compromise 
+ to deeper realignment. Join Oakland Library on Wednesday\, November 18\, a
+ t 4:00 PM for a virtual lectu\n\nTime: 4:00 PM – 5:00 PM\nDetails: https
+ ://deepcreeklake-tourism.netlify.app/events.html#evt-156
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-156
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-157-20261118@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261118T160000
+DTEND;TZID=America/New_York:20261118T180000
+SUMMARY:Free Farm Food Boxes Available for Pick-Up in Oakland
+LOCATION:360 West Liberty Street\, Oakland\, MD 21550\, 360 West Liberty St
+ reet\, Oakland\, MD\, 21550\, United States
+DESCRIPTION:The Garrett County Health Department is offering free farm food
+  boxes for pickup Wednesday\, Nov. 18\, from 4 to 6 p.m. at the 360 Access
+  Hub\, 360 West Liberty Street in Oakland\, according to posts on the depa
+ rtment’s Go!+ community site.  Reservations opened Nov. 12 for 125 boxes
+ \, first come\, first served while supplies last. To reserve one\, log in 
+ or create a free account on the Go!+ site\, add the box to your cart and c
+ heck out. The box shows a cost of 0 Plus Points\, so there is no charge.  
+ Boxes are limited to one per household and to Maryland residents. Recipien
+ ts must sign for their box in\n\nTime: 4:00 PM – 6:00 PM\nDetails: https
+ ://deepcreeklake-tourism.netlify.app/events.html#evt-157
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-157
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-158-20261118@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261118T170000
+DTEND;TZID=America/New_York:20261118T180000
+SUMMARY:Books and Banter
+LOCATION:Ruth Enlow Library – Accident\, 106 S. North Street\, Accident\,
+  MD\, 21520\, United States
+DESCRIPTION:Want to join a book club\, but read what you want? Join Acciden
+ t Library on the third Wednesday of each month for our new book club calle
+ d Books and Banter. No assigned reading or deadline\, just talk about book
+ s you loved (or didn’t!) with good company.  Please contact the Accident
+  Branch Library at 301-746-8792 or email Rilee at rilee@relib.net for deta
+ ils.  Disclaimer: Programs\, events\, and classes may be photographed or v
+ ideotaped for library promotional purposes. Your participation in programs
+  signifies your permission for us to use any photos that we take of you. P
+ lease speak to a libraria\n\nTime: 5:00 PM – 6:00 PM\nDetails: https://d
+ eepcreeklake-tourism.netlify.app/events.html#evt-158
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-158
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-159-20261118@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261118T183000
+DTEND;TZID=America/New_York:20261118T203000
+SUMMARY:Bubble Painting Class at Big Sandy Brews
+LOCATION:Big Sandy Brews\, Morgantown Street\, Bruceton Mills\, WV\, 26525\
+ , United States
+DESCRIPTION:It’s time for a fun painting class at Big Sandy Brews! This c
+ lass will paint bubbles.  Cost: $20 RSVP: 304-441-1973\n\nTime: 6:30 PM\nD
+ etails: https://deepcreeklake-tourism.netlify.app/events.html#evt-159
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-159
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-160-20261118@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261118T183000
+DTEND;TZID=America/New_York:20261118T203000
+SUMMARY:Paint Night at the Pub
+LOCATION:Big Sandy Brews\, Morgantown Street\, Bruceton Mills\, WV\, 26525\
+ , United States
+DESCRIPTION:A little paint\, a little sip\, a whole lot of fun   Paint Nigh
+ t is here\, and the drinks are ice-cold. Come unwind\, get creative\, and 
+ enjoy the night on November 18 at 6:30 PM.   Only $20 RSVP to Barb: 304-44
+ 1-1973\n\nTime: 6:30 PM\nDetails: https://deepcreeklake-tourism.netlify.ap
+ p/events.html#evt-160
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-160
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-161-20261119@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Christmas Coat Drive at David Jochynek State Farm
+LOCATION:David Jochynek State Farm\, 121 North 3rd Street\, Oakland\, MD\, 
+ 21550\, United States
+DESCRIPTION:Make a difference this holiday season by donating gently used c
+ oats\, scarves\, gloves\, and boots to the Christmas Coat Drive! Drop off 
+ your winter gear at David Jochynek State Farm from now through December 20
+ th to help keep someone warm during the cold winter months.\n\nDetails: ht
+ tps://deepcreeklake-tourism.netlify.app/events.html#evt-161
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-161
+CATEGORIES:Christmas Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-162-20261119@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261119T150000
+DTEND;TZID=America/New_York:20261119T170000
+SUMMARY:Reading Buddies at HART for Animals
+LOCATION:HART for Animals\, Inc.\, 1265 Bumble Bee Rd\, Accident\, MD\, 215
+ 20\, United States
+DESCRIPTION:Do you have a young reader in your life looking for a fun and r
+ ewarding way to spend their Wednesday and Thursday afternoons? Join HART f
+ or Animals for its Reading Buddies program!  Located right in the HART lob
+ by\, Enzo’s Library is the perfect place to bring your kids\, pick out b
+ ooks and read to HART’s adoptable dogs and cats — and readers can even
+  take the books home with them. Reading Buddies takes place on Wednesday a
+ nd Thursday afternoons from 3:00 to 5:00 PM.  All readers must be accompan
+ ied by a parent or guardian during the program. The program is sponsored b
+ y The Bavis Foundation\, whi\n\nTime: 3:00 PM – 5:00 PM\nDetails: https:
+ //deepcreeklake-tourism.netlify.app/events.html#evt-162
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-162
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-163-20261119@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261119T153000
+DTEND;TZID=America/New_York:20261119T170000
+SUMMARY:Southern High Bocce - Cafe
+LOCATION:MD
+DESCRIPTION:Time: 3:30 PM – 5:00 PM\nDetails: https://deepcreeklake-touri
+ sm.netlify.app/events.html#evt-163
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-163
+CATEGORIES:Local High School Event
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-164-20261119@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261119T170000
+DTEND;TZID=America/New_York:20261119T190000
+SUMMARY:Deep Creek Lake Contractor & Public Information Meeting
+LOCATION:Discovery Center l Deep Creek Lake State Park\, 898 State Park Rd\
+ , Swanton\, MD\, 21561\, United States
+DESCRIPTION:Planning or doing work around Deep Creek Lake? The Deep Creek L
+ ake Management Office is holding a contractor and public information meeti
+ ng on Thursday\, Nov. 19\, at 5 p.m. at the Deep Creek Lake Discovery Cent
+ er\, 898 State Park Road in Swanton.  The office will go over current regu
+ lations and policies for work done on the Buffer Strip and Conservation Ea
+ sement. The meeting is open to the public\, whether you’re a local contr
+ actor\, a property owner or an interested community member.  Questions? Co
+ ntact the Lake Management Office at DCL.NRMA@Maryland.gov or 301-387-4112.
+ \n\nTime: 5:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/even
+ ts.html#evt-164
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-164
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-165-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261120T100000
+DTEND;TZID=America/New_York:20261120T180000
+SUMMARY:Grantsville Senior Center Flu Clinic
+LOCATION:MD
+DESCRIPTION:Time: 10:00 AM – 6:00 PM\nDetails: https://deepcreeklake-tour
+ ism.netlify.app/events.html#evt-165
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-165
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-166-20261125@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Dance Party at The Green Room Lounge
+DESCRIPTION:Come dance the night away in a relaxed\, fun environment. We're
+  even taking song requests (with veto rights\, of course).\n\nDetails: htt
+ ps://deepcreeklake-tourism.netlify.app/events.html#evt-166
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-166
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-167-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T120000
+DTEND;TZID=America/New_York:20261121T140000
+SUMMARY:Furs\, Feathers\, and Skulls!
+LOCATION:New Germany Lake House\, 403 McAndrews Hill Road\, Grantsville\, M
+ D\, 21536\, United States
+DESCRIPTION:Drop by the New Germany Lake House on November 21\, from noon t
+ o 2:00 PM\, for this hands-on program\, where Ranger Noah will be displayi
+ ng a collection of furs\, feathers\, and skulls. Test your knowledge of lo
+ cal birds and mammals and learn about the unique traits that set these ani
+ mals apart. This program is a ‘come-and-go’ style display\, so visitor
+ s are welcome to stop by at any point during the two-hour program window.\
+ n\nTime: 12:00 PM – 2:00 PM\nDetails: https://deepcreeklake-tourism.netl
+ ify.app/events.html#evt-167
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-167
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-168-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T170000
+DTEND;TZID=America/New_York:20261121T190000
+SUMMARY:Ghost Stories
+LOCATION:New Germany Lake House\, 403 McAndrews Hill Road\, Grantsville\, M
+ D\, 21536\, United States
+DESCRIPTION:Join Ranger Hannah for a relaxing evening around the campfire w
+ ith some classic kid-friendly ghost stories on November 21\, 5:00 PM. Free
+  s’mores will be provided by the Friends of New Germany. The program wil
+ l last about an hour and will be held in the Lake House if it rains.  Phot
+ o credit: Jennifer Cashell\n\nTime: 5:00 PM\nDetails: https://deepcreeklak
+ e-tourism.netlify.app/events.html#evt-168
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-168
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-169-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T190000
+DTEND;TZID=America/New_York:20261121T210000
+SUMMARY:Andy Tuck at Big Sandy Brews
+LOCATION:Big Sandy Brews\, Morgantown Street\, Bruceton Mills\, WV\, 26525\
+ , United States
+DESCRIPTION:Andy Tuck brings a live performance to Big Sandy Brews on Satur
+ day\, November 21\, 2026\, from 7 PM to 9 PM. Big Sandy Brews says his mus
+ ic and stories are legendary.  Seats fill up fast\, so come early to get d
+ inner before the show.  Location: Big Sandy Brews\, 207 Morgantown St #2\,
+  Bruceton Mills\, WV 26525\n\nTime: 7:00 PM – 9:00 PM\nDetails: https://
+ deepcreeklake-tourism.netlify.app/events.html#evt-169
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-169
+CATEGORIES:Entertainment
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-170-20261201@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261201T190000
+DTEND;TZID=America/New_York:20261201T210000
+SUMMARY:Christmas Movie Trivia
+LOCATION:Garrett 8 Cinemas\, Deep Creek Lake
+DESCRIPTION:A Christmas-themed movie trivia night at Garrett 8 Cinemas. Fre
+ e entry with a toy donation; the winning team receives a $50 gift card.\n\
+ nTime: 7:00 PM – 9:00 PM\nDetails: https://deepcreeklake-tourism.netlify
+ .app/events.html#evt-170
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-170
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-171-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T130000
+DTEND;TZID=America/New_York:20261127T160000
+SUMMARY:Greg Riordan at Blackthorne Cellars
+LOCATION:Blackthorne Cellars\, Deep Creek Lake
+DESCRIPTION:Live music performance by Greg Riordan at Blackthorne Cellars. 
+ Details on the Facebook event page.\n\nTime: 1:00 PM – 4:00 PM\nDetails:
+  https://deepcreeklake-tourism.netlify.app/events.html#evt-171
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-171
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-172-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T203000
+DTEND;TZID=America/New_York:20261127T223000
+SUMMARY:The Hillbilly Biscuits at The Purple Fiddle
+LOCATION:The Purple Fiddle\, Thomas\, WV\, Deep Creek Lake
+DESCRIPTION:Live music show by The Hillbilly Biscuits at The Purple Fiddle 
+ in Thomas\, WV. Details on the Facebook event page.\n\nTime: 8:30 PM\nDeta
+ ils: https://deepcreeklake-tourism.netlify.app/events.html#evt-172
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-172
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-173-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261128T130000
+DTEND;TZID=America/New_York:20261128T160000
+SUMMARY:Heart 2 Heart at 206 Alder Bistro and Bar
+LOCATION:206 Alder Bistro and Bar\, Deep Creek Lake
+DESCRIPTION:Live music performance by Heart 2 Heart at 206 Alder Bistro and
+  Bar. Details on the Facebook event page.\n\nTime: 1:00 PM – 4:00 PM\nDe
+ tails: https://deepcreeklake-tourism.netlify.app/events.html#evt-173
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-173
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-174-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261128T140000
+DTEND;TZID=America/New_York:20261128T170000
+SUMMARY:Scott Ross at Blackthorne Cellars
+LOCATION:Blackthorne Cellars\, Deep Creek Lake
+DESCRIPTION:Live music performance by Scott Ross at Blackthorne Cellars. De
+ tails on the Facebook event page.\n\nTime: 2:00 PM – 5:00 PM\nDetails: h
+ ttps://deepcreeklake-tourism.netlify.app/events.html#evt-174
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-174
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-175-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261128T160000
+DTEND;TZID=America/New_York:20261128T180000
+SUMMARY:Christian Evans at High Ground Brewing
+LOCATION:High Ground Brewing\, Deep Creek Lake
+DESCRIPTION:Live music performance by Christian Evans at High Ground Brewin
+ g. Details on the Facebook event page.\n\nTime: 4:00 PM – 6:00 PM\nDetai
+ ls: https://deepcreeklake-tourism.netlify.app/events.html#evt-175
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-175
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-176-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261128T170000
+DTEND;TZID=America/New_York:20261128T200000
+SUMMARY:Ben Benson at The Rowdy Rooster Bar & Grille
+LOCATION:The Rowdy Rooster Bar & Grille\, Deep Creek Lake
+DESCRIPTION:Live music performance by Ben Benson at The Rowdy Rooster Bar &
+  Grille. Details on the Facebook event page.\n\nTime: 5:00 PM – 8:00 PM\
+ nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-176
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-176
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-177-20261204@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261204T160000
+DTEND;TZID=America/New_York:20261204T200000
+SUMMARY:Greater Friendsville Winter Market
+LOCATION:Friendsville\, MD\, Deep Creek Lake
+DESCRIPTION:A winter market in Friendsville\, MD featuring local vendors. D
+ etails on the Facebook event page.\n\nTime: 4:00 PM – 8:00 PM\nDetails: 
+ https://deepcreeklake-tourism.netlify.app/events.html#evt-177
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-177
+CATEGORIES:Market
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-178-20261205@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261205T140000
+DTEND;TZID=America/New_York:20261205T170000
+SUMMARY:Heart 2 Heart at 206 Alder Bistro and Bar (December)
+LOCATION:206 Alder Bistro and Bar\, Deep Creek Lake
+DESCRIPTION:Live music performance by Heart 2 Heart at 206 Alder Bistro and
+  Bar. Details on the Facebook event page.\n\nTime: 2:00 PM – 5:00 PM\nDe
+ tails: https://deepcreeklake-tourism.netlify.app/events.html#evt-178
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-178
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-179-20261211@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T210000
+SUMMARY:Shelly & Dale at Black Bear Tavern
+LOCATION:The Black Bear Tavern & Restaurant\, Deep Creek Lake
+DESCRIPTION:Live music performance by Shelly & Dale at The Black Bear Taver
+ n & Restaurant. Details on the Facebook event page.\n\nTime: 6:00 PM – 9
+ :00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt
+ -179
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-179
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-180-20261211@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261211T183000
+DTEND;TZID=America/New_York:20261211T203000
+SUMMARY:Michelle Anne Fincham at High Ground Brewing
+LOCATION:High Ground Brewing\, Deep Creek Lake
+DESCRIPTION:Live music performance by Michelle Anne Fincham at High Ground 
+ Brewing. Details on the Facebook event page.\n\nTime: 6:30 PM – 8:30 PM\
+ nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-180
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-180
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-181-20261212@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261212T120000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Michelle Anne Fincham at 206 Alder Bistro and Bar (December 12)
+LOCATION:206 Alder Bistro and Bar\, Deep Creek Lake
+DESCRIPTION:Live music performance by Michelle Anne Fincham at 206 Alder Bi
+ stro and Bar. Details on the Facebook event page.\n\nTime: 12:00 PM – 2:
+ 00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-
+ 181
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-181
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-182-20261219@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261219T120000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Michelle Anne Fincham at 206 Alder Bistro and Bar (December 19)
+LOCATION:206 Alder Bistro and Bar\, Deep Creek Lake
+DESCRIPTION:Live music performance by Michelle Anne Fincham at 206 Alder Bi
+ stro and Bar. Details on the Facebook event page.\n\nTime: 12:00 PM – 2:
+ 00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-
+ 182
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-182
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-183-20261219@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261219T140000
+DTEND;TZID=America/New_York:20261219T170000
+SUMMARY:Heart 2 Heart at Blackthorne Cellars
+LOCATION:Blackthorne Cellars\, Deep Creek Lake
+DESCRIPTION:Live music performance by Heart 2 Heart at Blackthorne Cellars.
+  Details on the Facebook event page.\n\nTime: 2:00 PM – 5:00 PM\nDetails
+ : https://deepcreeklake-tourism.netlify.app/events.html#evt-183
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-183
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-184-20261220@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261220T163000
+DTEND;TZID=America/New_York:20261220T193000
+SUMMARY:Heart 2 Heart at The Last Chair – Wisp Resort
+LOCATION:The Last Chair – Wisp Resort\, Deep Creek Lake
+DESCRIPTION:Live music performance by Heart 2 Heart at The Last Chair at Wi
+ sp Resort. Details on the Facebook event page.\n\nTime: 4:30 PM – 7:30 P
+ M\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-184
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-184
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-185-20270122@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20270122T180000
+DTEND;TZID=America/New_York:20270122T201500
+SUMMARY:Rhythm\, Rock 'n Pop Film Series
+LOCATION:Performing Arts Center at Garrett College\, Deep Creek Lake
+DESCRIPTION:A film series combining rhythm\, rock and pop themes\, held at 
+ the Performing Arts Center at Garrett College. Details on the Facebook eve
+ nt page.\n\nTime: 6:00 PM – 8:15 PM\nDetails: https://deepcreeklake-tour
+ ism.netlify.app/events.html#evt-185
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-185
+CATEGORIES:Arts & Theater
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-186-20261125@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261125T180000
+DTEND;TZID=America/New_York:20261125T200000
+SUMMARY:Live with Ed Jones — 70s\, 80s and Country
+LOCATION:The Mountain Grape Tavern\, Deep Creek Lake
+DESCRIPTION:Live music performance by Ed Jones covering 70s\, 80s\, and cou
+ ntry hits at The Mountain Grape Tavern.\n\nTime: 6:00 PM – 8:00 PM\nDeta
+ ils: https://deepcreeklake-tourism.netlify.app/events.html#evt-186
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-186
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-187-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261120T180000
+DTEND;TZID=America/New_York:20261120T210000
+SUMMARY:Piano Man Live at Trailhead Brewing Company
+LOCATION:Trailhead Brewing Company\, Rockwood\, PA\, Deep Creek Lake
+DESCRIPTION:Live piano music performance at Trailhead Brewing Company in Ro
+ ckwood\, PA.\n\nTime: 6:00 PM – 9:00 PM\nDetails: https://deepcreeklake-
+ tourism.netlify.app/events.html#evt-187
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-187
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-188-20261120@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261120T180000
+DTEND;TZID=America/New_York:20261120T210000
+SUMMARY:Christian Teets at The Rowdy Rooster Bar & Grille
+LOCATION:Rowdy Rooster Bar & Grille\, Oakland\, Deep Creek Lake
+DESCRIPTION:Live music performance by Christian Teets at The Rowdy Rooster 
+ Bar & Grille in Oakland.\n\nTime: 6:00 PM – 9:00 PM\nDetails: https://de
+ epcreeklake-tourism.netlify.app/events.html#evt-188
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-188
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-189-20261121@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261121T180000
+DTEND;TZID=America/New_York:20261121T200000
+SUMMARY:Jonathan Zinn @ Rowdy Rooster
+LOCATION:Rowdy Rooster\, Oakland\, Deep Creek Lake
+DESCRIPTION:Live music performance by Jonathan Zinn at Rowdy Rooster in Oak
+ land. No end time listed.\n\nToday; no end time stated\n\nTime: 6:00 PM\nD
+ etails: https://deepcreeklake-tourism.netlify.app/events.html#evt-189
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-189
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-190@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH;BYMONTH=1,2,3,12
+SUMMARY:Wisp Resort Budget Nights — $19 Night Skiing
+LOCATION:Wisp Resort\, 296 Marsh Hill Rd\, McHenry\, MD 21541
+DESCRIPTION:2026–27 Downhill Deals at Wisp: $19 night lift tickets on Wed
+ nesdays\, $19 college-night lift tickets on Thursdays\, $24 4-hour snow tu
+ bing on Thursdays\, and half-price pizza Thursdays at Wisp restaurants. Li
+ mited quantities; holiday blackout dates apply — buy online.\n\nTime: Ev
+ enings\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt
+ -190
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-190
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-191-20261125@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261125T180000
+DTEND;TZID=America/New_York:20261125T210000
+SUMMARY:Ben Benson at Black Bear Tavern
+LOCATION:The Black Bear Tavern & Restaurant\, 102 Fort Dr\, McHenry\, MD
+DESCRIPTION:Ben Benson live at The Black Bear Tavern & Restaurant\, Wednesd
+ ay night\, 6:00–9:00 PM.\n\nTime: 6:00 PM – 9:00 PM\nDetails: https://
+ deepcreeklake-tourism.netlify.app/events.html#evt-191
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-191
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-192-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T200000
+DTEND;TZID=America/New_York:20261127T220000
+SUMMARY:Heart 2 Heart at Honi Honi Bar
+LOCATION:Honi Honi Bar\, 19745 Garrett Hwy\, Oakland\, MD
+DESCRIPTION:Heart 2 Heart live at Honi Honi Bar\, Friday night\, 8:00 PM.\n
+ \nTime: 8:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events
+ .html#evt-192
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-192
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-193-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261128T190000
+DTEND;TZID=America/New_York:20261128T210000
+SUMMARY:Annual Tree Lighting at Honi Honi Bar
+LOCATION:Honi Honi Bar\, 19745 Garrett Hwy\, Oakland\, MD
+DESCRIPTION:Annual Tree Lighting at Honi Honi Bar\, Saturday night\, 7:00 P
+ M.\n\nTime: 7:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/ev
+ ents.html#evt-193
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-193
+CATEGORIES:Festivals & Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-194-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261128T200000
+DTEND;TZID=America/New_York:20261128T220000
+SUMMARY:Eighties Enough at Honi Honi Bar
+LOCATION:Honi Honi Bar\, 19745 Garrett Hwy\, Oakland\, MD
+DESCRIPTION:Eighties Enough live at Honi Honi Bar\, Saturday night\, 8:00 P
+ M.\n\nTime: 8:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/ev
+ ents.html#evt-194
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-194
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-195-20261124@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261124T180000
+DTEND;TZID=America/New_York:20261124T200000
+SUMMARY:JV Girls Basketball - Scrimmage - Away vs. Union
+LOCATION:MD
+DESCRIPTION:Time: 6:00 PM – 8:00 PM\nDetails: https://deepcreeklake-touri
+ sm.netlify.app/events.html#evt-195
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-195
+CATEGORIES:Local High School Event
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-196-20261125@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261125T180000
+DTEND;TZID=America/New_York:20261125T200000
+SUMMARY:Southern High Boys Basketball - Home vs. Hampshire (Scrimmage)
+LOCATION:MD
+DESCRIPTION:Time: 6:00 PM – 8:00 PM\nDetails: https://deepcreeklake-touri
+ sm.netlify.app/events.html#evt-196
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-196
+CATEGORIES:Local High School Event
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-197-20261126@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Thanksgiving To Go at Dutch's At Silver Tree
+LOCATION:Dutch’s At Silver Tree\, 567 Glendale Rd\, Oakland\, MD\, 21550\
+ , United States
+DESCRIPTION:Check out Dutch’s Annual Thanksgiving ToGo!\n\nDetails: https
+ ://deepcreeklake-tourism.netlify.app/events.html#evt-197
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-197
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-198-20261126@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261126T110000
+DTEND;TZID=America/New_York:20261126T180000
+SUMMARY:Thanksgiving Buffet at Penn Alps Restaurant & Craft Shop
+LOCATION:Penn Alps Restaurant & Craft Shop\, 125 Casselman Rd\, Grantsville
+ \, MD\, 21536-2003\, United States
+DESCRIPTION:Penn Alps Restaurant & Craft Shop is hosting its Thanksgiving B
+ uffet on Thursday\, November 26\, serving buffet only from 11 AM to 6 PM. 
+  Featuring: roasted turkey\, baked ham\, roast beef\, fried chicken\, mash
+ ed potatoes\, sweet potato casserole\, noodles\, homemade stuffing\, corn\
+ , green beans\, creamed peas\, soup\, salad and dessert bars\, and homemad
+ e cranberry salad.  Adults: $29.99Children: $12.99  Penn Alps does not tak
+ e reservations. Your entire party must be present before you can be seated
+ .\n\nTime: 11:00 AM – 6:00 PM\nDetails: https://deepcreeklake-tourism.ne
+ tlify.app/events.html#evt-198
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-198
+CATEGORIES:Dining
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-199-20261126@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261126T110000
+DTEND;TZID=America/New_York:20261126T200000
+SUMMARY:Thanksgiving Turkey Dinners at Ace's Run Restaurant & Pub
+LOCATION:Ace’s Run Restaurant and Pub\, 20160 Garrett Highway\, Oakland\,
+  21550\, United States
+DESCRIPTION:All the Thanksgiving traditions\, none of the kitchen chaos!  J
+ oin them at Ace’s Run and let their team handle the turkey and all the f
+ ixings while you enjoy the best part of the holiday: gathering around the 
+ table with family and friends. Whether you’re dining in or taking it hom
+ e\, the only thing you should be worrying about on Thanksgiving is whether
+  to save room for dessert!  301-387-6688 for reservations!\n\nTime: 11:00 
+ AM – 8:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.
+ html#evt-199
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-199
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-200-20261126@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261126T113000
+DTEND;TZID=America/New_York:20261126T200000
+SUMMARY:Thanksgiving Day Buffet 2026 at Dutch's At Silver Tree
+LOCATION:Dutch’s At Silver Tree\, 567 Glendale Rd\, Oakland\, MD\, 21550\
+ , United States
+DESCRIPTION:Check out Dutch’s Annual Thanksgiving Day Buffet!\n\nTime: 11
+ :30 AM – 8:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/eve
+ nts.html#evt-200
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-200
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-201-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Record Store Day Black Friday & Small Business Saturday at Flipside
+  Sounds
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-201
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-201
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-201-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Record Store Day Black Friday & Small Business Saturday at Flipside
+  Sounds
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-201
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-201
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-202-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:SHOP AND SIP - MUSIC SHOPPING TASTINGS
+DESCRIPTION:Shopping wine tasting\n\nDetails: https://deepcreeklake-tourism
+ .netlify.app/events.html#evt-202
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-202
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-203-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Harvest House Christmas Pop-Up Bar
+DESCRIPTION:Christmas\, Bar\, Holiday\, Festive\n\nDetails: https://deepcre
+ eklake-tourism.netlify.app/events.html#evt-203
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-203
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-204-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:The Light of Christmas Light Show
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-204
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-204
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-204-20270101@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:The Light of Christmas Light Show
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-204
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-204
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-205-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Live Music with Briana Merkel at The Green Room
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-205
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-205
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-206-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Small Business Saturday Celebration!
+DESCRIPTION:Deep Creek Lake Souvenirs\n\nDetails: https://deepcreeklake-tou
+ rism.netlify.app/events.html#evt-206
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-206
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-206-20261129@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Small Business Saturday Celebration!
+DESCRIPTION:Deep Creek Lake Souvenirs\n\nDetails: https://deepcreeklake-tou
+ rism.netlify.app/events.html#evt-206
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-206
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-207-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Morning Market on 42 - Small Business Saturday
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/events.html#
+ evt-207
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-207
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-208-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Winter Igloo Dining Opening Day at Mountain State Brewing Co in Dee
+ p Creek Lake
+LOCATION:Mountain State Brewing Co. (Deep Creek Lake)\, 6690 Sang Run Rd\, 
+ McHenry\, MD\, 21541\, United States
+DESCRIPTION:Winter Igloo Dining returns to Mountain State Brewing Co. in De
+ ep Creek Lake for the 2026–2027 season\, with opening day on Friday\, No
+ vember 27 (Black Friday).  Trade the crowded Black Friday stores for craft
+  beer\, flatbreads and your very own cozy winter igloo. Igloo season runs 
+ through March 1\, 2027.  Reservations: exploretock.com/mountain-state-brew
+ ing-co–mchenry-mchenry  Source: Mountain State Brewing Co in Deep Creek 
+ Lake on Facebook\n\nDetails: https://deepcreeklake-tourism.netlify.app/eve
+ nts.html#evt-208
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-208
+CATEGORIES:Dining
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-209-20261125@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261125T190000
+DTEND;TZID=America/New_York:20261125T223000
+SUMMARY:Greg Riordan at La Tavola at Alpine Lake
+LOCATION:La Tavola at Alpine Lake\, Terra Alta\, WV
+DESCRIPTION:Greg Riordan plays live at La Tavola at Alpine Lake on Thanksgi
+ ving Eve\, Wednesday\, November 25\, 7:00-10:30 PM. Happy hour all day.\n\
+ nTime: 7:00 PM – 10:30 PM\nDetails: https://deepcreeklake-tourism.netlif
+ y.app/events.html#evt-209
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-209
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-210-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261128T190000
+DTEND;TZID=America/New_York:20261128T210000
+SUMMARY:Nick Dastardly Trio at MoonShadow
+LOCATION:MoonShadow\, 145 Bumble Bee Rd\, McHenry\, MD
+DESCRIPTION:The Nick Dastardly Trio plays at MoonShadow on Saturday\, Novem
+ ber 28\, music starts at 7 PM. Singer-songwriter night; a rock\, Americana
+  and country band from Washington\, DC. Reservations: 240-442-5542.\n\nTim
+ e: 7:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html
+ #evt-210
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-210
+CATEGORIES:Music
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-211-20261202@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261202T180000
+DTEND;TZID=America/New_York:20261202T200000
+SUMMARY:Military Heritage of Garrett County
+LOCATION:Performing Arts Center at Garrett College\, 362 Bumble Bee Road\, 
+ McHenry\, MD
+DESCRIPTION:Military Heritage of Garrett County: lecture by Chris Nichols\,
+  Joan Crawford Lecture Series\, Wednesday\, December 2\, 6 PM\, Performing
+  Arts Center at Garrett College. Free\, light refreshments.\n\nTime: 6:00 
+ PM\nDetails: https://deepcreeklake-tourism.netlify.app/events.html#evt-211
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-211
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-212-20261126@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261126T103000
+DTEND;TZID=America/New_York:20261126T200000
+SUMMARY:Thanksgiving Menu at Arrowhead Market
+LOCATION:Arrowhead Market\, 19746 Garrett Highway\, Oakland\, MD\, 21550\, 
+ United States
+DESCRIPTION:Skip the all-day kitchen marathon and let Arrowhead Market take
+  care of the cooking this Thanksgiving!   10:30 AM – 8:00 PM!\n\nTime: 1
+ 0:30 AM – 8:00 PM\nDetails: https://deepcreeklake-tourism.netlify.app/ev
+ ents.html#evt-212
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-212
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-213-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Bear Creek Traders' Small Business Saturday
+LOCATION:Bear Creek Traders\, 24586 Garrett Highway\, McHenry\, MD\, 21541\
+ , United States
+DESCRIPTION:Shop Small Business Saturday weekend starts November 27\, throu
+ gh Sunday\, November 29\, at Bear Creek Traders for 25% off all Christmas 
+ items and an additional 20% off clearance clothing. Visitors can also ente
+ r to win a gift basket\, grab a sweet treat for the kids\, and drop off a 
+ donation in the Toys for Tots collection box.\n\nDetails: https://deepcree
+ klake-tourism.netlify.app/events.html#evt-213
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-213
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-214-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T100000
+DTEND;TZID=America/New_York:20261127T120000
+SUMMARY:Heritage Hike at Dans Mountain State Park
+LOCATION:Dans Mountain State Park\, 17410 Recreation Area Rd SW\, Lonaconin
+ g\, MD\, 21539\, United States
+DESCRIPTION:In celebration of American Indian Heritage Day\, join Ranger Ju
+ lia for a 3-mile hike on November 27 at 10:00 AM along a portion of the Lo
+ nacona Loop Trail. During this walk\, you will explore the landscapes that
+  early pioneers and Indigenous peoples used to hunt and travel\, and learn
+  about the trail’s namesake\, Lonacona. The trail is moderately difficul
+ t\, with a natural surface featuring rocks\, tree roots\, and fallen leave
+ s. The hike is expected to take about 90 minutes.\n\nTime: 10:00 AM\nDetai
+ ls: https://deepcreeklake-tourism.netlify.app/events.html#evt-214
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-214
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-215-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T110000
+DTEND;TZID=America/New_York:20261127T150000
+SUMMARY:Winter Supply Swap at The Gallery Shop
+LOCATION:The Gallery Shop\, 108 S Second Street\, Oakland\, MD\, 21550\, Un
+ ited States
+DESCRIPTION:Back by popular demand! Join the Garrett County Arts Council fo
+ r a winter arts and crafts supply swap at The Gallery Shop & $MART ART Spa
+ ces in Oakland.  Community artists and crafters can bring gently used or u
+ nused supplies\, such as paints\, brushes\, paper\, canvases and yarn\, an
+ d trade them for materials for their own hobbies. Items must be clean and 
+ in good condition; hardened paint tubes\, oil-based solvents\, house paint
+ \, stained or smoky fabric and non-arts items are not accepted. Take only 
+ what you need. Those with nothing to swap are welcome too.  Donors can dro
+ p off items ahead of time b\n\nTime: 11:00 AM – 3:00 PM\nDetails: https:
+ //deepcreeklake-tourism.netlify.app/events.html#evt-215
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-215
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-216-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T123000
+DTEND;TZID=America/New_York:20261127T143000
+SUMMARY:Half-Hour History Hike
+LOCATION:New Germany Lake House\, 403 McAndrews Hill Road\, Grantsville\, M
+ D\, 21536\, United States
+DESCRIPTION:Gather at the Lake House for a half-hour history hike with Rang
+ er Beau. Take a step back in time and learn about the history of New Germa
+ ny State Park\, from the early German settlers to the park you see today. 
+ The hike will end at the Schoolhouse (a short walk from the Lake House).\n
+ \nTime: 12:30 PM\nDetails: https://deepcreeklake-tourism.netlify.app/event
+ s.html#evt-216
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-216
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-217-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T130000
+DTEND;TZID=America/New_York:20261127T150000
+SUMMARY:Homemade Holiday at the Historic Schoolhouse in New Germany State P
+ ark
+LOCATION:New Germany Schoolhouse\, McAndrews Hill Road\, Grantsville\, MD\,
+  21536\, United States
+DESCRIPTION:Join us for a Homemade Holiday at the Historic Schoolhouse in N
+ ew Germany State Park\, where interpretive guides will help you experience
+  school life in the 1930’s and how students prepared for the holidays. C
+ ome make and take a natural holiday craft to hang or share! All activities
+  are drop-in and free\, from 1:00 PM to 3:00 PM on November 27\, courtesy 
+ of the Friends of New Germany. The Schoolhouse is located on McAndrews Hil
+ l Road.\n\nTime: 1:00 PM – 3:00 PM\nDetails: https://deepcreeklake-touri
+ sm.netlify.app/events.html#evt-217
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-217
+CATEGORIES:Christmas Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-218-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T180000
+DTEND;TZID=America/New_York:20261127T203000
+SUMMARY:Southern High Varsity Girls Basketball - Scrimmage vs. Bethel Park 
+ - at WVU
+LOCATION:MD
+DESCRIPTION:Time: 6:00 PM – 8:30 PM\nDetails: https://deepcreeklake-touri
+ sm.netlify.app/events.html#evt-218
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-218
+CATEGORIES:Local High School Event
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-219-20261127@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261127T180000
+DTEND;TZID=America/New_York:20261127T210000
+SUMMARY:Ullr Fest
+LOCATION:MD
+DESCRIPTION:On Friday\, November 27th\, join Wisp for the ultimate pre-seas
+ on celebration on Maryland’s Mountaintop. We’ll be celebrating Ullr\, 
+ the god of Snow\, with festive brews\, a large bonfire\, a DJ set\, and mo
+ re. Be sure to dress warmly and get ready to bring on the snow!  5:00 PM 
+ – Doors Open  5:50 PM – Lighting of the Bonfire!  8:00 PM – Costume 
+ contest & raffle  10:00 PM – Last Call  Enjoy viewings of the Teton Grav
+ ity Research 2026 film\, “Actually\, It Is Rocket Science\,” throughou
+ t the whole evening.\n\nTime: 6:00 PM – 9:00 PM\nDetails: https://deepcr
+ eeklake-tourism.netlify.app/events.html#evt-219
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-219
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-220-20261204@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261204T170000
+DTEND;TZID=America/New_York:20261204T200000
+SUMMARY:Red Barn Christmas Market VIP Night
+LOCATION:Red Barn Inn & Events\, 184 N Glade Rd\, Swanton\, MD
+DESCRIPTION:Red Barn Christmas Market VIP Night\, Friday\, December 4\, 5
+ –8 PM at Red Barn Inn & Events. Early holiday shopping\, festive sips\, 
+ and exclusive perks. Tickets via TicketLeap; no tickets at the door.\n\nTi
+ me: 5:00 PM – 8:00 PM\nDetails: https://deepcreeklake-tourism.netlify.ap
+ p/events.html#evt-220
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-220
+CATEGORIES:Festivals & Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-221-20261203@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261203T193000
+DTEND;TZID=America/New_York:20261203T213000
+SUMMARY:The Addams Family (School Edition)
+LOCATION:Performing Arts Center at Garrett College\, 362 Bumble Bee Road\, 
+ McHenry\, MD
+DESCRIPTION:"The Addams Family (School Edition)" presented by Southern Garr
+ ett High School Theatre\, Thursday\, December 3\, 2026 at 7:30 PM\, Perfor
+ ming Arts Center at Garrett College. $5 at the door; advance tickets: http
+ s://performingartscenteratgarrettc.ticketspice.com/the-addams-family-12326
+ .\n\nTime: 7:30 PM\nDetails: https://deepcreeklake-tourism.netlify.app/eve
+ nts.html#evt-221
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-221
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-221-20261204@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261204T193000
+DTEND;TZID=America/New_York:20261204T213000
+SUMMARY:The Addams Family (School Edition)
+LOCATION:Performing Arts Center at Garrett College\, 362 Bumble Bee Road\, 
+ McHenry\, MD
+DESCRIPTION:"The Addams Family (School Edition)" presented by Southern Garr
+ ett High School Theatre\, Thursday\, December 3\, 2026 at 7:30 PM\, Perfor
+ ming Arts Center at Garrett College. $5 at the door; advance tickets: http
+ s://performingartscenteratgarrettc.ticketspice.com/the-addams-family-12326
+ .\n\nTime: 7:30 PM\nDetails: https://deepcreeklake-tourism.netlify.app/eve
+ nts.html#evt-221
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-221
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-221-20261205@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261205T193000
+DTEND;TZID=America/New_York:20261205T213000
+SUMMARY:The Addams Family (School Edition)
+LOCATION:Performing Arts Center at Garrett College\, 362 Bumble Bee Road\, 
+ McHenry\, MD
+DESCRIPTION:"The Addams Family (School Edition)" presented by Southern Garr
+ ett High School Theatre\, Thursday\, December 3\, 2026 at 7:30 PM\, Perfor
+ ming Arts Center at Garrett College. $5 at the door; advance tickets: http
+ s://performingartscenteratgarrettc.ticketspice.com/the-addams-family-12326
+ .\n\nTime: 7:30 PM\nDetails: https://deepcreeklake-tourism.netlify.app/eve
+ nts.html#evt-221
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-221
+CATEGORIES:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-224-20261128@deepcreeklake-tourism
+DTSTAMP:20261130T150248Z
+DTSTART;TZID=America/New_York:20261128T100000
+DTEND;TZID=America/New_York:20261128T140000
+SUMMARY:Small Business Saturday Holiday Market
+LOCATION:Market on 42\, 2150 Friendsville Rd\, Friendsville\, MD
+DESCRIPTION:Small Business Saturday Holiday Market at Market on 42 — loca
+ l vendors\, holiday shopping\, live music from The Chris'mas Compton Trio\
+ , Christmas tree sale\, artisans\, brunch\, farmers\, coffee\, food trucks
+ \, and meat and produce.\n\nTime: 10:00 AM – 2:00 PM\nDetails: https://d
+ eepcreeklake-tourism.netlify.app/events.html#evt-224
+URL:https://deepcreeklake-tourism.netlify.app/events.html#evt-224
+CATEGORIES:Festivals & Holiday
+END:VEVENT
+END:VCALENDAR
