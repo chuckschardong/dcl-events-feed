@@ -8048,6 +8048,730 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null
+    },
+    {
+      "type": "dated",
+      "name": "Potomac Eagle North Pole Express",
+      "description": "Climb aboard the North Pole Express at the Potomac Eagle Scenic Railroad in Romney, WV, for a 1.25-hour holiday train ride the whole family can enjoy. It is a festive trip to the North Pole for all ages.  Rides run on select dates now through December 31, 2026, with departures between 1:00 PM and 7:00 PM depending on the day. Choose Standard Coach (from $67) or First Class (from $77). Some departures are already sold out, so book early.  Book Your Seats or call (304) 424-0736. Potomac Eagle Scenic Railroad, 149 Eagle Dr., Romney, WV 26757.  [Ad]",
+      "category": "Christmas Holiday",
+      "location": "Potomac Eagle Scenic Railroad – Wapocoma Station",
+      "address": "Potomac Eagle Scenic Railroad – Wapocoma Station, 149 Eagle Dr., Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/potomac-eagle-north-pole-express/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-29",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Entertainment"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-237",
+      "sourceUrl": "https://deepcreektimes.com/event/potomac-eagle-north-pole-express/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Application Deadline: Let's Drive Drivers Ed Scholarship",
+      "description": "Application Deadline: Let’s Drive Drivers Ed Scholarship Apply by Monday, Nov. 30, 2026  Today is the last day for Garrett County students to apply for a “Let’s Drive” scholarship, which covers the full cost of tuition for a Drivers Ed course from a local driving school. It’s open to Garrett County students age 15 and older at Northern and Southern high schools and home school, and students with financial need are prioritized.  Apply online at form.jotform.com/262685893915172. Questions can go to a high school or home school counselor.  Read more: Let’s Drive Scholarship Applications Open Thro",
+      "category": "Community",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/application-deadline-lets-drive-drivers-ed-scholarship/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-30",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-238",
+      "sourceUrl": "https://deepcreektimes.com/event/application-deadline-lets-drive-drivers-ed-scholarship/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Christmas Lights to Drive By Near Deep Creek Lake",
+      "description": "Load up the car, crank the heat and go. Our guide to Christmas lights near Deep Creek Lake has every light show worth the drive this season, from the Joy of Christmas Light Show in Oakland to Lights by the Mountainside in Cumberland, Fairmont’s Celebration of Lights and Oglebay, plus our Holiday Lights Map.  See the Christmas Lights Guide",
+      "category": "Christmas Holiday",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/christmas-lights-to-drive-by-near-deep-creek-lake/2026-11-30/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-30",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-239",
+      "sourceUrl": "https://deepcreektimes.com/event/christmas-lights-to-drive-by-near-deep-creek-lake/2026-11-30/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Christmas Song Bingo",
+      "description": "To celebrate Bingo Month, join us for Christmas Song Bingo! Played just like regular bingo, but with songs. We will have classics and contemporary. Bingo winners can pick out a prize. Please register by filling out the form below or calling us at 301-746-8792.  Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not to be taken.",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Accident",
+      "address": "Ruth Enlow Library – Accident, 106 S. North Street, Accident, MD, 21520, United States",
+      "town": "Accident",
+      "website": "https://deepcreektimes.com/event/christmas-song-bingo/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-03",
+          "time": "2:00 PM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-240",
+      "sourceUrl": "https://deepcreektimes.com/event/christmas-song-bingo/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Thursday Movie of the Week: Ebenezer",
+      "description": "Garrett 8 Cinemas presents its Thursday Movie of the Week: EBENEZER (PG-13) on Thursday, December 3, 2026. Showings at 4:55 and 7:15. All showings only $6.00!  A thrilling ghost story set in Dickens’ London, following one man’s supernatural journey to face his past, present and future as he fights for a second chance at redemption.  Starring Johnny Depp and Ian McKellen. Rated PG-13. Runtime: 1 hr. 56 mins.  Garrett 8 Cinemas, 19741 Garrett Highway, Deep Creek Lake, MD 21550. Call (301) 387-8597. Closed captioning is on for all Wednesday showings.",
+      "category": "Community",
+      "location": "Garrett 8 Cinemas",
+      "address": "Garrett 8 Cinemas, 19741 Garrett Highway, Deep Creek Lake, MD, 21550, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/thursday-movie-of-the-week-ebenezer/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-03",
+          "time": "4:55 PM – 9:11 PM",
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-241",
+      "sourceUrl": "https://deepcreektimes.com/event/thursday-movie-of-the-week-ebenezer/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Boys Basketball - Scrimmage - Home vs. Tygarts Valley",
+      "description": "",
+      "category": "Local High School Event",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-boys-basketball-scrimmage-home-vs-tygarts-valley/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-03",
+          "time": "6:30 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-242",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-boys-basketball-scrimmage-home-vs-tygarts-valley/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Christmas Card Workshop",
+      "description": "Get into the holiday spirit by creating beautiful seasonal cards here at Accident Library! Our Christmas Card Workshop is the perfect way to spend a joyful afternoon crafting with friends and family. Drop in anytime during opening hours Friday, December 4th through Saturday, December 5th!",
+      "category": "Christmas Holiday",
+      "location": "Ruth Enlow Library – Accident",
+      "address": "Ruth Enlow Library – Accident, 106 S. North Street, Accident, MD, 21520, United States",
+      "town": "Accident",
+      "website": "https://deepcreektimes.com/event/christmas-card-workshop/2026-12-04/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "11:00 AM – 5:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-243",
+      "sourceUrl": "https://deepcreektimes.com/event/christmas-card-workshop/2026-12-04/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "2027 Legislative Preview",
+      "description": "Hear from Senator Mike McKay, Delegate-elect Dan Duggan, and the Chamber's new lobbyist, Barry Glassman, as they share their perspectives on the upcoming 2027 Maryland General Assembly session",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/2027-legislative-preview-47542",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-03",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-244",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/2027-legislative-preview-47542",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "House of Hope Food and Fundraising Drive",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/house-of-hope-food-and-fundraising-drive-47568",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-245",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/house-of-hope-food-and-fundraising-drive-47568",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "id": "evt-246",
+      "type": "dated",
+      "name": "Yuletide Treasures Choral Concert",
+      "description": "The Garrett Choral Society’s Yuletide Treasures Choral Concert — a 47-year holiday tradition. Selections from sacred hymns to show tunes, with works by John Rutter, Dan Forrest and Irving Berlin. Tickets $15 adults, $5 students, free for age 5 and under — available online or at the door.",
+      "category": "Festivals & Holiday",
+      "location": "St Mark’s Lutheran Church, 6 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2117239179157762/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "notes": null,
+          "time": "7:00 PM"
+        },
+        {
+          "date": "2026-12-20",
+          "notes": null,
+          "time": "3:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday concert",
+        "choral"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-247",
+      "type": "dated",
+      "name": "The Terah Crawford Band at Honi Honi Bar",
+      "description": "The Terah Crawford Band plays Honi Honi Bar, Saturday, December 5, 8 PM to 1 AM.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1681257726787670/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": null,
+          "time": "8:00 PM – 1:00 AM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-248",
+      "type": "dated",
+      "name": "Global Fat Bike Day group ride",
+      "description": "A FREE Global Fat Bike Day group ride with Sarah Myers at Herrington Manor State Park. The park has fat bike rentals.",
+      "category": "Outdoors & Sports",
+      "location": "Herrington Manor State Park, 222 Herrington Ln, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1480713857538112/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": "No end time stated",
+          "time": "10:00 AM"
+        }
+      ],
+      "tags": [
+        "outdoors",
+        "cycling"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-249",
+      "type": "dated",
+      "name": "Breakfast with Santa & the Grinch",
+      "description": "Breakfast with Santa & the Grinch at The Mountain Grape Tavern — North Pole Breakfast Buffet, a visit with Santa, and Grinch mischief. Adults $20, children ages 2–12 $12, under 2 free. Advance tickets required.",
+      "category": "Festivals & Holiday",
+      "location": "The Mountain Grape Tavern, 130 Casselman Road, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1649313559422515/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-13",
+          "notes": "12:30 PM seating only; 10:30 AM seating sold out",
+          "time": "12:30 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "breakfast"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-250",
+      "type": "dated",
+      "name": "Open Mic at Brewery and the Beast",
+      "description": "Open mic night at Brewery and the Beast in Accident, hosted by Nick Savage Music. Holiday songs welcomed but not required.",
+      "category": "Music",
+      "location": "Brewery and the Beast, 418 S Main St, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/1153739674045468/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-02",
+          "notes": null,
+          "time": "6:00 PM – 8:00 PM"
+        }
+      ],
+      "tags": [
+        "live music",
+        "open mic"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-251",
+      "type": "dated",
+      "name": "Stoney Kurtis Lite at Honi Honi Bar",
+      "description": "Stoney Kurtis Lite plays Honi Honi Bar on Friday, December 4 at 8:00 PM. Live music at the lake.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2373940013391769/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "notes": null,
+          "time": "8:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-252",
+      "type": "dated",
+      "name": "Christmas at Mountain State",
+      "description": "Mountain State Brewing Co's annual Christmas party with a gingerbread house-making contest, games, holiday tunes, and festive drink specials. Dress as your favorite Christmas character or wear an ugly sweater; the brewery is collecting everyday essentials for Bridging Gaps, a local nonprofit supporting children.",
+      "category": "Festivals & Holiday",
+      "location": "Mountain State Brewing Co, 6690 Sang Run Road, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/2237829250413652/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": null,
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "christmas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-253",
+      "type": "dated",
+      "name": "Jazzercise Power Sculpt at GC CARC",
+      "description": "Jazzercise Power Sculpt special classes at the CARC. $5 members / $7 non-members; space is limited — sign up early by calling 301-387-3786 or registering at gccarc.clubautomation.com.",
+      "category": "Community",
+      "location": "Garrett County Community Aquatic & Recreation Complex, 695 Mosser Road, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1916959302795230/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "notes": null,
+          "time": "5:00 PM"
+        },
+        {
+          "date": "2026-12-08",
+          "notes": null,
+          "time": "5:00 PM"
+        }
+      ],
+      "tags": [
+        "fitness"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-254",
+      "type": "dated",
+      "name": "Toys for Tots Pajama Party",
+      "description": "Toys for Tots annual drive pajama party at JG's Pub Deep Creek Lake — food till 9 PM, drink specials, music by DJ Richie from 8 PM. Bring a new unwrapped toy or a monetary donation for local Garrett County children.",
+      "category": "Festivals & Holiday",
+      "location": "JG's Pub Deep Creek Lake, 18553 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1672904390995732/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "toys for tots",
+        "charity",
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-255",
+      "type": "dated",
+      "name": "High Mountain Gospel Riders Monthly Meeting",
+      "description": "High Mountain Gospel Riders (Christian Motorcyclists Association) monthly meeting at American Legion Post 71 in Oakland — open to everyone; you don't have to be a member or ride a motorcycle.",
+      "category": "Community",
+      "location": "American Legion Post 71, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1049272631522422/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "time": "6:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "community",
+        "meeting"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-256",
+      "type": "dated",
+      "name": "Santa at Mountain Lake Park Town Hall",
+      "description": "Santa Claus is coming to Mountain Lake Park Town Hall on Saturday, December 5, 2:00–4:00 PM — pictures with Santa, treat bags, homemade cookies, hot chocolate, and crafts. Hosted by the MLP Partners Group in cooperation with the Garrett County Health Department.",
+      "category": "Festivals & Holiday",
+      "location": "Mountain Lake Park Town Hall, 1007 Allegheny Drive, Mountain Lake Park, MD",
+      "address": null,
+      "town": "Mountain Lake Park",
+      "website": "https://www.facebook.com/events/1757220405377808/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": null,
+          "time": "2:00 PM – 4:00 PM"
+        }
+      ],
+      "tags": [
+        "santa",
+        "christmas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 };
