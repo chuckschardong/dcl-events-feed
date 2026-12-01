@@ -7837,78 +7837,6 @@
     },
     {
       "type": "dated",
-      "name": "Maryland Food Bank's Mobile Market @ Grantsville Library",
-      "description": "Welcome to your one-stop shop for free healthy foods and resources. A selection of boxed dry goods and “pick your own” produce will be offered (while food supplies last). We hope to see you there!   Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not be taken.",
-      "category": "Community",
-      "location": "Ruth Enlow Library – Grantsville",
-      "address": "Ruth Enlow Library – Grantsville, 102 Parkside Drive, Grantsville, Maryland, 21536",
-      "town": "Grantsville",
-      "website": "https://deepcreektimes.com/event/maryland-food-banks-mobile-market-grantsville-library-3/2026-12-01/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-01",
-          "time": "12:00 PM – 2:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "Community"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "id": "evt-231",
-      "sourceUrl": "https://deepcreektimes.com/event/maryland-food-banks-mobile-market-grantsville-library-3/2026-12-01/",
-      "sourceLabel": "Deep Creek Times"
-    },
-    {
-      "type": "dated",
-      "name": "Southern High JV Boys Basketball - Scrimmage - Away vs. Union",
-      "description": "",
-      "category": "Local High School Event",
-      "location": null,
-      "address": null,
-      "town": null,
-      "website": "https://deepcreektimes.com/event/southern-high-jv-boys-basketball-scrimmage-away-vs-union/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-02",
-          "time": "4:00 PM – 6:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "Local High School Event"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "id": "evt-232",
-      "sourceUrl": "https://deepcreektimes.com/event/southern-high-jv-boys-basketball-scrimmage-away-vs-union/",
-      "sourceLabel": "Deep Creek Times"
-    },
-    {
-      "type": "dated",
       "name": "Guys Readin' Stuff",
       "description": "Join Oakland Library for “Guys Readin’ Stuff” – just a group of dudes who like books! Adults and teens welcome. Meet cool folks, share the stuff you like. Get ideas on what to read next and help other guys get into books.  Guys Readin’ Stuff occurs on the first Wednesday of the month at 5:30 PM in the Community Room of the Main Library.  Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you",
       "category": "Community",
@@ -8301,40 +8229,6 @@
       "id": "evt-243",
       "sourceUrl": "https://deepcreektimes.com/event/christmas-card-workshop/2026-12-04/",
       "sourceLabel": "Deep Creek Times"
-    },
-    {
-      "type": "dated",
-      "name": "2027 Legislative Preview",
-      "description": "Hear from Senator Mike McKay, Delegate-elect Dan Duggan, and the Chamber's new lobbyist, Barry Glassman, as they share their perspectives on the upcoming 2027 Maryland General Assembly session",
-      "category": "Community",
-      "location": null,
-      "address": null,
-      "town": null,
-      "website": "https://business.visitdeepcreek.com/events/details/2027-legislative-preview-47542",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-03",
-          "time": null,
-          "notes": null
-        }
-      ],
-      "tags": [],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "id": "evt-244",
-      "sourceUrl": "https://business.visitdeepcreek.com/events/details/2027-legislative-preview-47542",
-      "sourceLabel": "Visit Deep Creek"
     },
     {
       "type": "dated",
