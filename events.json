@@ -8012,6 +8012,42 @@
       "id": "evt-235",
       "sourceUrl": "https://business.visitdeepcreek.com/events/details/evening-with-santa-at-the-highland-thrift-shop-47540",
       "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "id": "evt-236",
+      "type": "dated",
+      "name": "Maryland Food Bank Mobile Market at Grantsville Library",
+      "description": "Free healthy foods and resources offered by the Maryland Food Bank Mobile Market at Ruth Enlow Library – Grantsville, while supplies last.",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Grantsville, 102 Parkside Drive, Grantsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-01",
+          "time": "12:00 PM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "food bank",
+        "free food",
+        "mobile market",
+        "community resources",
+        "library"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
     }
   ]
 }
