@@ -6961,12 +6961,12 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-11-27",
-          "time": null,
+          "time": "5:00 PM – 9:00 PM",
           "notes": "Shows start at 5 PM, 6 PM, 7 PM, 8 PM, and 9 PM each night."
         },
         {
           "date": "2027-01-01",
-          "time": null,
+          "time": "5:00 PM – 9:00 PM",
           "notes": "Shows start at 5 PM, 6 PM, 7 PM, 8 PM, and 9 PM each night."
         }
       ],
@@ -8779,40 +8779,6 @@ window.HUB_EVENTS = {
       "id": "evt-259",
       "sourceUrl": "https://deepcreektimes.com/event/fvfrd-annual-christmas-parade/",
       "sourceLabel": "Deep Creek Times"
-    },
-    {
-      "type": "dated",
-      "name": "2027 Legislative Preview",
-      "description": "Hear from Senator Mike McKay, Delegate-elect Dan Duggan, and the Chamber's new lobbyist, Barry Glassman, as they share their perspectives on the upcoming 2027 Maryland General Assembly session",
-      "category": "Community",
-      "location": null,
-      "address": null,
-      "town": null,
-      "website": "https://business.visitdeepcreek.com/events/details/2027-legislative-preview-47542",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-03",
-          "time": null,
-          "notes": null
-        }
-      ],
-      "tags": [],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "id": "evt-260",
-      "sourceUrl": "https://business.visitdeepcreek.com/events/details/2027-legislative-preview-47542",
-      "sourceLabel": "Visit Deep Creek"
     },
     {
       "type": "dated",
