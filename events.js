@@ -8233,20 +8233,20 @@ window.HUB_EVENTS = {
     {
       "type": "dated",
       "name": "House of Hope Food and Fundraising Drive",
-      "description": "",
+      "description": "he 48th annual House of Hope “Bucks for Hope” Fundraising Drive will take place Saturday, December 5, from 9 AM to Noon. Organizers will collect cash donations on South Second Street, in front of the Garrett Arts Council, in downtown Oakland.  The House of Hope operates two food pantries in Garrett County and feeds an average of 500 - 700 families per year.  The pantries, located in Deer Park and Grantsville, are open by appointment only and offer full boxes of food for participants, along with a gift certificate to a nearby grocery store to purchase fresh items like bread, milk, and eggs.  More information is available at www.houseofhopegc.org or by calling 301-334-2357.",
       "category": "Community",
-      "location": null,
-      "address": null,
-      "town": null,
-      "website": "https://business.visitdeepcreek.com/events/details/house-of-hope-food-and-fundraising-drive-47568",
-      "phone": null,
+      "location": "House of Hope",
+      "address": "South Second Street, Oakland, MD",
+      "town": "Oakland",
+      "website": "www.houseofhopegc.org",
+      "phone": "301-334-2357",
       "lat": null,
       "lng": null,
       "schedule": null,
       "dates": [
         {
           "date": "2026-12-05",
-          "time": null,
+          "time": "9:00 AM – 12:00 PM",
           "notes": null
         }
       ],
