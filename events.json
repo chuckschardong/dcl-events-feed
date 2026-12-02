@@ -8666,6 +8666,931 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Potomac Eagle Holiday Trough Dining Train",
+      "description": "Ride the Potomac Eagle Scenic Railroad through the Trough this holiday season with a dining car meal along the way. The Holiday Trough Canyon excursion is a three-hour, narrated round trip from Wapocoma Station in Romney, WV, through a six-mile canyon you can only reach by train, boat or on foot. Watch for wild bald eagles that nest along the South Branch of the Potomac River.  The train departs at 11:30 AM. Seating options include Superior Dining and Club Service (ages 17+), plus Premium Dining and Standard Dining (all ages). Tickets start at $114.  Book Your Seats or call (304) 424-0736. Pot",
+      "category": "Christmas Holiday",
+      "location": "Potomac Eagle Scenic Railroad – Wapocoma Station",
+      "address": "Potomac Eagle Scenic Railroad – Wapocoma Station, 149 Eagle Dr., Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/potomac-eagle-holiday-trough-dining-train/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "11:30 AM – 2:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Dining",
+        "Outdoor"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-257",
+      "sourceUrl": "https://deepcreektimes.com/event/potomac-eagle-holiday-trough-dining-train/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Cookie Crawl & Tree Lighting in Romney",
+      "description": "Christmas in Romney kicks off the holiday season on Friday, Dec. 4, with the Cookie Crawl from 4 to 5:30 p.m. in downtown Romney, WV, followed by the Christmas Tree Lighting Ceremony at 5:30 p.m. at the Old Hampshire County Courthouse.  Stroll from stop to stop for holiday treats and hot cocoa, then gather at the courthouse to watch the tree light up. It’s free, family-friendly fun for all ages.  Businesses that want to be a Cookie Crawl stop can register through Christmas in Romney.",
+      "category": "Christmas Holiday",
+      "location": "Old Hampshire County Courthouse",
+      "address": "Old Hampshire County Courthouse, 19 E Main St, Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/cookie-crawl-tree-lighting-in-romney/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "4:00 PM – 5:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-258",
+      "sourceUrl": "https://deepcreektimes.com/event/cookie-crawl-tree-lighting-in-romney/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "FVFRD Annual Christmas Parade",
+      "description": "Kick off the holiday season with the Friendsville Volunteer Fire Department’s Annual Christmas Parade on Friday, December 4, 2026! The lineup begins at 6:00 PM, with the parade rolling out at 6:30 PM.   Interested in participating? Send a message to the FVFRD Facebook page to sign up your float or group!",
+      "category": "Christmas Holiday",
+      "location": "Town of Friendsville",
+      "address": "Town of Friendsville",
+      "town": "Friendsville",
+      "website": "https://deepcreektimes.com/event/fvfrd-annual-christmas-parade/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community",
+        "Outdoor"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-259",
+      "sourceUrl": "https://deepcreektimes.com/event/fvfrd-annual-christmas-parade/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "2027 Legislative Preview",
+      "description": "Hear from Senator Mike McKay, Delegate-elect Dan Duggan, and the Chamber's new lobbyist, Barry Glassman, as they share their perspectives on the upcoming 2027 Maryland General Assembly session",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/2027-legislative-preview-47542",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-03",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-260",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/2027-legislative-preview-47542",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "type": "dated",
+      "name": "Coffee with Connor",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://business.visitdeepcreek.com/events/details/coffee-with-connor-12-04-2026-47591",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-261",
+      "sourceUrl": "https://business.visitdeepcreek.com/events/details/coffee-with-connor-12-04-2026-47591",
+      "sourceLabel": "Visit Deep Creek"
+    },
+    {
+      "id": "evt-262",
+      "type": "dated",
+      "name": "A Motown Christmas",
+      "description": "Tri-State Community Concert presents former members of the Temptations, Miracles, and Contours plus Glen Raby's Motortown All-Star Band at the Ali Ghan Shrine Club Event Room in Cumberland. Tickets: 301-876-4880; all-you-can-eat buffet available by reservation.",
+      "category": "Music",
+      "location": "Ali Ghan Shrine Club Event Room, Cumberland, MD",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/1850776422785727/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "notes": null,
+          "time": "7:30 PM"
+        }
+      ],
+      "tags": [
+        "live music",
+        "christmas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-263",
+      "type": "dated",
+      "name": "Fused Glass Ornament Class with Diane's Glass Art",
+      "description": "Make 5 fused glass Christmas ornaments using the Freeze and Fuse technique with Diane's Glass Art — all glass and supplies included, no experience necessary. $60 per person; $5 murrini upgrade for 10 pieces. Registration closes Dec 2.",
+      "category": "Festivals & Holiday",
+      "location": "St. Luke's Lutheran Church, 1601 Frederick St., Cumberland, MD",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/1834117942048191/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": "Registration closes Dec 2",
+          "time": "12:00 PM"
+        }
+      ],
+      "tags": [
+        "christmas",
+        "crafts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-264",
+      "type": "dated",
+      "name": "Historic Deep Creek Lake Book Pickup — Lazy Bear Gifts",
+      "description": "Pick up your copy of the 'Historic Deep Creek Lake' book at Lazy Bear Gifts during shop hours. This pickup day is for backers who chose local pickup; books are expected Dec 8 after a printer delay.",
+      "category": "Community",
+      "location": "Lazy Bear Gifts, 1550 Deep Creek Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/28577707105235617/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "notes": "Shop hours; local pickup for backers",
+          "time": "9:00 AM – 7:00 PM"
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-265",
+      "type": "dated",
+      "name": "Historic Deep Creek Lake Book Pickup — The Tourist Trap",
+      "description": "Pick up your copy of the 'Historic Deep Creek Lake' book at The Tourist Trap during shop hours. This pickup day is for backers who chose local pickup; books are expected Dec 8 after a printer delay.",
+      "category": "Community",
+      "location": "The Tourist Trap, 19895 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2411067246094999/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": "Shop hours; local pickup for backers",
+          "time": "10:00 AM – 6:00 PM"
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-266",
+      "type": "dated",
+      "name": "McConnell, Vitullo & Choe at MoonShadow",
+      "description": "Live music at MoonShadow — McConnell, Vitullo & Choe (Tim Vitullo). Call (240) 442-5542 to reserve your spot.",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/30624576263797880/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "notes": null,
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-267",
+      "type": "dated",
+      "name": "Briana Merkel at MoonShadow",
+      "description": "Live music at MoonShadow — Briana Merkel. Call (240) 442-5542 to reserve your spot.",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1154697210628441/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": null,
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-268",
+      "type": "dated",
+      "name": "Gingerbread House Decorating",
+      "description": "Decorate a gingerbread house at Trailhead Brewing Company's Confluence location — drop in anytime 2–8 PM, all ages, free hot chocolate while you craft.",
+      "category": "Festivals & Holiday",
+      "location": "Trailhead Brewing Company, Confluence, PA",
+      "address": null,
+      "town": "Confluence",
+      "website": "https://www.facebook.com/events/1228694499488093/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": "Drop in anytime",
+          "time": "2:00 PM – 8:00 PM"
+        }
+      ],
+      "tags": [
+        "christmas",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-269",
+      "type": "dated",
+      "name": "Special Event at the Ruth Enlow Library, Oakland",
+      "description": "A special event with Pirates, Poets, & Scribes at the Ruth Enlow Library, Oakland.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, 6 N 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1455282956813330/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": null,
+          "time": "11:00 AM"
+        }
+      ],
+      "tags": [
+        "community",
+        "poetry"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-270",
+      "type": "dated",
+      "name": "Poetry at MoonShadow",
+      "description": "Poetry with Pirates, Poets, & Scribes at MoonShadow.",
+      "category": "Community",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1730927965330975/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "notes": null,
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "community",
+        "poetry"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-271",
+      "type": "dated",
+      "name": "Nick Savage at Blackthorne Cellars",
+      "description": "Live music with Nick Savage at Blackthorne Cellars.",
+      "category": "Music",
+      "location": "Blackthorne Cellars, 2781 Sand Flat Rd, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1673366704372657/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": null,
+          "time": "2:00 PM – 5:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-272",
+      "type": "dated",
+      "name": "Meet Santa at Blackthorne Cellars",
+      "description": "Santa's coming to Blackthorne! Bring the family by to say hello.",
+      "category": "Festivals & Holiday",
+      "location": "Blackthorne Cellars, 2781 Sand Flat Rd, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1391790292865225/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": null,
+          "time": "12:00 PM – 2:00 PM"
+        }
+      ],
+      "tags": [
+        "christmas",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-273",
+      "type": "dated",
+      "name": "Dylan Hinzman at Blackthorne Cellars",
+      "description": "Live music with Dylan Hinzman at Blackthorne Cellars.",
+      "category": "Music",
+      "location": "Blackthorne Cellars, 2781 Sand Flat Rd, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1619480169395498/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "notes": null,
+          "time": "2:00 PM – 5:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-274",
+      "type": "dated",
+      "name": "Winter Market at The Root Cafe",
+      "description": "The Root Cafe is part of the Winter Market, open late with Christmas specialty drinks, a Piano Winterlude at 6:30 PM, a Santa visit, and a campfire outside. Special evening menu: cream of crab soup with a cheddar biscuit and a BBQ beef sandwich with a side.",
+      "category": "Festivals & Holiday",
+      "location": "The Root Cafe, 321 Chestnut St, Friendsville, MD",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://www.facebook.com/events/1949910425976414/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "4:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "winter market",
+        "christmas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-275",
+      "type": "dated",
+      "name": "Jonathan Zinn at MoonShadow",
+      "description": "Acoustic covers with Jonathan Zinn at MoonShadow in McHenry.",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/29877470601942206/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-276",
+      "type": "dated",
+      "name": "Billy Breslin at MoonShadow",
+      "description": "Acoustic covers with Billy Breslin at MoonShadow in McHenry.",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1465564961710942/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "time": "11:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-277",
+      "type": "dated",
+      "name": "Open Mic Night at MoonShadow",
+      "description": "Open Mic Night hosted by Trae Buckner at MoonShadow in McHenry.",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1785267525892225/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "open mic"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-278",
+      "type": "dated",
+      "name": "TJ Simpson at Blackthorne Cellars",
+      "description": "Live music with TJ Simpson at Blackthorne Cellars in Oakland.",
+      "category": "Music",
+      "location": "Blackthorne Cellars, 2781 Sand Flat Rd, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1794952544891191/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "2:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-279",
+      "type": "dated",
+      "name": "Greg Riordan at MoonShadow",
+      "description": "Singer-songwriter Greg Riordan at MoonShadow in McHenry.",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1155418713643873/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-280",
+      "type": "dated",
+      "name": "Terah Crawford Band at MoonShadow",
+      "description": "Folk band The Terah Crawford Band at MoonShadow in McHenry.",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1101509949602492/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-281",
+      "type": "dated",
+      "name": "Terah Crawford at MoonShadow",
+      "description": "Acoustic solo with Terah Crawford at MoonShadow in McHenry.",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1819809999285758/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "time": "11:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-282",
+      "type": "dated",
+      "name": "Tacos & Two Steppin'",
+      "description": "Line dancing with taco and margarita specials at The Black Bear Tavern & Restaurant. All ages welcome.",
+      "category": "Food & Drink",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1898661191504016/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-02",
+          "notes": null,
+          "time": "6:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "line dancing",
+        "tacos"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 }
