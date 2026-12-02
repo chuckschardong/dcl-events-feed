@@ -6948,11 +6948,11 @@ window.HUB_EVENTS = {
     {
       "type": "dated",
       "name": "The Light of Christmas Light Show",
-      "description": "",
+      "description": "Shows start at 5 PM, 6 PM, 7 PM, 8 PM, and 9 PM each night.",
       "category": "Community",
-      "location": null,
-      "address": null,
-      "town": null,
+      "location": "Oakland Community Center",
+      "address": "14 N 8th St, Oakland, MD 21550",
+      "town": "Oakland",
       "website": "https://business.visitdeepcreek.com/events/details/the-light-of-christmas-light-show-47552",
       "phone": null,
       "lat": null,
@@ -6962,12 +6962,12 @@ window.HUB_EVENTS = {
         {
           "date": "2026-11-27",
           "time": null,
-          "notes": null
+          "notes": "Shows start at 5 PM, 6 PM, 7 PM, 8 PM, and 9 PM each night."
         },
         {
           "date": "2027-01-01",
           "time": null,
-          "notes": null
+          "notes": "Shows start at 5 PM, 6 PM, 7 PM, 8 PM, and 9 PM each night."
         }
       ],
       "tags": [],
@@ -8160,7 +8160,7 @@ window.HUB_EVENTS = {
     {
       "type": "dated",
       "name": "Southern High Boys Basketball - Scrimmage - Home vs. Tygarts Valley",
-      "description": "",
+      "description": "Scrimmage - Home vs. Tygarts Valley",
       "category": "Local High School Event",
       "location": "Southern Garrett High School",
       "address": "345 MD-825, Oakland, MD 21550",
