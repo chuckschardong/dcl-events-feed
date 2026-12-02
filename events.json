@@ -7913,8 +7913,8 @@
       "description": "Each child who visits with Santa will receive a stocking filled with goodies and a gift!!!",
       "category": "Community",
       "location": null,
-      "address": null,
-      "town": null,
+      "address": "116 Main St, Grantsville, MD, United States, 21536",
+      "town": "Grantsville",
       "website": "https://business.visitdeepcreek.com/events/details/evening-with-santa-at-the-highland-thrift-shop-47540",
       "phone": null,
       "lat": null,
@@ -7923,7 +7923,7 @@
       "dates": [
         {
           "date": "2026-12-04",
-          "time": null,
+          "time": "3:00 PM – 5:00 PM",
           "notes": null
         }
       ],
