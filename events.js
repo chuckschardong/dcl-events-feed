@@ -8783,10 +8783,10 @@ window.HUB_EVENTS = {
     {
       "type": "dated",
       "name": "Coffee with Connor",
-      "description": "",
+      "description": "Coffee with Connor is your chance to sit down with Connor Norman, Garrett County Business Development Specialist, during his community office hours.",
       "category": "Community",
-      "location": null,
-      "address": null,
+      "location": "The Travel Mug",
+      "address": "168 Miller Street Grantsville, MD 21536",
       "town": null,
       "website": "https://business.visitdeepcreek.com/events/details/coffee-with-connor-12-04-2026-47591",
       "phone": null,
@@ -8796,7 +8796,7 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-04",
-          "time": null,
+          "time": "9:00 AM – 12:00 PM",
           "notes": null
         }
       ],
