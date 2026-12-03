@@ -9557,6 +9557,179 @@ window.HUB_EVENTS = {
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-283",
+      "type": "dated",
+      "name": "First Friday: Gingerbread Village at The Gallery Shop",
+      "description": "A monthly First Friday event featuring a Gingerbread Village display at The Gallery Shop in Oakland, blending art and culture.",
+      "category": "Arts & Theater",
+      "location": "The Gallery Shop, 108 South 2nd Street, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "art",
+        "culture",
+        "first friday",
+        "gingerbread",
+        "holiday"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-284",
+      "type": "dated",
+      "name": "Santa is Coming to Freedom Ag & Energy!",
+      "description": "A family-friendly holiday event where Santa visits Freedom Ag & Energy in Oakland.",
+      "category": "Holiday",
+      "location": "Freedom Ag & Energy, 1862 Maryland Highway, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "holiday",
+        "family",
+        "santa"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-285",
+      "type": "dated",
+      "name": "Global Fat Bike Day 2026",
+      "description": "A global fat biking day event held at Herrington Manor in Oakland, with riders celebrating the sport outdoors.",
+      "category": "Sports & Fitness",
+      "location": "Herrington Manor, 222 Herrington Manor Lane, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "10:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "fat bike",
+        "cycling",
+        "outdoors",
+        "sports"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-286",
+      "type": "dated",
+      "name": "Josh Folmsbee Live at The Greene Turtle (Deep Creek)",
+      "description": "Live music by Josh Folmsbee at The Greene Turtle in Deep Creek.",
+      "category": "Music",
+      "location": "The Greene Turtle (Deep Creek), 75 Visitors Center Drive, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "music",
+        "live music",
+        "nightlife"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-287",
+      "type": "dated",
+      "name": "SuGO Sunday",
+      "description": "A family and kids event on Sunday at SuGO in Oakland.",
+      "category": "Family & Kids",
+      "location": "SuGO, 115 South 2nd Street, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "time": "1:00 AM",
+          "notes": "Listed time may be inaccurate; verify with venue"
+        }
+      ],
+      "tags": [
+        "family",
+        "kids",
+        "sunday"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
     }
   ]
 };
