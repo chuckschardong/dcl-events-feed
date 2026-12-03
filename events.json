@@ -9835,6 +9835,522 @@
       },
       "status": "active",
       "lastVerified": null
+    },
+    {
+      "id": "evt-291",
+      "type": "dated",
+      "name": "Hickory Holiday Open House",
+      "description": "Annual Holiday Open House at the Hickory Environmental Education Center. Tour the Nature Hall and enjoy a short special presentation in the planetarium.",
+      "category": "Festivals & Holiday",
+      "location": "Hickory Environmental Education Center, 604 Pride Pkwy, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/1154400003671395/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "notes": null,
+          "time": "5:00 PM – 7:00 PM"
+        }
+      ],
+      "tags": [
+        "open house",
+        "planetarium"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-292",
+      "type": "dated",
+      "name": "Music Trivia at Tall Pines Distillery",
+      "description": "Music trivia at Tall Pines Distillery. Lyrics from across the decades, name that tune, plus a bonus round — get your card checked for the big prize at the end of the trivia season. Flatbread specials and cozy cocktails.",
+      "category": "Food & Drink",
+      "location": "Tall Pines Distillery, 9224 Mason Dixon Hwy, Salisbury, PA",
+      "address": null,
+      "town": "Salisbury",
+      "website": "https://www.facebook.com/events/1157847026976987/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "notes": null,
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "trivia",
+        "music trivia"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-293",
+      "type": "dated",
+      "name": "SGHS UNICEF Club Christmas Trivia",
+      "description": "Holiday trivia night hosted by the SGHS UNICEF Club, with baked goods and hot cocoa. More info: @SGHSUNICEFCLUB on Instagram.",
+      "category": "Community",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1143457741789271/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "notes": "Trivia starts at 7:00 PM",
+          "time": "6:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "trivia",
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-294",
+      "type": "dated",
+      "name": "Rusty Speicher live acoustic",
+      "description": "Rusty Speicher live acoustic at Tall Pines Distillery — live music, food from the Tall Pines Prohibition Kitchen, signature cocktails.",
+      "category": "Music",
+      "location": "Tall Pines Distillery, 9224 Mason Dixon Hwy, Salisbury, PA",
+      "address": null,
+      "town": "Salisbury",
+      "website": "https://www.facebook.com/events/1617478346370654/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": null,
+          "time": "6:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-295",
+      "type": "dated",
+      "name": "THINK & DRINK trivia",
+      "description": "THINK & DRINK trivia at High Ground Brewing — food truck: Wise Guys Grill, 5–8 PM.",
+      "category": "Food & Drink",
+      "location": "High Ground Brewing, 102 Railroad Ave, Terra Alta, WV",
+      "address": null,
+      "town": "Terra Alta",
+      "website": "https://www.facebook.com/events/29378005431809934/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-03",
+          "notes": "Food truck: Wise Guys Grill, 5–8 PM",
+          "time": "6:30 PM"
+        },
+        {
+          "date": "2026-12-10",
+          "notes": null,
+          "time": "6:30 PM"
+        },
+        {
+          "date": "2026-12-17",
+          "notes": "Food truck: Wise Guys Grill, 5–8 PM",
+          "time": "6:30 PM"
+        },
+        {
+          "date": "2026-12-31",
+          "notes": null,
+          "time": "6:30 PM"
+        }
+      ],
+      "tags": [
+        "trivia"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-296",
+      "type": "dated",
+      "name": "Becks Lipshultz",
+      "description": "Becks Lipshultz live at High Ground Brewing.",
+      "category": "Music",
+      "location": "High Ground Brewing, 102 Railroad Ave, Terra Alta, WV",
+      "address": null,
+      "town": "Terra Alta",
+      "website": "https://www.facebook.com/events/1180335197769052/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": null,
+          "time": "4:00 PM – 6:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-299",
+      "type": "dated",
+      "name": "Beers with Santa",
+      "description": "Beers with Santa at High Ground Brewing, with live music by Greg Riordan.",
+      "category": "Festivals & Holiday",
+      "location": "High Ground Brewing, 102 Railroad Ave, Terra Alta, WV",
+      "address": null,
+      "town": "Terra Alta",
+      "website": "https://www.facebook.com/events/1799120394493866/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "notes": null,
+          "time": "4:00 PM – 8:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-301",
+      "type": "dated",
+      "name": "Santa Brunch at the Hen House Restaurant",
+      "description": "Santa joins for brunch at the Hen House Restaurant.",
+      "category": "Festivals & Holiday",
+      "location": "Hen House Restaurant, 18072 National Pike, Frostburg, MD",
+      "address": null,
+      "town": "Frostburg",
+      "website": "https://www.facebook.com/events/1155029853935062/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "notes": null,
+          "time": "11:00 AM – 7:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "brunch"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-302",
+      "type": "dated",
+      "name": "Ornament Painting Party",
+      "description": "Ornament painting party at Market on 42 in Friendsville, hosted by Deep Creek Pottery.",
+      "category": "Festivals & Holiday",
+      "location": "Market on 42, 2150 Friendsville Road, Friendsville, MD",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://www.facebook.com/events/29314856648205751/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-13",
+          "time": "1:00 PM – 4:00 PM",
+          "notes": "Timeslots 1:00–2:30 and 2:30–4:00; $35 per person for 6 ornaments; advanced registration required — call 301-501-1619 or message Deep Creek Pottery."
+        }
+      ],
+      "tags": [
+        "crafts",
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-303",
+      "type": "dated",
+      "name": "Christmas Pajama Party",
+      "description": "Pajama party at The Black Bear Tavern — wear your favorite pajamas and celebrate the holidays with your Black Bear family.",
+      "category": "Festivals & Holiday",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1880477449758832/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "time": "6:00 PM – 2:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "holiday party"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-304",
+      "type": "dated",
+      "name": "Christmas Cookie Buffet",
+      "description": "Fill-your-own-box Christmas cookie buffet at Hey Sugar by Mullenax Bakery in Oakland.",
+      "category": "Food & Drink",
+      "location": "Hey Sugar by Mullenax Bakery, 255 N 3rd Street, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2517249592137590/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "10:00 AM until sold out",
+          "notes": "Bring your own box or tin to fill; some boxes available for purchase. Cookies priced by weight."
+        }
+      ],
+      "tags": [
+        "cookies",
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-305",
+      "type": "dated",
+      "name": "Scott Alexander at The Greene Turtle",
+      "description": "Scott Alexander performs live at The Greene Turtle, Deep Creek Lake.",
+      "category": "Music",
+      "location": "The Greene Turtle, 75 Visitors Center Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/2628528964317868/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "notes": null,
+          "time": "6:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-306",
+      "type": "dated",
+      "name": "Kelly Lynott at The Black Bear Tavern",
+      "description": "Kelly Lynott performs live at The Black Bear Tavern & Restaurant, Deep Creek Lake. No cover charge.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1137997272552345/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": null,
+          "time": "6:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "FVFRD Breakfast with Santa & Craft Bazaar",
+      "description": "Bring the family out for Breakfast with Santa at the Friendsville Volunteer Fire Department on Saturday, December 5, 2026, from 8:30 AM – 11:00 AM! While you’re there, browse unique holiday gifts and local goods at the Craft Bazaar from 9:00 AM – 12:00 PM.   If you’re interested in participating as a bazaar vendor, send a message directly to the FVFRD Facebook page to sign up!",
+      "category": "Christmas Holiday",
+      "location": "Friendsville Volunteer Fire and Rescue Department",
+      "address": "Friendsville Volunteer Fire and Rescue Department, 122 Walnut Street Friendsville, MD, 21531, United States",
+      "town": "Friendsville",
+      "website": "https://deepcreektimes.com/event/fvfrd-breakfast-with-santa-craft-bazaar/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "8:30 AM – 12:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community",
+        "Santa",
+        "Shopping"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-307",
+      "sourceUrl": "https://deepcreektimes.com/event/fvfrd-breakfast-with-santa-craft-bazaar/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 }
