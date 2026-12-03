@@ -9629,41 +9629,6 @@
       "lastVerified": null
     },
     {
-      "id": "evt-285",
-      "type": "dated",
-      "name": "Global Fat Bike Day 2026",
-      "description": "A global fat biking day event held at Herrington Manor in Oakland, with riders celebrating the sport outdoors.",
-      "category": "Sports & Fitness",
-      "location": "Herrington Manor, 222 Herrington Manor Lane, Oakland, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": null,
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-05",
-          "time": "10:00 AM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "fat bike",
-        "cycling",
-        "outdoors",
-        "sports"
-      ],
-      "seasons": [],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-286",
       "type": "dated",
       "name": "Josh Folmsbee Live at The Greene Turtle (Deep Creek)",
