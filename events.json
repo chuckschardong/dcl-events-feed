@@ -10319,43 +10319,6 @@
     },
     {
       "type": "dated",
-      "name": "Police Providing Presents",
-      "description": "Volunteers from Garrett County Law Enforcement agencies, along with the Garrett County Department of Social Services, have partnered together for the annual Police Providing Presents event to benefit local children.  This nationwide event may be called different names, but the event’s meaning stays the same. The event provides selected Garrett County children the opportunity to be paired with members from the Maryland State Police, Garrett County Sheriff’s Office, Oakland City Police, Maryland Natural Resource Police and the Maryland State Fire Marshal’s Office who will spend time together as",
-      "category": "Christmas Holiday",
-      "location": null,
-      "address": null,
-      "town": null,
-      "website": "https://deepcreektimes.com/event/police-providing-presents/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-05",
-          "time": null,
-          "notes": null
-        }
-      ],
-      "tags": [
-        "Christmas Holiday",
-        "Community"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "id": "evt-309",
-      "sourceUrl": "https://deepcreektimes.com/event/police-providing-presents/",
-      "sourceLabel": "Deep Creek Times"
-    },
-    {
-      "type": "dated",
       "name": "Holiday Open House at Accident Library",
       "description": "Come celebrate the holiday season with us as we enjoy an afternoon of crafts, refreshments, and a door prize drawing!  Disclaimers: The library cannot guarantee that food served at this program has not come into contact with tree nuts, soy, or other allergens. Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission to use any photos they take of you. Please speak to a librarian at the event if you would prefer your photo not to be taken.",
       "category": "Christmas Holiday",
