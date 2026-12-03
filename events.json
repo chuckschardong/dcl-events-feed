@@ -9730,6 +9730,111 @@
       },
       "status": "active",
       "lastVerified": null
+    },
+    {
+      "id": "evt-288",
+      "type": "dated",
+      "name": "MIA Virtual Disaster Center",
+      "description": "Virtual help session offering assistance with insurance questions about damage from recent severe weather. Registration required.",
+      "category": "Community",
+      "location": "Virtual",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-03",
+          "time": "12:00 PM – 2:00 PM",
+          "notes": "Registration required"
+        }
+      ],
+      "tags": [
+        "insurance",
+        "disaster recovery",
+        "virtual",
+        "severe weather"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-289",
+      "type": "dated",
+      "name": "Garrett County Health Department Mobile Insurance Clinic",
+      "description": "In-person help applying for health insurance through Maryland Health Connection at the Friendsville Senior Center.",
+      "category": "Community",
+      "location": "Friendsville Senior Center, 947 Community Drive, Friendsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-03",
+          "time": "1:30 PM – 4:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "health insurance",
+        "Maryland Health Connection",
+        "Friendsville"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-290",
+      "type": "dated",
+      "name": "Team Trivia at Mountain State Brewing Co",
+      "description": "Team trivia night at Mountain State Brewing Co. in Deep Creek Lake.",
+      "category": "Food & Drink",
+      "location": "Mountain State Brewing Co. (Deep Creek Lake), 6690 Sang Run Rd, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-03",
+          "time": "6:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "trivia",
+        "brewery",
+        "games",
+        "McHenry",
+        "Deep Creek Lake"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
     }
   ]
 }
