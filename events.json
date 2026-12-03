@@ -10351,6 +10351,116 @@
       "id": "evt-307",
       "sourceUrl": "https://deepcreektimes.com/event/fvfrd-breakfast-with-santa-craft-bazaar/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Girls Basketball - Home vs. Northern High",
+      "description": "",
+      "category": "Local High School Event",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-girls-basketball-home-vs-northern-high-2/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-308",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-girls-basketball-home-vs-northern-high-2/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Police Providing Presents",
+      "description": "Volunteers from Garrett County Law Enforcement agencies, along with the Garrett County Department of Social Services, have partnered together for the annual Police Providing Presents event to benefit local children.  This nationwide event may be called different names, but the event’s meaning stays the same. The event provides selected Garrett County children the opportunity to be paired with members from the Maryland State Police, Garrett County Sheriff’s Office, Oakland City Police, Maryland Natural Resource Police and the Maryland State Fire Marshal’s Office who will spend time together as",
+      "category": "Christmas Holiday",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/police-providing-presents/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-309",
+      "sourceUrl": "https://deepcreektimes.com/event/police-providing-presents/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Holiday Open House at Accident Library",
+      "description": "Come celebrate the holiday season with us as we enjoy an afternoon of crafts, refreshments, and a door prize drawing!  Disclaimers: The library cannot guarantee that food served at this program has not come into contact with tree nuts, soy, or other allergens. Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission to use any photos they take of you. Please speak to a librarian at the event if you would prefer your photo not to be taken.",
+      "category": "Christmas Holiday",
+      "location": "Ruth Enlow Library – Accident",
+      "address": "Ruth Enlow Library – Accident, 106 S. North Street, Accident, MD, 21520, United States",
+      "town": "Accident",
+      "website": "https://deepcreektimes.com/event/holiday-open-house-at-accident-library/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "9:30 AM – 12:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-310",
+      "sourceUrl": "https://deepcreektimes.com/event/holiday-open-house-at-accident-library/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 }
