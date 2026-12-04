@@ -419,8 +419,8 @@ window.HUB_EVENTS = {
     {
       "id": "evt-012",
       "type": "dated",
-      "name": "Wisp Resort Opening Day — Ski Season",
-      "description": "The first day of skiing and snowboarding at Wisp Resort — typically mid-December when snowmaking and natural conditions align. Opening day draws locals and loyal regulars. Check the resort's snow report for the official date.",
+      "name": "Wisp Resort (**tentative) Opening Day — Ski Season",
+      "description": "The first day of skiing and snowboarding at Wisp Resort — typically mid-December when snowmaking and natural conditions align. Opening day draws locals and loyal regulars. Check the resort's snow report for the official date.\n\n**Weather permitting.  DCL Tourism will be monitoring and providing updates closer to event time.",
       "category": "Sports & Fitness",
       "location": "Wisp Resort",
       "address": "296 Marsh Hill Rd, McHenry, MD 21541",
@@ -451,7 +451,9 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "sourceUrl": null,
+      "sourceLabel": null
     },
     {
       "id": "evt-013",
