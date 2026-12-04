@@ -10353,6 +10353,1314 @@
       "id": "evt-310",
       "sourceUrl": "https://deepcreektimes.com/event/holiday-open-house-at-accident-library/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-311",
+      "type": "dated",
+      "name": "Ski and Snowboard Tuning Workshop",
+      "description": "Two-day skill clinic: Ski and Snowboard Tuning. Led by an experienced technician — learn to inspect your equipment, sharpen edges, fill scratches, and more. Bring your own skis or board, or use equipment provided. Clinic registration $60; optional Tuning Kit $85. Register: https://bit.ly/OLA-SkiTuning",
+      "category": "Outdoors & Sports",
+      "location": "Center for Adventure & Outdoor Studies, Garrett College Campus, 687 Mosser Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/2676650336131683/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "notes": "6-8 PM each evening",
+          "time": "6:00 PM – 8:00 PM"
+        },
+        {
+          "date": "2026-12-15",
+          "notes": "6-8 PM each evening",
+          "time": "6:00 PM – 8:00 PM"
+        }
+      ],
+      "tags": [
+        "workshop",
+        "skiing",
+        "snowboarding"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-312",
+      "type": "dated",
+      "name": "Shane Masters at Black Bear Tavern",
+      "description": "Shane Masters performs live at Black Bear Tavern & Restaurant, Deep Creek Lake.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1689461069564793/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "notes": "6-9 PM",
+          "time": "6:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-313",
+      "type": "dated",
+      "name": "Take a Ride to Grinch Mountain!",
+      "description": "Scenic chairlift ride to Grinch Mountain at Canaan Valley Resort — meet the Grinch in his mountain hut and take holiday photos. $10 scenic chairlift tickets (buy at Quenchers Pub), $5 hot cocoa & cookie.",
+      "category": "Festivals & Holiday",
+      "location": "Canaan Valley Resort Ski Area, Ski Area Rd, Davis, WV",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/2522948514853701/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": "Runs until dark; 5:00 PM end is a dusk placeholder",
+          "time": "2:00 PM – 5:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "grinch",
+        "chairlift"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-314",
+      "type": "dated",
+      "name": "Music Express Karaoke Night at Black Bear Tavern",
+      "description": "Music Express Karaoke Night at Black Bear Tavern & Restaurant, Deep Creek Lake.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1146356121716940/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "notes": "7-11 PM",
+          "time": "7:00 PM – 11:00 PM"
+        }
+      ],
+      "tags": [
+        "live music",
+        "karaoke"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-315",
+      "type": "dated",
+      "name": "Bastard Bearded Irishmen at The Purple Fiddle",
+      "description": "Bastard Bearded Irishmen perform live at The Purple Fiddle, Thomas, WV. Tickets $20.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1885502335734609/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "notes": "8:30 PM, $20",
+          "time": "8:30 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-316",
+      "type": "dated",
+      "name": "Greg Klyma at The Purple Fiddle",
+      "description": "Greg Klyma performs a free afternoon concert at The Purple Fiddle, Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/3610589409117074/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": "1 PM, free afternoon concert",
+          "time": "1:00 PM"
+        },
+        {
+          "date": "2026-12-06",
+          "notes": "1 PM, free afternoon concert",
+          "time": "1:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-317",
+      "type": "dated",
+      "name": "Smilo and the Ghost at The Purple Fiddle",
+      "description": "Smilo and the Ghost perform live at The Purple Fiddle, Thomas, WV. Tickets $15.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1461823505454228/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": "8:30 PM, $15",
+          "time": "8:30 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-318",
+      "type": "dated",
+      "name": "DJ Thoro at Black Bear Tavern",
+      "description": "DJ Thoro performs live at Black Bear Tavern & Restaurant, Deep Creek Lake.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1124480010405113/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": "10 PM-2 AM",
+          "time": "10:00 PM – 2:00 AM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-320",
+      "type": "dated",
+      "name": "Jill Andrews at The Purple Fiddle",
+      "description": "Jill Andrews performs live at The Purple Fiddle, Thomas, WV. Tickets $25.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1758901585661881/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "notes": "8 PM, $25",
+          "time": "8:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-321",
+      "type": "dated",
+      "name": "The Plate Scrapers at The Purple Fiddle",
+      "description": "The Plate Scrapers perform live at The Purple Fiddle, Thomas, WV. Tickets $20.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1016270481541509/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "notes": "8:30 PM, $20",
+          "time": "8:30 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-322",
+      "type": "dated",
+      "name": "Joe Clark at The Purple Fiddle",
+      "description": "Joe Clark performs a free afternoon concert at The Purple Fiddle, Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/2735972726872668/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": "1 PM, free afternoon concert",
+          "time": "1:00 PM"
+        },
+        {
+          "date": "2026-12-13",
+          "notes": "1 PM, free afternoon concert",
+          "time": "1:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-323",
+      "type": "dated",
+      "name": "\"1985\" at Honi Honi Bar",
+      "description": "\"1985\" performs live at Honi Honi Bar, Oakland, MD.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2179360579618551/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": "8 PM",
+          "time": "8:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-324",
+      "type": "dated",
+      "name": "The Judy Chops at The Purple Fiddle",
+      "description": "The Judy Chops perform live at The Purple Fiddle, Thomas, WV. Tickets $15.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1155609090780397/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": "8:30 PM, $15",
+          "time": "8:30 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-326",
+      "type": "dated",
+      "name": "The Company Stores at The Purple Fiddle",
+      "description": "The Company Stores perform live at The Purple Fiddle, Thomas, WV. Tickets $20.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1140579198872199/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "notes": "8:30 PM, $20",
+          "time": "8:30 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-327",
+      "type": "dated",
+      "name": "Rushmore at Honi Honi Bar",
+      "description": "Rushmore performs live at Honi Honi Bar, Oakland, MD.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1495766682659193/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "notes": "8 PM",
+          "time": "8:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-328",
+      "type": "dated",
+      "name": "Day One at Honi Honi Bar",
+      "description": "Day One performs live at Honi Honi Bar, Oakland, MD.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1130271323142157/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "notes": "7 PM",
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-329",
+      "type": "dated",
+      "name": "Matt Tichon & Co. at Honi Honi Bar",
+      "description": "Matt Tichon & Co. perform live at Honi Honi Bar, Oakland, MD.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1471347005115183/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "notes": "7 PM",
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-330",
+      "type": "dated",
+      "name": "Nick & Pete at Honi Honi Bar",
+      "description": "Nick & Pete perform live at Honi Honi Bar, Oakland, MD.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1186883723768601/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "notes": "7 PM",
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-331",
+      "type": "dated",
+      "name": "UNDERCOVER at Honi Honi Bar",
+      "description": "UNDERCOVER performs live at Honi Honi Bar, Oakland, MD.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2450243689115157/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "notes": "8:30 PM",
+          "time": "8:30 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-332",
+      "type": "dated",
+      "name": "4th Annual Community Gift Wrapping Event",
+      "description": "FREE gift wrapping, cookies & hot chocolate at the Grantsville Methodist Church Basement. Bring your gifts and let us do the wrapping — sponsored by State Line, Grantsville & Jennings Methodist Churches.",
+      "category": "Community",
+      "location": "Grantsville Methodist Church Basement, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1614006317145259/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "notes": null,
+          "time": "10:00 AM"
+        }
+      ],
+      "tags": [
+        "christmas",
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-333",
+      "type": "dated",
+      "name": "All-You-Can-Eat Buckwheat Breakfast",
+      "description": "All-you-can-eat buckwheat cakes served with sausage gravy, a sausage patty, and a drink at the Oakland Masonic Lodge. Hosted by Oakland Order of the Eastern Star; proceeds benefit Shriners Hospitals and other local charities.",
+      "category": "Food & Drink",
+      "location": "Oakland Masonic Lodge, 3 S 1st St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1502510488428915/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "notes": "until sold out",
+          "time": "11:00 AM"
+        }
+      ],
+      "tags": [
+        "breakfast",
+        "fundraiser"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-334",
+      "type": "dated",
+      "name": "Phil & You Sing Karaoke!",
+      "description": "Phil & You Sing Karaoke! at The Green Room Lounge, Oakland, MD.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2315052809288369/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "notes": null,
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "karaoke",
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-335",
+      "type": "dated",
+      "name": "Live music with Dave Bolton",
+      "description": "Dave Bolton performs live at The Green Room Lounge, Oakland, MD.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2163074520969333/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": null,
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-336",
+      "type": "dated",
+      "name": "Open Mic Night",
+      "description": "Open Mic Night at The Green Room Lounge, Oakland, MD.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1636831230830467/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "notes": null,
+          "time": "6:00 PM"
+        },
+        {
+          "date": "2026-12-20",
+          "notes": null,
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "open mic",
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-337",
+      "type": "dated",
+      "name": "Live Music with Eli Helbig",
+      "description": "Eli Helbig performs live at The Green Room Lounge, Oakland, MD.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1042970771492495/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": null,
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-338",
+      "type": "dated",
+      "name": "Wine Cork Tree",
+      "description": "Make a wine cork Christmas tree at Deep Creek Pottery, Friendsville, MD. Tickets via Square.",
+      "category": "Community",
+      "location": "Deep Creek Pottery, 2150 Friendsville Road, Friendsville, MD",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://www.facebook.com/events/29616320907992652/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "notes": null,
+          "time": "6:00 PM – 8:00 PM"
+        }
+      ],
+      "tags": [
+        "crafts",
+        "christmas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-339",
+      "type": "dated",
+      "name": "Phil & You Sing Christmas Karaoke!",
+      "description": "Phil & You Sing Christmas Karaoke! at The Green Room Lounge, Oakland, MD.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1344588577762158/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "notes": null,
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "karaoke",
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-340",
+      "type": "dated",
+      "name": "Live music with Greg Riordan",
+      "description": "Greg Riordan performs live at The Green Room Lounge, Oakland, MD.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/4705586779726321/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "notes": null,
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-341",
+      "type": "dated",
+      "name": "Team Trivia",
+      "description": "Team Trivia at The Green Room Lounge, Oakland, MD.",
+      "category": "Community",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1601319641752072/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "notes": null,
+          "time": "7:00 PM"
+        },
+        {
+          "date": "2026-12-26",
+          "notes": null,
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "trivia"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-342",
+      "type": "dated",
+      "name": "Live music with Gary Antol",
+      "description": "Gary Antol performs live at The Green Room Lounge, Oakland, MD.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1999319258144967/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "notes": null,
+          "time": "4:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-345",
+      "type": "dated",
+      "name": "Annual Holiday Light Hike at New Germany State Park",
+      "description": "Evening stroll by candlelight and holiday lights along the 1-mile Orchard Loop at New Germany State Park, self-guided at your own pace. Complimentary s'mores and hot chocolate at the Lake House before or after the hike.",
+      "category": "Festivals & Holiday",
+      "location": "New Germany State Park, 11 McAndrews Hill Rd, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1927455678221727/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "notes": null,
+          "time": "5:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "lights",
+        "hike"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-346",
+      "type": "dated",
+      "name": "Annual Elf Party",
+      "description": "Holiday potluck (bring what you wish to share), dress in holiday best — ugly sweaters and elf costumes welcome — sing-along and a White Elephant Gift Exchange ($25 limit; bring a gift to participate).",
+      "category": "Festivals & Holiday",
+      "location": "Stumptown Ales, 390 William Ave, Davis, WV",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/2064226837545137/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "notes": null,
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "elf",
+        "potluck"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Potomac Eagle Holiday Flash Sale: 60% Off",
+      "description": "The Potomac Eagle Scenic Railroad in Romney, WV, is holding a Holiday Flash Sale December 4–6: 60% off select departures. The discount is for new reservations only, seating is limited, and it can’t be combined with other offers.  Check availability online, then call (304) 424-0736 to claim your discount. Extended reservation hours are Friday and Saturday 8 AM–7 PM and Sunday 8 AM–2 PM. After hours, leave a message for a call back.  View Availability Online or call (304) 424-0736. Potomac Eagle Scenic Railroad, 149 Eagle Dr., Romney, WV 26757.  [Ad]",
+      "category": "Christmas Holiday",
+      "location": "Potomac Eagle Scenic Railroad – Wapocoma Station",
+      "address": "Potomac Eagle Scenic Railroad – Wapocoma Station, 149 Eagle Dr., Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/potomac-eagle-holiday-flash-sale-60-off/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Entertainment"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-347",
+      "sourceUrl": "https://deepcreektimes.com/event/potomac-eagle-holiday-flash-sale-60-off/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Global Fat Bike Day 2026",
+      "description": "Ride your bike in a FUN group setting on natural surface trails! Celebrate Global Fat Bike Day with a welcoming, inclusive group ride for all levels. Meet in Oakland, MD (exact location provided at sign-up). Saturday, December 5, 2026, 10:00 AM – 12:00 PM. Hosted by Deep Creek Adventure Bureau.  Registration and liability waiver required – sign up here:",
+      "category": "Community",
+      "location": "Herrington Manor State Park",
+      "address": "Herrington Manor State Park, 222 Herrington Ln, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/global-fat-bike-day-2026/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "10:00 AM – 12:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Outdoor"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-348",
+      "sourceUrl": "https://deepcreektimes.com/event/global-fat-bike-day-2026/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Swimming at Mohawk Invitational - Morgantown",
+      "description": "",
+      "category": "Community",
+      "location": "WV",
+      "address": "WV",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-swimming-at-mohawk-invitational-morgantown/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "12:00 PM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-349",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-swimming-at-mohawk-invitational-morgantown/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Next Stop Comedy at Big Sandy Brews",
+      "description": "Next Stop! – A Comedy Show Near You! Join us at Big Sandy Brews for a brand-new lineup of comedians every time!  Next Stop Comedy brings top stand-up comedians to your favorite local venues! Each show features a novel line-up with acts seen on TV and heard on your favorite podcasts.  Join us at Big Sandy Brews in Bruceton Mills.  For more info, check out our website! – nextstopcomedy.com  *Formerly Boston Comedy Club",
+      "category": "Community",
+      "location": "Big Sandy Brews",
+      "address": "Big Sandy Brews, Morgantown Street, Bruceton Mills, WV, 26525, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/next-stop-comedy-at-big-sandy-brews-3/2026-12-05/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "time": "7:00 PM – 8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Entertainment"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-350",
+      "sourceUrl": "https://deepcreektimes.com/event/next-stop-comedy-at-big-sandy-brews-3/2026-12-05/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 }
