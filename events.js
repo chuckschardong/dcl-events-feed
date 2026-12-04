@@ -8487,7 +8487,7 @@ window.HUB_EVENTS = {
       "type": "dated",
       "name": "Jazzercise Power Sculpt at GC CARC",
       "description": "Jazzercise Power Sculpt special classes at the CARC. $5 members / $7 non-members; space is limited — sign up early by calling 301-387-3786 or registering at gccarc.clubautomation.com.",
-      "category": "Community",
+      "category": "Sports & Fitness",
       "location": "Garrett County Community Aquatic & Recreation Complex, 695 Mosser Road, McHenry, MD",
       "address": null,
       "town": "McHenry",
@@ -8499,13 +8499,13 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-01",
-          "notes": null,
-          "time": "5:00 PM"
+          "time": "5:00 PM",
+          "notes": null
         },
         {
           "date": "2026-12-08",
-          "notes": null,
-          "time": "5:00 PM"
+          "time": "5:00 PM",
+          "notes": null
         }
       ],
       "tags": [
@@ -8520,7 +8520,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "sourceUrl": null
     },
     {
       "id": "evt-254",
@@ -9844,7 +9845,7 @@ window.HUB_EVENTS = {
       "type": "dated",
       "name": "SGHS UNICEF Club Christmas Trivia",
       "description": "Holiday trivia night hosted by the SGHS UNICEF Club, with baked goods and hot cocoa. More info: @SGHSUNICEFCLUB on Instagram.",
-      "category": "Community",
+      "category": "Holiday",
       "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
       "address": null,
       "town": "Oakland",
@@ -9856,8 +9857,8 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-10",
-          "notes": "Trivia starts at 7:00 PM",
-          "time": "6:00 PM – 9:00 PM"
+          "time": "6:00 PM – 9:00 PM",
+          "notes": "Trivia starts at 7:00 PM"
         }
       ],
       "tags": [
@@ -9873,7 +9874,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "sourceUrl": null
     },
     {
       "id": "evt-294",
@@ -11521,7 +11523,7 @@ window.HUB_EVENTS = {
       "type": "dated",
       "name": "Southern High Swimming at Mohawk Invitational - Morgantown",
       "description": "",
-      "category": "Community",
+      "category": "Sports & Fitness",
       "location": "WV",
       "address": "WV",
       "town": null,
@@ -11558,7 +11560,7 @@ window.HUB_EVENTS = {
       "type": "dated",
       "name": "Next Stop Comedy at Big Sandy Brews",
       "description": "Next Stop! – A Comedy Show Near You! Join us at Big Sandy Brews for a brand-new lineup of comedians every time!  Next Stop Comedy brings top stand-up comedians to your favorite local venues! Each show features a novel line-up with acts seen on TV and heard on your favorite podcasts.  Join us at Big Sandy Brews in Bruceton Mills.  For more info, check out our website! – nextstopcomedy.com  *Formerly Boston Comedy Club",
-      "category": "Community",
+      "category": "Arts & Theater",
       "location": "Big Sandy Brews",
       "address": "Big Sandy Brews, Morgantown Street, Bruceton Mills, WV, 26525, United States",
       "town": null,
