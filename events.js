@@ -7911,7 +7911,7 @@ window.HUB_EVENTS = {
       "type": "dated",
       "name": "Evening with Santa at The Highland Thrift Shop",
       "description": "Each child who visits with Santa will receive a stocking filled with goodies and a gift!!!",
-      "category": "Community",
+      "category": "Holiday",
       "location": null,
       "address": "116 Main St, Grantsville, MD, United States, 21536",
       "town": "Grantsville",
