@@ -9527,7 +9527,7 @@
       "type": "dated",
       "name": "First Friday: Gingerbread Village at The Gallery Shop",
       "description": "A monthly First Friday event featuring a Gingerbread Village display at The Gallery Shop in Oakland, blending art and culture.",
-      "category": "Arts & Theater",
+      "category": "Holiday",
       "location": "The Gallery Shop, 108 South 2nd Street, Oakland, MD",
       "address": null,
       "town": "Deep Creek Lake",
@@ -9556,7 +9556,9 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "sourceUrl": null,
+      "sourceLabel": null
     },
     {
       "id": "evt-284",
@@ -11665,7 +11667,7 @@
       "type": "dated",
       "name": "Global Fat Bike Day group ride",
       "description": "Ride your bike in a FUN group setting on natural surface trails! Celebrate Global Fat Bike Day with a welcoming, inclusive group ride for all levels. Meet in Oakland, MD (exact location provided at sign-up). Saturday, December 5, 2026, 10:00 AM – 12:00 PM. Hosted by Deep Creek Adventure Bureau.  Registration and liability waiver required – sign up here:",
-      "category": "Community",
+      "category": "Sports & Fitness",
       "location": "Herrington Manor State Park",
       "address": "Herrington Manor State Park, 222 Herrington Ln, Oakland, MD, 21550, United States",
       "town": "Oakland",
@@ -11677,8 +11679,8 @@
       "dates": [
         {
           "date": "2026-12-05",
-          "notes": "No end time stated",
-          "time": "10:00 AM – 12:00 PM"
+          "time": "10:00 AM – 12:00 PM",
+          "notes": "No end time stated"
         }
       ],
       "tags": [
@@ -11699,42 +11701,6 @@
       "id": "evt-248",
       "sourceUrl": "https://deepcreektimes.com/event/global-fat-bike-day-2026/",
       "sourceLabel": "Deep Creek Times"
-    },
-    {
-      "id": "evt-353",
-      "type": "dated",
-      "name": "First Friday: Gingerbread Village (Recycled Cardboard)",
-      "description": "First Friday art display featuring a gingerbread village made from recycled cardboard at The Gallery Shop. Free admission.",
-      "category": "Arts & Theater",
-      "location": "The Gallery Shop, 108 S Second Street, Oakland, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": null,
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-04",
-          "time": "6:00 PM – 8:00 PM",
-          "notes": "Free"
-        }
-      ],
-      "tags": [
-        "first friday",
-        "gallery",
-        "gingerbread",
-        "art",
-        "free"
-      ],
-      "seasons": [],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
     }
   ]
 }
