@@ -9070,7 +9070,7 @@ window.HUB_EVENTS = {
       "type": "dated",
       "name": "Poetry at MoonShadow",
       "description": "Poetry with Pirates, Poets, & Scribes at MoonShadow.",
-      "category": "Community",
+      "category": "Arts & Theater",
       "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
       "address": null,
       "town": "McHenry",
@@ -9082,8 +9082,8 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-17",
-          "notes": null,
-          "time": "6:00 PM"
+          "time": "6:00 PM",
+          "notes": null
         }
       ],
       "tags": [
@@ -9099,7 +9099,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "sourceUrl": null
     },
     {
       "id": "evt-271",
@@ -10147,7 +10148,7 @@ window.HUB_EVENTS = {
       "type": "dated",
       "name": "Christmas Cookie Buffet",
       "description": "Fill-your-own-box Christmas cookie buffet at Hey Sugar by Mullenax Bakery in Oakland.",
-      "category": "Food & Drink",
+      "category": "Holiday",
       "location": "Hey Sugar by Mullenax Bakery, 255 N 3rd Street, Oakland, MD",
       "address": null,
       "town": "Oakland",
@@ -10176,7 +10177,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "sourceUrl": null
     },
     {
       "id": "evt-305",
@@ -11233,7 +11235,7 @@ window.HUB_EVENTS = {
       "type": "dated",
       "name": "Wine Cork Tree",
       "description": "Make a wine cork Christmas tree at Deep Creek Pottery, Friendsville, MD. Tickets via Square.",
-      "category": "Community",
+      "category": "Arts & Theater",
       "location": "Deep Creek Pottery, 2150 Friendsville Road, Friendsville, MD",
       "address": null,
       "town": "Friendsville",
@@ -11245,8 +11247,8 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-17",
-          "notes": null,
-          "time": "6:00 PM – 8:00 PM"
+          "time": "6:00 PM – 8:00 PM",
+          "notes": null
         }
       ],
       "tags": [
@@ -11262,7 +11264,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "sourceUrl": null
     },
     {
       "id": "evt-339",
@@ -11340,7 +11343,7 @@ window.HUB_EVENTS = {
       "type": "dated",
       "name": "Team Trivia",
       "description": "Team Trivia at The Green Room Lounge, Oakland, MD.",
-      "category": "Community",
+      "category": "Food & Drink",
       "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
       "address": null,
       "town": "Oakland",
@@ -11352,13 +11355,13 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-18",
-          "notes": null,
-          "time": "7:00 PM"
+          "time": "7:00 PM",
+          "notes": null
         },
         {
           "date": "2026-12-26",
-          "notes": null,
-          "time": "7:00 PM"
+          "time": "7:00 PM",
+          "notes": null
         }
       ],
       "tags": [
@@ -11373,7 +11376,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "sourceUrl": null
     },
     {
       "id": "evt-342",
