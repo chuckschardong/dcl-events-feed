@@ -3229,43 +3229,6 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-100",
-      "type": "dated",
-      "name": "Highlands Fat Bike Community Ride – Accident",
-      "description": "Community fat bike ride in Accident, MD.",
-      "category": "Sports & Fitness",
-      "location": "Accident, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": "https://www.facebook.com/events/29204885815840761/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-24",
-          "time": "10:00 AM – 2:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "fat bike",
-        "cycling",
-        "community ride",
-        "winter"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-101",
       "type": "dated",
       "name": "Highlands Fat Bike Community Ride – Oakland",
@@ -6951,7 +6914,7 @@ window.HUB_EVENTS = {
       "type": "dated",
       "name": "The Light of Christmas Light Show",
       "description": "Shows start at 5 PM, 6 PM, 7 PM, 8 PM, and 9 PM each night.",
-      "category": "Community",
+      "category": "Holiday",
       "location": "Oakland Community Center",
       "address": "14 N 8th St, Oakland, MD 21550",
       "town": "Oakland",
@@ -11016,7 +10979,7 @@ window.HUB_EVENTS = {
       "type": "dated",
       "name": "4th Annual Community Gift Wrapping Event",
       "description": "FREE gift wrapping, cookies & hot chocolate at the Grantsville Methodist Church Basement. Bring your gifts and let us do the wrapping — sponsored by State Line, Grantsville & Jennings Methodist Churches.",
-      "category": "Community",
+      "category": "Holiday",
       "location": "Grantsville Methodist Church Basement, Grantsville, MD",
       "address": null,
       "town": "Grantsville",
@@ -11028,8 +10991,8 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-19",
-          "notes": null,
-          "time": "10:00 AM"
+          "time": "10:00 AM",
+          "notes": null
         }
       ],
       "tags": [
@@ -11045,7 +11008,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "sourceUrl": null
     },
     {
       "id": "evt-333",
