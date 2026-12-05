@@ -11673,6 +11673,296 @@
       "id": "evt-248",
       "sourceUrl": "https://deepcreektimes.com/event/global-fat-bike-day-2026/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-353",
+      "type": "dated",
+      "name": "Buck Walt Carey — live at Trailhead Brewing Company, Confluence tap room",
+      "description": "Buck Walt Carey performs live in the Confluence tap room. Relax at the close of another week with good tunes, good brews, and great vibes.",
+      "category": "Music",
+      "location": "Trailhead Brewing Company (Confluence tap room), Confluence, PA",
+      "address": null,
+      "town": "Confluence",
+      "website": "https://www.facebook.com/events/2684068365358059/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "notes": null,
+          "time": "6:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-354",
+      "type": "dated",
+      "name": "Free Community Kids' Skate at JTF Ice Rink",
+      "description": "Free community kids' skate at the JTF Ice Rink — up to a 1-hour session, free skate rental, a small snack and water, a small prize for each child, and drawings for movie and basket gift cards and an extra large plush animal. Concessions available for purchase. A parent must be present with the child or a designated adult. First come, first served.",
+      "category": "Community",
+      "location": "JTF Ice Rink, 85 Hershberger Ln, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1886387509199546/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": null,
+          "time": "3:00 PM – 5:00 PM"
+        }
+      ],
+      "tags": [
+        "kids",
+        "free",
+        "ice skating"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Festival of Trees in Romney",
+      "description": "The Christmas in Romney Festival of Trees brings a glowing display of decorated Christmas trees to the lawn of the West Virginia Schools for the Deaf and the Blind, near the memorial, in Romney, WV. The trees are up from Nov. 25 through Jan. 2.  The trees will be lit on Friday, Dec. 4, at the Tree Lighting, where the winner of Santa’s Choice for Best Decorated Tree will be announced and take home a $100 gift card. Right after the lighting, kids can join the Reindeer Search at the Festival of Trees for a chance at a big prize.  Stop by after dark anytime this season to see the trees all lit up.",
+      "category": "Festival",
+      "location": "West Virginia Schools for the Deaf & the Blind",
+      "address": "West Virginia Schools for the Deaf & the Blind, East Main Street, Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/festival-of-trees-in-romney/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-11-25",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-355",
+      "sourceUrl": "https://deepcreektimes.com/event/festival-of-trees-in-romney/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Twinkle Town Showdown in Romney",
+      "description": "Romney is lighting up for the Twinkle Town Showdown, a Christmas in Romney decorating contest for businesses and homes, running Dec. 4 through Dec. 19 in Romney, WV.  Take a drive or a stroll around town to see the lights. Winners in the business and residential categories will receive trophies, and they’ll be announced on Saturday, Dec. 19, at the final stop of the Holiday Crawl & Reindeer Games at the Romney Moose.",
+      "category": "Holiday",
+      "location": "Downtown Romney",
+      "address": "Downtown Romney, Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/twinkle-town-showdown-in-romney/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-04",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-356",
+      "sourceUrl": "https://deepcreektimes.com/event/twinkle-town-showdown-in-romney/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-357",
+      "type": "dated",
+      "name": "Southern's Tree Lighting Ceremony",
+      "description": "Southern Garrett High School's first tree lighting ceremony, in partnership with the Southern Garrett Alumni Association. Cookies and hot chocolate, popcorn, and music; the tree will be lit at 5:45 PM.",
+      "category": "Holiday",
+      "location": "Southern Garrett High School, 345 Oakland Dr, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/29176119642079617/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "notes": "4:30 PM, tree lit at 5:45 PM",
+          "time": "4:30 PM"
+        }
+      ],
+      "tags": [
+        "tree lighting"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-358",
+      "type": "dated",
+      "name": "Davis Holiday Festival",
+      "description": "Handmade items, goodies, food, wreaths, and children's activities at the Davis Holiday Festival, Saturday, Dec 5, noon–5 PM at the Davis Fire Hall.",
+      "category": "Holiday",
+      "location": "Davis Volunteer Fire Department, 610 William Ave, Davis, WV",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/1283330077781421/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": null,
+          "time": "12:00 PM – 5:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "festival",
+        "crafts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-359",
+      "type": "dated",
+      "name": "Flashback — New Year's Eve Party at Canaan Valley Resort",
+      "description": "Canaan Valley Resort presents Flashback — a true tribute to classic rock — live at the New Year's Eve Party, Thursday, Dec 31, showtime 9 PM. Ring in 2027 with live music at Canaan Valley Resort.",
+      "category": "Music",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road, Davis, WV",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/2608638799656277/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "notes": null,
+          "time": "9:00 PM"
+        }
+      ],
+      "tags": [
+        "live music",
+        "new year's eve"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-360",
+      "type": "dated",
+      "name": "Wine tasting at FireFly Market Deep Creek",
+      "description": "Scotty Mck (Scotty of Lanterna) pours four wines at FireFly Market Deep Creek, with complimentary samples at the tasting table in front of the Cheese Bar. No ticket, just walk in, and every wine for sale.",
+      "category": "Food & Drink",
+      "location": "FireFly Market Deep Creek, 309 S Main St, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/1674550477742421/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "notes": null,
+          "time": "12:00 PM – 3:00 PM"
+        }
+      ],
+      "tags": [
+        "wine tasting",
+        "food & drink"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 }
