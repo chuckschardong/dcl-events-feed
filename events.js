@@ -11963,6 +11963,261 @@ window.HUB_EVENTS = {
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Holiday Open House at Friendsville Library",
+      "description": "Come join Friendsville Library as we “Deck the Halls” for the holidays at the Friendsville Library during our Holiday Open House on Monday, December 7th, from 3:00 PM – 7:00 PM.  Enjoy the festivities as we make ornaments, trim the Library tree, decorate cookies, and enjoy some light refreshments. There will be a door prize drawing and a visit from a very special guest- Santa will be here from 5:00 PM – 7:00 PM!  Disclaimers: This program is designed for children and accompanying adults. Please plan to attend and be engaged with your child in this program. Drop-offs will not be permitted. Prog",
+      "category": "Holiday",
+      "location": "Ruth Enlow Library – Friendsville",
+      "address": "Ruth Enlow Library – Friendsville, 315 Chestnut Street, Friendsville,, Maryland, 21531",
+      "town": "Friendsville",
+      "website": "https://deepcreektimes.com/event/holiday-open-house-at-friendsville-library/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "time": "3:00 PM – 7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-361",
+      "sourceUrl": "https://deepcreektimes.com/event/holiday-open-house-at-friendsville-library/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Girls Basketball - Home vs. Bishop Walsh",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-girls-basketball-home-vs-bishop-walsh/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "time": "5:30 PM – 7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-362",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-girls-basketball-home-vs-bishop-walsh/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Wrestling - Away vs. East Hardy",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-wrestling-away-vs-east-hardy/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "time": "6:00 PM – 7:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-363",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-wrestling-away-vs-east-hardy/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Boys Basketball - Home vs. Broadfording",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-boys-basketball-home-vs-broadfording-2/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-07",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-364",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-boys-basketball-home-vs-broadfording-2/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Duck the Halls",
+      "description": "Join Accident Library for a drop-in Christmas-themed duck decorating craft. Come in anytime between 3:30 PM – 4:30 PM to transform an ordinary rubber duck into a festive design. We’ll have a variety of art supplies so you can decorate your duck however you’d like!  Disclaimer: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not to be taken.",
+      "category": "Holiday",
+      "location": "Ruth Enlow Library – Accident",
+      "address": "Ruth Enlow Library – Accident, 106 S. North Street, Accident, MD, 21520, United States",
+      "town": "Accident",
+      "website": "https://deepcreektimes.com/event/duck-the-halls/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-08",
+          "time": "3:30 PM – 4:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-365",
+      "sourceUrl": "https://deepcreektimes.com/event/duck-the-halls/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Board of Education Meeting: December 8, 2026",
+      "description": "The Garrett County Board of Education will hold its regular monthly meeting on Tuesday, December 8, 2026. The Board will meet at the Dennett Road Education Complex in the Community Room. The meeting is open to the public and will be live-streamed for public review.  Public comment for the December 8, 2026, Board Meeting will begin at 4:00 p.m., after which time the Board will go into executive session in the Instructional Directors’ Conference Room until 5:30 p.m. to discuss personnel matters and negotiation topics. The Board of Education will reconvene for the public session from 6:00 p.m. to",
+      "category": "Community",
+      "location": "Dennett Road Educational Complex",
+      "address": "Dennett Road Educational Complex, Dennett Road Educational Complex, Oakland, MD, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/board-of-education-meeting-december-8-2026/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-08",
+          "time": "4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-366",
+      "sourceUrl": "https://deepcreektimes.com/event/board-of-education-meeting-december-8-2026/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Swimming at Garrett College CARC",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-swimming-at-garrett-college-carc/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-08",
+          "time": "6:30 PM – 9:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-367",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-swimming-at-garrett-college-carc/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 };
