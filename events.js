@@ -12218,6 +12218,156 @@ window.HUB_EVENTS = {
       "id": "evt-367",
       "sourceUrl": "https://deepcreektimes.com/event/southern-high-swimming-at-garrett-college-carc/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Christmas Open House at Kitzmiller Library",
+      "description": "“It’s the most wonderful time of the year!” Join us for our annual Kitzmiller Library Christmas Open House on Wednesday, December 9, from 2:00 PM – 7:00 PM!  Stop in for some lovely hot cocoa and cookies, and grab yourself a good book as we kick off the holiday season!  Lego Club will meet from 4:30 PM – 5:30 PM to build a Christmas Village to display in the Library.  Trust us, you won’t want to miss this one!  Disclaimers: The library cannot guarantee that food served at this program has not come into contact with tree nuts, soy, or other allergens. Programs, events, and classes may be photog",
+      "category": "Holiday",
+      "location": "Ruth Enlow Library – Kitzmiller",
+      "address": "Ruth Enlow Library – Kitzmiller, 288 W Main St, Kitzmiller, MD, 21538",
+      "town": "Kitzmiller",
+      "website": "https://deepcreektimes.com/event/christmas-open-house-at-kitzmiller-library/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "time": "2:00 PM – 7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-368",
+      "sourceUrl": "https://deepcreektimes.com/event/christmas-open-house-at-kitzmiller-library/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Boys Basketball: Away vs. Allegany",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-boys-basketball-away-vs-allegany/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "time": "5:30 PM – 7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-369",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-boys-basketball-away-vs-allegany/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-370",
+      "type": "dated",
+      "name": "Sound Bath Meditation",
+      "description": "A 75-minute sound bath meditation beginning with a ceremonial cacao, then crystal singing bowls, a crystal harp, drums, chimes, and voice with guided meditation. A restful afternoon between Christmas and New Year's, limited to 20 guests; $38, reserve via Eventbrite.",
+      "category": "Community",
+      "location": "Oakland Community Center, 14 N 8th St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2588295218341988/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "notes": null,
+          "time": "5:00 PM – 6:15 PM"
+        },
+        {
+          "date": "2026-12-27",
+          "notes": null,
+          "time": "1:30 PM – 2:45 PM"
+        }
+      ],
+      "tags": [
+        "sound bath",
+        "meditation",
+        "wellness"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-372",
+      "type": "dated",
+      "name": "A Great Small Town Christmas",
+      "description": "A Great Small Town Christmas in downtown Oakland: shop and dine local all day, with Santa, a community parade at 5 PM, a welcome from the Town and Santa at the B&O Train Station, cookies and cocoa with Santa, the tree lighting at 5:30 PM, sleigh rides, and Our Town Theatre's 'The Best Christmas Pageant Ever' at 7 PM.",
+      "category": "Holiday",
+      "location": "Downtown Oakland, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2399042027547055/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": null,
+          "time": "10:00 AM – 7:00 PM"
+        }
+      ],
+      "tags": [
+        "christmas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 };
