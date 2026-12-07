@@ -6397,7 +6397,7 @@
       "id": "evt-190",
       "type": "recurring",
       "name": "Wisp Resort Budget Nights — $19 Night Skiing",
-      "description": "2026–27 Downhill Deals at Wisp: $19 night lift tickets on Wednesdays, $19 college-night lift tickets on Thursdays, $24 4-hour snow tubing on Thursdays, and half-price pizza Thursdays at Wisp restaurants. Limited quantities; holiday blackout dates apply — buy online.",
+      "description": "2026–27 Downhill Deals at Wisp (weather depending): $19 night lift tickets on Wednesdays, $19 college-night lift tickets on Thursdays, $24 4-hour snow tubing on Thursdays, and half-price pizza Thursdays at Wisp restaurants. Limited quantities; holiday blackout dates apply — check availability and buy online at venue.",
       "category": "Sports & Fitness",
       "location": "Wisp Resort",
       "address": "296 Marsh Hill Rd, McHenry, MD 21541",
@@ -6434,7 +6434,9 @@
       },
       "status": "active",
       "lastVerified": null,
-      "cost": "$"
+      "cost": "$",
+      "sourceUrl": null,
+      "sourceLabel": null
     },
     {
       "id": "evt-191",
