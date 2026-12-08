@@ -11895,42 +11895,6 @@
       "sourceLabel": "Muse (Facebook)"
     },
     {
-      "id": "evt-359",
-      "type": "dated",
-      "name": "Flashback — New Year's Eve Party at Canaan Valley Resort",
-      "description": "Canaan Valley Resort presents Flashback — a true tribute to classic rock — live at the New Year's Eve Party, Thursday, Dec 31, showtime 9 PM. Ring in 2027 with live music at Canaan Valley Resort.",
-      "category": "Music",
-      "location": "Canaan Valley Resort, 230 Main Lodge Road, Davis, WV",
-      "address": null,
-      "town": "Davis",
-      "website": "https://www.facebook.com/events/2608638799656277/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-31",
-          "notes": null,
-          "time": "9:00 PM"
-        }
-      ],
-      "tags": [
-        "live music",
-        "new year's eve"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
-    },
-    {
       "id": "evt-360",
       "type": "dated",
       "name": "Wine tasting at FireFly Market Deep Creek",
@@ -12656,15 +12620,15 @@
       "sourceLabel": "Muse (Facebook)"
     },
     {
-      "id": "evt-381",
+      "id": "evt-359",
       "type": "dated",
-      "name": "Rockin' New Year's Eve with Flashback!",
-      "description": "Rockin' New Year's Eve with Flashback at Canaan Valley Resort.",
+      "name": "Flashback — New Year's Eve Party at Canaan Valley Resort",
+      "description": "Canaan Valley Resort presents Flashback — a true tribute to classic rock — live at the New Year's Eve Party, Thursday, Dec 31, showtime 9 PM. Ring in 2027 with live music at Canaan Valley Resort.",
       "category": "Music",
-      "location": "Canaan Valley Resort, 230 Main Lodge Rd, Davis, WV 26260",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road, Davis, WV",
       "address": null,
       "town": "Davis",
-      "website": "https://www.facebook.com/events/1493504456215440/",
+      "website": "https://www.facebook.com/events/2608638799656277/",
       "phone": null,
       "lat": null,
       "lng": null,
@@ -12672,12 +12636,13 @@
       "dates": [
         {
           "date": "2026-12-31",
-          "time": "9:00 PM",
-          "notes": null
+          "notes": null,
+          "time": "9:00 PM"
         }
       ],
       "tags": [
         "live music",
+        "new year's eve",
         "new years eve"
       ],
       "seasons": [
