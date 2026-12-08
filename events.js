@@ -4149,40 +4149,6 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-128",
-      "type": "recurring",
-      "name": "Children's Story Time",
-      "description": "Story time for children ages 3–5 at the Ruth Enlow Library in Kitzmiller, MD.",
-      "category": "Family & Kids",
-      "location": "Ruth Enlow Library, Kitzmiller, 288 W Main St, Kitzmiller, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": null,
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": {
-        "frequency": "weekly",
-        "dayOfWeek": "Tuesday",
-        "time": "10:30 AM – 11:00 AM",
-        "months": []
-      },
-      "dates": [],
-      "tags": [
-        "story time",
-        "kids",
-        "library",
-        "Kitzmiller"
-      ],
-      "seasons": [],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-129",
       "type": "recurring",
       "name": "Story Time @ Oakland for Ages 6-36 months",
