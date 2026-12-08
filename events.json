@@ -7786,13 +7786,37 @@
           "date": "2026-12-02",
           "time": "5:30 PM – 6:30 PM",
           "notes": null
+        },
+        {
+          "date": "2027-01-06",
+          "time": "5:30 PM – 6:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-02-03",
+          "time": "5:30 PM – 6:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-03-03",
+          "time": "5:30 PM – 6:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-04-07",
+          "time": "5:30 PM – 6:30 PM",
+          "notes": null
         }
       ],
       "tags": [
-        "Community"
+        "Community",
+        "library",
+        "book club",
+        "community"
       ],
       "seasons": [
-        "Winter"
+        "Winter",
+        "Spring"
       ],
       "image": null,
       "sponsor": {
@@ -12612,6 +12636,365 @@
         "new years eve"
       ],
       "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-381",
+      "type": "dated",
+      "name": "Home for the Holidays Dog Adoption Event",
+      "description": "Home for the Holidays Dog Adoption Event at Trailhead Brewing Company in Confluence. Adoptable dogs from One By One Rescue.",
+      "category": "Community",
+      "location": "Trailhead Brewing Company, 606 Logan Pl, Confluence, PA 15424",
+      "address": null,
+      "town": "Confluence",
+      "website": "https://www.facebook.com/events/1478655791123897/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "2:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "dog adoption",
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-382",
+      "type": "dated",
+      "name": "OWL: Oakland Writers' and Literature Club",
+      "description": "OWL: Oakland Writers' and Literature Club at Ruth Enlow Library, Oakland. Weekly on Wednesdays.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, 6 N Second St, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/4621229008148296/4621229021481628/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-16",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-23",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-30",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-06",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-13",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-20",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-27",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-02-03",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-02-10",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-02-17",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-02-24",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-03-03",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-03-10",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-03-17",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-03-24",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-03-31",
+          "time": "6:30 PM – 7:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "library",
+        "book club",
+        "community"
+      ],
+      "seasons": [
+        "Spring",
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-383",
+      "type": "dated",
+      "name": "Meet the Author, C. Jonathan Anderson",
+      "description": "Meet the Author, C. Jonathan Anderson at Ruth Enlow Library, Oakland.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, 6 N Second St, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1147634701208333/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "11:00 AM – 12:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "library",
+        "author",
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-384",
+      "type": "dated",
+      "name": "Holiday Open House (Main Library)",
+      "description": "Holiday Open House at Ruth Enlow Library (Main Library), Oakland.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, 6 N Second St, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/3691026617724134/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "time": "5:00 PM – 7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "library",
+        "holiday",
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-385",
+      "type": "dated",
+      "name": "Books & Banter Book Club at Accident Library!",
+      "description": "Books & Banter Book Club at the Ruth Enlow Library Accident Branch.",
+      "category": "Community",
+      "location": "Ruth Enlow Library Accident Branch, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/2103144723909215/2103144733909214/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "time": "5:00 PM – 6:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-20",
+          "time": "5:00 PM – 6:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-02-17",
+          "time": "5:00 PM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "library",
+        "book club",
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-386",
+      "type": "dated",
+      "name": "Thomas' Retro Game Challenge",
+      "description": "Thomas' Retro Game Challenge at Ruth Enlow Library, Oakland.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, 6 N Second St, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1126050516730774/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-21",
+          "time": "6:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "library",
+        "games",
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-387",
+      "type": "dated",
+      "name": "Balloon Badminton",
+      "description": "Balloon Badminton at Ruth Enlow Library, Oakland.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, 6 N Second St, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1538674874687902/1538674878021235/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "time": "10:00 AM – 4:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-02-01",
+          "time": "10:00 AM – 4:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-03-29",
+          "time": "10:00 AM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "library",
+        "community"
+      ],
+      "seasons": [
+        "Spring",
         "Winter"
       ],
       "image": null,
