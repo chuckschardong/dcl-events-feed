@@ -4149,40 +4149,6 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-127",
-      "type": "recurring",
-      "name": "Take-a-Hike Tuesday",
-      "description": "A challenging 4-mile hike led by Ranger Hannah at New Germany Lake House in Grantsville, MD.",
-      "category": "Outdoors & Nature",
-      "location": "New Germany Lake House, 403 McAndrews Hill Road, Grantsville, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": null,
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": {
-        "frequency": "weekly",
-        "dayOfWeek": "Tuesday",
-        "time": "10:00 AM",
-        "months": []
-      },
-      "dates": [],
-      "tags": [
-        "hiking",
-        "ranger-led",
-        "Grantsville",
-        "outdoors"
-      ],
-      "seasons": [],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-128",
       "type": "recurring",
       "name": "Children's Story Time",
