@@ -12177,43 +12177,6 @@ window.HUB_EVENTS = {
     },
     {
       "type": "dated",
-      "name": "Christmas Open House at Kitzmiller Library",
-      "description": "“It’s the most wonderful time of the year!” Join us for our annual Kitzmiller Library Christmas Open House on Wednesday, December 9, from 2:00 PM – 7:00 PM!  Stop in for some lovely hot cocoa and cookies, and grab yourself a good book as we kick off the holiday season!  Lego Club will meet from 4:30 PM – 5:30 PM to build a Christmas Village to display in the Library.  Trust us, you won’t want to miss this one!  Disclaimers: The library cannot guarantee that food served at this program has not come into contact with tree nuts, soy, or other allergens. Programs, events, and classes may be photog",
-      "category": "Holiday",
-      "location": "Ruth Enlow Library – Kitzmiller",
-      "address": "Ruth Enlow Library – Kitzmiller, 288 W Main St, Kitzmiller, MD, 21538",
-      "town": "Kitzmiller",
-      "website": "https://deepcreektimes.com/event/christmas-open-house-at-kitzmiller-library/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-09",
-          "time": "2:00 PM – 7:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "Christmas Holiday",
-        "Community"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "id": "evt-368",
-      "sourceUrl": "https://deepcreektimes.com/event/christmas-open-house-at-kitzmiller-library/",
-      "sourceLabel": "Deep Creek Times"
-    },
-    {
-      "type": "dated",
       "name": "Northern High Boys Basketball: Away vs. Allegany",
       "description": "",
       "category": "Sports & Fitness",
