@@ -12370,6 +12370,326 @@ window.HUB_EVENTS = {
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Holiday Throwback: National Lampoon's Christmas Vacation at Garrett 8 Cinemas",
+      "description": "Garrett 8 Cinemas is bringing back its December holiday throwback: NATIONAL LAMPOON’S CHRISTMAS VACATION (PG-13) plays Thursday, December 10, 2026, at 5:00 and 7:00 p.m. It takes the place of the usual Thursday Movie of the Week. Tickets are on sale now.  Clark Griswold is determined to give his family a perfect old-fashioned Christmas, and between the in-laws, the 25,000 twinkle lights and cousin Eddie, absolutely nothing goes to plan.  Starring Chevy Chase, Beverly D’Angelo, Randy Quaid and Juliette Lewis. Rated PG-13. Runtime: 1 hr. 37 mins.  Garrett 8 Cinemas, 19741 Garrett Highway, Deep C",
+      "category": "Community",
+      "location": "Garrett 8 Cinemas",
+      "address": "Garrett 8 Cinemas, 19741 Garrett Highway, Deep Creek Lake, MD, 21550, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/holiday-throwback-national-lampoons-christmas-vacation-at-garrett-8-cinemas/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "time": "5:00 PM – 8:37 PM",
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-373",
+      "sourceUrl": "https://deepcreektimes.com/event/holiday-throwback-national-lampoons-christmas-vacation-at-garrett-8-cinemas/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-374",
+      "type": "dated",
+      "name": "Take-a-Hike Tuesday",
+      "description": "Join Ranger Hannah on a challenging 4-mile hike and experience the revitalizing effects of outdoor exercise. A great way to finish strong for the Miles for Maryland Trail Challenge.",
+      "category": "Outdoors & Nature",
+      "location": "New Germany State Park, 11 McAndrews Hill Rd, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1910738753252933/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-08",
+          "notes": "Weather-dependent; meet at the Lake House",
+          "time": "10:00 AM"
+        }
+      ],
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-375",
+      "type": "dated",
+      "name": "Wine & Cookie Pairing",
+      "description": "Try something new at the lounge — cookies and wine! Pairing different whites and reds with delicious cookies from neighbor Sprinkles and Sourdough. Cost $15.",
+      "category": "Food & Drink",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1562629482364718/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "6:30 PM"
+        }
+      ],
+      "tags": [
+        "food",
+        "drink"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-376",
+      "type": "dated",
+      "name": "Ullr Fest: Fire Up Winter!",
+      "description": "Ullr Fest: Fire Up Winter! Bonfire, drink specials, and live music by Angie Shockley at Quenchers Pub.",
+      "category": "Festival",
+      "location": "Canaan Valley Resort, 230 Main Lodge Rd, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/4799047903709790/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "festival",
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-377",
+      "type": "dated",
+      "name": "Early Bird Ball Drop",
+      "description": "Family-friendly New Year's Eve party. $5/kids 3-17, $10/adults, $30/family of 5+. Organized by Reflection House at Oakland Community Center.",
+      "category": "Outdoors & Nature",
+      "location": "Oakland Community Center, 14 N 8th St, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1101013229604439/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "3:00 PM"
+        }
+      ],
+      "tags": [
+        "festival",
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-378",
+      "type": "dated",
+      "name": "A Thirst For Art at Mountain State {Oh Holy Night or Vintage Snowman}",
+      "description": "A relaxed, stress-free social painting class for all skill levels at Mountain State Brewing Co. in Deep Creek Lake. Three hours of guidance, pre-sketched canvas and all supplies included; two paintings to choose from. Tickets via Ticketleap.",
+      "category": "Community",
+      "location": "Mountain State Brewing Co. in Deep Creek Lake, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/2688269691621968/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-15",
+          "time": "5:30 PM – 8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "art",
+        "painting",
+        "class"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-379",
+      "type": "dated",
+      "name": "Christmas Through New Year's at Canaan Valley Resort",
+      "description": "Holiday programming at Canaan Valley Resort running from Dec 18 through New Year's.",
+      "category": "Holiday",
+      "location": "Canaan Valley Resort, 230 Main Lodge Rd, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/1516236227028137/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "time": "7:00 PM",
+          "notes": "Runs through Jan 1 (description says Jan 2)"
+        }
+      ],
+      "tags": [
+        "christmas",
+        "new years",
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-380",
+      "type": "dated",
+      "name": "Live Music with Angie Shockley",
+      "description": "Live music with Angie Shockley at Canaan Valley Resort.",
+      "category": "Music",
+      "location": "Canaan Valley Resort, 230 Main Lodge Rd, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/4645174539091160/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-381",
+      "type": "dated",
+      "name": "Rockin' New Year's Eve with Flashback!",
+      "description": "Rockin' New Year's Eve with Flashback at Canaan Valley Resort.",
+      "category": "Music",
+      "location": "Canaan Valley Resort, 230 Main Lodge Rd, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/1493504456215440/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "new years eve"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 };
