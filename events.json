@@ -13542,6 +13542,76 @@
       "id": "evt-404",
       "sourceUrl": "https://deepcreektimes.com/event/southern-high-bowling-home-vs-bishop-walsh-3/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-405",
+      "type": "dated",
+      "name": "Garrett County Child & Adolescent Wellness Workgroup",
+      "description": "A virtual meeting of the Garrett County Child & Adolescent Wellness Workgroup. Agendas are posted on the Garrett County Health Department website. No registration or price noted.",
+      "category": "Community",
+      "location": "Virtual",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": "https://garretthealth.org",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "time": "8:30 AM – 9:30 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "virtual",
+        "health",
+        "community meeting",
+        "Garrett County"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-406",
+      "type": "dated",
+      "name": "Maryland Food Bank's Mobile Market – Friendsville",
+      "description": "A mobile market offering free healthy foods and resources at the Ruth Enlow Library in Friendsville, while supplies last.",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Friendsville, 315 Chestnut Street, Friendsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "time": "2:00 PM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "food bank",
+        "free food",
+        "mobile market",
+        "Friendsville"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
     }
   ]
 }
