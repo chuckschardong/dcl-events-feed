@@ -12933,6 +12933,615 @@ window.HUB_EVENTS = {
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-388",
+      "type": "dated",
+      "name": "MIKE WHITEHEAD + CASSARELLI'S FOOD TRUCK",
+      "description": "Live music from Mike Whitehead at 1812 Brewery, with Cassarelli's food truck on site.",
+      "category": "Music",
+      "location": "1812 Brewery, 13006 Mason Road NE, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/1170333989031047/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "4:00 PM – 10:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "food truck"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-389",
+      "type": "dated",
+      "name": "The Pro's From Dover + Stroker's BBQ",
+      "description": "Live music from The Pro's From Dover at 1812 Brewery (full band show, 6:30-9:30 PM), with Stroker's BBQ on site.",
+      "category": "Music",
+      "location": "1812 Brewery, 13006 Mason Road NE, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/1156114633797984/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "10:00 AM – 10:00 PM",
+          "notes": "Live music 6:30-9:30 PM"
+        }
+      ],
+      "tags": [
+        "live music",
+        "bbq"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-390",
+      "type": "dated",
+      "name": "Wine Tasting @ 1812 / Hosted by Antietam Creek Vineyards",
+      "description": "Wine tasting at 1812 Brewery, hosted by Antietam Creek Vineyards.",
+      "category": "Food & Drink",
+      "location": "1812 Brewery, 13006 Mason Road NE, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/3009020939457740/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "5:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "wine tasting"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-391",
+      "type": "dated",
+      "name": "TJ Simpson + Wholesome Harvest Co-Op @ 1812!",
+      "description": "Live music from TJ Simpson in the 1812 Brewery taproom, with Wholesome Harvest Co-Op serving street tacos and more.",
+      "category": "Music",
+      "location": "1812 Brewery, 13006 Mason Road NE, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/1634689631407024/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "time": "6:30 PM – 9:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-392",
+      "type": "dated",
+      "name": "SANTA VISITS 1812 BREWERY 1-3PM ! (Family Friendly Event)",
+      "description": "Santa visits 1812 Brewery, 1-3 PM. Family-friendly event.",
+      "category": "Holiday",
+      "location": "1812 Brewery, 13006 Mason Road NE, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/1460707956228722/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "1:00 PM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "santa",
+        "family friendly"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-393",
+      "type": "dated",
+      "name": "The Haze! Live @ 1812 Ugly Sweater Party",
+      "description": "Live music from The Haze at 1812 Brewery's Ugly Sweater Party.",
+      "category": "Music",
+      "location": "1812 Brewery, 13006 Mason Road NE, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/2468057670632832/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "ugly sweater party"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-394",
+      "type": "dated",
+      "name": "Ghost Town Road Show LIVE @ 1812 BREWERY",
+      "description": "Live music from the Ghost Town Road Show at 1812 Brewery.",
+      "category": "Music",
+      "location": "1812 Brewery, 13006 Mason Road NE, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/2240787243481087/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-04-03",
+          "time": "6:30 PM – 9:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Spring"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-395",
+      "type": "dated",
+      "name": "The Ghost Town Road Show",
+      "description": "Live music from the Ghost Town Road Show at 1812 Brewery.",
+      "category": "Music",
+      "location": "1812 Brewery, 13006 Mason Road NE, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/29913966038210055/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-06-19",
+          "time": "6:30 PM – 9:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-396",
+      "type": "dated",
+      "name": "Ghost Town Road Show (Full Band Live @ 1812 !",
+      "description": "Live music from the Ghost Town Road Show (full band) at 1812 Brewery.",
+      "category": "Music",
+      "location": "1812 Brewery, 13006 Mason Road NE, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/2234711680419285/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-08-21",
+          "time": "6:30 PM – 9:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-397",
+      "type": "dated",
+      "name": "Garrett County Master Gardener Basic Training 2027",
+      "description": "2027 Master Gardener Basic Training (hybrid) from the Garrett County Master Gardeners of University of Maryland Extension. Application deadline Dec 15, 2026. Virtual sessions Feb 2, 9, 16, 23 and Mar 2, 9, 2027, 6–9 PM; in-person Apr 8 & 9, 2027, 10 AM–4 PM. $190 per person; fee reductions available on request. Contact: Ashley Bodkins, abachtel@umd.edu, 301-334-6960.",
+      "category": "Community",
+      "location": "UMD Extension Office, 1916 Maryland Hwy, Suite A, Mt. Lake Park, MD 21550",
+      "address": null,
+      "town": "Mt. Lake Park",
+      "website": "https://extension.umd.edu/locations/garrett-county",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-02",
+          "notes": "First virtual session; program runs Feb 2–Mar 9 virtual, Apr 8–9 in person; application deadline Dec 15, 2026",
+          "time": "6:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "gardening",
+        "training",
+        "Master Gardener"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-398",
+      "type": "dated",
+      "name": "The Best Christmas Pageant Ever",
+      "description": "Our Town Theatre presents The Best Christmas Pageant Ever. Opening night, 7 PM; doors at 6:30 PM.",
+      "category": "Community",
+      "location": "Our Town Theatre, 121 E Center St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1467760029758339/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "time": "7:00 PM",
+          "notes": "Doors at 6:30 PM. The play runs Dec 9-12; times for Dec 10-12 were not stated."
+        }
+      ],
+      "tags": [
+        "theatre",
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-399",
+      "type": "dated",
+      "name": "TV Trivia Night (Quiz Quest)",
+      "description": "TV Trivia Night (Quiz Quest) at Tall Pines Distillery. 7 PM.",
+      "category": "Community",
+      "location": "Tall Pines Distillery, 9224 Mason Dixon Hwy, Salisbury, PA 15558",
+      "address": null,
+      "town": "Salisbury",
+      "website": "https://www.facebook.com/events/2236703573860824/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "trivia"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-400",
+      "type": "dated",
+      "name": "Garrett Community Concert Band — \"Let the Bells Ring!\"",
+      "description": "The Garrett Community Concert Band presents its holiday concert, 'Let the Bells Ring!' Tickets via performingartscenteratgarrettc.ticketspice.com.",
+      "category": "Music",
+      "location": "Performing Arts Center at Garrett College, 362 Bumble Bee Road, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1440924187800227/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-13",
+          "time": "3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "holiday concert"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Children's Christingle Service in Romney",
+      "description": "St. Stephen’s Episcopal Church hosts a Children’s Christingle Service on Friday, Dec. 11, at 4 p.m. in Romney, WV, as part of Christmas in Romney.  A Christingle service is a candlelit celebration in which each child receives a Christingle, an orange topped with a candle that stands for Christ as the light of the world. The church is at 310 E. Main St.",
+      "category": "Family & Kids",
+      "location": "St. Stephen’s Episcopal Church",
+      "address": "St. Stephen’s Episcopal Church, 310 E. Main St., Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/childrens-christingle-service-in-romney/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-401",
+      "sourceUrl": "https://deepcreektimes.com/event/childrens-christingle-service-in-romney/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High JV Girls Basketball – Away vs. Petersburg",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-jv-girls-basketball-away-vs-petersburg/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-08",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-402",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-jv-girls-basketball-away-vs-petersburg/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Christmas Open House at Kitzmiller Library",
+      "description": "“It’s the most wonderful time of the year!” Join us for our annual Kitzmiller Library Christmas Open House on Wednesday, December 9, from 2:00 PM – 7:00 PM!  Stop in for some lovely hot cocoa and cookies, and grab yourself a good book as we kick off the holiday season!  Lego Club will meet from 4:30 PM – 5:30 PM to build a Christmas Village to display in the Library.  Trust us, you won’t want to miss this one!  Disclaimers: The library cannot guarantee that food served at this program has not come into contact with tree nuts, soy, or other allergens. Programs, events, and classes may be photog",
+      "category": "Holiday",
+      "location": "Ruth Enlow Library – Kitzmiller",
+      "address": "Ruth Enlow Library – Kitzmiller, 288 W Main St, Kitzmiller, MD, 21538",
+      "town": "Kitzmiller",
+      "website": "https://deepcreektimes.com/event/christmas-open-house-at-kitzmiller-library/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "time": "2:00 PM – 7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-403",
+      "sourceUrl": "https://deepcreektimes.com/event/christmas-open-house-at-kitzmiller-library/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Bowling - Home vs. Bishop Walsh",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-bowling-home-vs-bishop-walsh-3/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "3:15 PM – 5:45 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-404",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-bowling-home-vs-bishop-walsh-3/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 };
