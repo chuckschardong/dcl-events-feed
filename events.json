@@ -14589,6 +14589,41 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-436",
+      "type": "dated",
+      "name": "Mountain Fresh Winter Market",
+      "description": "A winter market in Oakland, MD featuring local vendors and food. Details on vendors and pricing were not provided.",
+      "category": "Market",
+      "location": "1 South First Street, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "10:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "market",
+        "food",
+        "winter",
+        "Oakland"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
     }
   ]
 }
