@@ -10105,41 +10105,6 @@ window.HUB_EVENTS = {
       "sourceUrl": null
     },
     {
-      "id": "evt-305",
-      "type": "dated",
-      "name": "Scott Alexander at The Greene Turtle",
-      "description": "Scott Alexander performs live at The Greene Turtle, Deep Creek Lake.",
-      "category": "Music",
-      "location": "The Greene Turtle, 75 Visitors Center Dr, McHenry, MD",
-      "address": null,
-      "town": "McHenry",
-      "website": "https://www.facebook.com/events/2628528964317868/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-11",
-          "notes": null,
-          "time": "6:00 PM – 9:00 PM"
-        }
-      ],
-      "tags": [
-        "live music"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
-    },
-    {
       "id": "evt-306",
       "type": "dated",
       "name": "Kelly Lynott at The Black Bear Tavern",
