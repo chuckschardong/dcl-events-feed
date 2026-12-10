@@ -3794,15 +3794,14 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-117",
       "type": "dated",
-      "name": "Dutch's Ugly Sweater Party",
-      "description": "An ugly sweater party at Dutch's at Silver Tree, a festive holiday night out.",
-      "category": "Holiday",
-      "location": "Dutch's at Silver Tree",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": "https://www.facebook.com/events/1835884084393274/",
+      "name": "Ugly Sweater Party at Dutch's At Silver Tree",
+      "description": "Dutch’s At Silver Tree hosts its Tito’s Handmade Vodka Ugly Sweater Party on Friday, December 11 at 6 PM, downstairs at Dutch’s in Oakland.  The night features DJ Connor Norman, festive drinks, Tito’s swag and an ugly sweater contest.",
+      "category": "Music",
+      "location": "Dutch’s At Silver Tree",
+      "address": "Dutch’s At Silver Tree, 567 Glendale Rd, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/ugly-sweater-party-at-dutchs-at-silver-tree/",
       "phone": null,
       "lat": null,
       "lng": null,
@@ -3810,14 +3809,15 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-11",
-          "time": "6:00 PM",
+          "time": "6:00 PM – 9:00 PM",
           "notes": null
         }
       ],
       "tags": [
         "party",
         "ugly sweater",
-        "holiday"
+        "holiday",
+        "Entertainment"
       ],
       "seasons": [
         "Winter"
@@ -3827,7 +3827,10 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "id": "evt-117",
+      "sourceUrl": "https://deepcreektimes.com/event/ugly-sweater-party-at-dutchs-at-silver-tree/",
+      "sourceLabel": "Deep Creek Times"
     },
     {
       "id": "evt-118",
@@ -13612,6 +13615,1015 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null
+    },
+    {
+      "id": "evt-407",
+      "type": "dated",
+      "name": "\"Bridging Heaven & Earth\" Live Mediumship with June Burns",
+      "description": "Celebrate the season with an evening of connection, comfort, and a little Christmas magic. Join evidential medium June Burns in Oakland, Maryland, for Bridging Heaven & Earth. During this live gallery-style event, June will share messages from Spirit, bringing forward meaningful memories.",
+      "category": "Community",
+      "location": "Oakland Community Center, 14 N 8th St, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland, MD",
+      "website": "https://www.facebook.com/events/2139428916934366/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "2:00 PM"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-408",
+      "type": "dated",
+      "name": "Northern Garrett Complex Winter Concert",
+      "description": "Performances by Piano, Concert Band, Choir, Symphonic Band, Marching Band, and Jazz Band. Admission by donation. Bake sale & basket raffle.",
+      "category": "Music",
+      "location": "Performing Arts Center at Garrett College, 362 Bumble Bee Road, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1413564354186976/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "notes": "Admission by donation. Bake sale & basket raffle. Performances by Piano, Concert Band, Choir, Symphonic Band, Marching Band, and Jazz Band.",
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "Music",
+        "Concert",
+        "Garrett College",
+        "McHenry"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-409",
+      "type": "dated",
+      "name": "Feast of the Seven Fishes at La Tavola",
+      "description": "Join us Thursday, December 24 for the Feast of the Seven Fishes: seven courses of Italian seafood tradition, made in house by Chef Enrico. Baccalà Fritto, Insalata di Mare, Cipuddata, Spaghetti con le Vongole, Linguine ai Frutti di Mare, Gamberoni, Scampi, Capesante, Pesce alla Piccata. $55 per person · $35 children 6–12 · children 5 & under eat free. Seatings from 1:30 PM · last seating 6:00 PM. Prepaid reservations only, no walk-ins. Questions: (304) 789-8325 or info@latavolawv.com.",
+      "category": "Food & Drink",
+      "location": "La Tavola at Alpine Lake, 700 W Alpine Dr, Terra Alta, WV",
+      "address": null,
+      "town": "Terra Alta",
+      "website": "https://reservations.shift4payments.com/#/e7317631-6bae-4ceb-aaee-22335eb82081",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "notes": "Seatings from 1:30 PM, last seating 6:00 PM. Prepaid reservations only, no walk-ins.",
+          "time": "1:30 PM – 6:00 PM"
+        }
+      ],
+      "tags": [
+        "Food & Drink",
+        "Christmas Eve"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-410",
+      "type": "dated",
+      "name": "Cumberland City Center Winterfest Market",
+      "description": "Cumberland's Winterfest Market — live music, artisan craft vendors, carriage rides, open houses, and children's activities. Ride a section of the Great Allegheny Passage and then loop back for a fire pit and roasted marshmallows. Small town holiday charm in Cumberland. Hosted by Visit Cumberland Maryland, Cumberland Alive, and Downtown Development Commission - Cumberland, Maryland. More info: https://gaptrail.org/event/winterfest-market",
+      "category": "Holiday",
+      "location": "Downtown Cumberland, Baltimore, Centre, Liberty and Pershing Streets, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://gaptrail.org/event/winterfest-market",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": "One day only. Live music, artisan craft vendors, carriage rides, open houses, children's activities.",
+          "time": "4:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "Festivals & Holiday",
+        "Christmas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-411",
+      "type": "dated",
+      "name": "Books N Beer Book Club: How to Age Disgracefully",
+      "description": "Books N Beer Book Club at Stumptown Ales — 4th Monday. This month's book: How to Age Disgracefully by Clare Pooley. Join the discussion over a beer.",
+      "category": "Community",
+      "location": "Stumptown Ales, 390 William Ave, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.stumptownales.com/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-21",
+          "notes": "4th Monday. Book: How to Age Disgracefully by Clare Pooley. No start time was stated; listing uses the taproom's Monday open hours.",
+          "time": "5:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "Community",
+        "Book Club"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-412",
+      "type": "dated",
+      "name": "Books N Beer Book Club: Midnight's Children",
+      "description": "Books N Beer Book Club at Stumptown Ales — 4th Monday. This month's book: Midnight's Children by Salman Rushdie. Join the discussion over a beer.",
+      "category": "Community",
+      "location": "Stumptown Ales, 390 William Ave, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.stumptownales.com/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-25",
+          "notes": "4th Monday. Book: Midnight's Children by Salman Rushdie. No start time was stated; listing uses the taproom's Monday open hours.",
+          "time": "5:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "Community",
+        "Book Club"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-413",
+      "type": "dated",
+      "name": "Books N Beer Book Club: Mad Honey",
+      "description": "Books N Beer Book Club at Stumptown Ales — 4th Monday. This month's book: Mad Honey by Jodi Picoult and Jennifer Finney Boylan. Join the discussion over a beer.",
+      "category": "Community",
+      "location": "Stumptown Ales, 390 William Ave, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.stumptownales.com/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-22",
+          "notes": "4th Monday. Book: Mad Honey by Jodi Picoult and Jennifer Finney Boylan. No start time was stated; listing uses the taproom's Monday open hours.",
+          "time": "5:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "Community",
+        "Book Club"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-414",
+      "type": "dated",
+      "name": "Books N Beer Book Club: The Nightingale",
+      "description": "Books N Beer Book Club at Stumptown Ales — 4th Monday. This month's book: The Nightingale by Kristin Hannah. Join the discussion over a beer.",
+      "category": "Community",
+      "location": "Stumptown Ales, 390 William Ave, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.stumptownales.com/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-03-22",
+          "notes": "4th Monday. Book: The Nightingale by Kristin Hannah. No start time was stated; listing uses the taproom's Monday open hours.",
+          "time": "5:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "Community",
+        "Book Club"
+      ],
+      "seasons": [
+        "Spring"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-415",
+      "type": "dated",
+      "name": "Christmas Dance Practice at Brenda's Body Shop",
+      "description": "Come dance with us tonight as we practice for Saturday's performance at A Great Small Town Christmas. The class is free, and everyone is welcome! We'll perform Saturday, December 12, at 11 AM on the Front Page Stage during A Great Small Town Christmas in downtown Oakland — dress warm and wear a Christmas hat if you're dancing with us.",
+      "category": "Community",
+      "location": "Brenda's Body Shop, 111 Weber Rd, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.brendasbodyshop.com/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "notes": "Free class, everyone welcome. Practice for Saturday's performance at A Great Small Town Christmas.",
+          "time": "6:45 PM – 7:45 PM"
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dance"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-416",
+      "type": "dated",
+      "name": "Bill's Marine Boat Show Sneak Peek",
+      "description": "Boat Show Sneak Peek at Bill's Marine Service. Explore your next boat, talk custom orders, and get ready for summer. Meet with the team to explore your options and discuss production and delivery timing — December is the time to order for a Memorial Day delivery. See the flyer for purchase inclusions.",
+      "category": "Community",
+      "location": "Bill's Marine Service, 20721 Garrett Hwy, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.billsmarineservice.com/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": "Explore your next boat, talk custom orders, get ready for summer. December orders aim for Memorial Day delivery.",
+          "time": "12:00 PM – 4:00 PM"
+        }
+      ],
+      "tags": [
+        "Community",
+        "Boating"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-417",
+      "type": "dated",
+      "name": "Scott, Rob, & Greg from The Clarks at Stone House Restaurant and Country Inn",
+      "description": "Scott, Rob & Greg of The Clarks live at The Historic Stone House Restaurant & Inn, Farmington, PA. Friday, March 26, 2027 — 5:00 PM charcuterie & cocktail hour, 6:00 PM buffet begins, 8:00 PM show. Your ticket includes the dinner buffet, courtesy of Stone House Restaurant.",
+      "category": "Music",
+      "location": "The Historic Stone House Restaurant & Inn, 3023 National Pike, Farmington, PA",
+      "address": null,
+      "town": "Farmington",
+      "website": "https://bit.ly/ScottRobAndGreg27SH",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-03-26",
+          "notes": "5:00 PM charcuterie & cocktail hour, 6:00 PM buffet, 8:00 PM show. Ticket includes the dinner buffet.",
+          "time": "8:00 PM"
+        }
+      ],
+      "tags": [
+        "Music",
+        "Live Music"
+      ],
+      "seasons": [
+        "Spring"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-418",
+      "type": "dated",
+      "name": "New Year's Eve at Alpine Lake Resort",
+      "description": "Ring in the New Year 2027 at Alpine Lake Resort! $220.27 — one night at Alpine Lake Resort, dinner and party at La Tavola, taxes and fees included. La Tavola's New Year's Eve menu by Chef Enrico De Rosa: soup, pasta, and entrée — homemade arancini filled with mozzarella and provolone; lobster bisque and homemade lobster ravioli; pork chop with Marsala reduction; branzino acqua pazza. Dessert: homemade limoncello cake, with a complimentary homemade limoncello toast at midnight. Optional wine pairing $25 per person. Book direct with code NYE2027.",
+      "category": "Food & Drink",
+      "location": "Alpine Lake Resort, 700 W Alpine Dr, Terra Alta, WV",
+      "address": null,
+      "town": "Terra Alta",
+      "website": "https://alpinelake.com/nye-2027/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "notes": "One night at Alpine Lake Resort, dinner and party at La Tavola. No start time stated — check with the resort when booking.",
+          "time": "12:00 AM – 11:30 PM"
+        }
+      ],
+      "tags": [
+        "Food & Drink",
+        "New Year's Eve"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-419",
+      "type": "dated",
+      "name": "Joyful — A Christmas Concert",
+      "description": "Joyful — A Christmas Concert at Calvary Tabernacle Accident Campus. Sunday, December 13, 2026, 11:00 AM.",
+      "category": "Music",
+      "location": "Calvary Tabernacle Accident Campus, 27893 Garrett Hwy, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-13",
+          "notes": "No end time stated.",
+          "time": "11:00 AM"
+        }
+      ],
+      "tags": [
+        "Music",
+        "Christmas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-420",
+      "type": "dated",
+      "name": "Community Dinner at Calvary Tabernacle",
+      "description": "Community Dinner at Calvary Tabernacle. Monday, December 14, 2026, 5:00–7:00 PM. Free community dinner, to-go only. Drive-thru prayer also available.",
+      "category": "Community",
+      "location": "Calvary Tabernacle Accident Campus, 27893 Garrett Hwy, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "notes": "Free community dinner, to-go only. Drive-thru prayer also available.",
+          "time": "5:00 PM – 7:00 PM"
+        }
+      ],
+      "tags": [
+        "Community",
+        "Free"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-421",
+      "type": "dated",
+      "name": "Youth/Hyphen Christmas Party",
+      "description": "Youth/Hyphen Christmas Party at Calvary Tabernacle. Friday, December 18, 2026, 7:00–9:00 PM, Fellowship Hall.",
+      "category": "Community",
+      "location": "Calvary Tabernacle Accident Campus, 27893 Garrett Hwy, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "notes": "Fellowship Hall.",
+          "time": "7:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "Community",
+        "Christmas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-422",
+      "type": "dated",
+      "name": "Angels Aware! — A Christmas Program/Musical",
+      "description": "Angels Aware! — A Christmas Program/Musical at Calvary Tabernacle. Sunday, December 20, 2026, 6:00 PM.",
+      "category": "Holiday",
+      "location": "Calvary Tabernacle Accident Campus, 27893 Garrett Hwy, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "notes": "No end time stated.",
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "Festivals & Holiday",
+        "Christmas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-423",
+      "type": "dated",
+      "name": "December Business After Hours 2026",
+      "description": "December Business After Hours 2026 — the Garrett County Chamber of Commerce's last Business After Hours of the year at Black Bear Tavern. Thursday, December 10, 2026, 5:00–7:00 PM. $10 for Chamber members who register in advance; $15 for members at the door and for nonmembers. Bring a new, unwrapped toy for the local Toys for Tots campaign and get a free ticket to a future Business After Hours.",
+      "category": "Community",
+      "location": "Black Bear Tavern, 102 Fort Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://bit.ly/4fniru",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "notes": "$10 for Chamber members who register in advance; $15 for members at the door and for nonmembers. Bring a new, unwrapped toy for Toys for Tots and get a free ticket to a future Business After Hours.",
+          "time": "5:00 PM – 7:00 PM"
+        }
+      ],
+      "tags": [
+        "Community",
+        "Business"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Girls Basketball - Home vs. Hancock (Varsity Only)",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-girls-basketball-home-vs-hancock-varsity-only/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "5:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-424",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-girls-basketball-home-vs-hancock-varsity-only/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Boys Basketball - Home vs. Elkins",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/southern-high-boys-basketball-home-vs-elkins/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-425",
+      "sourceUrl": "https://deepcreektimes.com/event/southern-high-boys-basketball-home-vs-elkins/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Alexander/Hamilton Live at The Greene Turtle (Deep Creek)",
+      "description": "Spend your Friday evening at The Greene Turtle Deep Creek Lake with Scott Alexander and Jeremie Hamilton live from 6 to 9 PM on Friday, December 11. The duo brings country vibes and fiddle talent to the stage.  Grab dinner and drinks with lake views on The Greene Turtle’s new expanded deck.",
+      "category": "Music",
+      "location": "The Greene Turtle (Deep Creek)",
+      "address": "The Greene Turtle (Deep Creek), 75 Visitors Center Drive, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/alexander-hamilton-live-at-the-greene-turtle-deep-creek/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Entertainment"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-426",
+      "sourceUrl": "https://deepcreektimes.com/event/alexander-hamilton-live-at-the-greene-turtle-deep-creek/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Boys Basketball: Home vs. Hancock (Varsity Only)",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-boys-basketball-home-vs-hancock-varsity-only/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-428",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-boys-basketball-home-vs-hancock-varsity-only/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Tim Vitullo at MoonShadow",
+      "description": "Singer-songwriter Tim Vitullo performs at MoonShadow Restaurant & Bar in McHenry on Friday, December 11 at 7:00 PM. Real food, real music, real people.  Call (240) 442-5542 for reservations.",
+      "category": "Music",
+      "location": "MoonShadow",
+      "address": "MoonShadow, 145 Bumblebee Road, McHenry, MD, 21520, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/tim-vitullo-at-moonshadow/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "time": "7:00 PM – 10:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Entertainment"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-429",
+      "sourceUrl": "https://deepcreektimes.com/event/tim-vitullo-at-moonshadow/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Breakfast with Santa in Romney",
+      "description": "Start your Christmas in Romney Saturday with Breakfast with Santa on Dec. 12, from 8 to 11 a.m. at the Romney Fire Hall in Romney, WV.  While you’re there, kids can make a lightbulb ornament with the Hampshire County Public Library during the same hours.  Then make a day of it in downtown Romney with the Christkindl Market, Swag Decorating DIY and the Christmas in Romney Parade at noon.  Get All the Details at ChristmasInRomney.com",
+      "category": "Holiday",
+      "location": "Romney Fire Hall",
+      "address": "Romney Fire Hall, Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/breakfast-with-santa-in-romney/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "8:00 AM – 11:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-430",
+      "sourceUrl": "https://deepcreektimes.com/event/breakfast-with-santa-in-romney/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Christmas in Romney: Saturday, Dec. 12",
+      "description": "Saturday, Dec. 12, is the biggest day of Christmas in Romney, with something going on from breakfast to bedtime in downtown Romney, WV. Here’s the day, hour by hour.  8–11 a.m. @ Romney Fire Hall Breakfast with Santa  9 a.m.–3 p.m. @ High Street Christkindl Market  9 a.m.–2 p.m. @ Taggart Hall Lawn Swag Decorating DIY  9 a.m.–2 p.m. @ Eastern Building Supply Eastern Building Supply Christmas Shoppe  Noon @ Main Street Christmas in Romney Parade  1–3 p.m. @ FNB Main Office, High Street FNB Bank Children’s Christmas  2 p.m. @ High Street Inflatable Costume Race  6 p.m. @ The Bottling Works Chris",
+      "category": "Holiday",
+      "location": "Downtown Romney",
+      "address": "Downtown Romney, Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/christmas-in-romney-saturday-dec-12/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "8:00 AM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-431",
+      "sourceUrl": "https://deepcreektimes.com/event/christmas-in-romney-saturday-dec-12/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-432",
+      "type": "dated",
+      "name": "Healing Together — Free Resources at Accident Laundromat",
+      "description": "Miranda Bageant will be at Accident Laundromat handing out free resources to anyone in need. Stop by anytime between 10 AM and 3 PM.",
+      "category": "Community",
+      "location": "Accident Laundromat, 306 S Main St, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/1016840804276530/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "notes": null,
+          "time": "10:00 AM – 3:00 PM"
+        }
+      ],
+      "tags": [
+        "community",
+        "free resources"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-433",
+      "type": "dated",
+      "name": "Rhythm, Rock 'n Pop Film Series — Michael",
+      "description": "The PAC's music-biopic film series continues with Michael, the Michael Jackson biopic. Part of the Rhythm, Rock 'n Pop Film Series at the Performing Arts Center at Garrett College. Tickets: https://bit.ly/michael-show",
+      "category": "Music",
+      "location": "Performing Arts Center at Garrett College, 362 Bumble Bee Road, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1683917936713410/1683917946713409/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-29",
+          "time": "6:00 PM – 8:15 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "film",
+        "movies"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-434",
+      "type": "dated",
+      "name": "Rhythm, Rock 'n Pop Film Series — Get On Up",
+      "description": "The PAC's music-biopic film series continues with Get On Up, the James Brown biopic. Part of the Rhythm, Rock 'n Pop Film Series at the Performing Arts Center at Garrett College. Tickets: https://bit.ly/getonuptickets",
+      "category": "Music",
+      "location": "Performing Arts Center at Garrett College, 362 Bumble Bee Road, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1683917936713410/1683917950046742/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-05",
+          "time": "6:00 PM – 8:15 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "film",
+        "movies"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-435",
+      "type": "dated",
+      "name": "HART for Animals 2027 Fur Ball Online Auction",
+      "description": "Join HART for Animals' 2027 Fur Ball Online Auction, running January 1-10, 2027! Bid from home on travel experiences, Baltimore Orioles tickets, gift cards, wine and spirits, golf, and more. Every bid supports HART's mission to save the lives of homeless animals. Bidding opens January 1, 2027. Bid here: https://hartanimals.betterworld.org/auctions/2027-fur-ball-online-auction",
+      "category": "Community",
+      "location": "HART for Animals, Accident, MD (online auction)",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/1486854590313336/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "12:00 AM – 11:30 PM",
+          "notes": "Runs Jan 1-10, 2027; online auction - bid from home"
+        }
+      ],
+      "tags": [
+        "fundraiser",
+        "auction",
+        "animals"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 };
