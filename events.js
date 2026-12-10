@@ -14624,6 +14624,41 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null
+    },
+    {
+      "id": "evt-437",
+      "type": "dated",
+      "name": "Christmas Coat Drive",
+      "description": "A coat drive collecting gently used coats, scarves, gloves, and boots. Donations are accepted through December 20.",
+      "category": "Holiday",
+      "location": "David Jochynek State Farm, 121 North 3rd Street, Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "time": "All day",
+          "notes": "Donations accepted through December 20"
+        }
+      ],
+      "tags": [
+        "charity",
+        "coat drive",
+        "donation",
+        "holiday"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
     }
   ]
 };
