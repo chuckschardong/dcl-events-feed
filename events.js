@@ -14659,6 +14659,527 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null
+    },
+    {
+      "type": "dated",
+      "name": "Swag Decorating DIY in Romney",
+      "description": "Make your own holiday swag at the Swag Decorating DIY on Saturday, Dec. 12, from 9 a.m. to 2 p.m. on the lawn at Taggart Hall in Romney, WV.  It’s part of a full day of Christmas in Romney fun, with the Christkindl Market on High Street and the Christmas in Romney Parade at noon.  Get All the Details at ChristmasInRomney.com",
+      "category": "Holiday",
+      "location": "Taggart Hall",
+      "address": "Taggart Hall, Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/swag-decorating-diy-in-romney/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "9:00 AM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-438",
+      "sourceUrl": "https://deepcreektimes.com/event/swag-decorating-diy-in-romney/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Eastern Building Supply Christmas Shoppe in Romney",
+      "description": "Eastern Building Supply opens its Christmas Shoppe on Saturday, Dec. 12, from 9 a.m. to 2 p.m. in Romney, WV, during Christmas in Romney.  Stop in for some holiday shopping while you’re in town for the Christkindl Market and the Christmas in Romney Parade at noon.  Get All the Details at ChristmasInRomney.com",
+      "category": "Holiday",
+      "location": "Eastern Building Supply",
+      "address": "Eastern Building Supply, 496 E. Main St., Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/eastern-building-supply-christmas-shoppe-in-romney/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "9:00 AM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community",
+        "Shopping"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-439",
+      "sourceUrl": "https://deepcreektimes.com/event/eastern-building-supply-christmas-shoppe-in-romney/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Christkindl Market in Downtown Romney",
+      "description": "The Christmas in Romney Christkindl Market returns to downtown Romney, WV, on Saturday, Dec. 12, from 9 a.m. to 3 p.m. on High Street near Taggart Hall.  Shop an outdoor holiday market filled with local artisans, crafters, makers and small businesses offering handmade goods, unique gifts and seasonal treasures. It’s a great chance to knock out your Christmas list while supporting local vendors.  Make a day of it — the Christmas in Romney Parade steps off on Main Street at noon the same day.  Get All the Details at ChristmasInRomney.com",
+      "category": "Market",
+      "location": "Downtown Romney",
+      "address": "Downtown Romney, Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/christkindl-market-in-downtown-romney/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "9:00 AM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community",
+        "Shopping"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-440",
+      "sourceUrl": "https://deepcreektimes.com/event/christkindl-market-in-downtown-romney/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Naylor's Ace Hardware Christmas Open House",
+      "description": "Come tell Santa your wish at Naylor’s Ace Hardware’s Christmas Open House on Saturday, Dec. 12, from 10:00 AM – 12:00 PM.  Shop the store’s new toy section and enjoy Christmas goodies with the Naylor’s crew.  When: Saturday, December 12, 2026, 10:00 AM – 12:00 PM Where: Naylor’s Ace Hardware  What to expect:   Come tell Santa your wish Shop the new toy section Christmas goodies with the Naylor’s crew",
+      "category": "Holiday",
+      "location": "Naylor’s Ace Hardware – Oakland",
+      "address": "Naylor’s Ace Hardware – Oakland, 32 South Third St. - P.O. Box 380, Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/naylors-ace-hardware-christmas-open-house/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "10:00 AM – 12:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Santa"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-441",
+      "sourceUrl": "https://deepcreektimes.com/event/naylors-ace-hardware-christmas-open-house/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-442",
+      "type": "dated",
+      "name": "Friendsville VFRD New Year's Bingo",
+      "description": "Happy New Year bingo — the first bingo of the year at Friendsville VFRD! Early birds 6:15 PM, regular games 7:00 PM. Kitchen serving meatball subs, chicken tenders, fries, onion rings, cheese sticks, and brownies.",
+      "category": "Community",
+      "location": "Friendsville Volunteer Fire & Rescue Department, 122 Walnut Street, Friendsville, MD",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://www.facebook.com/events/1149567774350542/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "notes": "Early birds 6:15 PM; regular games 7:00 PM. Kitchen serving meatball subs, chicken tenders, fries, onion rings, cheese sticks, brownies.",
+          "time": "6:15 PM"
+        }
+      ],
+      "tags": [
+        "bingo",
+        "Friendsville"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-443",
+      "type": "dated",
+      "name": "Pictures with Santa at DC UNO!",
+      "description": "Santa is making a special stop at DC Uno! Join us Dec 14 & 15 (5:30–7:30 PM) to snap your holiday photos and enjoy a great meal.",
+      "category": "Holiday",
+      "location": "Deep Creek UNO, 19836 Garrett Hwy, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2446997626072509/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "notes": null,
+          "time": "5:30 PM"
+        },
+        {
+          "date": "2026-12-15",
+          "notes": null,
+          "time": "5:30 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "family",
+        "santa"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-445",
+      "type": "dated",
+      "name": "Santa Visits 1812 Brewery",
+      "description": "Santa Claus is visiting the 1812 Brewery taproom! Bring the family to meet Santa, 1:00-3:00 PM.",
+      "category": "Holiday",
+      "location": "1812 Brewery, 13006 Mason Road NE, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/2047130489578913/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": null,
+          "time": "1:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "family",
+        "santa"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-446",
+      "type": "dated",
+      "name": "Spirit Night for the Southern Garrett Marching Band",
+      "description": "Spirit Night for the Southern Garrett Marching Band at Caddyshack — 10% of your purchase is donated back to the marching band.",
+      "category": "Community",
+      "location": "Caddyshack Bar & Grill, 433 N Bradley Ln, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1191941016585829/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "notes": null,
+          "time": "5:00 PM"
+        }
+      ],
+      "tags": [
+        "community",
+        "fundraiser",
+        "marching-band"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-447",
+      "type": "dated",
+      "name": "Small Town Christmas Market",
+      "description": "Shop local for unique gifts, homemade goodies, farm products, and holiday favorites at the Small Town Christmas Market, hosted by Mountain Fresh Farmers Market.",
+      "category": "Holiday",
+      "location": "Mt. Fresh Pavilion, Downtown Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1125272957180358/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": null,
+          "time": "10:00 AM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "christmas",
+        "market",
+        "local"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-448",
+      "type": "dated",
+      "name": "Data Centers in Maryland",
+      "description": "Virtual info session about data centers in Maryland, hosted by Garrett Forward and Engage Mountain Maryland.",
+      "category": "Community",
+      "location": "Virtual (online)",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1812613066629654/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "notes": "Virtual info session",
+          "time": "5:30 PM"
+        }
+      ],
+      "tags": [
+        "community",
+        "virtual",
+        "info-session"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-449",
+      "type": "dated",
+      "name": "Matt Burns live at Trailhead Brewing Company",
+      "description": "Live music with Matt Burns at Trailhead Brewing Company's Rockwood taproom, Friday, December 11, 6:00–9:00 PM. Corle's Pit & Smokey Slice cooking that night. Cold brews and live music in the Rockwood taproom.",
+      "category": "Music",
+      "location": "402 Main Street, Suite C, Rockwood, PA",
+      "address": null,
+      "town": "Rockwood",
+      "website": "https://www.facebook.com/events/1552419200282191/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "notes": "Corle's Pit & Smokey Slice cooking",
+          "time": "6:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "music",
+        "live-music",
+        "trailhead"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "GCA Christmas Program: The Compassionate King",
+      "description": "Garrett Christian Academy students present The Compassionate King, a Christmas production that follows God’s story through the prophets, from Moses, Elijah and Jonah to Jeremiah and Isaiah, all the way to the manger in Bethlehem, told through drama, worship and song.  Program times: Thursday, December 10 at 1:00 PM; Thursday, December 10 at 6:00 PM; Friday, December 11 at 6:00 PM.  Christmas Dinner: Dinner is served from 4:00 to 8:00 PM each evening. The menu includes pulled pork, chicken tenders, mac and cheese, baked beans, rolls, applesauce and cookies.  Student Marketplace: Pick up a one-o",
+      "category": "Community",
+      "location": "Garrett Christian Academy",
+      "address": "Garrett Christian Academy, 4051 Accident Bittinger Rd, Accident, MD, 21520, United States",
+      "town": "Bittinger",
+      "website": "https://deepcreektimes.com/event/gca-christmas-program-the-compassionate-king/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "time": "1:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-450",
+      "sourceUrl": "https://deepcreektimes.com/event/gca-christmas-program-the-compassionate-king/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Jingle and Mingle Customer Appreciation Market at Shabby Patina",
+      "description": "Shabby Patina closes out its market season with the Jingle and Mingle Customer Appreciation Market on Saturday, December 12 from 9:00 AM to 4:00 PM at 6936 Sang Run Road in McHenry.  Shoppers will find discounts, giveaways and hourly drawings, along with refreshments.",
+      "category": "Market",
+      "location": "Shabby Patina",
+      "address": "Shabby Patina, 6936 Sang Run Road, McHenry, MD, 21541-1503, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/jingle-and-mingle-customer-appreciation-market-at-shabby-patina/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "9:00 AM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Shopping"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-451",
+      "sourceUrl": "https://deepcreektimes.com/event/jingle-and-mingle-customer-appreciation-market-at-shabby-patina/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Holiday at the Meadow Market at Mosser Meadow Nurseries",
+      "description": "Halian Landscapes & Mosser Meadow Nurseries host Holiday at the Meadow Market on Saturday, December 12 from 9:00 AM to 4:00 PM at 1721 Mosser Rd. in McHenry. Browse one-of-a-kind, handmade gifts from local artists and artisans, and pick out fresh Christmas trees, wreaths, garlands and winter greens.   Pictures with Santa from 10:00 AM to 3:00 PM Local food vendors: Wildom Farm, Deep Creek Pretzel and Traders Coffee House Local artisans: Keen and Bright, Baker Co. Leatherworks, Glass by Jess, Tara Lynn Morris Art, Scentree Handmade Soap, Jesse Cloud Art, ABPH Art, Baker Creek Boards, Farmer’s D",
+      "category": "Market",
+      "location": "Mosser Meadow Nurseries",
+      "address": "Mosser Meadow Nurseries, 1721 Mosser Rd, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/holiday-at-the-meadow-market-at-mosser-meadow-nurseries/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "9:00 AM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Shopping"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-452",
+      "sourceUrl": "https://deepcreektimes.com/event/holiday-at-the-meadow-market-at-mosser-meadow-nurseries/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 };
