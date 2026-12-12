@@ -14701,44 +14701,6 @@
     },
     {
       "type": "dated",
-      "name": "Christkindl Market in Downtown Romney",
-      "description": "The Christmas in Romney Christkindl Market returns to downtown Romney, WV, on Saturday, Dec. 12, from 9 a.m. to 3 p.m. on High Street near Taggart Hall.  Shop an outdoor holiday market filled with local artisans, crafters, makers and small businesses offering handmade goods, unique gifts and seasonal treasures. It’s a great chance to knock out your Christmas list while supporting local vendors.  Make a day of it — the Christmas in Romney Parade steps off on Main Street at noon the same day.  Get All the Details at ChristmasInRomney.com",
-      "category": "Market",
-      "location": "Downtown Romney",
-      "address": "Downtown Romney, Romney, WV, 26757, United States",
-      "town": null,
-      "website": "https://deepcreektimes.com/event/christkindl-market-in-downtown-romney/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-12",
-          "time": "9:00 AM – 3:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "Christmas Holiday",
-        "Community",
-        "Shopping"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "id": "evt-440",
-      "sourceUrl": "https://deepcreektimes.com/event/christkindl-market-in-downtown-romney/",
-      "sourceLabel": "Deep Creek Times"
-    },
-    {
-      "type": "dated",
       "name": "Naylor's Ace Hardware Christmas Open House",
       "description": "Come tell Santa your wish at Naylor’s Ace Hardware’s Christmas Open House on Saturday, Dec. 12, from 10:00 AM – 12:00 PM.  Shop the store’s new toy section and enjoy Christmas goodies with the Naylor’s crew.  When: Saturday, December 12, 2026, 10:00 AM – 12:00 PM Where: Naylor’s Ace Hardware  What to expect:   Come tell Santa your wish Shop the new toy section Christmas goodies with the Naylor’s crew",
       "category": "Holiday",
