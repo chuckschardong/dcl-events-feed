@@ -14374,43 +14374,6 @@
     },
     {
       "type": "dated",
-      "name": "Breakfast with Santa in Romney",
-      "description": "Start your Christmas in Romney Saturday with Breakfast with Santa on Dec. 12, from 8 to 11 a.m. at the Romney Fire Hall in Romney, WV.  While you’re there, kids can make a lightbulb ornament with the Hampshire County Public Library during the same hours.  Then make a day of it in downtown Romney with the Christkindl Market, Swag Decorating DIY and the Christmas in Romney Parade at noon.  Get All the Details at ChristmasInRomney.com",
-      "category": "Holiday",
-      "location": "Romney Fire Hall",
-      "address": "Romney Fire Hall, Romney, WV, 26757, United States",
-      "town": null,
-      "website": "https://deepcreektimes.com/event/breakfast-with-santa-in-romney/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-12",
-          "time": "8:00 AM – 11:00 AM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "Christmas Holiday",
-        "Community"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "id": "evt-430",
-      "sourceUrl": "https://deepcreektimes.com/event/breakfast-with-santa-in-romney/",
-      "sourceLabel": "Deep Creek Times"
-    },
-    {
-      "type": "dated",
       "name": "Christmas in Romney: Saturday, Dec. 12",
       "description": "Saturday, Dec. 12, is the biggest day of Christmas in Romney, with something going on from breakfast to bedtime in downtown Romney, WV. Here’s the day, hour by hour.  8–11 a.m. @ Romney Fire Hall Breakfast with Santa  9 a.m.–3 p.m. @ High Street Christkindl Market  9 a.m.–2 p.m. @ Taggart Hall Lawn Swag Decorating DIY  9 a.m.–2 p.m. @ Eastern Building Supply Eastern Building Supply Christmas Shoppe  Noon @ Main Street Christmas in Romney Parade  1–3 p.m. @ FNB Main Office, High Street FNB Bank Children’s Christmas  2 p.m. @ High Street Inflatable Costume Race  6 p.m. @ The Bottling Works Chris",
       "category": "Holiday",
