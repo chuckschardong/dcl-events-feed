@@ -14373,43 +14373,6 @@ window.HUB_EVENTS = {
       "sourceLabel": "Deep Creek Times"
     },
     {
-      "type": "dated",
-      "name": "Christmas in Romney: Saturday, Dec. 12",
-      "description": "Saturday, Dec. 12, is the biggest day of Christmas in Romney, with something going on from breakfast to bedtime in downtown Romney, WV. Here’s the day, hour by hour.  8–11 a.m. @ Romney Fire Hall Breakfast with Santa  9 a.m.–3 p.m. @ High Street Christkindl Market  9 a.m.–2 p.m. @ Taggart Hall Lawn Swag Decorating DIY  9 a.m.–2 p.m. @ Eastern Building Supply Eastern Building Supply Christmas Shoppe  Noon @ Main Street Christmas in Romney Parade  1–3 p.m. @ FNB Main Office, High Street FNB Bank Children’s Christmas  2 p.m. @ High Street Inflatable Costume Race  6 p.m. @ The Bottling Works Chris",
-      "category": "Holiday",
-      "location": "Downtown Romney",
-      "address": "Downtown Romney, Romney, WV, 26757, United States",
-      "town": null,
-      "website": "https://deepcreektimes.com/event/christmas-in-romney-saturday-dec-12/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-12",
-          "time": "8:00 AM – 6:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "Christmas Holiday",
-        "Community"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "id": "evt-431",
-      "sourceUrl": "https://deepcreektimes.com/event/christmas-in-romney-saturday-dec-12/",
-      "sourceLabel": "Deep Creek Times"
-    },
-    {
       "id": "evt-432",
       "type": "dated",
       "name": "Healing Together — Free Resources at Accident Laundromat",
