@@ -15940,6 +15940,40 @@ window.HUB_EVENTS = {
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-477",
+      "type": "dated",
+      "name": "Needlework at Ruth Enlow Library - Accident",
+      "description": "A needlework session at the Ruth Enlow Library branch in Accident, MD.",
+      "category": "Community",
+      "location": "Ruth Enlow Library - Accident, 106 S. North Street, Accident, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "9:30 AM – 11:30 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "library",
+        "crafts",
+        "needlework"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
     }
   ]
 };
