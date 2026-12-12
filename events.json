@@ -10583,8 +10583,8 @@
     {
       "id": "evt-322",
       "type": "dated",
-      "name": "Joe Clark at The Purple Fiddle",
-      "description": "Joe Clark performs a free afternoon concert at The Purple Fiddle, Thomas, WV.",
+      "name": "Joe Clark at The Purple Fiddle — CANCELLED",
+      "description": "Joe Clark performs a free afternoon concert at The Purple Fiddle, Thomas, WV.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Joe Clark / The Purple Fiddle — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
       "category": "Music",
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
@@ -10607,7 +10607,8 @@
         }
       ],
       "tags": [
-        "live music"
+        "live music",
+        "cancelled"
       ],
       "seasons": [
         "Winter"
@@ -15180,6 +15181,765 @@
       "id": "evt-452",
       "sourceUrl": "https://deepcreektimes.com/event/holiday-at-the-meadow-market-at-mosser-meadow-nurseries/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Holiday Glass & Resin Suncatcher Class at Deep Creek Pottery",
+      "description": "Check out these beautiful holiday glass & resin suncatchers! There are 3 designs to choose from: a stocking, a candy cane and a tree. Click on the ticket link to choose your design. Only a limited number of each are available, so grab your tickets soon and join Deep Creek Pottery for a lovely afternoon of creating your one-of-a-kind holiday suncatcher.  Ages 12 and up welcome! Tickets are $40.00 each.  Tickets: square.link/u/n5DrlOPI  Deep Creek Pottery is now located at Market on 42, 2150 Friendsville Road, Friendsville, MD.",
+      "category": "Community",
+      "location": "Deep Creek Pottery – Friendsville",
+      "address": "Deep Creek Pottery – Friendsville, 2150 Friendsville Rd, Friendsville, MD, 21531, United States",
+      "town": "Friendsville",
+      "website": "https://deepcreektimes.com/event/holiday-glass-resin-suncatcher-class-at-deep-creek-pottery/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "11:00 AM – 1:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-453",
+      "sourceUrl": "https://deepcreektimes.com/event/holiday-glass-resin-suncatcher-class-at-deep-creek-pottery/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "FNB Bank Children's Christmas in Romney",
+      "description": "FNB Bank hosts its 86th annual Children’s Christmas on Saturday, Dec. 12, from 1 to 3 p.m. at its main office on High Street in Romney, WV.  It’s a longtime Christmas in Romney tradition for local kids, and it starts right after the Christmas in Romney Parade at noon.  Get All the Details at ChristmasInRomney.com",
+      "category": "Holiday",
+      "location": "FNB Bank Main Office",
+      "address": "FNB Bank Main Office, High Street, Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/fnb-bank-childrens-christmas-in-romney/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "1:00 PM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-454",
+      "sourceUrl": "https://deepcreektimes.com/event/fnb-bank-childrens-christmas-in-romney/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Inflatable Costume Race in Romney",
+      "description": "Ready, set, waddle! Christmas in Romney is adding an Inflatable Costume Race to the holiday fun on Saturday, Dec. 12, at Taggart Hall in downtown Romney, WV. Check-in is at 2 p.m.  Pull on your funniest inflatable costume, round up your friends and race for a $100 gift card prize. Giant dinosaurs, blow-up Santas and anything in between are welcome, and spectators are encouraged to come cheer from the sidelines.  Make a day of it with the Christkindl Market from 9 a.m. to 3 p.m. and the Christmas in Romney Parade at noon.  Get All the Details at ChristmasInRomney.com",
+      "category": "Sports & Fitness",
+      "location": "Taggart Hall",
+      "address": "Taggart Hall, Romney, WV, 26757, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/inflatable-costume-race-in-romney/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community",
+        "Entertainment"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-455",
+      "sourceUrl": "https://deepcreektimes.com/event/inflatable-costume-race-in-romney/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Broadwater Benefit Dinner at Grace Community Church",
+      "description": "Broadwater Benefit Dinner at Grace Community Church. A community benefit dinner in loving memory of Doug Broadwater will be held Saturday, December 12 from 4:00 to 8:00 PM at Grace Community Church, 140 Main Street in Grantsville. Organizers invite the community to come together to honor Doug's memory and help with his final expenses. The taco and potato bar dinner includes seasoned ground beef, taco shells and tortillas, potatoes, rice, lettuce, tomatoes, cheese, sour cream, salsa and taco sauce, with water, lemonade and soda. Dine-in or takeout is available. Food, supply and monetary donations are being accepted. All proceeds will help the family with Doug's final expenses. Contacts: Ashley 301-338-0428, Heather 814-289-6137, Jennifer 301-746-2774.",
+      "category": "Community",
+      "location": "Grace Community Church (Grantsville)",
+      "address": "Grace Community Church (Grantsville), 140 Main Street, Grantsville, MD, 21536, United States",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/broadwater-benefit-dinner-at-grace-community-church/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "4:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "benefit",
+        "dinner"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-456",
+      "sourceUrl": "https://deepcreektimes.com/event/broadwater-benefit-dinner-at-grace-community-church/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Oakland Light Up Night",
+      "description": "Light Up Night caps off A Great Small Town Christmas in Downtown Oakland on Saturday, December 12, from 4:30 to 6:00 PM. The Christmas parade comes through downtown, followed by caroling and the community tree lighting.  Come early and make a day of it. Starting at 10 AM, kids can visit Santa, write letters to him, and enjoy Christmas stories and crafts, with hot cocoa stops around town and the Bakers Market in the Arts & Entertainment District.  Questions? Contact the town office at (301) 334-2691.",
+      "category": "Holiday",
+      "location": "Downtown Oakland",
+      "address": "Downtown Oakland, Oakland, MD, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/oakland-light-up-night/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "4:30 PM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-457",
+      "sourceUrl": "https://deepcreektimes.com/event/oakland-light-up-night/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Brianna Merkel at MoonShadow",
+      "description": "Brianna Merkel brings folk and bluegrass to MoonShadow Restaurant & Bar in McHenry on Saturday, December 12 at 7:00 PM. Real food, real music, real people.  Call (240) 442-5542 for reservations.",
+      "category": "Music",
+      "location": "MoonShadow",
+      "address": "MoonShadow, 145 Bumblebee Road, McHenry, MD, 21520, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/brianna-merkel-at-moonshadow/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "7:00 PM – 10:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Entertainment"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-458",
+      "sourceUrl": "https://deepcreektimes.com/event/brianna-merkel-at-moonshadow/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-459",
+      "type": "dated",
+      "name": "JG's Pub New Year's Eve Party",
+      "description": "New Year's Eve Party at JG's Pub Deep Creek Lake. Ring in the new year at 20:27 (8:27 PM) — champagne, hats, noisemakers, fun. Food and drinks.",
+      "category": "Holiday",
+      "location": "JG's Pub Deep Creek Lake, 18553 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1145136878295555/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "notes": "Ring in the new year at 20:27 (8:27 PM)",
+          "time": "4:00 PM"
+        }
+      ],
+      "tags": [
+        "new year's eve",
+        "party"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-460",
+      "type": "dated",
+      "name": "Cookies With Santa",
+      "description": "Cookies With Santa at Wisp Resort Mountain Park. Photo with Santa, ornament decorating, free cookie decorating with Trader's Coffee House, letter to the North Pole, The Polar Express showing at 1 PM, free movie popcorn, hot cocoa, Christmas vendors, 25% off Mountain Coaster rides all day.",
+      "category": "Holiday",
+      "location": "Wisp Resort Mountain Park, 296 Marsh Hill Rd, McHenry, MD 21541",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/2255824331956891/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "notes": "12:00–3:00 PM",
+          "time": "12:00 PM"
+        }
+      ],
+      "tags": [
+        "christmas",
+        "santa"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-462",
+      "type": "dated",
+      "name": "Resilient Families: Supporting Children's Mental Health",
+      "description": "Resilient Families: Supporting Children's Mental Health at Ruth Enlow Library. Maryland Wellness hosts a free, interactive Resilient Families workshop on supporting children's mental health on Wednesday, December 16 from 6:00 to 8:00 PM at Ruth Enlow Library, 6 N. 2nd St. Ext. in Oakland. The workshop is for parents, caregivers and trusted adults. Dinner is provided, participating adults receive a $25 incentive, and children ages 6 and up are welcome. Registration is via the QR code on the event flyer. The workshop is funded by the Garrett County Local Management Board. Maryland Wellness: mdwellness.org, 301-777-9600.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, 6 N. 2nd St. Ext., Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1533002075633807/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "notes": "6:00–8:00 PM",
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "workshop",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-463",
+      "type": "dated",
+      "name": "Christmas Trivia Night",
+      "description": "Christmas Trivia Night at the Lake House at New Germany State Park. Ranger Hannah hosts Christmas-themed trivia on Saturday, December 12 at 4:30 PM. Prizes for the winning individual or team, and free s'mores provided by the Friends of New Germany.",
+      "category": "Community",
+      "location": "Lake House at New Germany State Park, 11 McAndrews Hill Rd, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1870326414110720/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": "4:30 PM start, no end time stated",
+          "time": "4:30 PM"
+        }
+      ],
+      "tags": [
+        "christmas",
+        "trivia"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-464",
+      "type": "dated",
+      "name": "First Day Hike (1-mile) — Deep Creek Lake State Park",
+      "description": "First Day Hike at Deep Creek Lake State Park. Join the MCC team for a 1-mile scenic hike and learn about the history of Maryland's largest freshwater lake while enjoying the beautiful view of Deep Creek Lake. Meet at the Discovery Center prior to the 10:00 AM start on Friday, January 1. Dress for the weather. Restrooms and refreshments, including hot cocoa, at the Discovery Center, which will be open January 1.",
+      "category": "Outdoors & Nature",
+      "location": "Discovery Center, Deep Creek Lake State Park, 898 State Park Rd, Swanton, MD",
+      "address": null,
+      "town": "Swanton",
+      "website": "https://www.facebook.com/events/1207358105575744/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "notes": "1-mile scenic hike, meet at Discovery Center",
+          "time": "10:00 AM"
+        }
+      ],
+      "tags": [
+        "hike",
+        "outdoors"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-465",
+      "type": "dated",
+      "name": "First Day Hike (3-mile) — Deep Creek Lake State Park",
+      "description": "First Day Hike at Deep Creek Lake State Park. Three-mile guided hike through Beckman's Trail, learning the history of the Brant Coal mine, led by the MCC team. Meet at the Discovery Center before the 12:00 PM start on Friday, January 1. Warm refreshments at the Discovery Center afterwards. Winter clothing and sturdy footwear; leashed pets welcome. Trail is not accessible for wheelchairs or strollers; restrooms at the Discovery Center.",
+      "category": "Outdoors & Nature",
+      "location": "Discovery Center, Deep Creek Lake State Park, 898 State Park Rd, Swanton, MD",
+      "address": null,
+      "town": "Swanton",
+      "website": "https://www.facebook.com/events/4132867537006970/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "notes": "3-mile Beckman's Trail hike, meet at Discovery Center",
+          "time": "12:00 PM"
+        }
+      ],
+      "tags": [
+        "hike",
+        "outdoors"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-468",
+      "type": "dated",
+      "name": "Christmas PJ Party Pub Crawl",
+      "description": "Christmas PJ Party Pub Crawl — party bus making rounds between nine participating locations through 10 PM (named stops: Black Bear Tavern, Short Story Brewery, Firewater, Ace's Run, Greene Turtle, Honi Honi, Rowdy Rooster, JG's Pub). PJs encouraged. Proceeds benefit a local children's charity. Early bird tickets $25 by December 16; last-minute $35. Hosted by Lucas Miller and DCL Home Girl Katie Cantrell. Note: Chamber flyer lists 8 PM–12; event page shows 6–10 PM — check the event page for final times. Tickets: https://checkout.square.site/merchant/MLXRJRXYTYMW5/checkout/G5YOIBGYSVY6UTF752GX2AOP",
+      "category": "Holiday",
+      "location": "9 participating locations, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/3019479631744681",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "notes": "Flyer lists 8 PM–12; event page 6–10 PM",
+          "time": "6:00 PM – 10:00 PM"
+        }
+      ],
+      "tags": [
+        "pub crawl",
+        "christmas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-469",
+      "type": "dated",
+      "name": "Jason McDonald at Black Bear Tavern",
+      "description": "Jason McDonald live at Black Bear Tavern, Saturday, December 12, 6–9 PM. Live entertainment with no door charge.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD 21541",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/2333530030734616/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "6:00 PM",
+          "notes": "6–9 PM. No door charge."
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-470",
+      "type": "dated",
+      "name": "Nick Savage at The Rowdy Rooster",
+      "description": "Nick Savage live at The Rowdy Rooster Bar & Grille, Saturday, December 12, 5–8 PM. Never a cover charge.",
+      "category": "Music",
+      "location": "The Rowdy Rooster Bar & Grille, 17869 Garrett Hwy, Ste A, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1515988093806032/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "time": "5:00 PM",
+          "notes": "5–8 PM. Never a cover charge."
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-471",
+      "type": "dated",
+      "name": "Customer Appreciation & Ugly Sweater Night at The Rowdy Rooster",
+      "description": "Customer Appreciation & Ugly Sweater Night at The Rowdy Rooster, Monday, December 14, 6–9 PM. DJ, complimentary appetizers and drink specials; prizes for the ugliest store-bought or homemade sweater.",
+      "category": "Music",
+      "location": "The Rowdy Rooster Bar & Grille, 17869 Garrett Hwy, Ste A, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1480116410285278/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "time": "6:00 PM",
+          "notes": "6–9 PM. DJ, complimentary appetizers, drink specials."
+        }
+      ],
+      "tags": [
+        "ugly sweater",
+        "customer appreciation"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-472",
+      "type": "dated",
+      "name": "Zumba with Kendall at Cosmic Studios",
+      "description": "Zumba with Kendall, Mondays at 6:30 PM at Cosmic Studios (new location for this class), 452 Weber Rd, Oakland. Winter 2027 session, January 3 – February 28, 2027. Register online at dothejitterbug.com; classes limited to 6 students; class packs available.",
+      "category": "Community",
+      "location": "Cosmic Studios, 452 Weber Rd, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1169383215481433/1169383222148099/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027",
+          "time": null
+        }
+      ],
+      "tags": [
+        "fitness",
+        "classes"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-473",
+      "type": "dated",
+      "name": "Warm Yoga with Sydney at Jitterbug Movement Studio",
+      "description": "Warm Yoga with Sydney, Tuesdays at 5:30 PM at Jitterbug Movement Studio, 208 S. 2nd Street, Oakland. Brand new class — flowing vinyasa-style, gently heated. Winter 2027 session, January 3 – February 28, 2027. Register online at dothejitterbug.com; classes limited to 6 students; class packs available.",
+      "category": "Community",
+      "location": "Jitterbug Movement Studio, 208 S. 2nd Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1700704131410605/1700704141410604/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027",
+          "time": null
+        }
+      ],
+      "tags": [
+        "fitness",
+        "classes"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-474",
+      "type": "dated",
+      "name": "Zumba with Kendall at Jitterbug Movement Studio",
+      "description": "Zumba with Kendall, Thursdays at 8:00 AM at Jitterbug Movement Studio, 208 S. 2nd Street, Oakland. Winter 2027 session, January 3 – February 28, 2027. Register online at dothejitterbug.com; classes limited to 6 students; class packs available.",
+      "category": "Community",
+      "location": "Jitterbug Movement Studio, 208 S. 2nd Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1159870960303091/1159870963636424/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-07",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027",
+          "time": null
+        }
+      ],
+      "tags": [
+        "fitness",
+        "classes"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-475",
+      "type": "dated",
+      "name": "Adult Tap with Kendall at Jitterbug Movement Studio",
+      "description": "Adult Tap with Kendall, Sundays at 7:00 PM at Jitterbug Movement Studio, 208 S. 2nd Street, Oakland. Winter 2027 session, January 3 – February 28, 2027. Register online at dothejitterbug.com; classes limited to 6 students; class packs available.",
+      "category": "Community",
+      "location": "Jitterbug Movement Studio, 208 S. 2nd Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1516595456997876/1516595476997874/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027",
+          "time": null
+        }
+      ],
+      "tags": [
+        "fitness",
+        "classes"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-476",
+      "type": "dated",
+      "name": "Special Event at Ruth Enlow Library — Pirates, Poets, & Scribes",
+      "description": "Pirates, Poets, & Scribes special event at Ruth Enlow Library in Oakland.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, 6 N 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1898468731279665/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-12",
+          "notes": null,
+          "time": "11:00 AM"
+        }
+      ],
+      "tags": [
+        "library"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 }
