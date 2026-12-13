@@ -6057,7 +6057,7 @@
       "address": "17781 Garrett Highway, Oakland, MD 21550",
       "phone": "301-387-6088",
       "website": "http://www.cabinfevermd.com/",
-      "description": "Indoor flea market and antique shopping on the Garrett Highway corridor. Multiple vendors selling vintage items, crafts, and collectibles. A good rainy-day browse on the way in or out of the lake area.",
+      "description": "Indoor flea market and antique shopping on the Garrett Highway corridor. Multiple vendors selling vintage items, crafts, and collectibles. A good rainy-day browse.",
       "lat": 39.4853557,
       "lng": -79.3500632,
       "price": null,
@@ -6092,7 +6092,9 @@
       "facebook": null,
       "email": null,
       "menuUrl": null,
-      "indoor": true
+      "indoor": true,
+      "businessType": "local",
+      "specialFeatures": null
     },
     {
       "id": "svc-014",
