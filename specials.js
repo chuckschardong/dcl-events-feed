@@ -245,6 +245,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-13"
     },
     {
+      "id": "spc-f4abbbbb49",
+      "listingId": "din-mch24",
+      "venue": "Last Chair Bar + Bistro",
+      "title": "Tuesday Burger & Beers",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "tue",
+          "date": null,
+          "title": "Tuesday Burger & Beers, 12-8 PM",
+          "time": "12–8 PM",
+          "price": null,
+          "notes": "Burgers and beers — no price stated on the site listing"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://deepcreeklake-tourism.netlify.app/events",
+      "sourceLabel": "deepcreeklake-tourism.netlify.app",
+      "status": "active",
+      "lastVerified": "2026-12-13"
+    },
+    {
       "id": "spc-5ff00aecf6",
       "listingId": "din-acc01",
       "venue": "MoonShadow",
