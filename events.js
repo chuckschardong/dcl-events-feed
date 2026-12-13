@@ -15712,6 +15712,764 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null
+    },
+    {
+      "type": "dated",
+      "name": "Friendsville Water System Public Forum",
+      "description": "The Town of Friendsville will hold a public forum on the Friendsville water system on Monday, Dec. 14, at 5:00 PM at the Friendsville Volunteer Fire & Rescue Department, 122 Walnut Street, Friendsville, according to a public notice from the Town of Friendsville.  Brandon Griffith, Utilities Division Chief with the Garrett County Department of Public Works, will give an update. Craig Umbel, Director of Environmental Health, will attend on behalf of the Garrett County Health Department. The Garrett County Commissioners will also attend.  The public is welcome, and residents will have an opportun",
+      "category": "Community",
+      "location": "Friendsville Volunteer Fire and Rescue Department",
+      "address": "Friendsville Volunteer Fire and Rescue Department, 122 Walnut Street Friendsville, MD, 21531, United States",
+      "town": "Friendsville",
+      "website": "https://deepcreektimes.com/event/friendsville-water-system-public-forum/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "time": "5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-478",
+      "sourceUrl": "https://deepcreektimes.com/event/friendsville-water-system-public-forum/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Creative Writer's Group",
+      "description": "Create your own world.  Join the Creative Writers Group presented by the Grantsville Library every second Monday of the month from 6:00 pm to 8:00 pm.  All are welcome.  Attendees will hear in-progress work read by area writers and are invited to bring their own work for constructive comments and gentle criticism.  There is no cost and writers can come and go as they wish.  For more information, contact Kim Lishia at 301-895-5298 ext. 0141 or email kim@relib.net.  Disclaimers: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation i",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Grantsville",
+      "address": "Ruth Enlow Library – Grantsville, 102 Parkside Drive, Grantsville, Maryland, 21536",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/creative-writers-group-3/2026-12-14/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "time": "6:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-479",
+      "sourceUrl": "https://deepcreektimes.com/event/creative-writers-group-3/2026-12-14/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Wrestling – Home vs. Allegany",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-wrestling-home-vs-allegany/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-14",
+          "time": "7:00 PM – 8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-480",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-wrestling-home-vs-allegany/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Girls Basketball - Home vs. Allegany",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-girls-basketball-home-vs-allegany/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-15",
+          "time": "5:30 PM – 7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-481",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-girls-basketball-home-vs-allegany/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-482",
+      "type": "dated",
+      "name": "Skate with Santa",
+      "description": "Skate with Santa",
+      "category": "Holiday",
+      "location": "JTF Ice Rink, 85 Hershberger Ln, Grantsville, MD 21536",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/2680688842450123/?event_time_id=2680688845783456",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "notes": null,
+          "time": "19:00"
+        },
+        {
+          "date": "2026-12-19",
+          "notes": null,
+          "time": "15:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-484",
+      "type": "dated",
+      "name": "JTF New Year's Eve Family Skate",
+      "description": "JTF New Year's Eve Family Skate",
+      "category": "Holiday",
+      "location": "JTF Ice Rink, 85 Hershberger Ln, Grantsville, MD 21536",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/940354615678232/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "notes": null,
+          "time": "19:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-485",
+      "type": "dated",
+      "name": "JTF Grantsville Winter Classic",
+      "description": "JTF Grantsville Winter Classic",
+      "category": "Other",
+      "location": "JTF Ice Rink, 85 Hershberger Ln, Grantsville, MD 21536",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1848045186466100/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "notes": null,
+          "time": "12:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-486",
+      "type": "dated",
+      "name": "Karaoke Night",
+      "description": "Karaoke Night",
+      "category": "Music",
+      "location": "Black Bear Tavern, 102 Fort McHenry Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1807097083708676/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "notes": null,
+          "time": "19:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-487",
+      "type": "dated",
+      "name": "Christmas Eve Karaoke",
+      "description": "Christmas Eve Karaoke",
+      "category": "Music",
+      "location": "Black Bear Tavern, 102 Fort McHenry Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1676278163987888/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "notes": null,
+          "time": "17:30"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-488",
+      "type": "dated",
+      "name": "NEW YEARS BASH",
+      "description": "NEW YEARS BASH",
+      "category": "Holiday",
+      "location": "Black Bear Tavern, 102 Fort McHenry Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/3210937635758563/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "notes": null,
+          "time": "19:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-489",
+      "type": "dated",
+      "name": "Ugly Sweater Party - Bring On the Snow!",
+      "description": "Ugly Sweater Party - Bring On the Snow!",
+      "category": "Other",
+      "location": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1709725497244281/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "notes": null,
+          "time": "16:30"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-490",
+      "type": "dated",
+      "name": "DelFest 2027",
+      "description": "DelFest 2027",
+      "category": "Other",
+      "location": "Allegany County Fairgrounds, Cumberland, MD",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/2013753209319684/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-05-27",
+          "notes": null,
+          "time": "16:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Spring"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-491",
+      "type": "dated",
+      "name": "Alive to Thrive West Virginia",
+      "description": "Alive to Thrive West Virginia",
+      "category": "Community",
+      "location": "Canaan Valley Resort, Davis, WV",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/1153105677477079/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-02",
+          "notes": null,
+          "time": "09:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-492",
+      "type": "dated",
+      "name": "The Band Memo",
+      "description": "The Band Memo",
+      "category": "Music",
+      "location": "Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1488578396745586/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "notes": null,
+          "time": "20:30"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-493",
+      "type": "dated",
+      "name": "Morrissey Blvd.",
+      "description": "Morrissey Blvd.",
+      "category": "Music",
+      "location": "Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/2324523248121984/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-11",
+          "notes": null,
+          "time": "20:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-494",
+      "type": "dated",
+      "name": "Driftwood",
+      "description": "Driftwood",
+      "category": "Music",
+      "location": "Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1681287457012436/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-12",
+          "notes": null,
+          "time": "20:30"
+        },
+        {
+          "date": "2027-02-13",
+          "notes": null,
+          "time": "20:30"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-496",
+      "type": "dated",
+      "name": "Sam Morrow",
+      "description": "Sam Morrow",
+      "category": "Music",
+      "location": "Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1798171628141941/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-19",
+          "notes": null,
+          "time": "20:30"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-497",
+      "type": "dated",
+      "name": "Caddyshack Ugly Sweater Party",
+      "description": "Ugly Sweater Party at Caddyshack.",
+      "category": "Other",
+      "location": "Caddyshack, 433 N Bradley Ln, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1888405118832876/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "notes": null,
+          "time": "5:00 PM"
+        }
+      ],
+      "tags": [
+        "ugly sweater"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-498",
+      "type": "dated",
+      "name": "Galley After Hours | 6pm - 7pm",
+      "description": "Galley After Hours pre-sale dinner, $28/person, 15 guests per hour.",
+      "category": "Food & Drink",
+      "location": "Blackwater Galley, 172 Spruce St, Thomas, WV",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/2603017920178072/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "notes": "$28 pre-sale only",
+          "time": "6:00 PM – 7:00 PM"
+        }
+      ],
+      "tags": [
+        "dinner"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-499",
+      "type": "dated",
+      "name": "Galley After Hours | 7pm - 8pm",
+      "description": "Galley After Hours pre-sale dinner, $28/person, 15 guests per hour.",
+      "category": "Food & Drink",
+      "location": "Blackwater Galley, 172 Spruce St, Thomas, WV",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/2733797677051995/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "notes": "$28 pre-sale only",
+          "time": "7:00 PM – 8:00 PM"
+        }
+      ],
+      "tags": [
+        "dinner"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-500",
+      "type": "dated",
+      "name": "Annual Krampus Knock",
+      "description": "Extended hours, Krampus sighting 4–7 PM, German specials.",
+      "category": "Food & Drink",
+      "location": "Brewery and the Beast, 418 S Main St, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/1221703813730460/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "notes": "Krampus sighting 4–7 PM",
+          "time": "11:00 AM – 7:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-501",
+      "type": "dated",
+      "name": "The 2027 Sparkly Ladies Night",
+      "description": "6th Annual Sparkly Ladies Night.",
+      "category": "Community",
+      "location": "Firewater Kitchen & Bar, Deep Creek Lake, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/2095882521229672/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-12",
+          "notes": null,
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "ladies night"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 };
