@@ -16470,6 +16470,78 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "FREE Quit Now Class!",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/free-quit-now-class/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "time": "10:00 AM – 10:50 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-502",
+      "sourceUrl": "https://deepcreektimes.com/event/free-quit-now-class/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Bowling – Away vs. Allegany",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/bowling-away-vs-allegany/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "time": "3:15 PM – 5:15 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-503",
+      "sourceUrl": "https://deepcreektimes.com/event/bowling-away-vs-allegany/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 }
