@@ -643,6 +643,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-13"
     },
     {
+      "id": "spc-3437ce9c45",
+      "listingId": "act-mch03",
+      "venue": "The Greene Turtle",
+      "title": "Tuesday Wings",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "tue",
+          "date": null,
+          "title": "$10 bone-in wings (10pc) + $2 domestic pints",
+          "time": null,
+          "price": null,
+          "notes": "All day, dine-in only. Flavors from Blazing Hot to Honey Old Bay."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/reel/1674964567693740",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-13"
+    },
+    {
       "id": "spc-e4d5353ed9",
       "listingId": "din-grn02",
       "venue": "The Mountain Grape Tavern",
