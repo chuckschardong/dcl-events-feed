@@ -10900,6 +10900,20 @@ window.HUB_DATA={
         "bookingUrl": null,
         "emoji": "🏊"
       }
+    },
+    {
+      "id": "din-mul04",
+      "category": "dining",
+      "subcategory": "Fast Food",
+      "name": "Mt Top Convenience",
+      "status": "open",
+      "town": "Multiple",
+      "address": "16105 Appalachian Hwy, Thomas, WV 26292",
+      "phone": "304-463-4515",
+      "description": "tbd",
+      "sponsor": {
+        "tier": "free"
+      }
     }
   ]
 };
