@@ -11660,6 +11660,17 @@ window.HUB_DATA={
         "tier": "free"
       },
       "lastVerified": null
+    },
+    {
+      "id": "din-tw1102",
+      "category": "dining",
+      "name": "Blackwater Galley",
+      "status": "open",
+      "town": "Thomas",
+      "address": "172 Spruce St",
+      "phone": "681-228-9013",
+      "website": "https://blackwatergalley.com",
+      "description": "Veteran-owned breakfast and lunch spot in the historic Milkint Building in Thomas, opened May 2026. Built around local ingredients, with gluten-free, vegan and vegetarian options and a nod to the Blackwater 100 racing history. Open Friday–Sunday, 7am–2pm. Spruce St is one-way, so circle back if you miss it."
     }
   ]
 };
