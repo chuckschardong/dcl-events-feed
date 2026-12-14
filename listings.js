@@ -11693,7 +11693,22 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairRestroom": true,
         "wheelchairSeating": true
-      }
+      },
+      "subcategory": "Bar & Grill",
+      "type": "Restaurant",
+      "facebook": "https://www.facebook.com/BlackwaterGalley",
+      "email": null,
+      "price": null,
+      "outsideArea": true,
+      "indoor": true,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     }
   ]
 };
