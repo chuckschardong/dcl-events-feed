@@ -1908,7 +1908,7 @@ window.HUB_DATA={
       "name": "The Rolling Pin Bakery",
       "type": "Bakery / Deli",
       "town": "Accident",
-      "address": "203 N Main St",
+      "address": "414 S Main St, Accident, MD 21520",
       "phone": "301-746-8500",
       "website": "https://www.facebook.com/profile.php?id=100063535514663",
       "description": "Homemade bakery and deli items.",
@@ -2508,10 +2508,6 @@ window.HUB_DATA={
       "features": {
         "boatAccessible": false
       },
-      "ratings": {
-        "google": 4.7,
-        "googleCount": 98
-      },
       "status": "closed",
       "hours": "Monday: 6:00 AM – 9:00 PM | Tuesday: 6:00 AM – 9:00 PM | Wednesday: 6:00 AM – 9:00 PM | Thursday: 6:00 AM – 9:00 PM | Friday: 6:00 AM – 9:00 PM | Saturday: 6:00 AM – 9:00 PM | Sunday: 6:00 AM – 9:00 PM",
       "seasonalDates": null,
@@ -2520,7 +2516,6 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "googleBusiness": "https://maps.google.com/?cid=15957543730578813339",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
@@ -2657,7 +2652,7 @@ window.HUB_DATA={
       "name": "Cove Creek Lodge",
       "type": "Upscale Boutique Hotel",
       "town": "McHenry",
-      "address": "Deep Creek Lake area, McHenry, MD 21541",
+      "address": "19638 Garrett Hwy, Oakland, MD 21550",
       "phone": "240-215-3589",
       "website": "https://covecreekdcl.com",
       "description": "The area's first upscale lakeside boutique hotel. Modern luxury design, pet-friendly, and newly opened with outstanding early reviews.",
@@ -2932,8 +2927,6 @@ window.HUB_DATA={
         "boatDock": false
       },
       "ratings": {
-        "google": 4.2,
-        "googleCount": 240,
         "tripadvisor": 4.2,
         "tripadvisorCount": 142
       },
@@ -2945,7 +2938,6 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "googleBusiness": "https://maps.google.com/?cid=10006493000529561609",
       "facebook": null,
       "email": null,
       "menuUrl": null,
@@ -3385,9 +3377,7 @@ window.HUB_DATA={
       },
       "ratings": {
         "tripadvisor": 3.2,
-        "tripadvisorCount": 19,
-        "google": 4.3,
-        "googleCount": 9
+        "tripadvisorCount": 19
       },
       "status": "closed",
       "hours": null,
@@ -3398,7 +3388,6 @@ window.HUB_DATA={
         "tier": "free"
       },
       "outsideArea": false,
-      "googleBusiness": "https://maps.google.com/?cid=3909812447830681796",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
@@ -4666,8 +4655,8 @@ window.HUB_DATA={
       "status": "open",
       "town": "McHenry",
       "address": "8602 Gorman Rd, Oakland, MD 21550",
-      "website": "https://www.gogogelato.com",
-      "hours": "Monday: Closed | Tuesday: Closed | Wednesday: Closed | Thursday: 5:00 – 10:00 PM | Friday: 5:00 – 11:00 PM | Saturday: 5:00 – 11:00 PM | Sunday: 5:00 – 9:00 PM",
+      "website": null,
+      "hours": null,
       "cuisines": [
         "Ice Cream"
       ],
@@ -5680,7 +5669,7 @@ window.HUB_DATA={
       "type": "Grocery",
       "town": "Oakland",
       "address": "406 Weber Road, Oakland, MD 21550",
-      "phone": "301-334-4411",
+      "phone": null,
       "website": "https://browningsfoodland.com",
       "description": "Oakland-area grocery store with a full selection of fresh produce, meats, and everyday staples. Good option when heading through downtown Oakland.",
       "lat": 39.400085,
@@ -5695,10 +5684,6 @@ window.HUB_DATA={
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "ratings": {
-        "google": 4.3,
-        "googleCount": 540
-      },
       "status": "closed",
       "hours": "Monday: 7:00 AM – 9:00 PM | Tuesday: 7:00 AM – 9:00 PM | Wednesday: 7:00 AM – 9:00 PM | Thursday: 7:00 AM – 9:00 PM | Friday: 7:00 AM – 9:00 PM | Saturday: 7:00 AM – 9:00 PM | Sunday: 7:00 AM – 9:00 PM",
       "seasonalDates": null,
@@ -5707,7 +5692,6 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "googleBusiness": "https://maps.google.com/?cid=1051936646648425635",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
@@ -6949,7 +6933,7 @@ window.HUB_DATA={
       "phone": "301-697-3058",
       "address": "2474 Chestnut Ridge Rd , Grantsville, MD 21536",
       "website": null,
-      "hours": "Monday: 6:00 AM – 11:00 PM | Tuesday: 6:00 AM – 11:00 PM | Wednesday: 6:00 AM – 11:00 PM | Thursday: 6:00 AM – 11:00 PM | Friday: 6:00 AM – 11:00 PM | Saturday: 6:00 AM – 11:00 PM | Sunday: 6:00 AM – 11:00 PM",
+      "hours": null,
       "features": {
         "outdoorSeating": true,
         "servesBeer": true,
@@ -7760,9 +7744,9 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "phone": "301-387-2574",
-      "website": "https://www.mcdonalds.com/us/en-us/location/MD/OAKLAND/19549-GARRETT-HWY/17262.html?cid=RF:YXT:GMB::Clicks",
-      "hours": "Monday: 6:00 AM – 10:00 PM | Tuesday: 6:00 AM – 10:00 PM | Wednesday: 6:00 AM – 10:00 PM | Thursday: 6:00 AM – 10:00 PM | Friday: 6:00 AM – 11:00 PM | Saturday: 6:00 AM – 11:00 PM | Sunday: 6:00 AM – 10:00 PM",
+      "phone": "301-334-3302",
+      "website": null,
+      "hours": null,
       "cuisines": [
         "Fast Food",
         "Breakfast",
@@ -7778,13 +7762,8 @@ window.HUB_DATA={
         ]
       },
       "priceLevel": "$",
-      "googleBusiness": "https://maps.google.com/?cid=6189977430658769221",
       "lat": 39.419944905222884,
       "lng": -79.4051383847704,
-      "ratings": {
-        "google": 3.5,
-        "googleCount": 759
-      },
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
