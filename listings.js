@@ -11316,7 +11316,23 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
-      }
+      },
+      "type": "Seasonal",
+      "facebook": null,
+      "email": null,
+      "hours": null,
+      "price": null,
+      "indoor": false,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "seasons": [],
+      "image": null,
+      "imageCredit": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "att-acc01",
@@ -11328,7 +11344,7 @@ window.HUB_DATA={
       "website": "https://deepcreeklions.org",
       "subcategory": "Parks & Nature",
       "description": "Community park run by the Deep Creek Lake Lions Club: pavilions, playground, softball field, dog park, trails and the Meshach Browning History Center. Pavilions can be rented for events.",
-      "phone": "(301) 387-5563",
+      "phone": "301-387-5563",
       "hours": "Monday: 8:00 AM – 9:00 PM | Tuesday: 8:00 AM – 9:00 PM | Wednesday: 8:00 AM – 9:00 PM | Thursday: 8:00 AM – 9:00 PM | Friday: 8:00 AM – 9:00 PM | Saturday: 8:00 AM – 9:00 PM | Sunday: 8:00 AM – 9:00 PM",
       "features": {
         "dogFriendly": true
@@ -11344,7 +11360,22 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairRestroom": true
-      }
+      },
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "indoor": false,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "seasons": [],
+      "image": null,
+      "imageCredit": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "att-acc02",
@@ -11368,7 +11399,23 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairRestroom": true
-      }
+      },
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "hours": null,
+      "price": null,
+      "indoor": true,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "seasons": [],
+      "image": null,
+      "imageCredit": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "att-grn02",
@@ -11393,7 +11440,23 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairRestroom": true
-      }
+      },
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "indoor": false,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "seasons": [],
+      "image": null,
+      "imageCredit": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "att-oak09",
@@ -11418,7 +11481,23 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairRestroom": true
-      }
+      },
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "indoor": true,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "seasons": [],
+      "image": null,
+      "imageCredit": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-mch14",
@@ -11442,7 +11521,20 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
-      }
+      },
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "indoor": true,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-oak07",
@@ -11453,7 +11545,7 @@ window.HUB_DATA={
       "address": "208 S 2nd St",
       "subcategory": "Fitness",
       "description": "Dance and movement studio in downtown Oakland offering classes and community events.",
-      "phone": "(443) 742-4059",
+      "phone": "443-742-4059",
       "website": "http://dothejitterbug.com/",
       "hours": "Monday: 5:30 – 6:30 PM | Tuesday: 5:30 – 6:30 PM | Wednesday: 5:30 – 6:30 PM | Thursday: 8:00 – 9:00 AM, 5:30 – 6:30 PM | Friday: Closed | Saturday: Closed | Sunday: 7:00 – 8:00 PM",
       "googleBusiness": "https://maps.google.com/?cid=6291238673692318294",
@@ -11467,7 +11559,20 @@ window.HUB_DATA={
         "wheelchairParking": true,
         "wheelchairRestroom": true,
         "wheelchairSeating": true
-      }
+      },
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "indoor": true,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "din-dwv01",
@@ -11501,7 +11606,20 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
-      }
+      },
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "indoor": true,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "act-dwv01",
@@ -11524,7 +11642,24 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
-      }
+      },
+      "subcategory": null,
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "indoor": false,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "seasons": [],
+      "image": null,
+      "imageCredit": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     }
   ]
 };
