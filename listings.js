@@ -10907,10 +10907,10 @@ window.HUB_DATA={
       "subcategory": "Fast Food",
       "name": "Mt Top Convenience",
       "status": "open",
-      "town": "Multiple",
+      "town": "Thomas",
       "address": "16105 Appalachian Hwy, Thomas, WV 26292",
       "phone": "304-463-4515",
-      "description": "tbd",
+      "description": "One-stop destination convenience store--gas/diesel, prepared food, liquor/beer, and pepperoni rolls!",
       "sponsor": {
         "tier": "free"
       },
@@ -10930,7 +10930,16 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairRestroom": true
-      }
+      },
+      "type": "Convenience",
+      "facebook": "https://www.facebook.com/mttopconvenience/",
+      "email": null,
+      "price": 1,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "lastVerified": null
     }
   ]
 };
