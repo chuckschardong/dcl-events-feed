@@ -10982,6 +10982,61 @@
       "phone": "301-338-2490",
       "website": "https://1812brewery.com",
       "description": "Western Maryland's first farm brewery, in an 1812 barn on a family farm outside Cumberland. Live music, food trucks and outdoor seating in warm weather."
+    },
+    {
+      "id": "svc-oak05",
+      "category": "services",
+      "name": "Ruth Enlow Library – Oakland",
+      "status": "open",
+      "town": "Oakland",
+      "address": "6 N 2nd St",
+      "phone": "301-334-3996",
+      "website": "https://www.relib.net/oakland",
+      "description": "Main branch of Garrett County's public library. Story times, clubs, crafts and free events for all ages; public computers and meeting rooms."
+    },
+    {
+      "id": "svc-grn02",
+      "category": "services",
+      "name": "Ruth Enlow Library – Grantsville",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "102 Parkview Drive",
+      "phone": "301-895-5298",
+      "website": "https://www.relib.net/grantsville",
+      "description": "Grantsville branch of the county library. Weekly clubs, games and story times; public computers and a meeting room."
+    },
+    {
+      "id": "svc-acc02",
+      "category": "services",
+      "name": "Ruth Enlow Library – Accident",
+      "status": "open",
+      "town": "Accident",
+      "address": "106 S North St",
+      "phone": "301-746-8792",
+      "website": "https://www.relib.net/accident",
+      "description": "Accident branch of the county library. Book clubs, story times and community events."
+    },
+    {
+      "id": "svc-fri03",
+      "category": "services",
+      "name": "Ruth Enlow Library – Friendsville",
+      "status": "open",
+      "town": "Friendsville",
+      "address": "315 Chestnut St",
+      "phone": "301-746-5663",
+      "website": "https://www.relib.net/friendsville",
+      "description": "Friendsville branch of the county library. Temporarily at the Friendsville Senior Center, 947 Community Drive."
+    },
+    {
+      "id": "svc-oak06",
+      "category": "services",
+      "name": "Oakland Community Center",
+      "status": "open",
+      "town": "Oakland",
+      "address": "14 N 8th St",
+      "phone": "301-334-2691",
+      "website": "https://www.oaklandmd.gov/community-center",
+      "description": "Town of Oakland's community center in the former Armory. Gym, conference room, indoor walking (6 AM to 2 PM daily) and pickleball; hosts community events and holiday shows."
     }
   ]
 }
