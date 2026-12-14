@@ -16542,6 +16542,182 @@ window.HUB_EVENTS = {
       "id": "evt-503",
       "sourceUrl": "https://deepcreektimes.com/event/bowling-away-vs-allegany/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-504",
+      "type": "dated",
+      "name": "The Chuck Wagon Gang in Concert at Maple Glen Church",
+      "description": "Live in concert, free admission.",
+      "category": "Music",
+      "location": "Maple Glen Church, 74 Maple Glen Drive, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/3931073527033018/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "notes": "Free, free-will offering",
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-505",
+      "type": "dated",
+      "name": "Holiday Trivia Night at The Mountain Grape Tavern",
+      "description": "One more round of Trivia with Thomas before the holidays. Venue post states no trivia start time; listed during Wednesday open hours 11 AM–8 PM. Community listing shared by Deep Creek Lake Tourism. This event is hosted by The Mountain Grape Tavern — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "The Mountain Grape Tavern, 130 Casselman Road, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1170534618710859/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "time": "11:00 AM"
+        }
+      ],
+      "tags": [
+        "community",
+        "trivia"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-506",
+      "type": "dated",
+      "name": "New Year's Eve at The Mountain Grape Tavern",
+      "description": "Dinner seating 5–9 PM, DJ Dual Harmony 7–9 PM, Karaoke 9–11 PM, sparkling wine toast at midnight. Party favors, free midnight champagne toast. Reservations encouraged. Community listing shared by Deep Creek Lake Tourism. This event is hosted by The Mountain Grape Tavern — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Holiday",
+      "location": "The Mountain Grape Tavern, 130 Casselman Road, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/4597159853855096/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "5:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "new year's eve"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-507",
+      "type": "dated",
+      "name": "New Year's Day Brunch at The Mountain Grape Tavern",
+      "description": "New Year's Day brunch buffet noon–4 PM: made-to-order omelette station, French toast bar, bacon, sausage, minted fruit salad, coffee and tea, Bloody Mary bar. Regular dinner menu from 4 PM. Reservations encouraged. Community listing shared by Deep Creek Lake Tourism. This event is hosted by The Mountain Grape Tavern — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Food & Drink",
+      "location": "The Mountain Grape Tavern, 130 Casselman Road, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1129571536565217/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "12:00 PM"
+        }
+      ],
+      "tags": [
+        "food",
+        "brunch"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Chorus - Concert - Cafe",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/chorus-concert-cafe/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "time": "5:30 PM – 7:15 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-508",
+      "sourceUrl": "https://deepcreektimes.com/event/chorus-concert-cafe/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 };
