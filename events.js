@@ -263,8 +263,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": null,
       "phone": null,
-      "lat": 39.408,
-      "lng": -79.388,
+      "lat": 39.5568404,
+      "lng": -79.3502462,
       "schedule": {
         "frequency": "annual",
         "dayOfWeek": "Saturday",
@@ -472,8 +472,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": null,
       "phone": null,
-      "lat": 39.408,
-      "lng": -79.388,
+      "lat": 39.5568404,
+      "lng": -79.3502462,
       "schedule": null,
       "dates": [
         {
@@ -2985,8 +2985,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1158432420500498/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5568404,
+      "lng": -79.3502462,
       "schedule": null,
       "dates": [
         {
@@ -3499,8 +3499,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1801425421106333/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -3533,8 +3533,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1875366776813582/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -3678,8 +3678,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1123174943835129/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -4011,8 +4011,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1452105976446024/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -4047,8 +4047,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/2326231278167922/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -5721,8 +5721,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/969012555997688/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -6896,8 +6896,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://business.visitdeepcreek.com/events/details/the-light-of-christmas-light-show-47552",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.408428099999995,
+      "lng": -79.39946739999999,
       "schedule": null,
       "dates": [
         {
@@ -10469,8 +10469,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/1885502335734609/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -10505,8 +10505,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/3610589409117074/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -10546,8 +10546,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/1461823505454228/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -10618,8 +10618,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/1758901585661881/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -10654,8 +10654,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/1016270481541509/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -10690,8 +10690,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/2735972726872668/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -10768,8 +10768,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/1155609090780397/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -10804,8 +10804,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/1140579198872199/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -11765,8 +11765,8 @@ window.HUB_EVENTS = {
       "town": "Grantsville",
       "website": "https://www.facebook.com/events/1886387509199546/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.699517400000005,
+      "lng": -79.1564925,
       "schedule": null,
       "dates": [
         {
@@ -12279,8 +12279,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2588295218341988/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.408428099999995,
+      "lng": -79.39946739999999,
       "schedule": null,
       "dates": [
         {
@@ -12500,8 +12500,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1101013229604439/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.408428099999995,
+      "lng": -79.39946739999999,
       "schedule": null,
       "dates": [
         {
@@ -13043,8 +13043,8 @@ window.HUB_EVENTS = {
       "town": "Cumberland",
       "website": "https://www.facebook.com/events/1170333989031047/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
       "schedule": null,
       "dates": [
         {
@@ -13080,8 +13080,8 @@ window.HUB_EVENTS = {
       "town": "Cumberland",
       "website": "https://www.facebook.com/events/1156114633797984/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
       "schedule": null,
       "dates": [
         {
@@ -13117,8 +13117,8 @@ window.HUB_EVENTS = {
       "town": "Cumberland",
       "website": "https://www.facebook.com/events/3009020939457740/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
       "schedule": null,
       "dates": [
         {
@@ -13153,8 +13153,8 @@ window.HUB_EVENTS = {
       "town": "Cumberland",
       "website": "https://www.facebook.com/events/1634689631407024/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
       "schedule": null,
       "dates": [
         {
@@ -13189,8 +13189,8 @@ window.HUB_EVENTS = {
       "town": "Cumberland",
       "website": "https://www.facebook.com/events/1460707956228722/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
       "schedule": null,
       "dates": [
         {
@@ -13226,8 +13226,8 @@ window.HUB_EVENTS = {
       "town": "Cumberland",
       "website": "https://www.facebook.com/events/2468057670632832/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
       "schedule": null,
       "dates": [
         {
@@ -13263,8 +13263,8 @@ window.HUB_EVENTS = {
       "town": "Cumberland",
       "website": "https://www.facebook.com/events/2240787243481087/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
       "schedule": null,
       "dates": [
         {
@@ -13299,8 +13299,8 @@ window.HUB_EVENTS = {
       "town": "Cumberland",
       "website": "https://www.facebook.com/events/29913966038210055/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
       "schedule": null,
       "dates": [
         {
@@ -13335,8 +13335,8 @@ window.HUB_EVENTS = {
       "town": "Cumberland",
       "website": "https://www.facebook.com/events/2234711680419285/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
       "schedule": null,
       "dates": [
         {
@@ -13734,8 +13734,8 @@ window.HUB_EVENTS = {
       "town": "Oakland, MD",
       "website": "https://www.facebook.com/events/2139428916934366/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.408428099999995,
+      "lng": -79.39946739999999,
       "schedule": null,
       "dates": [
         {
@@ -14863,8 +14863,8 @@ window.HUB_EVENTS = {
       "town": "Cumberland",
       "website": "https://www.facebook.com/events/2047130489578913/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
       "schedule": null,
       "dates": [
         {
@@ -16034,8 +16034,8 @@ window.HUB_EVENTS = {
       "town": "Grantsville",
       "website": "https://www.facebook.com/events/2680688842450123/?event_time_id=2680688845783456",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.699517400000005,
+      "lng": -79.1564925,
       "schedule": null,
       "dates": [
         {
@@ -16073,8 +16073,8 @@ window.HUB_EVENTS = {
       "town": "Grantsville",
       "website": "https://www.facebook.com/events/940354615678232/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.699517400000005,
+      "lng": -79.1564925,
       "schedule": null,
       "dates": [
         {
@@ -16107,8 +16107,8 @@ window.HUB_EVENTS = {
       "town": "Grantsville",
       "website": "https://www.facebook.com/events/1848045186466100/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.699517400000005,
+      "lng": -79.1564925,
       "schedule": null,
       "dates": [
         {
@@ -16340,8 +16340,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/1488578396745586/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -16374,8 +16374,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/2324523248121984/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -16408,8 +16408,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/1681287457012436/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
@@ -16447,8 +16447,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/1798171628141941/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "schedule": null,
       "dates": [
         {
