@@ -10959,7 +10959,27 @@ window.HUB_DATA={
       "town": "Grantsville",
       "address": "85 Hershberger Ln",
       "website": "https://jtf1.com",
-      "description": "Outdoor ice rink under a pavilion in Grantsville Town Park, open from the weekend before Thanksgiving to Presidents' Day. Public skates, learn-to-skate sessions and party rentals; skates, helmets and skate aids for rent. Closed Wednesdays, Thanksgiving and Christmas."
+      "description": "Outdoor ice rink under a pavilion in Grantsville Town Park, open from the weekend before Thanksgiving to Presidents' Day. Public skates, learn-to-skate sessions and party rentals; skates, helmets and skate aids for rent. Closed Wednesdays, Thanksgiving and Christmas.",
+      "subcategory": "Family Fun",
+      "type": "Outdoor",
+      "phone": null,
+      "facebook": null,
+      "email": null,
+      "googleBusiness": null,
+      "hours": null,
+      "price": null,
+      "lat": null,
+      "lng": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "seasons": [],
+      "image": null,
+      "imageCredit": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "din-tw101",
@@ -10970,7 +10990,24 @@ window.HUB_DATA={
       "address": "96 East Ave",
       "phone": "304-463-4040",
       "website": "https://purplefiddle.com",
-      "description": "Family-friendly music venue, bar and deli in the old DePollo General Store in historic Thomas, WV. Touring bands every weekend and always on Friday and Saturday nights."
+      "description": "Family-friendly music venue, bar and deli in the old DePollo General Store in historic Thomas, WV. Touring bands every weekend and always on Friday and Saturday nights.",
+      "subcategory": "Restaurant",
+      "type": "Bar",
+      "facebook": null,
+      "email": null,
+      "googleBusiness": null,
+      "hours": null,
+      "price": null,
+      "lat": null,
+      "lng": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "din-cmd01",
@@ -10981,7 +11018,23 @@ window.HUB_DATA={
       "address": "13006 Mason Rd NE",
       "phone": "301-338-2490",
       "website": "https://1812brewery.com",
-      "description": "Western Maryland's first farm brewery, in an 1812 barn on a family farm outside Cumberland. Live music, food trucks and outdoor seating in warm weather."
+      "description": "Western Maryland's first farm brewery, in an 1812 barn on a family farm outside Cumberland. Live music, food trucks and outdoor seating in warm weather.",
+      "subcategory": "Brewery & Taproom",
+      "type": "Bar",
+      "facebook": null,
+      "email": null,
+      "googleBusiness": null,
+      "hours": null,
+      "price": null,
+      "lat": null,
+      "lng": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-oak05",
@@ -11004,7 +11057,21 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
-      }
+      },
+      "subcategory": "Public Library",
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "indoor": true,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-grn02",
@@ -11027,7 +11094,19 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
-      }
+      },
+      "subcategory": "Public Library",
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-acc02",
@@ -11050,7 +11129,21 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
-      }
+      },
+      "subcategory": "Public Library",
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "indoor": true,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-fri03",
@@ -11073,7 +11166,21 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
-      }
+      },
+      "subcategory": "Public Library",
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "indoor": true,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-oak06",
