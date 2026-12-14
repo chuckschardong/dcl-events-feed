@@ -441,7 +441,9 @@ window.HUB_EVENTS = {
         "Skiing",
         "Winter",
         "Resort",
-        "Opening Day"
+        "Opening Day",
+        "pulled",
+        "removal"
       ],
       "seasons": [
         "Winter"
@@ -453,7 +455,7 @@ window.HUB_EVENTS = {
       "status": "active",
       "lastVerified": null,
       "sourceUrl": null,
-      "sourceLabel": null
+      "sourceLabel": "Muse (Facebook)"
     },
     {
       "id": "evt-013",

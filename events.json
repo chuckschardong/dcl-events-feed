@@ -441,7 +441,9 @@
         "Skiing",
         "Winter",
         "Resort",
-        "Opening Day"
+        "Opening Day",
+        "pulled",
+        "removal"
       ],
       "seasons": [
         "Winter"
@@ -453,7 +455,7 @@
       "status": "active",
       "lastVerified": null,
       "sourceUrl": null,
-      "sourceLabel": null
+      "sourceLabel": "Muse (Facebook)"
     },
     {
       "id": "evt-013",
