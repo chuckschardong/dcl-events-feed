@@ -57,8 +57,8 @@
       "town": "McHenry",
       "website": "https://wispresort.com",
       "phone": "301-387-4911",
-      "lat": 39.585,
-      "lng": -79.379,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": {
         "frequency": "weekly",
         "dayOfWeek": "Friday & Saturday",
@@ -85,7 +85,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-003",
@@ -221,8 +222,8 @@
       "town": "McHenry",
       "website": "https://wispresort.com",
       "phone": "301-387-4911",
-      "lat": 39.585,
-      "lng": -79.379,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": {
         "frequency": "annual",
         "dayOfWeek": null,
@@ -248,7 +249,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-008",
@@ -427,8 +429,8 @@
       "town": "McHenry",
       "website": "https://wispresort.com",
       "phone": "301-387-4911",
-      "lat": 39.585,
-      "lng": -79.379,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -455,7 +457,8 @@
       "status": "active",
       "lastVerified": null,
       "sourceUrl": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-013",
@@ -512,8 +515,8 @@
       "town": "McHenry",
       "website": "https://wispresort.com",
       "phone": "301-387-4911",
-      "lat": 39.585,
-      "lng": -79.379,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -541,7 +544,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-015",
@@ -665,8 +669,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/lunch-learn-and-leave-a-legacy/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
       "schedule": null,
       "dates": [
         {
@@ -687,7 +691,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-019"
+      "id": "evt-019",
+      "venueId": "act-mch01"
     },
     {
       "type": "dated",
@@ -699,8 +704,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/tuesday-burger-beers-at-last-chair-bar-bistro/2026-11-10/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.556690499999995,
+      "lng": -79.3628506,
       "schedule": null,
       "dates": [
         {
@@ -723,7 +728,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-020"
+      "id": "evt-020",
+      "venueId": "din-mch24"
     },
     {
       "type": "dated",
@@ -769,8 +775,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/high-school-lullaby-red-carpet-event-at-garrett-8-cinemas/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5037346,
+      "lng": -79.3274002,
       "schedule": null,
       "dates": [
         {
@@ -792,7 +798,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-022"
+      "id": "evt-022",
+      "venueId": "act-oak02"
     },
     {
       "type": "dated",
@@ -804,8 +811,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/wedgie-wednesday/2026-11-11/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4147511,
+      "lng": -79.40293249999999,
       "schedule": null,
       "dates": [
         {
@@ -828,7 +835,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-023"
+      "id": "evt-023",
+      "venueId": "din-oak27"
     },
     {
       "type": "dated",
@@ -942,8 +950,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/wednesday-yuengs-wings-at-last-chair-bar-bistro/2026-11-11/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.556690499999995,
+      "lng": -79.3628506,
       "schedule": null,
       "dates": [
         {
@@ -966,7 +974,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-027"
+      "id": "evt-027",
+      "venueId": "din-mch24"
     },
     {
       "type": "dated",
@@ -1046,8 +1055,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/thursday-50-off-pizza-at-wisp-resort/2026-11-12/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -1070,7 +1079,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-030"
+      "id": "evt-030",
+      "venueId": "lod-spc02"
     },
     {
       "type": "dated",
@@ -1150,8 +1160,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/team-trivia-at-mountain-state-brewing-co-in-deep-creek-lake/2026-11-12/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5644479,
+      "lng": -79.3813426,
       "schedule": null,
       "dates": [
         {
@@ -1174,7 +1184,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-033"
+      "id": "evt-033",
+      "venueId": "din-mch03"
     },
     {
       "type": "dated",
@@ -1220,8 +1231,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/beyond-the-stage-presents-dear-evan-hansen/2026-11-13/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
       "schedule": null,
       "dates": [
         {
@@ -1243,7 +1254,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-035"
+      "id": "evt-035",
+      "venueId": "act-mch01"
     },
     {
       "type": "dated",
@@ -1596,8 +1608,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -1619,7 +1631,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak16"
     },
     {
       "id": "evt-050",
@@ -1989,8 +2002,8 @@
       "town": "Oakland",
       "website": "https://business.visitdeepcreek.com/events/details/live-music-with-andrew-tuck-at-the-green-room-11-14-2026-47532",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -2011,7 +2024,8 @@
       "lastVerified": null,
       "id": "evt-061",
       "sourceUrl": "https://business.visitdeepcreek.com/events/details/live-music-with-andrew-tuck-at-the-green-room-11-14-2026-47532",
-      "sourceLabel": "Visit Deep Creek"
+      "sourceLabel": "Visit Deep Creek",
+      "venueId": "din-oak16"
     },
     {
       "type": "dated",
@@ -2060,8 +2074,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/locals-night-at-dutchs-at-silvertree/2026-11-12/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5020264,
+      "lng": -79.318298,
       "schedule": null,
       "dates": [
         {
@@ -2086,7 +2100,8 @@
       "lastVerified": null,
       "id": "evt-063",
       "sourceUrl": "https://deepcreektimes.com/event/locals-night-at-dutchs-at-silvertree/2026-11-12/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-oak04"
     },
     {
       "type": "dated",
@@ -2172,8 +2187,8 @@
       "town": "McHenry",
       "website": "https://business.visitdeepcreek.com/events/details/5th-annual-classic-holiday-workshop-47305",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
       "schedule": null,
       "dates": [
         {
@@ -2194,7 +2209,8 @@
       "lastVerified": null,
       "id": "evt-066",
       "sourceUrl": "https://business.visitdeepcreek.com/events/details/5th-annual-classic-holiday-workshop-47305",
-      "sourceLabel": "Visit Deep Creek"
+      "sourceLabel": "Visit Deep Creek",
+      "venueId": "act-mch01"
     },
     {
       "type": "dated",
@@ -2206,8 +2222,8 @@
       "town": "McHenry",
       "website": "https://business.visitdeepcreek.com/events/details/the-most-wonderful-crime-of-the-year-47318",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -2228,7 +2244,8 @@
       "lastVerified": null,
       "id": "evt-067",
       "sourceUrl": "https://business.visitdeepcreek.com/events/details/the-most-wonderful-crime-of-the-year-47318",
-      "sourceLabel": "Visit Deep Creek"
+      "sourceLabel": "Visit Deep Creek",
+      "venueId": "lod-spc02"
     },
     {
       "type": "dated",
@@ -2314,8 +2331,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/winter-tree-id/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
       "schedule": null,
       "dates": [
         {
@@ -2340,7 +2357,8 @@
       "lastVerified": null,
       "id": "evt-071",
       "sourceUrl": "https://deepcreektimes.com/event/winter-tree-id/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-010"
     },
     {
       "type": "dated",
@@ -2461,8 +2479,8 @@
       "town": "Oakland",
       "website": "https://business.visitdeepcreek.com/events/details/free-gentle-yoga-at-the-green-room-at-11-30am-11-14-2026-44020",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": {
         "frequency": "weekly",
         "dayOfWeek": "Saturday",
@@ -2482,7 +2500,8 @@
       "lastVerified": null,
       "id": "evt-076",
       "sourceUrl": "https://business.visitdeepcreek.com/events/details/free-gentle-yoga-at-the-green-room-at-11-30am-11-14-2026-44020",
-      "sourceLabel": "Visit Deep Creek"
+      "sourceLabel": "Visit Deep Creek",
+      "venueId": "din-oak16"
     },
     {
       "type": "dated",
@@ -2494,8 +2513,8 @@
       "town": "Oakland",
       "website": "https://business.visitdeepcreek.com/events/details/a-very-flipside-christmas-list-party-47543",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4085527,
+      "lng": -79.408305,
       "schedule": null,
       "dates": [
         {
@@ -2516,7 +2535,8 @@
       "lastVerified": null,
       "id": "evt-077",
       "sourceUrl": "https://business.visitdeepcreek.com/events/details/a-very-flipside-christmas-list-party-47543",
-      "sourceLabel": "Visit Deep Creek"
+      "sourceLabel": "Visit Deep Creek",
+      "venueId": "svc-oak02"
     },
     {
       "id": "evt-078",
@@ -2529,8 +2549,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -2552,7 +2572,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak22"
     },
     {
       "type": "dated",
@@ -2564,8 +2585,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/trae-buckner-at-moonshadow/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -2591,7 +2612,8 @@
       "lastVerified": null,
       "id": "evt-079",
       "sourceUrl": "https://deepcreektimes.com/event/trae-buckner-at-moonshadow/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-080",
@@ -2604,8 +2626,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5606,
+      "lng": -79.35857,
       "schedule": null,
       "dates": [
         {
@@ -2625,7 +2647,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch05"
     },
     {
       "type": "dated",
@@ -2637,8 +2660,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/minor-fall-at-honi-honi-bar/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -2665,7 +2688,8 @@
       "lastVerified": null,
       "id": "evt-081",
       "sourceUrl": "https://deepcreektimes.com/event/minor-fall-at-honi-honi-bar/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-oak22"
     },
     {
       "id": "evt-082",
@@ -2678,8 +2702,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -2699,7 +2723,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-083",
@@ -2908,8 +2933,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/3578596958980339/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -2934,7 +2959,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-091",
@@ -2987,8 +3013,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/4214369622028911/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -3008,7 +3034,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-093",
@@ -3054,8 +3081,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1181010501129324/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5606,
+      "lng": -79.35857,
       "schedule": null,
       "dates": [
         {
@@ -3078,7 +3105,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch05"
     },
     {
       "id": "evt-096",
@@ -3134,8 +3162,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1145681197909847/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.51218074706197,
+      "lng": -79.30084357685652,
       "schedule": null,
       "dates": [
         {
@@ -3157,7 +3185,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "att-swa01"
     },
     {
       "id": "evt-099",
@@ -3279,8 +3308,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1508833254475559/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -3300,7 +3329,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-104",
@@ -3313,8 +3343,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1128247376588864/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -3335,7 +3365,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-105",
@@ -3348,8 +3379,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/3577959812375483/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5947827,
+      "lng": -79.3826784,
       "schedule": null,
       "dates": [
         {
@@ -3370,7 +3401,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-fri01"
     },
     {
       "id": "evt-106",
@@ -3383,8 +3415,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/3653037688193136/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -3404,7 +3436,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch07"
     },
     {
       "id": "evt-107",
@@ -3417,8 +3450,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1464619885619743/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4441646,
+      "lng": -79.54678729999999,
       "schedule": null,
       "dates": [
         {
@@ -3439,7 +3472,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mul02"
     },
     {
       "id": "evt-108",
@@ -3702,8 +3736,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1678452214002750/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -3722,7 +3756,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch07"
     },
     {
       "id": "evt-116",
@@ -3735,8 +3770,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/2671739029926459/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4752442,
+      "lng": -79.3326053,
       "schedule": null,
       "dates": [
         {
@@ -3759,7 +3794,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak08"
     },
     {
       "type": "dated",
@@ -3771,8 +3807,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/ugly-sweater-party-at-dutchs-at-silver-tree/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5020264,
+      "lng": -79.318298,
       "schedule": null,
       "dates": [
         {
@@ -3798,7 +3834,8 @@
       "lastVerified": null,
       "id": "evt-117",
       "sourceUrl": "https://deepcreektimes.com/event/ugly-sweater-party-at-dutchs-at-silver-tree/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-oak04"
     },
     {
       "id": "evt-118",
@@ -3811,8 +3848,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1660289249156093/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5606,
+      "lng": -79.35857,
       "schedule": null,
       "dates": [
         {
@@ -3833,7 +3870,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch05"
     },
     {
       "id": "evt-119",
@@ -3846,8 +3884,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/3615307811957088/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5606,
+      "lng": -79.35857,
       "schedule": null,
       "dates": [
         {
@@ -3868,7 +3906,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch05"
     },
     {
       "id": "evt-120",
@@ -3919,8 +3958,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/2349815572482565/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -3942,7 +3981,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch07"
     },
     {
       "id": "evt-122",
@@ -4022,8 +4062,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1632864831145392/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.588882,
+      "lng": -79.565997,
       "schedule": null,
       "dates": [
         {
@@ -4045,7 +4085,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mul01"
     },
     {
       "id": "evt-125",
@@ -4058,8 +4099,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1935729301125259/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.588882,
+      "lng": -79.565997,
       "schedule": null,
       "dates": [
         {
@@ -4081,7 +4122,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mul01"
     },
     {
       "id": "evt-126",
@@ -4165,8 +4207,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.66359944013847,
+      "lng": -79.40306234558535,
       "schedule": null,
       "dates": [
         {
@@ -4187,7 +4229,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-fri04"
     },
     {
       "id": "evt-132",
@@ -4200,8 +4243,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
       "schedule": null,
       "dates": [
         {
@@ -4222,7 +4265,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "att-010"
     },
     {
       "id": "evt-133",
@@ -4342,8 +4386,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/winter-job-fair-at-wisp-resort/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -4368,7 +4412,8 @@
       "lastVerified": null,
       "id": "evt-136",
       "sourceUrl": "https://deepcreektimes.com/event/winter-job-fair-at-wisp-resort/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "lod-spc02"
     },
     {
       "type": "dated",
@@ -4662,8 +4707,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/garrett-college-international-student-celebration-an-evening-abroad/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
       "schedule": null,
       "dates": [
         {
@@ -4686,7 +4731,8 @@
       "lastVerified": null,
       "id": "evt-145",
       "sourceUrl": "https://deepcreektimes.com/event/garrett-college-international-student-celebration-an-evening-abroad/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "act-mch01"
     },
     {
       "type": "dated",
@@ -5278,8 +5324,8 @@
       "town": "Accident",
       "website": "https://deepcreektimes.com/event/reading-buddies-at-hart-for-animals/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5738067,
+      "lng": -79.3346862,
       "schedule": null,
       "dates": [
         {
@@ -5302,7 +5348,8 @@
       "lastVerified": null,
       "id": "evt-162",
       "sourceUrl": "https://deepcreektimes.com/event/reading-buddies-at-hart-for-animals/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-016"
     },
     {
       "type": "dated",
@@ -5350,8 +5397,8 @@
       "town": "Swanton",
       "website": "https://deepcreektimes.com/event/deep-creek-lake-contractor-public-information-meeting/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.51451547674581,
+      "lng": -79.30217375582559,
       "schedule": null,
       "dates": [
         {
@@ -5375,7 +5422,8 @@
       "lastVerified": null,
       "id": "evt-164",
       "sourceUrl": "https://deepcreektimes.com/event/deep-creek-lake-contractor-public-information-meeting/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-001"
     },
     {
       "type": "dated",
@@ -5457,8 +5505,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/furs-feathers-and-skulls/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
       "schedule": null,
       "dates": [
         {
@@ -5482,7 +5530,8 @@
       "lastVerified": null,
       "id": "evt-167",
       "sourceUrl": "https://deepcreektimes.com/event/furs-feathers-and-skulls/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-010"
     },
     {
       "type": "dated",
@@ -5494,8 +5543,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/ghost-stories/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
       "schedule": null,
       "dates": [
         {
@@ -5520,7 +5569,8 @@
       "lastVerified": null,
       "id": "evt-168",
       "sourceUrl": "https://deepcreektimes.com/event/ghost-stories/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-010"
     },
     {
       "type": "dated",
@@ -5569,8 +5619,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/4738774513021423/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5037346,
+      "lng": -79.3274002,
       "schedule": null,
       "dates": [
         {
@@ -5594,7 +5644,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "act-oak02"
     },
     {
       "id": "evt-171",
@@ -5607,8 +5658,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1591399896349293/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4606825,
+      "lng": -79.3393212,
       "schedule": null,
       "dates": [
         {
@@ -5628,7 +5679,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak215"
     },
     {
       "id": "evt-172",
@@ -5675,8 +5727,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1679081346933108/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.408387999999995,
+      "lng": -79.40787449999999,
       "schedule": null,
       "dates": [
         {
@@ -5696,7 +5748,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak206"
     },
     {
       "id": "evt-174",
@@ -5709,8 +5762,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/29540080172274731/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4606825,
+      "lng": -79.3393212,
       "schedule": null,
       "dates": [
         {
@@ -5730,7 +5783,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak215"
     },
     {
       "id": "evt-175",
@@ -5743,8 +5797,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1665662275255367/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4441646,
+      "lng": -79.54678729999999,
       "schedule": null,
       "dates": [
         {
@@ -5764,7 +5818,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mul02"
     },
     {
       "id": "evt-176",
@@ -5777,8 +5832,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1833433014330477/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4847999,
+      "lng": -79.3501714,
       "schedule": null,
       "dates": [
         {
@@ -5798,7 +5853,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak10"
     },
     {
       "id": "evt-177",
@@ -5847,8 +5903,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1414098361793031/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.408387999999995,
+      "lng": -79.40787449999999,
       "schedule": null,
       "dates": [
         {
@@ -5870,7 +5926,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak206"
     },
     {
       "id": "evt-179",
@@ -5883,8 +5940,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/4173311872978499/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -5906,7 +5963,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch07"
     },
     {
       "id": "evt-180",
@@ -5919,8 +5977,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1851515586179965/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4441646,
+      "lng": -79.54678729999999,
       "schedule": null,
       "dates": [
         {
@@ -5942,7 +6000,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mul02"
     },
     {
       "id": "evt-181",
@@ -5955,8 +6014,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/2664606837300975/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.408387999999995,
+      "lng": -79.40787449999999,
       "schedule": null,
       "dates": [
         {
@@ -5978,7 +6037,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak206"
     },
     {
       "id": "evt-182",
@@ -5991,8 +6051,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1006371031906424/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.408387999999995,
+      "lng": -79.40787449999999,
       "schedule": null,
       "dates": [
         {
@@ -6014,7 +6074,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak206"
     },
     {
       "id": "evt-183",
@@ -6027,8 +6088,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1072639092459393/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4606825,
+      "lng": -79.3393212,
       "schedule": null,
       "dates": [
         {
@@ -6050,7 +6111,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak215"
     },
     {
       "id": "evt-184",
@@ -6063,8 +6125,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1795101858459312/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -6086,7 +6148,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-185",
@@ -6099,8 +6162,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1384284220267489/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
       "schedule": null,
       "dates": [
         {
@@ -6122,7 +6185,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "act-mch01"
     },
     {
       "id": "evt-186",
@@ -6135,8 +6199,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/2316031459255633/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.696878,
+      "lng": -79.141065,
       "schedule": null,
       "dates": [
         {
@@ -6158,7 +6222,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-grn02"
     },
     {
       "id": "evt-187",
@@ -6205,8 +6270,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1635338084309179/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4847999,
+      "lng": -79.3501714,
       "schedule": null,
       "dates": [
         {
@@ -6226,7 +6291,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak10"
     },
     {
       "id": "evt-189",
@@ -6239,8 +6305,8 @@
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1649347453248057/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4847999,
+      "lng": -79.3501714,
       "schedule": null,
       "dates": [
         {
@@ -6260,7 +6326,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-oak10"
     },
     {
       "id": "evt-190",
@@ -6273,8 +6340,8 @@
       "town": "McHenry",
       "website": "https://wispresort.com/lift-tickets/",
       "phone": "855-990-0262",
-      "lat": 39.5581,
-      "lng": -79.3631,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": {
         "frequency": "weekly",
         "dayOfWeek": "Wednesday & Thursday",
@@ -6305,7 +6372,8 @@
       "lastVerified": null,
       "cost": "$",
       "sourceUrl": null,
-      "sourceLabel": null
+      "sourceLabel": null,
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-191",
@@ -6318,8 +6386,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1149018157532993/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -6340,7 +6408,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
     },
     {
       "id": "evt-192",
@@ -6353,8 +6422,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1580784590526303/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -6375,7 +6444,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     },
     {
       "id": "evt-193",
@@ -6388,8 +6458,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2436257430478346/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -6411,7 +6481,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     },
     {
       "id": "evt-194",
@@ -6424,8 +6495,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1203295785696534/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -6446,7 +6517,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     },
     {
       "type": "dated",
@@ -6530,8 +6602,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/thanksgiving-to-go-at-dutchs-at-silver-tree/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5020264,
+      "lng": -79.318298,
       "schedule": null,
       "dates": [
         {
@@ -6557,7 +6629,8 @@
       "lastVerified": null,
       "id": "evt-197",
       "sourceUrl": "https://deepcreektimes.com/event/thanksgiving-to-go-at-dutchs-at-silver-tree/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-oak04"
     },
     {
       "type": "dated",
@@ -6569,8 +6642,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/thanksgiving-buffet-at-penn-alps-restaurant-craft-shop/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.696399899999996,
+      "lng": -79.1411111,
       "schedule": null,
       "dates": [
         {
@@ -6594,7 +6667,8 @@
       "lastVerified": null,
       "id": "evt-198",
       "sourceUrl": "https://deepcreektimes.com/event/thanksgiving-buffet-at-penn-alps-restaurant-craft-shop/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-grn04"
     },
     {
       "type": "dated",
@@ -6606,8 +6680,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/thanksgiving-turkey-dinners-at-aces-run-restaurant-pub/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5089341,
+      "lng": -79.3230997,
       "schedule": null,
       "dates": [
         {
@@ -6633,7 +6707,8 @@
       "lastVerified": null,
       "id": "evt-199",
       "sourceUrl": "https://deepcreektimes.com/event/thanksgiving-turkey-dinners-at-aces-run-restaurant-pub/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-mchaces"
     },
     {
       "type": "dated",
@@ -6645,8 +6720,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/thanksgiving-day-buffet-2026-at-dutchs-at-silver-tree/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5020264,
+      "lng": -79.318298,
       "schedule": null,
       "dates": [
         {
@@ -6672,7 +6747,8 @@
       "lastVerified": null,
       "id": "evt-200",
       "sourceUrl": "https://deepcreektimes.com/event/thanksgiving-day-buffet-2026-at-dutchs-at-silver-tree/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-oak04"
     },
     {
       "type": "dated",
@@ -6937,8 +7013,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/winter-igloo-dining-opening-day-at-mountain-state-brewing-co-in-deep-creek-lake/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5644479,
+      "lng": -79.3813426,
       "schedule": null,
       "dates": [
         {
@@ -6962,7 +7038,8 @@
       "lastVerified": null,
       "id": "evt-208",
       "sourceUrl": "https://deepcreektimes.com/event/winter-igloo-dining-opening-day-at-mountain-state-brewing-co-in-deep-creek-lake/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-mch03"
     },
     {
       "id": "evt-209",
@@ -7010,8 +7087,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1817606232722364/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -7032,7 +7109,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-211",
@@ -7045,8 +7123,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1875807450539413",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
       "schedule": null,
       "dates": [
         {
@@ -7067,7 +7145,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-mch01"
     },
     {
       "type": "dated",
@@ -7079,8 +7158,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/thanksgiving-menu-at-arrowhead-market/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5040512,
+      "lng": -79.3253402,
       "schedule": null,
       "dates": [
         {
@@ -7106,7 +7185,8 @@
       "lastVerified": null,
       "id": "evt-212",
       "sourceUrl": "https://deepcreektimes.com/event/thanksgiving-menu-at-arrowhead-market/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-004"
     },
     {
       "type": "dated",
@@ -7118,8 +7198,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/bear-creek-traders-small-business-saturday/2026-11-27/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5626667,
+      "lng": -79.35698390000002,
       "schedule": null,
       "dates": [
         {
@@ -7144,7 +7224,8 @@
       "lastVerified": null,
       "id": "evt-213",
       "sourceUrl": "https://deepcreektimes.com/event/bear-creek-traders-small-business-saturday/2026-11-27/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-012"
     },
     {
       "type": "dated",
@@ -7230,8 +7311,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/half-hour-history-hike/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
       "schedule": null,
       "dates": [
         {
@@ -7256,7 +7337,8 @@
       "lastVerified": null,
       "id": "evt-216",
       "sourceUrl": "https://deepcreektimes.com/event/half-hour-history-hike/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-010"
     },
     {
       "type": "dated",
@@ -7417,8 +7499,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1186144733873263/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
       "schedule": null,
       "dates": [
         {
@@ -7449,7 +7531,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-mch01"
     },
     {
       "id": "evt-224",
@@ -7993,8 +8076,8 @@
       "town": null,
       "website": "https://deepcreektimes.com/event/thursday-movie-of-the-week-ebenezer/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5037346,
+      "lng": -79.3274002,
       "schedule": null,
       "dates": [
         {
@@ -8015,7 +8098,8 @@
       "lastVerified": null,
       "id": "evt-241",
       "sourceUrl": "https://deepcreektimes.com/event/thursday-movie-of-the-week-ebenezer/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "act-oak02"
     },
     {
       "type": "dated",
@@ -8176,8 +8260,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1681257726787670/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -8198,7 +8282,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     },
     {
       "id": "evt-249",
@@ -8211,8 +8296,8 @@
       "town": "Grantsville",
       "website": "https://www.facebook.com/events/1649313559422515/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.696878,
+      "lng": -79.141065,
       "schedule": null,
       "dates": [
         {
@@ -8234,7 +8319,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-grn02"
     },
     {
       "id": "evt-250",
@@ -8247,8 +8333,8 @@
       "town": "Accident",
       "website": "https://www.facebook.com/events/1153739674045468/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.62075721026209,
+      "lng": -79.32543735373412,
       "schedule": null,
       "dates": [
         {
@@ -8270,7 +8356,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc04"
     },
     {
       "id": "evt-251",
@@ -8283,8 +8370,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2373940013391769/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -8305,7 +8392,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     },
     {
       "id": "evt-252",
@@ -8318,8 +8406,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/2237829250413652/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5644479,
+      "lng": -79.3813426,
       "schedule": null,
       "dates": [
         {
@@ -8340,7 +8428,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch03"
     },
     {
       "id": "evt-253",
@@ -8381,7 +8470,8 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "venueId": "act-ind11"
     },
     {
       "id": "evt-254",
@@ -8394,8 +8484,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1672904390995732/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.49317951202178,
+      "lng": -79.34296306058646,
       "schedule": null,
       "dates": [
         {
@@ -8418,7 +8508,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak07"
     },
     {
       "id": "evt-255",
@@ -8722,8 +8813,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/28577707105235617/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.550688699999995,
+      "lng": -79.350736,
       "schedule": null,
       "dates": [
         {
@@ -8744,7 +8835,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-mch10"
     },
     {
       "id": "evt-265",
@@ -8792,8 +8884,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/30624576263797880/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -8814,7 +8906,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-267",
@@ -8827,8 +8920,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1154697210628441/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -8849,7 +8942,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-268",
@@ -8934,8 +9028,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1730927965330975/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -8958,7 +9052,8 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-271",
@@ -8971,8 +9066,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1673366704372657/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4606825,
+      "lng": -79.3393212,
       "schedule": null,
       "dates": [
         {
@@ -8993,7 +9088,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak215"
     },
     {
       "id": "evt-272",
@@ -9006,8 +9102,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1391790292865225/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4606825,
+      "lng": -79.3393212,
       "schedule": null,
       "dates": [
         {
@@ -9029,7 +9125,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak215"
     },
     {
       "id": "evt-273",
@@ -9042,8 +9139,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1619480169395498/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4606825,
+      "lng": -79.3393212,
       "schedule": null,
       "dates": [
         {
@@ -9064,7 +9161,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak215"
     },
     {
       "id": "evt-274",
@@ -9077,8 +9175,8 @@
       "town": "Friendsville",
       "website": "https://www.facebook.com/events/1949910425976414/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.662621,
+      "lng": -79.406404,
       "schedule": null,
       "dates": [
         {
@@ -9100,7 +9198,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-fri02"
     },
     {
       "id": "evt-275",
@@ -9113,8 +9212,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/29877470601942206/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -9135,7 +9234,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-276",
@@ -9148,8 +9248,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1465564961710942/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -9170,7 +9270,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-277",
@@ -9183,8 +9284,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1785267525892225/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -9206,7 +9307,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-278",
@@ -9219,8 +9321,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1794952544891191/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4606825,
+      "lng": -79.3393212,
       "schedule": null,
       "dates": [
         {
@@ -9241,7 +9343,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak215"
     },
     {
       "id": "evt-279",
@@ -9254,8 +9357,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1155418713643873/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -9276,7 +9379,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-280",
@@ -9289,8 +9393,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1101509949602492/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -9311,7 +9415,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-281",
@@ -9324,8 +9429,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1819809999285758/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -9346,7 +9451,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-282",
@@ -9359,8 +9465,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1898661191504016/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -9382,7 +9488,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
     },
     {
       "id": "evt-283",
@@ -9467,8 +9574,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5606,
+      "lng": -79.35857,
       "schedule": null,
       "dates": [
         {
@@ -9488,7 +9595,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch05"
     },
     {
       "id": "evt-287",
@@ -9604,8 +9712,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5644479,
+      "lng": -79.3813426,
       "schedule": null,
       "dates": [
         {
@@ -9627,7 +9735,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch03"
     },
     {
       "id": "evt-291",
@@ -9676,8 +9785,8 @@
       "town": "Salisbury",
       "website": "https://www.facebook.com/events/1157847026976987/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.7601587,
+      "lng": -79.0772798,
       "schedule": null,
       "dates": [
         {
@@ -9699,7 +9808,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mul03"
     },
     {
       "id": "evt-293",
@@ -9712,8 +9822,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1143457741789271/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -9736,7 +9846,8 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "venueId": "din-oak16"
     },
     {
       "id": "evt-294",
@@ -9749,8 +9860,8 @@
       "town": "Salisbury",
       "website": "https://www.facebook.com/events/1617478346370654/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.7601587,
+      "lng": -79.0772798,
       "schedule": null,
       "dates": [
         {
@@ -9771,7 +9882,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mul03"
     },
     {
       "id": "evt-295",
@@ -9784,8 +9896,8 @@
       "town": "Terra Alta",
       "website": "https://www.facebook.com/events/29378005431809934/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4441646,
+      "lng": -79.54678729999999,
       "schedule": null,
       "dates": [
         {
@@ -9821,7 +9933,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mul02"
     },
     {
       "id": "evt-296",
@@ -9834,8 +9947,8 @@
       "town": "Terra Alta",
       "website": "https://www.facebook.com/events/1180335197769052/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4441646,
+      "lng": -79.54678729999999,
       "schedule": null,
       "dates": [
         {
@@ -9856,7 +9969,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mul02"
     },
     {
       "id": "evt-299",
@@ -9869,8 +9983,8 @@
       "town": "Terra Alta",
       "website": "https://www.facebook.com/events/1799120394493866/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4441646,
+      "lng": -79.54678729999999,
       "schedule": null,
       "dates": [
         {
@@ -9892,7 +10006,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mul02"
     },
     {
       "id": "evt-301",
@@ -9905,8 +10020,8 @@
       "town": "Frostburg",
       "website": "https://www.facebook.com/events/1155029853935062/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6871474,
+      "lng": -79.00480979999999,
       "schedule": null,
       "dates": [
         {
@@ -9928,7 +10043,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-fmd01"
     },
     {
       "id": "evt-302",
@@ -9977,8 +10093,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1880477449758832/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -9999,7 +10115,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
     },
     {
       "id": "evt-304",
@@ -10012,8 +10129,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2517249592137590/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.414573000000004,
+      "lng": -79.4030093,
       "schedule": null,
       "dates": [
         {
@@ -10036,7 +10153,8 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "venueId": "din-oak28"
     },
     {
       "id": "evt-306",
@@ -10049,8 +10167,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1137997272552345/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -10071,7 +10189,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
     },
     {
       "type": "dated",
@@ -10202,8 +10321,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1689461069564793/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -10224,7 +10343,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
     },
     {
       "id": "evt-313",
@@ -10274,8 +10394,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1146356121716940/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -10297,7 +10417,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
     },
     {
       "id": "evt-315",
@@ -10420,8 +10541,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1124480010405113/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -10442,7 +10563,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
     },
     {
       "id": "evt-320",
@@ -10566,8 +10688,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2179360579618551/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -10588,7 +10710,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     },
     {
       "id": "evt-324",
@@ -10671,8 +10794,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1495766682659193/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -10693,7 +10816,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     },
     {
       "id": "evt-328",
@@ -10706,8 +10830,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1130271323142157/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -10728,7 +10852,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     },
     {
       "id": "evt-329",
@@ -10741,8 +10866,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1471347005115183/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -10763,7 +10888,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     },
     {
       "id": "evt-330",
@@ -10776,8 +10902,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1186883723768601/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -10798,7 +10924,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     },
     {
       "id": "evt-331",
@@ -10811,8 +10938,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2450243689115157/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
       "schedule": null,
       "dates": [
         {
@@ -10833,7 +10960,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     },
     {
       "id": "evt-332",
@@ -10919,8 +11047,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2315052809288369/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -10942,7 +11070,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
     },
     {
       "id": "evt-335",
@@ -10955,8 +11084,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2163074520969333/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -10977,7 +11106,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
     },
     {
       "id": "evt-336",
@@ -10990,8 +11120,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1636831230830467/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -11018,7 +11148,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
     },
     {
       "id": "evt-337",
@@ -11031,8 +11162,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1042970771492495/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -11053,7 +11184,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
     },
     {
       "id": "evt-338",
@@ -11066,8 +11198,8 @@
       "town": "Friendsville",
       "website": "https://www.facebook.com/events/29616320907992652/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.550688699999995,
+      "lng": -79.350736,
       "schedule": null,
       "dates": [
         {
@@ -11090,7 +11222,8 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "venueId": "att-fri02"
     },
     {
       "id": "evt-339",
@@ -11103,8 +11236,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1344588577762158/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -11126,7 +11259,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
     },
     {
       "id": "evt-340",
@@ -11139,8 +11273,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/4705586779726321/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -11161,7 +11295,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
     },
     {
       "id": "evt-341",
@@ -11174,8 +11309,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1601319641752072/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -11202,7 +11337,8 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
-      "sourceUrl": null
+      "sourceUrl": null,
+      "venueId": "din-oak16"
     },
     {
       "id": "evt-342",
@@ -11215,8 +11351,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1999319258144967/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -11237,7 +11373,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
     },
     {
       "id": "evt-345",
@@ -11250,8 +11387,8 @@
       "town": "Grantsville",
       "website": "https://www.facebook.com/events/1927455678221727/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
       "schedule": null,
       "dates": [
         {
@@ -11274,7 +11411,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-010"
     },
     {
       "id": "evt-346",
@@ -11764,8 +11902,8 @@
       "town": "Accident",
       "website": "https://www.facebook.com/events/1674550477742421/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6237488,
+      "lng": -79.3220132,
       "schedule": null,
       "dates": [
         {
@@ -11787,7 +11925,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc05"
     },
     {
       "type": "dated",
@@ -12167,8 +12306,8 @@
       "town": null,
       "website": "https://deepcreektimes.com/event/holiday-throwback-national-lampoons-christmas-vacation-at-garrett-8-cinemas/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5037346,
+      "lng": -79.3274002,
       "schedule": null,
       "dates": [
         {
@@ -12189,7 +12328,8 @@
       "lastVerified": null,
       "id": "evt-373",
       "sourceUrl": "https://deepcreektimes.com/event/holiday-throwback-national-lampoons-christmas-vacation-at-garrett-8-cinemas/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "act-oak02"
     },
     {
       "id": "evt-374",
@@ -12202,8 +12342,8 @@
       "town": "Grantsville",
       "website": "https://www.facebook.com/events/1910738753252933/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
       "schedule": null,
       "dates": [
         {
@@ -12225,7 +12365,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-010"
     },
     {
       "id": "evt-375",
@@ -12238,8 +12379,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1562629482364718/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
       "schedule": null,
       "dates": [
         {
@@ -12260,7 +12401,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
     },
     {
       "id": "evt-376",
@@ -12343,8 +12485,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/2688269691621968/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5644479,
+      "lng": -79.3813426,
       "schedule": null,
       "dates": [
         {
@@ -12367,7 +12509,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch03"
     },
     {
       "id": "evt-379",
@@ -13240,8 +13383,8 @@
       "town": "Salisbury",
       "website": "https://www.facebook.com/events/2236703573860824/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.7601587,
+      "lng": -79.0772798,
       "schedule": null,
       "dates": [
         {
@@ -13262,7 +13405,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mul03"
     },
     {
       "id": "evt-400",
@@ -13275,8 +13419,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1440924187800227/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
       "schedule": null,
       "dates": [
         {
@@ -13298,7 +13442,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-mch01"
     },
     {
       "type": "dated",
@@ -13559,8 +13704,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1413564354186976/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
       "schedule": null,
       "dates": [
         {
@@ -13584,7 +13729,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-mch01"
     },
     {
       "id": "evt-409",
@@ -13849,8 +13995,8 @@
       "town": "Oakland",
       "website": "https://www.billsmarineservice.com/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5165292,
+      "lng": -79.3261516,
       "schedule": null,
       "dates": [
         {
@@ -13872,7 +14018,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak01"
     },
     {
       "id": "evt-417",
@@ -14101,8 +14248,8 @@
       "town": "McHenry",
       "website": "https://bit.ly/4fniru",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -14124,7 +14271,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
     },
     {
       "type": "dated",
@@ -14208,8 +14356,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/alexander-hamilton-live-at-the-greene-turtle-deep-creek/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5606,
+      "lng": -79.35857,
       "schedule": null,
       "dates": [
         {
@@ -14232,7 +14380,8 @@
       "lastVerified": null,
       "id": "evt-426",
       "sourceUrl": "https://deepcreektimes.com/event/alexander-hamilton-live-at-the-greene-turtle-deep-creek/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-mch05"
     },
     {
       "type": "dated",
@@ -14280,8 +14429,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/tim-vitullo-at-moonshadow/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -14304,7 +14453,8 @@
       "lastVerified": null,
       "id": "evt-429",
       "sourceUrl": "https://deepcreektimes.com/event/tim-vitullo-at-moonshadow/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-432",
@@ -14353,8 +14503,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1683917936713410/1683917946713409/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
       "schedule": null,
       "dates": [
         {
@@ -14376,7 +14526,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-mch01"
     },
     {
       "id": "evt-434",
@@ -14389,8 +14540,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1683917936713410/1683917950046742/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
       "schedule": null,
       "dates": [
         {
@@ -14412,7 +14563,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-mch01"
     },
     {
       "id": "evt-435",
@@ -14425,8 +14577,8 @@
       "town": "Accident",
       "website": "https://www.facebook.com/events/1486854590313336/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5738067,
+      "lng": -79.3346862,
       "schedule": null,
       "dates": [
         {
@@ -14449,7 +14601,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-016"
     },
     {
       "id": "evt-436",
@@ -14604,8 +14757,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2446997626072509/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5047991,
+      "lng": -79.3249948,
       "schedule": null,
       "dates": [
         {
@@ -14633,7 +14786,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch11"
     },
     {
       "id": "evt-445",
@@ -14683,8 +14837,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1191941016585829/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.420204999999996,
+      "lng": -79.4086955,
       "schedule": null,
       "dates": [
         {
@@ -14707,7 +14861,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak14"
     },
     {
       "id": "evt-447",
@@ -14939,8 +15094,8 @@
       "town": "Friendsville",
       "website": "https://deepcreektimes.com/event/holiday-glass-resin-suncatcher-class-at-deep-creek-pottery/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.550688699999995,
+      "lng": -79.350736,
       "schedule": null,
       "dates": [
         {
@@ -14963,7 +15118,8 @@
       "lastVerified": null,
       "id": "evt-453",
       "sourceUrl": "https://deepcreektimes.com/event/holiday-glass-resin-suncatcher-class-at-deep-creek-pottery/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-fri02"
     },
     {
       "type": "dated",
@@ -15050,8 +15206,8 @@
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/brianna-merkel-at-moonshadow/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
       "schedule": null,
       "dates": [
         {
@@ -15074,7 +15230,8 @@
       "lastVerified": null,
       "id": "evt-458",
       "sourceUrl": "https://deepcreektimes.com/event/brianna-merkel-at-moonshadow/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-acc01"
     },
     {
       "id": "evt-459",
@@ -15087,8 +15244,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1145136878295555/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.49317951202178,
+      "lng": -79.34296306058646,
       "schedule": null,
       "dates": [
         {
@@ -15110,7 +15267,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak07"
     },
     {
       "id": "evt-460",
@@ -15123,8 +15281,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/2255824331956891/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -15146,7 +15304,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-462",
@@ -15195,8 +15354,8 @@
       "town": "Grantsville",
       "website": "https://www.facebook.com/events/1870326414110720/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
       "schedule": null,
       "dates": [
         {
@@ -15218,7 +15377,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-010"
     },
     {
       "id": "evt-464",
@@ -15231,8 +15391,8 @@
       "town": "Swanton",
       "website": "https://www.facebook.com/events/1207358105575744/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.51451547674581,
+      "lng": -79.30217375582559,
       "schedule": null,
       "dates": [
         {
@@ -15254,7 +15414,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-001"
     },
     {
       "id": "evt-465",
@@ -15267,8 +15428,8 @@
       "town": "Swanton",
       "website": "https://www.facebook.com/events/4132867537006970/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.51451547674581,
+      "lng": -79.30217375582559,
       "schedule": null,
       "dates": [
         {
@@ -15290,7 +15451,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-001"
     },
     {
       "id": "evt-468",
@@ -15339,8 +15501,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/2333530030734616/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
       "schedule": null,
       "dates": [
         {
@@ -15361,7 +15523,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
     },
     {
       "id": "evt-470",
@@ -15374,8 +15537,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1515988093806032/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4847999,
+      "lng": -79.3501714,
       "schedule": null,
       "dates": [
         {
@@ -15396,7 +15559,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak10"
     },
     {
       "id": "evt-471",
@@ -15409,8 +15573,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1480116410285278/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4847999,
+      "lng": -79.3501714,
       "schedule": null,
       "dates": [
         {
@@ -15432,7 +15596,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak10"
     },
     {
       "id": "evt-472",
@@ -16005,8 +16170,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1709725497244281/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
       "schedule": null,
       "dates": [
         {
@@ -16025,7 +16190,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
     },
     {
       "id": "evt-490",
@@ -16241,8 +16407,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1888405118832876/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.420204999999996,
+      "lng": -79.4086955,
       "schedule": null,
       "dates": [
         {
@@ -16263,7 +16429,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak14"
     },
     {
       "id": "evt-498",
@@ -16346,8 +16513,8 @@
       "town": "Accident",
       "website": "https://www.facebook.com/events/1221703813730460/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.62075721026209,
+      "lng": -79.32543735373412,
       "schedule": null,
       "dates": [
         {
@@ -16368,7 +16535,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc04"
     },
     {
       "id": "evt-501",
@@ -16381,8 +16549,8 @@
       "town": "McHenry",
       "website": "https://www.facebook.com/events/2095882521229672/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.422661,
+      "lng": -79.396494,
       "schedule": null,
       "dates": [
         {
@@ -16403,7 +16571,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak01"
     },
     {
       "type": "dated",
@@ -16523,8 +16692,8 @@
       "town": "Grantsville",
       "website": "https://www.facebook.com/events/1170534618710859/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.696878,
+      "lng": -79.141065,
       "schedule": null,
       "dates": [
         {
@@ -16545,7 +16714,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-grn02"
     },
     {
       "id": "evt-506",
@@ -16558,8 +16728,8 @@
       "town": "Grantsville",
       "website": "https://www.facebook.com/events/4597159853855096/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.696878,
+      "lng": -79.141065,
       "schedule": null,
       "dates": [
         {
@@ -16580,7 +16750,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-grn02"
     },
     {
       "id": "evt-507",
@@ -16593,8 +16764,8 @@
       "town": "Grantsville",
       "website": "https://www.facebook.com/events/1129571536565217/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.696878,
+      "lng": -79.141065,
       "schedule": null,
       "dates": [
         {
@@ -16615,7 +16786,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-grn02"
     },
     {
       "type": "dated",
