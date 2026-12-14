@@ -10954,7 +10954,20 @@ window.HUB_DATA={
       "town": "McHenry",
       "address": "270 Mosser Rd",
       "website": "https://www.garrettcountyfair.org",
-      "description": "Home of the Garrett County Agriculture Fair every summer, plus concerts, rodeos, truck and tractor pulls, livestock shows and festivals through the year."
+      "description": "Home of the Garrett County Agriculture Fair every summer, plus concerts, rodeos, truck and tractor pulls, livestock shows and festivals through the year.",
+      "phone": "(301) 387-5400",
+      "googleBusiness": "https://maps.google.com/?cid=283259227241657733",
+      "lat": 39.5568404,
+      "lng": -79.3502462,
+      "ratings": {
+        "google": 4.4,
+        "googleCount": 316
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "act-grn02",
@@ -10967,14 +10980,23 @@ window.HUB_DATA={
       "description": "Outdoor ice rink under a pavilion in Grantsville Town Park, open from the weekend before Thanksgiving to Presidents' Day. Public skates, learn-to-skate sessions and party rentals; skates, helmets and skate aids for rent. Closed Wednesdays, Thanksgiving and Christmas.",
       "subcategory": "Family Fun",
       "type": "Outdoor",
-      "phone": null,
+      "phone": "(240) 284-4000",
       "facebook": null,
       "email": null,
-      "googleBusiness": null,
-      "hours": null,
+      "googleBusiness": "https://maps.google.com/?cid=683630321804550887",
+      "hours": "Monday: 4:00 – 9:00 PM | Tuesday: 4:00 – 9:00 PM | Wednesday: 4:00 – 9:00 PM | Thursday: 4:00 – 9:00 PM | Friday: 4:00 – 9:00 PM | Saturday: 12:00 – 10:00 PM | Sunday: 12:00 – 8:00 PM",
       "price": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.699517400000005,
+      "lng": -79.1564925,
+      "features": {
+        "dogFriendly": true
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true,
+        "wheelchairSeating": true
+      },
       "menuUrl": null,
       "specialFeatures": null,
       "seasons": [],
@@ -10984,7 +11006,11 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null
+      "lastVerified": null,
+      "ratings": {
+        "google": 5,
+        "googleCount": 20
+      }
     },
     {
       "id": "din-tw101",
@@ -11000,13 +11026,19 @@ window.HUB_DATA={
       "type": "Bar",
       "facebook": null,
       "email": null,
-      "googleBusiness": null,
-      "hours": null,
+      "googleBusiness": "https://maps.google.com/?cid=4894555833161356667",
+      "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 11:00 AM – 8:00 PM | Thursday: 11:00 AM – 8:00 PM | Friday: 11:00 AM – 11:30 PM | Saturday: 11:00 AM – 11:30 PM | Sunday: 11:00 AM – 8:00 PM",
       "price": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
       "outsideArea": true,
       "indoor": true,
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true,
+        "wheelchairSeating": true
+      },
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null,
@@ -11014,7 +11046,15 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null
+      "lastVerified": null,
+      "cuisines": [
+        "Ice Cream",
+        "Bar"
+      ],
+      "ratings": {
+        "google": 4.6,
+        "googleCount": 1302
+      }
     },
     {
       "id": "din-cmd01",
@@ -11030,13 +11070,20 @@ window.HUB_DATA={
       "type": "Bar",
       "facebook": null,
       "email": null,
-      "googleBusiness": null,
-      "hours": null,
+      "googleBusiness": "https://maps.google.com/?cid=5889331312104451662",
+      "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 5:00 – 8:00 PM | Thursday: 5:00 – 10:00 PM | Friday: 4:00 – 10:00 PM | Saturday: 12:00 – 10:00 PM | Sunday: 1:00 – 7:00 PM",
       "price": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
       "outsideArea": true,
       "indoor": true,
+      "features": {
+        "servesBeer": true
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      },
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null,
@@ -11044,7 +11091,11 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null
+      "lastVerified": null,
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 263
+      }
     },
     {
       "id": "svc-oak05",
@@ -11201,7 +11252,19 @@ window.HUB_DATA={
       "address": "14 N 8th St",
       "phone": "301-334-2691",
       "website": "https://www.oaklandmd.gov/community-center",
-      "description": "Town of Oakland's community center in the former Armory. Gym, conference room, indoor walking (6 AM to 2 PM daily) and pickleball; hosts community events and holiday shows."
+      "description": "Town of Oakland's community center in the former Armory. Gym, conference room, indoor walking (6 AM to 2 PM daily) and pickleball; hosts community events and holiday shows.",
+      "googleBusiness": "https://maps.google.com/?cid=15022948936356194794",
+      "lat": 39.408428099999995,
+      "lng": -79.39946739999999,
+      "ratings": {
+        "google": 4.6,
+        "googleCount": 73
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     }
   ]
 };
