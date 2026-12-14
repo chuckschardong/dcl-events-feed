@@ -10940,6 +10940,48 @@
       "specialFeatures": null,
       "tags": [],
       "lastVerified": null
+    },
+    {
+      "id": "att-mch09",
+      "category": "attractions",
+      "name": "Garrett County Fairgrounds",
+      "status": "open",
+      "town": "McHenry",
+      "address": "270 Mosser Rd",
+      "website": "https://www.garrettcountyfair.org",
+      "description": "Home of the Garrett County Agriculture Fair every summer, plus concerts, rodeos, truck and tractor pulls, livestock shows and festivals through the year."
+    },
+    {
+      "id": "act-grn02",
+      "category": "activities",
+      "name": "JTF Ice Rink",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "85 Hershberger Ln",
+      "website": "https://jtf1.com",
+      "description": "Outdoor ice rink under a pavilion in Grantsville Town Park, open from the weekend before Thanksgiving to Presidents' Day. Public skates, learn-to-skate sessions and party rentals; skates, helmets and skate aids for rent. Closed Wednesdays, Thanksgiving and Christmas."
+    },
+    {
+      "id": "din-tw101",
+      "category": "dining",
+      "name": "The Purple Fiddle",
+      "status": "open",
+      "town": "Thomas",
+      "address": "96 East Ave",
+      "phone": "304-463-4040",
+      "website": "https://purplefiddle.com",
+      "description": "Family-friendly music venue, bar and deli in the old DePollo General Store in historic Thomas, WV. Touring bands every weekend and always on Friday and Saturday nights."
+    },
+    {
+      "id": "din-cmd01",
+      "category": "dining",
+      "name": "1812 Brewery",
+      "status": "open",
+      "town": "Cumberland",
+      "address": "13006 Mason Rd NE",
+      "phone": "301-338-2490",
+      "website": "https://1812brewery.com",
+      "description": "Western Maryland's first farm brewery, in an 1812 barn on a family farm outside Cumberland. Live music, food trucks and outdoor seating in warm weather."
     }
   ]
 }
