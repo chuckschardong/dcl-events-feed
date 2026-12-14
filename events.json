@@ -290,7 +290,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "att-mch09"
     },
     {
       "id": "evt-009",
@@ -502,7 +503,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "att-mch09"
     },
     {
       "id": "evt-014",
@@ -635,8 +637,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/story-time-oakland-for-ages-6-36-months-2/2026-11-10/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -657,7 +659,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-018"
+      "id": "evt-018",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -916,8 +919,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/story-time-oakland-for-ages-3-up/2026-11-11/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -938,7 +941,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-026"
+      "id": "evt-026",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -987,8 +991,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/owl-oakland-writers-and-literature-3/2026-11-11/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -1009,7 +1013,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-028"
+      "id": "evt-028",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -1021,8 +1026,8 @@
       "town": "Accident",
       "website": "https://deepcreektimes.com/event/adult-book-club-2/2026-11-12/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6287137,
+      "lng": -79.3211398,
       "schedule": null,
       "dates": [
         {
@@ -1043,7 +1048,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-029"
+      "id": "evt-029",
+      "venueId": "svc-acc02"
     },
     {
       "type": "dated",
@@ -1092,8 +1098,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/needlework-2/2026-11-12/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -1114,7 +1120,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-031"
+      "id": "evt-031",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -1126,8 +1133,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/mah-jongg-4/2026-11-12/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.700525999999996,
+      "lng": -79.1564695,
       "schedule": null,
       "dates": [
         {
@@ -1148,7 +1155,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-032"
+      "id": "evt-032",
+      "venueId": "svc-grn02"
     },
     {
       "type": "dated",
@@ -1930,8 +1938,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/library-board-of-trustees-meeting/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -1954,7 +1962,8 @@
       "lastVerified": null,
       "id": "evt-058",
       "sourceUrl": "https://deepcreektimes.com/event/library-board-of-trustees-meeting/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -1966,8 +1975,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/puzzle-club-2/2026-11-13/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.700525999999996,
+      "lng": -79.1564695,
       "schedule": null,
       "dates": [
         {
@@ -1990,7 +1999,8 @@
       "lastVerified": null,
       "id": "evt-059",
       "sourceUrl": "https://deepcreektimes.com/event/puzzle-club-2/2026-11-13/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-grn02"
     },
     {
       "type": "dated",
@@ -2151,8 +2161,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/super-smash-bros-ultimate-tournament/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.700525999999996,
+      "lng": -79.1564695,
       "schedule": null,
       "dates": [
         {
@@ -2175,7 +2185,8 @@
       "lastVerified": null,
       "id": "evt-065",
       "sourceUrl": "https://deepcreektimes.com/event/super-smash-bros-ultimate-tournament/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-grn02"
     },
     {
       "type": "dated",
@@ -2370,8 +2381,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/crafternoon-3/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -2394,7 +2405,8 @@
       "lastVerified": null,
       "id": "evt-072",
       "sourceUrl": "https://deepcreektimes.com/event/crafternoon-3/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -3000,7 +3012,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "att-mch09"
     },
     {
       "id": "evt-092",
@@ -3506,7 +3519,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-109",
@@ -3539,7 +3553,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-110",
@@ -3683,7 +3698,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-114",
@@ -4017,7 +4033,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-123",
@@ -4049,7 +4066,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-124",
@@ -4172,8 +4190,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": {
         "frequency": "weekly",
         "dayOfWeek": "Tuesday",
@@ -4194,7 +4212,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "svc-oak05"
     },
     {
       "id": "evt-130",
@@ -4313,8 +4332,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/patriot-passport-program-2/2026-11-14/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -4338,7 +4357,8 @@
       "lastVerified": null,
       "id": "evt-134",
       "sourceUrl": "https://deepcreektimes.com/event/patriot-passport-program-2/2026-11-14/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -4635,8 +4655,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/jigsaw-puzzle-competition/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.700525999999996,
+      "lng": -79.1564695,
       "schedule": null,
       "dates": [
         {
@@ -4659,7 +4679,8 @@
       "lastVerified": null,
       "id": "evt-143",
       "sourceUrl": "https://deepcreektimes.com/event/jigsaw-puzzle-competition/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-grn02"
     },
     {
       "type": "dated",
@@ -4671,8 +4692,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/page-turners-book-club/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -4695,7 +4716,8 @@
       "lastVerified": null,
       "id": "evt-144",
       "sourceUrl": "https://deepcreektimes.com/event/page-turners-book-club/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -4780,8 +4802,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/garrett-county-department-of-social-services-assistance-program-4/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.700525999999996,
+      "lng": -79.1564695,
       "schedule": null,
       "dates": [
         {
@@ -4804,7 +4826,8 @@
       "lastVerified": null,
       "id": "evt-147",
       "sourceUrl": "https://deepcreektimes.com/event/garrett-county-department-of-social-services-assistance-program-4/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-grn02"
     },
     {
       "type": "dated",
@@ -4816,8 +4839,8 @@
       "town": "Accident",
       "website": "https://deepcreektimes.com/event/mobile-insurance-clinic-2/2026-11-17/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6287137,
+      "lng": -79.3211398,
       "schedule": null,
       "dates": [
         {
@@ -4840,7 +4863,8 @@
       "lastVerified": null,
       "id": "evt-148",
       "sourceUrl": "https://deepcreektimes.com/event/mobile-insurance-clinic-2/2026-11-17/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-acc02"
     },
     {
       "type": "dated",
@@ -4852,8 +4876,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/mini-me-movement-class/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.700525999999996,
+      "lng": -79.1564695,
       "schedule": null,
       "dates": [
         {
@@ -4876,7 +4900,8 @@
       "lastVerified": null,
       "id": "evt-149",
       "sourceUrl": "https://deepcreektimes.com/event/mini-me-movement-class/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-grn02"
     },
     {
       "type": "dated",
@@ -5067,8 +5092,8 @@
       "town": "Friendsville",
       "website": "https://deepcreektimes.com/event/maryland-food-banks-mobile-market-friendsville-library/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6623161,
+      "lng": -79.4050188,
       "schedule": null,
       "dates": [
         {
@@ -5091,7 +5116,8 @@
       "lastVerified": null,
       "id": "evt-155",
       "sourceUrl": "https://deepcreektimes.com/event/maryland-food-banks-mobile-market-friendsville-library/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-fri03"
     },
     {
       "type": "dated",
@@ -5103,8 +5129,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/brexit-a-political-earthquake-in-modern-britain/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -5127,7 +5153,8 @@
       "lastVerified": null,
       "id": "evt-156",
       "sourceUrl": "https://deepcreektimes.com/event/brexit-a-political-earthquake-in-modern-britain/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -5177,8 +5204,8 @@
       "town": "Accident",
       "website": "https://deepcreektimes.com/event/books-and-banter/2026-11-18/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6287137,
+      "lng": -79.3211398,
       "schedule": null,
       "dates": [
         {
@@ -5201,7 +5228,8 @@
       "lastVerified": null,
       "id": "evt-158",
       "sourceUrl": "https://deepcreektimes.com/event/books-and-banter/2026-11-18/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-acc02"
     },
     {
       "type": "dated",
@@ -5714,7 +5742,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-173",
@@ -6894,7 +6923,8 @@
       "lastVerified": null,
       "id": "evt-204",
       "sourceUrl": "https://business.visitdeepcreek.com/events/details/the-light-of-christmas-light-show-47552",
-      "sourceLabel": "Visit Deep Creek"
+      "sourceLabel": "Visit Deep Creek",
+      "venueId": "svc-oak06"
     },
     {
       "type": "dated",
@@ -7655,8 +7685,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/author-event-with-melissa-collins/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -7679,7 +7709,8 @@
       "lastVerified": null,
       "id": "evt-228",
       "sourceUrl": "https://deepcreektimes.com/event/author-event-with-melissa-collins/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -7727,8 +7758,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/polar-express-story-time/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -7752,7 +7783,8 @@
       "lastVerified": null,
       "id": "evt-230",
       "sourceUrl": "https://deepcreektimes.com/event/polar-express-story-time/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -7764,8 +7796,8 @@
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/guys-readin-stuff-2/2026-12-02/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -7812,7 +7844,8 @@
       "lastVerified": null,
       "id": "evt-233",
       "sourceUrl": "https://deepcreektimes.com/event/guys-readin-stuff-2/2026-12-02/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-oak05"
     },
     {
       "type": "dated",
@@ -7895,8 +7928,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.700525999999996,
+      "lng": -79.1564695,
       "schedule": null,
       "dates": [
         {
@@ -7918,7 +7951,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "svc-grn02"
     },
     {
       "type": "dated",
@@ -8040,8 +8074,8 @@
       "town": "Accident",
       "website": "https://deepcreektimes.com/event/christmas-song-bingo/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6287137,
+      "lng": -79.3211398,
       "schedule": null,
       "dates": [
         {
@@ -8064,7 +8098,8 @@
       "lastVerified": null,
       "id": "evt-240",
       "sourceUrl": "https://deepcreektimes.com/event/christmas-song-bingo/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-acc02"
     },
     {
       "type": "dated",
@@ -8147,8 +8182,8 @@
       "town": "Accident",
       "website": "https://deepcreektimes.com/event/christmas-card-workshop/2026-12-04/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6287137,
+      "lng": -79.3211398,
       "schedule": null,
       "dates": [
         {
@@ -8172,7 +8207,8 @@
       "lastVerified": null,
       "id": "evt-243",
       "sourceUrl": "https://deepcreektimes.com/event/christmas-card-workshop/2026-12-04/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-acc02"
     },
     {
       "type": "dated",
@@ -8992,8 +9028,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1455282956813330/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -9015,7 +9051,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak05"
     },
     {
       "id": "evt-270",
@@ -10241,8 +10278,8 @@
       "town": "Accident",
       "website": "https://deepcreektimes.com/event/holiday-open-house-at-accident-library/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6287137,
+      "lng": -79.3211398,
       "schedule": null,
       "dates": [
         {
@@ -10266,7 +10303,8 @@
       "lastVerified": null,
       "id": "evt-310",
       "sourceUrl": "https://deepcreektimes.com/event/holiday-open-house-at-accident-library/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-acc02"
     },
     {
       "id": "evt-311",
@@ -10453,7 +10491,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-316",
@@ -10493,7 +10532,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-317",
@@ -10528,7 +10568,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-318",
@@ -10599,7 +10640,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-321",
@@ -10634,7 +10676,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-322",
@@ -10675,7 +10718,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-323",
@@ -10746,7 +10790,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-326",
@@ -10781,7 +10826,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-327",
@@ -11743,7 +11789,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-grn02"
     },
     {
       "type": "dated",
@@ -11938,8 +11985,8 @@
       "town": "Friendsville",
       "website": "https://deepcreektimes.com/event/holiday-open-house-at-friendsville-library/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6623161,
+      "lng": -79.4050188,
       "schedule": null,
       "dates": [
         {
@@ -11963,7 +12010,8 @@
       "lastVerified": null,
       "id": "evt-361",
       "sourceUrl": "https://deepcreektimes.com/event/holiday-open-house-at-friendsville-library/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-fri03"
     },
     {
       "type": "dated",
@@ -12083,8 +12131,8 @@
       "town": "Accident",
       "website": "https://deepcreektimes.com/event/duck-the-halls/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6287137,
+      "lng": -79.3211398,
       "schedule": null,
       "dates": [
         {
@@ -12108,7 +12156,8 @@
       "lastVerified": null,
       "id": "evt-365",
       "sourceUrl": "https://deepcreektimes.com/event/duck-the-halls/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-acc02"
     },
     {
       "type": "dated",
@@ -12259,7 +12308,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak06"
     },
     {
       "id": "evt-372",
@@ -12472,7 +12522,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak06"
     },
     {
       "id": "evt-378",
@@ -12860,8 +12911,8 @@
       "town": "Accident",
       "website": "https://www.facebook.com/events/2103144723909215/2103144733909214/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6287137,
+      "lng": -79.3211398,
       "schedule": null,
       "dates": [
         {
@@ -12894,7 +12945,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-acc02"
     },
     {
       "id": "evt-386",
@@ -13014,7 +13066,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
     },
     {
       "id": "evt-389",
@@ -13050,7 +13103,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
     },
     {
       "id": "evt-390",
@@ -13085,7 +13139,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
     },
     {
       "id": "evt-391",
@@ -13120,7 +13175,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
     },
     {
       "id": "evt-392",
@@ -13156,7 +13212,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
     },
     {
       "id": "evt-393",
@@ -13192,7 +13249,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
     },
     {
       "id": "evt-394",
@@ -13227,7 +13285,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
     },
     {
       "id": "evt-395",
@@ -13262,7 +13321,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
     },
     {
       "id": "evt-396",
@@ -13297,7 +13357,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
     },
     {
       "id": "evt-397",
@@ -13637,8 +13698,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6623161,
+      "lng": -79.4050188,
       "schedule": null,
       "dates": [
         {
@@ -13659,7 +13720,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "svc-fri03"
     },
     {
       "id": "evt-407",
@@ -13691,7 +13753,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak06"
     },
     {
       "id": "evt-408",
@@ -14824,7 +14887,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
     },
     {
       "id": "evt-446",
@@ -15754,8 +15818,8 @@
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1898468731279665/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
       "schedule": null,
       "dates": [
         {
@@ -15776,7 +15840,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak05"
     },
     {
       "id": "evt-477",
@@ -15789,8 +15854,8 @@
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6287137,
+      "lng": -79.3211398,
       "schedule": null,
       "dates": [
         {
@@ -15810,7 +15875,8 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "svc-acc02"
     },
     {
       "type": "dated",
@@ -15858,8 +15924,8 @@
       "town": "Grantsville",
       "website": "https://deepcreektimes.com/event/creative-writers-group-3/2026-12-14/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.700525999999996,
+      "lng": -79.1564695,
       "schedule": null,
       "dates": [
         {
@@ -15882,7 +15948,8 @@
       "lastVerified": null,
       "id": "evt-479",
       "sourceUrl": "https://deepcreektimes.com/event/creative-writers-group-3/2026-12-14/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-grn02"
     },
     {
       "type": "dated",
@@ -15992,7 +16059,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-grn02"
     },
     {
       "id": "evt-484",
@@ -16025,7 +16093,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-grn02"
     },
     {
       "id": "evt-485",
@@ -16058,7 +16127,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-grn02"
     },
     {
       "id": "evt-486",
@@ -16290,7 +16360,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-493",
@@ -16323,7 +16394,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-494",
@@ -16361,7 +16433,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-496",
@@ -16394,7 +16467,8 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
     },
     {
       "id": "evt-497",
