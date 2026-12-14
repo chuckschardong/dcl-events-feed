@@ -7945,7 +7945,8 @@ window.HUB_DATA={
       "lastVerified": null,
       "specialFeatures": null,
       "businessType": "local",
-      "indoor": true
+      "indoor": true,
+      "outsideArea": true
     },
     {
       "id": "din-mul02",
@@ -7986,7 +7987,8 @@ window.HUB_DATA={
       "lastVerified": null,
       "specialFeatures": null,
       "businessType": "local",
-      "indoor": true
+      "indoor": true,
+      "outsideArea": true
     },
     {
       "id": "din-mch23",
@@ -8565,7 +8567,8 @@ window.HUB_DATA={
       "tags": [],
       "lastVerified": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "outsideArea": true
     },
     {
       "id": "din-fri05",
@@ -8741,7 +8744,8 @@ window.HUB_DATA={
         "tier": "free"
       },
       "lastVerified": null,
-      "indoor": true
+      "indoor": true,
+      "outsideArea": true
     },
     {
       "id": "din-oak214",
@@ -10653,7 +10657,7 @@ window.HUB_DATA={
       "subcategory": "Arcades & Games",
       "name": "Deep Creek Axe Throwing Co.",
       "type": "Indoor",
-      "town": null,
+      "town": "McHenry",
       "address": "72 Fort Dr, McHenry, MD 21541, USA",
       "phone": "301-387-0059",
       "website": "https://dcladventures.com/deep-creek-axe-throwing-co",
@@ -10706,7 +10710,7 @@ window.HUB_DATA={
       "subcategory": "Golf",
       "name": "The Bogey Club Golf Lounge",
       "type": "Indoor",
-      "town": null,
+      "town": "Oakland",
       "address": "17869 Garrett Hwy Ste C, Oakland, MD 21550, USA",
       "phone": "240-727-2371",
       "website": "https://bogeyclubgolflounge.com",
@@ -10939,7 +10943,8 @@ window.HUB_DATA={
       "menuUrl": null,
       "specialFeatures": null,
       "tags": [],
-      "lastVerified": null
+      "lastVerified": null,
+      "outsideArea": true
     },
     {
       "id": "att-mch09",
@@ -11000,6 +11005,7 @@ window.HUB_DATA={
       "price": null,
       "lat": null,
       "lng": null,
+      "outsideArea": true,
       "indoor": true,
       "businessType": "local",
       "menuUrl": null,
@@ -11029,6 +11035,7 @@ window.HUB_DATA={
       "price": null,
       "lat": null,
       "lng": null,
+      "outsideArea": true,
       "indoor": true,
       "businessType": "local",
       "menuUrl": null,
