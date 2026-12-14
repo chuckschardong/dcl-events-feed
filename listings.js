@@ -11291,6 +11291,109 @@ window.HUB_DATA={
         "tier": "free"
       },
       "lastVerified": null
+    },
+    {
+      "id": "att-oak08",
+      "category": "attractions",
+      "name": "Herrington Manor State Park",
+      "status": "open",
+      "town": "Oakland",
+      "address": "222 Herrington Ln",
+      "phone": "301-334-9180",
+      "website": "https://dnr.maryland.gov/publiclands/Pages/western/Herrington.aspx",
+      "subcategory": "Parks & Nature",
+      "description": "State park centered on 53-acre Herrington Lake: swimming beach, fishing, rental cabins, about 10 miles of trails into Garrett State Forest, cross-country skiing in winter, and seasonal events like apple butter making."
+    },
+    {
+      "id": "att-acc01",
+      "category": "attractions",
+      "name": "Deep Creek Lake Lions Community Park",
+      "status": "open",
+      "town": "Accident",
+      "address": "1249 Bumble Bee Rd",
+      "website": "https://deepcreeklions.org",
+      "subcategory": "Parks & Nature",
+      "description": "Community park run by the Deep Creek Lake Lions Club: pavilions, playground, softball field, dog park, trails and the Meshach Browning History Center. Pavilions can be rented for events."
+    },
+    {
+      "id": "att-acc02",
+      "category": "attractions",
+      "name": "Hickory Environmental Education Center",
+      "status": "open",
+      "town": "Accident",
+      "address": "604 Pride Pkwy",
+      "phone": "301-746-8461",
+      "subcategory": "Parks & Nature",
+      "description": "Garrett County Public Schools' environmental education center and certified Maryland Green Center; hosts school programs, summer camps and occasional public events."
+    },
+    {
+      "id": "att-grn02",
+      "category": "attractions",
+      "name": "Spruce Forest Artisan Village",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "177 Casselman Rd",
+      "phone": "301-895-3332",
+      "website": "https://spruceforest.org",
+      "subcategory": "Art & Galleries",
+      "description": "Historic log cabins used as working artists' studios, house museums and an operating 1797 grist mill (Stanton's Mill), next to Penn Alps. Living history events and Christmas in the Village."
+    },
+    {
+      "id": "att-oak09",
+      "category": "attractions",
+      "name": "The Gallery Shop – Garrett County Arts Council",
+      "status": "open",
+      "town": "Oakland",
+      "address": "108 S 2nd St",
+      "phone": "301-334-6580",
+      "website": "https://garrettarts.org",
+      "subcategory": "Art & Galleries",
+      "description": "The Garrett County Arts Council's gallery and shop in downtown Oakland: local art, exhibits and art events."
+    },
+    {
+      "id": "svc-mch14",
+      "category": "services",
+      "name": "Garrett County Visitor Center",
+      "status": "open",
+      "town": "McHenry",
+      "address": "15 Visitors Center Dr",
+      "phone": "301-387-4386",
+      "website": "https://visitdeepcreek.com",
+      "subcategory": "Community Center",
+      "description": "The county visitor center on Route 219 near Wisp: maps, brochures, the \"Travel by Boat\" dock map and free Wi-Fi."
+    },
+    {
+      "id": "svc-oak07",
+      "category": "services",
+      "name": "Jitterbug Movement Studio",
+      "status": "open",
+      "town": "Oakland",
+      "address": "208 S 2nd St",
+      "subcategory": "Fitness",
+      "description": "Dance and movement studio in downtown Oakland offering classes and community events."
+    },
+    {
+      "id": "din-dwv01",
+      "category": "dining",
+      "name": "Stumptown Ales",
+      "status": "open",
+      "town": "Davis",
+      "address": "390 William Ave",
+      "phone": "304-259-5570",
+      "website": "https://www.stumptownales.com",
+      "subcategory": "Brewery & Taproom",
+      "description": "Award-winning hop-focused brewery taproom in downtown Davis, near Canaan Valley and Blackwater Falls. No kitchen; guests can bring food from nearby restaurants."
+    },
+    {
+      "id": "act-dwv01",
+      "category": "activities",
+      "name": "Canaan Valley Resort",
+      "status": "open",
+      "town": "Davis",
+      "address": "230 Main Lodge Rd",
+      "phone": "304-866-4121",
+      "website": "https://www.canaanresort.com",
+      "description": "West Virginia state park resort in Canaan Valley: lodge, cabins and campground, ski area, golf, indoor and outdoor pools and year-round events."
     }
   ]
 };
