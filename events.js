@@ -4190,40 +4190,6 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-131",
-      "type": "recurring",
-      "name": "Tuesday Burger & Beers",
-      "description": "Weekly burger and beer special at Last Chair Bar + Bistro at Wisp Resort in McHenry, MD.",
-      "category": "Food & Drink",
-      "location": "Last Chair Bar + Bistro, Wisp Resort, 296 Marsh Hill Road, McHenry, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": null,
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": {
-        "frequency": "weekly",
-        "dayOfWeek": "Tuesday",
-        "time": "12:00 PM – 8:00 PM",
-        "months": []
-      },
-      "dates": [],
-      "tags": [
-        "burgers",
-        "beer",
-        "Wisp Resort",
-        "McHenry"
-      ],
-      "seasons": [],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-132",
       "type": "dated",
       "name": "Full Moon Hike",
