@@ -2,33 +2,6 @@ window.HUB_SPECIALS = {
   "schemaVersion": 1,
   "dcl_specials": [
     {
-      "id": "spc-f7e5869d04",
-      "listingId": "svc-004",
-      "venue": "Arrowhead Market",
-      "title": "Sunday Special Turkey Dinner — Dec 13",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-13",
-      "validTo": "2026-12-13",
-      "items": [
-        {
-          "day": "sun",
-          "date": "2026-12-13",
-          "title": "Turkey Dinner with two sides — $11.29",
-          "time": "10:30 AM–8 PM",
-          "price": null,
-          "notes": "Served 10:30 AM–8 PM."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/arrowheadmarket/posts/pfbid02psa3cFYpFYt43tTymhpBqjuSqsbPGFCvTDdRhZhKqMh1FwZwmtT72UFPZ25kyJbTl",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-13"
-    },
-    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -53,7 +26,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://facebook.com/reel/1993404521634871/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-9851312e4e",
@@ -80,34 +53,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/61555500653419/posts/pfbid0D5p8NReEoYtHWqj9JeuzYYuP17J2JAJgN69ZTpZV7gjweDT66LDqqhmJE1WkJ1UUl/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
-    },
-    {
-      "id": "spc-ba626ca04b",
-      "listingId": "din-acc04",
-      "venue": "Brewery and the Beast",
-      "title": "Mega Menu Brunch Sun Dec 13",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-13",
-      "validTo": "2026-12-13",
-      "items": [
-        {
-          "day": "sun",
-          "date": "2026-12-13",
-          "title": "Mega Menu Brunch — Sunday Dec 13 (Loaded Bloody Marys)",
-          "time": null,
-          "price": null,
-          "notes": "Chicken Fajita Omelette $12; 4 Cheese Omelette $8; Cremini Mushroom Omelette $12; Breakfast Burrito $14; Pigs in a Blanket $11; New York Strip Steak & Eggs $34; Buckwheat Cakes & Sausage Gravy $8; Biscuits & Gravy $9.50; Crab Cake Biscuit Benedict $16.50; Oreo Cheesecake Stuffed French Toast $12; Creme Brulee French Toast $11; Pecan Bananas Foster French Toast $13; Monte Cristo $16; Chicken and Waffle $14; Red Velvet Pancakes $11.50; Crepes by Mykl savory $7.50/$9, sweet lemon sugar $5, berries/banana/chocolate or salted caramel $7. Loaded Bloody Marys served; no Bloody Mary price stated. Page"
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Kav9VwfKz2WgAEyc3EJ5u2D64Z72oeCaeu2i4y91P69cjpCrHrfMGDLuLAyAf38Bl&id=61555500653419",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-b54e702865",
@@ -134,7 +80,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0xdqvwqafWgZXy9HzRX4TwmFFkTXGzWNCyZYpFTdv4f8nZw5ae6mCxY7QK4YrEQsWl&id=61555500653419",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-da2d857c26",
@@ -161,7 +107,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://facebook.com/100042066445240/posts/pfbid02n5cNbzMjxeSCvUrzvHVR92DdchBSHuZETZPQKPg2dTDM5guVzBxK7V1QuzCvJB4ul/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-7df89afee3",
@@ -188,7 +134,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://facebook.com/100063641875492/posts/pfbid0dW3oi9mQDwWN8YhsDBWSa4AucqtXRfddnijY4epoVw9zLZ13pVDJmCCDQ81dNt6Zl/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-7744f84982",
@@ -215,7 +161,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/events/1132154086226645/1132154102893310/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-cc990c95ec",
@@ -242,7 +188,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02WmJ2ZnRd5tU1HjcnJ7PwizaEq6EChCebDzWJ7613o2YFuS6g8kuWhh7faimb9FNal&id=100063506295461",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-f4abbbbb49",
@@ -269,7 +215,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://deepcreeklake-tourism.netlify.app/events",
       "sourceLabel": "deepcreeklake-tourism.netlify.app",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-5ff00aecf6",
@@ -296,7 +242,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/events/1689627346280913/1689627349614246/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-fbf2d82394",
@@ -323,7 +269,66 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/moonshadow145/posts/pfbid0csgfr5H47c1n5gZeFngZJ1rgDL99F2Yr49eGFtoxFBBRmVRydAtMM8ySx826CZmFl",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-a8df72aa17",
+      "listingId": "din-mul04",
+      "venue": "Mt Top Convenience",
+      "title": "Lunch Specials — week of Dec 14",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-18",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-14",
+          "title": "Pork BBQ sandwich with coleslaw & chips",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-15",
+          "title": "General Tso chicken, fried rice & egg roll",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "Bacon Bleu Burger with fries/onion rings",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-17",
+          "title": "Meatball sub or grilled cheese & soup",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-18",
+          "title": "Fish tacos with house chips",
+          "time": null,
+          "price": null,
+          "notes": "Daily homemade soups also on flyer; no prices stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/mttopconvenience/posts/pfbid02W6XWr1h8iAdYMuvChDB4FNXFv7fKSzRoNVtkyG4bM7Kasy7YF1iie25fV29fVwe5l",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-9460a07950",
@@ -350,7 +355,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/events/1502812525019157/1502812535019156/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-4e3be546b4",
@@ -377,7 +382,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/events/1791860422036054/1791860445369385/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-0d42ba422d",
@@ -404,146 +409,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://facebook.com/100063485563649/posts/pfbid02yHX4obWM1WJ3ceHvNknScBvWASwnYuPwne7kjJk5AyvogGRBeE1T5CzZVDUBw8NYl/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
-    },
-    {
-      "id": "spc-d01bc7137b",
-      "listingId": "din-mul01",
-      "venue": "Screech Owl Brewing",
-      "title": "Weekend Specials Dec 11-13",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-11",
-      "validTo": "2026-12-13",
-      "items": [
-        {
-          "day": "fri",
-          "date": "2026-12-11",
-          "title": "Beef Vegetable Soup",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-11",
-          "title": "Beef Vegetable Soup",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-11",
-          "title": "Beef Vegetable Soup",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-11",
-          "title": "Homemade Tomato Soup with Grilled Cheese Sandwich",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-11",
-          "title": "Homemade Tomato Soup with Grilled Cheese Sandwich",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-11",
-          "title": "Homemade Tomato Soup with Grilled Cheese Sandwich",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-11",
-          "title": "Lasagna Pizza",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-11",
-          "title": "Lasagna Pizza",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-11",
-          "title": "Lasagna Pizza",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-11",
-          "title": "Spicy Pickle Pizza",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-11",
-          "title": "Spicy Pickle Pizza",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-11",
-          "title": "Spicy Pickle Pizza",
-          "time": null,
-          "price": null,
-          "notes": "This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-11",
-          "title": "All American Hotdog Special",
-          "time": null,
-          "price": null,
-          "notes": "2 hotdogs with choice of ketchup, mustard, onions, cole slaw, chili, plus a side of chips. This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-11",
-          "title": "All American Hotdog Special",
-          "time": null,
-          "price": null,
-          "notes": "2 hotdogs with choice of ketchup, mustard, onions, cole slaw, chili, plus a side of chips. This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-11",
-          "title": "All American Hotdog Special",
-          "time": null,
-          "price": null,
-          "notes": "2 hotdogs with choice of ketchup, mustard, onions, cole slaw, chili, plus a side of chips. This weekend, Fri Dec 11–Sun Dec 13. No price stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063519254996/posts/pfbid0PF16345TCZqTCERz8thJxoBGUqAUYpVRQpab6x6kMJ8Hyf9LuRgfRnSCG5L9AUYdl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-37bd5a2cf5",
@@ -578,42 +444,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/61576334886388/posts/pfbid0NKVK2WcnTTMT2a1o585jSYKuReQ2QtDN1SyQDt4vAdR9SQB5QibfJT3od39k2iwgl/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
-    },
-    {
-      "id": "spc-140b52e9fc",
-      "listingId": "din-mch07",
-      "venue": "The Black Bear Tavern & Restaurant",
-      "title": "Saturday Specials Dec 12 + Sunday Brunch Dec 13",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-12",
-      "validTo": "2026-12-13",
-      "items": [
-        {
-          "day": "sat",
-          "date": "2026-12-12",
-          "title": "Pretzel-Crusted Chicken — $19.99",
-          "time": null,
-          "price": null,
-          "notes": "Pretzel-crusted chicken breast with caramelized onions and beer cheese, mashed potatoes and veggies. Tomato Bisque soup $9.99. Signature prime rib, two sizes (price not stated)."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-13",
-          "title": "Sunday Brunch",
-          "time": "9 AM–1 PM",
-          "price": null,
-          "notes": "Sunday brunch 9 AM-1 PM; price not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/BlackBearDCL/posts/pfbid0qVHLPGy5ajDtws3KNWgVA7Tn3MiceTfuQa29zZuZqvEXf3mkGYne7vnyaAaUs7syl",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-3cf7738b88",
@@ -640,7 +471,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/events/1714835466727734/1714835493394398/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-3437ce9c45",
@@ -667,7 +498,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/reel/1674964567693740",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-e4d5353ed9",
@@ -702,7 +533,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/mountaingrapetavern/posts/pfbid02BBBY7uCNwE2Qm6vkaUuTX9MAEWhwkJedmjSDYvPZU8xRdbCG2sVcyGGbQo1haELxl",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-9fbc561ea9",
@@ -729,7 +560,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://facebook.com/61574549902817/posts/pfbid02E4AZJFTz6GGbjHz6fX5vcdCocUrdyZtr3cpq86Ahp3XbMefoXD2tXWJQwfqDqxRjl/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-18d4e4d484",
@@ -756,66 +587,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/events/1139240295638202/1139240332304865/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
-    },
-    {
-      "id": "spc-4c1e93a29b",
-      "listingId": "din-oak10",
-      "venue": "The Rowdy Rooster Bar & Grille",
-      "title": "Friday & Weekend Happenings — Dec 11–13",
-      "kind": "happy-hour",
-      "standing": false,
-      "validFrom": "2026-12-11",
-      "validTo": "2026-12-13",
-      "items": [
-        {
-          "day": "fri",
-          "date": "2026-12-11",
-          "title": "Lunch specials 11 AM–2 PM: Breakfast Burritos — $11.99; Turkey Pot Pie — $12.99; Fish & Chips (potato wedges) — $11.99",
-          "time": "11 AM–2 PM",
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-11",
-          "title": "Weekend Dinner Special from 4 PM: Prime Rib (hand cut in-house) 8oz — $21.99; 12oz — $28.99",
-          "time": null,
-          "price": null,
-          "notes": "Served with baked potato, baby carrots, house salad. Homemade desserts $10.99 (Bread Pudding, Pineapple Upside-Down Cake)."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-11",
-          "title": "Weekend Dinner Special from 4 PM: Prime Rib (hand cut in-house) 8oz — $21.99; 12oz — $28.99",
-          "time": null,
-          "price": null,
-          "notes": "Served with baked potato, baby carrots, house salad. Homemade desserts $10.99 (Bread Pudding, Pineapple Upside-Down Cake)."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-11",
-          "title": "Weekend Dinner Special from 4 PM: Prime Rib (hand cut in-house) 8oz — $21.99; 12oz — $28.99",
-          "time": null,
-          "price": null,
-          "notes": "Served with baked potato, baby carrots, house salad. Homemade desserts $10.99 (Bread Pudding, Pineapple Upside-Down Cake)."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-11",
-          "title": "Happy Hour 4–7 PM",
-          "time": "4–7 PM",
-          "price": null,
-          "notes": "Happy Hour prices not stated. Saturday Happy Hour 11 AM–2 PM."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61574083756889/posts/pfbid02b5Q3zPZuyDcq8qhULR7C4sngsDjtyEusncKhFwpvzyPWNmummb1FmYBGhy51Ukgl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-829291eb36",
@@ -850,190 +622,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://facebook.com/61574083756889/posts/pfbid02mFmzwDnTLU2mzU2Zpct4HohPHJYnBiv1T2fa9mPNyAEEHmsJBGQ51NYsu33DzRRxl/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
-    },
-    {
-      "id": "spc-6c4c0fb04a",
-      "listingId": "din-oak10",
-      "venue": "The Rowdy Rooster Bar & Grille",
-      "title": "Sunday Specials — Dec 13",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-13",
-      "validTo": "2026-12-13",
-      "items": [
-        {
-          "day": "sun",
-          "date": "2026-12-13",
-          "title": "Prime Rib Melt with fries — $15.99",
-          "time": null,
-          "price": null,
-          "notes": "Sunday Special post Dec 13, 2026."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-13",
-          "title": "Sunday Funday / NFL specials all day",
-          "time": null,
-          "price": null,
-          "notes": "Drink & food specials all day; Bloody Marys, mimosas, Miller Lite draft/domestic beers, wing buckets. No prices stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02H7dfE4BxNQi62o94DSNdHBTxCJ5Xv7sJsbN9tWN9YQUnSCoYStwoT7Gf2cgeaFPvl&id=61574083756889",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-13"
-    },
-    {
-      "id": "spc-d72669c561",
-      "listingId": "din-mchtrou",
-      "venue": "Trout's House Seafood",
-      "title": "Holiday Seafood Specials - Week of Dec 8",
-      "kind": "daily",
-      "standing": false,
-      "validFrom": "2026-12-08",
-      "validTo": "2026-12-13",
-      "items": [
-        {
-          "day": "any",
-          "date": "2026-12-08",
-          "title": "36/42-count Gulf shrimp $8.99/lb or $39.95 per 5lb bag",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "any",
-          "date": "2026-12-08",
-          "title": "8-10 oz snow crab legs $16.99/lb",
-          "time": null,
-          "price": null,
-          "notes": "Stock your freezer with crab legs for the holidays"
-        },
-        {
-          "day": "any",
-          "date": "2026-12-08",
-          "title": "Gift cards 10% off all December",
-          "time": null,
-          "price": null,
-          "notes": "eGift cards, code GCHOLIDAY10 at checkout — https://order.toasttab.com/egiftcards/trouts-house-2437-deep-creek-dr"
-        }
-      ],
-      "priceList": [
-        {
-          "item": "MD Bay oysters, bushel",
-          "price": "$109"
-        },
-        {
-          "item": "MD Bay oysters, 100ct",
-          "price": "$189"
-        },
-        {
-          "item": "MD Bay oysters, each",
-          "price": "$1.00"
-        },
-        {
-          "item": "P.E.I. oysters, each",
-          "price": "$1.99"
-        },
-        {
-          "item": "Oyster pints, farm",
-          "price": "$12.99"
-        },
-        {
-          "item": "Oyster pints, wild",
-          "price": "$17.99"
-        },
-        {
-          "item": "Oyster gallons, farm",
-          "price": "$89"
-        },
-        {
-          "item": "Oyster gallons, wild",
-          "price": "$130"
-        },
-        {
-          "item": "Gulf shrimp 16/20ct, per lb",
-          "price": "$17.99"
-        },
-        {
-          "item": "Gulf shrimp 36/42ct, per lb",
-          "price": "$8.99"
-        },
-        {
-          "item": "Shrimp bag 16/20ct, 5lb",
-          "price": "$64.95"
-        },
-        {
-          "item": "Shrimp bag 16/20ct, 2lb",
-          "price": "$27.98"
-        },
-        {
-          "item": "Shrimp bag 26/30ct, 5lb",
-          "price": "$59.95"
-        },
-        {
-          "item": "Shrimp bag 26/30ct, 2lb",
-          "price": "$24.98"
-        },
-        {
-          "item": "Shrimp bag 21/25ct, 2lb",
-          "price": "$25.98"
-        },
-        {
-          "item": "Shrimp bag 36/42ct, 5lb",
-          "price": "$39.95"
-        },
-        {
-          "item": "Crab cakes, each",
-          "price": "$17.99"
-        },
-        {
-          "item": "Scallops, per lb",
-          "price": "$34.99"
-        },
-        {
-          "item": "Scottish salmon, per lb",
-          "price": "$23.99"
-        },
-        {
-          "item": "Cod, per lb",
-          "price": "$14.99"
-        },
-        {
-          "item": "Bronzini, per lb",
-          "price": "$15.99"
-        },
-        {
-          "item": "Rockfish, per lb",
-          "price": "$21.99"
-        },
-        {
-          "item": "Tuna, per lb",
-          "price": "$27.99"
-        },
-        {
-          "item": "Snow crab legs 8-10 oz, per lb",
-          "price": "$16.99"
-        },
-        {
-          "item": "MD lump crab, per lb",
-          "price": "$40"
-        },
-        {
-          "item": "Jumbo lump crab, per lb",
-          "price": "$65"
-        }
-      ],
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100049149322399/posts/pfbid02uHECi3uWguDqGsNtzmhN6oKPkXjFaeW66Q5DFYRcsoQs3WhYGvYNgvKkTDCqaiPxl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "spc-a64471dd12",
@@ -1076,7 +665,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/WispResort/posts/pfbid02xu8V2LsFB6pwq4TrPmdPakRtjMiPeY9467nUKKipz5Peex4jdSJPPkHZ3gQ1zCmFl",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     }
   ]
 };
