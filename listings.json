@@ -11119,7 +11119,7 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "subcategory": "Public Library",
+      "subcategory": "Public Library / Community Center",
       "type": null,
       "facebook": null,
       "email": null,
@@ -11156,7 +11156,7 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "subcategory": "Public Library",
+      "subcategory": "Public Library / Community Center",
       "type": null,
       "facebook": null,
       "email": null,
@@ -11191,7 +11191,7 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "subcategory": "Public Library",
+      "subcategory": "Public Library / Community Center",
       "type": null,
       "facebook": null,
       "email": null,
@@ -11228,7 +11228,7 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "subcategory": "Public Library",
+      "subcategory": "Public Library / Community Center",
       "type": null,
       "facebook": null,
       "email": null,
@@ -11264,7 +11264,20 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairRestroom": true
-      }
+      },
+      "subcategory": "Public Library / Community Center",
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "hours": null,
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     }
   ]
 }
