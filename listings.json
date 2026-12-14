@@ -10913,6 +10913,23 @@
       "description": "tbd",
       "sponsor": {
         "tier": "free"
+      },
+      "website": "http://mttopconvenience.com/",
+      "hours": "Monday: 5:00 AM – 10:00 PM | Tuesday: 5:00 AM – 10:00 PM | Wednesday: 5:00 AM – 10:00 PM | Thursday: 5:00 AM – 10:00 PM | Friday: 5:00 AM – 10:00 PM | Saturday: 5:00 AM – 10:00 PM | Sunday: 7:00 AM – 9:00 PM",
+      "cuisines": [
+        "Pizza"
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=12137109500425839698",
+      "lat": 39.1423349,
+      "lng": -79.4986689,
+      "ratings": {
+        "google": 4.5,
+        "googleCount": 147
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
       }
     }
   ]
