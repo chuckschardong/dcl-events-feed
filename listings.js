@@ -11302,7 +11302,21 @@ window.HUB_DATA={
       "phone": "301-334-9180",
       "website": "https://dnr.maryland.gov/publiclands/Pages/western/Herrington.aspx",
       "subcategory": "Parks & Nature",
-      "description": "State park centered on 53-acre Herrington Lake: swimming beach, fishing, rental cabins, about 10 miles of trails into Garrett State Forest, cross-country skiing in winter, and seasonal events like apple butter making."
+      "description": "State park centered on 53-acre Herrington Lake: swimming beach, fishing, rental cabins, about 10 miles of trails into Garrett State Forest, cross-country skiing in winter, and seasonal events like apple butter making.",
+      "features": {
+        "dogFriendly": true
+      },
+      "googleBusiness": "https://maps.google.com/?cid=12634614489655671194",
+      "lat": 39.4537994,
+      "lng": -79.4481708,
+      "ratings": {
+        "google": 4.7,
+        "googleCount": 564
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     },
     {
       "id": "att-acc01",
@@ -11313,7 +11327,24 @@ window.HUB_DATA={
       "address": "1249 Bumble Bee Rd",
       "website": "https://deepcreeklions.org",
       "subcategory": "Parks & Nature",
-      "description": "Community park run by the Deep Creek Lake Lions Club: pavilions, playground, softball field, dog park, trails and the Meshach Browning History Center. Pavilions can be rented for events."
+      "description": "Community park run by the Deep Creek Lake Lions Club: pavilions, playground, softball field, dog park, trails and the Meshach Browning History Center. Pavilions can be rented for events.",
+      "phone": "(301) 387-5563",
+      "hours": "Monday: 8:00 AM – 9:00 PM | Tuesday: 8:00 AM – 9:00 PM | Wednesday: 8:00 AM – 9:00 PM | Thursday: 8:00 AM – 9:00 PM | Friday: 8:00 AM – 9:00 PM | Saturday: 8:00 AM – 9:00 PM | Sunday: 8:00 AM – 9:00 PM",
+      "features": {
+        "dogFriendly": true
+      },
+      "googleBusiness": "https://maps.google.com/?cid=13053799740424658643",
+      "lat": 39.5243957,
+      "lng": -79.3006309,
+      "ratings": {
+        "google": 4.7,
+        "googleCount": 1494
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "att-acc02",
@@ -11324,7 +11355,20 @@ window.HUB_DATA={
       "address": "604 Pride Pkwy",
       "phone": "301-746-8461",
       "subcategory": "Parks & Nature",
-      "description": "Garrett County Public Schools' environmental education center and certified Maryland Green Center; hosts school programs, summer camps and occasional public events."
+      "description": "Garrett County Public Schools' environmental education center and certified Maryland Green Center; hosts school programs, summer camps and occasional public events.",
+      "website": "https://www.gcps.net/hickory",
+      "googleBusiness": "https://maps.google.com/?cid=17936697314970758337",
+      "lat": 39.6653709,
+      "lng": -79.3019485,
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 4
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "att-grn02",
@@ -11336,7 +11380,20 @@ window.HUB_DATA={
       "phone": "301-895-3332",
       "website": "https://spruceforest.org",
       "subcategory": "Art & Galleries",
-      "description": "Historic log cabins used as working artists' studios, house museums and an operating 1797 grist mill (Stanton's Mill), next to Penn Alps. Living history events and Christmas in the Village."
+      "description": "Historic log cabins used as working artists' studios, house museums and an operating 1797 grist mill (Stanton's Mill), next to Penn Alps. Living history events and Christmas in the Village.",
+      "hours": "Monday: 11:00 AM – 4:00 PM | Tuesday: 11:00 AM – 4:00 PM | Wednesday: 11:00 AM – 4:00 PM | Thursday: 11:00 AM – 4:00 PM | Friday: 10:00 AM – 5:00 PM | Saturday: 10:00 AM – 5:00 PM | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=6153687883760108380",
+      "lat": 39.696617499999995,
+      "lng": -79.141677,
+      "ratings": {
+        "google": 4.7,
+        "googleCount": 189
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "att-oak09",
@@ -11348,7 +11405,20 @@ window.HUB_DATA={
       "phone": "301-334-6580",
       "website": "https://garrettarts.org",
       "subcategory": "Art & Galleries",
-      "description": "The Garrett County Arts Council's gallery and shop in downtown Oakland: local art, exhibits and art events."
+      "description": "The Garrett County Arts Council's gallery and shop in downtown Oakland: local art, exhibits and art events.",
+      "hours": "Monday: 10:00 AM – 5:00 PM | Tuesday: 10:00 AM – 5:00 PM | Wednesday: 10:00 AM – 5:00 PM | Thursday: 10:00 AM – 5:00 PM | Friday: 10:00 AM – 5:00 PM | Saturday: 10:00 AM – 5:00 PM | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=6264638440715244726",
+      "lat": 39.408668,
+      "lng": -79.40772299999999,
+      "ratings": {
+        "google": 4.4,
+        "googleCount": 8
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-mch14",
@@ -11360,7 +11430,19 @@ window.HUB_DATA={
       "phone": "301-387-4386",
       "website": "https://visitdeepcreek.com",
       "subcategory": "Community Center",
-      "description": "The county visitor center on Route 219 near Wisp: maps, brochures, the \"Travel by Boat\" dock map and free Wi-Fi."
+      "description": "The county visitor center on Route 219 near Wisp: maps, brochures, the \"Travel by Boat\" dock map and free Wi-Fi.",
+      "hours": "Monday: 9:00 AM – 5:00 PM | Tuesday: 9:00 AM – 5:00 PM | Wednesday: 9:00 AM – 5:00 PM | Thursday: 9:00 AM – 5:00 PM | Friday: 9:00 AM – 5:00 PM | Saturday: 9:00 AM – 5:00 PM | Sunday: 9:00 AM – 5:00 PM",
+      "googleBusiness": "https://maps.google.com/?cid=11031685922994113765",
+      "lat": 39.5617155,
+      "lng": -79.3584004,
+      "ratings": {
+        "google": 4.3,
+        "googleCount": 4
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     },
     {
       "id": "svc-oak07",
@@ -11370,7 +11452,22 @@ window.HUB_DATA={
       "town": "Oakland",
       "address": "208 S 2nd St",
       "subcategory": "Fitness",
-      "description": "Dance and movement studio in downtown Oakland offering classes and community events."
+      "description": "Dance and movement studio in downtown Oakland offering classes and community events.",
+      "phone": "(443) 742-4059",
+      "website": "http://dothejitterbug.com/",
+      "hours": "Monday: 5:30 – 6:30 PM | Tuesday: 5:30 – 6:30 PM | Wednesday: 5:30 – 6:30 PM | Thursday: 8:00 – 9:00 AM, 5:30 – 6:30 PM | Friday: Closed | Saturday: Closed | Sunday: 7:00 – 8:00 PM",
+      "googleBusiness": "https://maps.google.com/?cid=6291238673692318294",
+      "lat": 39.407894999999996,
+      "lng": -79.408295,
+      "ratings": {
+        "google": 5,
+        "googleCount": 5
+      },
+      "accessibility": {
+        "wheelchairParking": true,
+        "wheelchairRestroom": true,
+        "wheelchairSeating": true
+      }
     },
     {
       "id": "din-dwv01",
@@ -11382,7 +11479,29 @@ window.HUB_DATA={
       "phone": "304-259-5570",
       "website": "https://www.stumptownales.com",
       "subcategory": "Brewery & Taproom",
-      "description": "Award-winning hop-focused brewery taproom in downtown Davis, near Canaan Valley and Blackwater Falls. No kitchen; guests can bring food from nearby restaurants."
+      "description": "Award-winning hop-focused brewery taproom in downtown Davis, near Canaan Valley and Blackwater Falls. No kitchen; guests can bring food from nearby restaurants.",
+      "hours": "Monday: 5:00 – 9:00 PM | Tuesday: 5:00 – 9:00 PM | Wednesday: 5:00 – 9:00 PM | Thursday: 4:00 – 9:00 PM | Friday: 2:00 – 10:00 PM | Saturday: 12:00 – 10:00 PM | Sunday: 1:00 – 7:00 PM",
+      "cuisines": [
+        "Pub",
+        "Bar"
+      ],
+      "features": {
+        "servesBeer": true,
+        "diningOptions": [
+          "takeout"
+        ]
+      },
+      "googleBusiness": "https://maps.google.com/?cid=4168841423444227466",
+      "lat": 39.129070999999996,
+      "lng": -79.46474409999999,
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 346
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     },
     {
       "id": "act-dwv01",
@@ -11393,7 +11512,19 @@ window.HUB_DATA={
       "address": "230 Main Lodge Rd",
       "phone": "304-866-4121",
       "website": "https://www.canaanresort.com",
-      "description": "West Virginia state park resort in Canaan Valley: lodge, cabins and campground, ski area, golf, indoor and outdoor pools and year-round events."
+      "description": "West Virginia state park resort in Canaan Valley: lodge, cabins and campground, ski area, golf, indoor and outdoor pools and year-round events.",
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "googleBusiness": "https://maps.google.com/?cid=13348808081670549500",
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "ratings": {
+        "google": 4.5,
+        "googleCount": 2429
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     }
   ]
 };
