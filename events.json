@@ -3044,40 +3044,6 @@
       "lastVerified": null
     },
     {
-      "id": "evt-094",
-      "type": "recurring",
-      "name": "Wednesday Wing Night at MoonShadow",
-      "description": "Weekly wing night: 10 all-natural wings for $10, with any sauce you like, served with house-made ranch or blue cheese, and maybe a craft cocktail. Reservations at 240-442-5542; to-go orders via moonshadow145.com.",
-      "category": "Food & Drink",
-      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": "https://www.facebook.com/events/1689627346280913/1689627349614246/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": {
-        "frequency": "weekly",
-        "dayOfWeek": "Wednesday",
-        "time": "4:00 PM – 9:00 PM",
-        "months": []
-      },
-      "dates": [],
-      "tags": [
-        "wings",
-        "specials",
-        "MoonShadow",
-        "weekly"
-      ],
-      "seasons": [],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-095",
       "type": "dated",
       "name": "Sip N Dip with Angelina – Painting Party (Cosmic Studios Fundraiser)",
