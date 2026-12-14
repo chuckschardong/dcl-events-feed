@@ -10992,7 +10992,19 @@
       "address": "6 N 2nd St",
       "phone": "301-334-3996",
       "website": "https://www.relib.net/oakland",
-      "description": "Main branch of Garrett County's public library. Story times, clubs, crafts and free events for all ages; public computers and meeting rooms."
+      "description": "Main branch of Garrett County's public library. Story times, clubs, crafts and free events for all ages; public computers and meeting rooms.",
+      "hours": "Monday: 9:15 AM – 8:00 PM | Tuesday: 9:15 AM – 5:30 PM | Wednesday: 9:15 AM – 8:00 PM | Thursday: 9:15 AM – 5:30 PM | Friday: 9:15 AM – 5:30 PM | Saturday: 9:00 AM – 4:00 PM | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=12432247637845135382",
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 56
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     },
     {
       "id": "svc-grn02",
@@ -11003,7 +11015,19 @@
       "address": "102 Parkview Drive",
       "phone": "301-895-5298",
       "website": "https://www.relib.net/grantsville",
-      "description": "Grantsville branch of the county library. Weekly clubs, games and story times; public computers and a meeting room."
+      "description": "Grantsville branch of the county library. Weekly clubs, games and story times; public computers and a meeting room.",
+      "hours": "Monday: 11:00 AM – 8:00 PM | Tuesday: 11:00 AM – 5:30 PM | Wednesday: 11:00 AM – 5:30 PM | Thursday: 11:00 AM – 5:30 PM | Friday: 11:00 AM – 5:30 PM | Saturday: 9:00 AM – 1:00 PM | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=11569945104517506652",
+      "lat": 39.700525999999996,
+      "lng": -79.1564695,
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 27
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     },
     {
       "id": "svc-acc02",
@@ -11014,7 +11038,19 @@
       "address": "106 S North St",
       "phone": "301-746-8792",
       "website": "https://www.relib.net/accident",
-      "description": "Accident branch of the county library. Book clubs, story times and community events."
+      "description": "Accident branch of the county library. Book clubs, story times and community events.",
+      "hours": "Monday: 11:00 AM – 5:30 PM | Tuesday: 11:00 AM – 5:30 PM | Wednesday: 11:00 AM – 7:00 PM | Thursday: 11:00 AM – 5:30 PM | Friday: 11:00 AM – 5:30 PM | Saturday: 9:00 AM – 1:00 PM | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=4492943499177933166",
+      "lat": 39.6287137,
+      "lng": -79.3211398,
+      "ratings": {
+        "google": 4.2,
+        "googleCount": 9
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     },
     {
       "id": "svc-fri03",
@@ -11025,7 +11061,19 @@
       "address": "315 Chestnut St",
       "phone": "301-746-5663",
       "website": "https://www.relib.net/friendsville",
-      "description": "Friendsville branch of the county library. Temporarily at the Friendsville Senior Center, 947 Community Drive."
+      "description": "Friendsville branch of the county library. Temporarily at the Friendsville Senior Center, 947 Community Drive.",
+      "hours": "Monday: 2:00 – 8:00 PM | Tuesday: 1:30 – 5:30 PM | Wednesday: 2:00 – 8:00 PM | Thursday: 1:30 – 5:30 PM | Friday: Closed | Saturday: 9:00 AM – 2:00 PM | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=14587850135927832327",
+      "lat": 39.6623161,
+      "lng": -79.4050188,
+      "ratings": {
+        "google": 5,
+        "googleCount": 7
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     },
     {
       "id": "svc-oak06",
