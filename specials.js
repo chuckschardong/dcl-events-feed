@@ -666,6 +666,40 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-ev-evt-190",
+      "listingId": "lod-spc02",
+      "venue": "Wisp Resort",
+      "title": "Wisp Resort Budget Nights — $19 Night Skiing",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "wed",
+          "date": null,
+          "title": "Wisp Resort Budget Nights — $19 Night Skiing",
+          "time": "Evenings",
+          "price": null,
+          "notes": "2026–27 Downhill Deals at Wisp (weather depending): $19 night lift tickets on Wednesdays, $19 college-night lift tickets on Thursdays, $24 4-hour snow tubing on Thursdays, and half-price pizza Thursdays at Wisp restaurants. Limited quantities; holiday blackout dates apply — check availability and bu"
+        },
+        {
+          "day": "thu",
+          "date": null,
+          "title": "Wisp Resort Budget Nights — $19 Night Skiing",
+          "time": "Evenings",
+          "price": null,
+          "notes": "2026–27 Downhill Deals at Wisp (weather depending): $19 night lift tickets on Wednesdays, $19 college-night lift tickets on Thursdays, $24 4-hour snow tubing on Thursdays, and half-price pizza Thursdays at Wisp restaurants. Limited quantities; holiday blackout dates apply — check availability and bu"
+        }
+      ],
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://wispresort.com/lift-tickets/",
+      "status": "active",
+      "sourceLabel": "wispresort.com",
+      "lastVerified": "2026-12-14"
     }
   ]
 };
