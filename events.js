@@ -1205,8 +1205,8 @@ window.HUB_EVENTS = {
       "town": "Accident",
       "website": "https://deepcreektimes.com/event/pink-floyd-laser-light-show-scheduled-at-hickory/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6653709,
+      "lng": -79.3019485,
       "schedule": null,
       "dates": [
         {
@@ -1227,7 +1227,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "id": "evt-034"
+      "id": "evt-034",
+      "venueId": "att-acc02"
     },
     {
       "type": "dated",
@@ -2127,8 +2128,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/waterfowl-id/2026-11-14/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4537994,
+      "lng": -79.4481708,
       "schedule": null,
       "dates": [
         {
@@ -2153,7 +2154,8 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "id": "evt-064",
       "sourceUrl": "https://deepcreektimes.com/event/waterfowl-id/2026-11-14/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-oak08"
     },
     {
       "type": "dated",
@@ -2308,8 +2310,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/reptile-feeding-3/2026-11-14/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4537994,
+      "lng": -79.4481708,
       "schedule": null,
       "dates": [
         {
@@ -2334,7 +2336,8 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "id": "evt-070",
       "sourceUrl": "https://deepcreektimes.com/event/reptile-feeding-3/2026-11-14/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-oak08"
     },
     {
       "type": "dated",
@@ -2422,8 +2425,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/salamander-101-craft-3/2026-11-14/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4537994,
+      "lng": -79.4481708,
       "schedule": null,
       "dates": [
         {
@@ -2447,7 +2450,8 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "id": "evt-073",
       "sourceUrl": "https://deepcreektimes.com/event/salamander-101-craft-3/2026-11-14/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-oak08"
     },
     {
       "type": "dated",
@@ -3140,8 +3144,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1110743435119622/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.696617499999995,
+      "lng": -79.141677,
       "schedule": null,
       "dates": [
         {
@@ -3170,7 +3174,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "att-grn02"
     },
     {
       "id": "evt-097",
@@ -3220,8 +3225,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1847971743175740/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5243957,
+      "lng": -79.3006309,
       "schedule": null,
       "dates": [
         {
@@ -3244,7 +3249,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "att-acc01"
     },
     {
       "id": "evt-101",
@@ -3257,8 +3263,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/4531305880471963/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4537994,
+      "lng": -79.4481708,
       "schedule": null,
       "dates": [
         {
@@ -3282,7 +3288,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "att-oak08"
     },
     {
       "id": "evt-102",
@@ -3295,8 +3302,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/2001560113872200/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5243957,
+      "lng": -79.3006309,
       "schedule": null,
       "dates": [
         {
@@ -3316,7 +3323,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "att-acc01"
     },
     {
       "id": "evt-103",
@@ -6367,52 +6375,6 @@ window.HUB_EVENTS = {
       "venueId": "din-oak10"
     },
     {
-      "id": "evt-190",
-      "type": "recurring",
-      "name": "Wisp Resort Budget Nights — $19 Night Skiing",
-      "description": "2026–27 Downhill Deals at Wisp (weather depending): $19 night lift tickets on Wednesdays, $19 college-night lift tickets on Thursdays, $24 4-hour snow tubing on Thursdays, and half-price pizza Thursdays at Wisp restaurants. Limited quantities; holiday blackout dates apply — check availability and buy online at venue.",
-      "category": "Sports & Fitness",
-      "location": "Wisp Resort",
-      "address": "296 Marsh Hill Rd, McHenry, MD 21541",
-      "town": "McHenry",
-      "website": "https://wispresort.com/lift-tickets/",
-      "phone": "855-990-0262",
-      "lat": 39.55703727284126,
-      "lng": -79.36340368466048,
-      "schedule": {
-        "frequency": "weekly",
-        "dayOfWeek": "Wednesday & Thursday",
-        "time": "Evenings",
-        "months": [
-          "December",
-          "January",
-          "February",
-          "March"
-        ]
-      },
-      "dates": [],
-      "tags": [
-        "Skiing",
-        "Winter",
-        "Budget",
-        "Night Life",
-        "Wisp"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "cost": "$",
-      "sourceUrl": null,
-      "sourceLabel": null,
-      "venueId": "lod-spc02"
-    },
-    {
       "id": "evt-191",
       "type": "dated",
       "name": "Ben Benson at Black Bear Tavern",
@@ -7313,8 +7275,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/winter-supply-swap-at-the-gallery-shop/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.408668,
+      "lng": -79.40772299999999,
       "schedule": null,
       "dates": [
         {
@@ -7337,7 +7299,8 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "id": "evt-215",
       "sourceUrl": "https://deepcreektimes.com/event/winter-supply-swap-at-the-gallery-shop/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-oak09"
     },
     {
       "type": "dated",
@@ -9547,8 +9510,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.408668,
+      "lng": -79.40772299999999,
       "schedule": null,
       "dates": [
         {
@@ -9572,7 +9535,8 @@ window.HUB_EVENTS = {
       "status": "active",
       "lastVerified": null,
       "sourceUrl": null,
-      "sourceLabel": null
+      "sourceLabel": null,
+      "venueId": "att-oak09"
     },
     {
       "id": "evt-284",
@@ -9794,8 +9758,8 @@ window.HUB_EVENTS = {
       "town": "Accident",
       "website": "https://www.facebook.com/events/1154400003671395/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6653709,
+      "lng": -79.3019485,
       "schedule": null,
       "dates": [
         {
@@ -9817,7 +9781,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-acc02"
     },
     {
       "id": "evt-292",
@@ -10403,8 +10368,8 @@ window.HUB_EVENTS = {
       "town": "Davis",
       "website": "https://www.facebook.com/events/2522948514853701/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
       "schedule": null,
       "dates": [
         {
@@ -10427,7 +10392,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
     },
     {
       "id": "evt-314",
@@ -11479,8 +11445,8 @@ window.HUB_EVENTS = {
       "town": "Davis",
       "website": "https://www.facebook.com/events/2064226837545137/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.129070999999996,
+      "lng": -79.46474409999999,
       "schedule": null,
       "dates": [
         {
@@ -11503,7 +11469,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-dwv01"
     },
     {
       "type": "dated",
@@ -11698,8 +11665,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/global-fat-bike-day-2026/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.4537994,
+      "lng": -79.4481708,
       "schedule": null,
       "dates": [
         {
@@ -11725,7 +11692,8 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "id": "evt-248",
       "sourceUrl": "https://deepcreektimes.com/event/global-fat-bike-day-2026/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-oak08"
     },
     {
       "id": "evt-353",
@@ -12473,8 +12441,8 @@ window.HUB_EVENTS = {
       "town": "Davis",
       "website": "https://www.facebook.com/events/4799047903709790/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
       "schedule": null,
       "dates": [
         {
@@ -12495,7 +12463,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
     },
     {
       "id": "evt-377",
@@ -12582,8 +12551,8 @@ window.HUB_EVENTS = {
       "town": "Davis",
       "website": "https://www.facebook.com/events/1516236227028137/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
       "schedule": null,
       "dates": [
         {
@@ -12606,7 +12575,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
     },
     {
       "id": "evt-380",
@@ -12619,8 +12589,8 @@ window.HUB_EVENTS = {
       "town": "Davis",
       "website": "https://www.facebook.com/events/4645174539091160/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
       "schedule": null,
       "dates": [
         {
@@ -12641,7 +12611,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
     },
     {
       "id": "evt-359",
@@ -12654,8 +12625,8 @@ window.HUB_EVENTS = {
       "town": "Davis",
       "website": "https://www.facebook.com/events/2608638799656277/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
       "schedule": null,
       "dates": [
         {
@@ -12678,7 +12649,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
     },
     {
       "id": "evt-381",
@@ -13891,8 +13863,8 @@ window.HUB_EVENTS = {
       "town": "Davis",
       "website": "https://www.stumptownales.com/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.129070999999996,
+      "lng": -79.46474409999999,
       "schedule": null,
       "dates": [
         {
@@ -13914,7 +13886,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-dwv01"
     },
     {
       "id": "evt-412",
@@ -13927,8 +13900,8 @@ window.HUB_EVENTS = {
       "town": "Davis",
       "website": "https://www.stumptownales.com/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.129070999999996,
+      "lng": -79.46474409999999,
       "schedule": null,
       "dates": [
         {
@@ -13950,7 +13923,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-dwv01"
     },
     {
       "id": "evt-413",
@@ -13963,8 +13937,8 @@ window.HUB_EVENTS = {
       "town": "Davis",
       "website": "https://www.stumptownales.com/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.129070999999996,
+      "lng": -79.46474409999999,
       "schedule": null,
       "dates": [
         {
@@ -13986,7 +13960,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-dwv01"
     },
     {
       "id": "evt-414",
@@ -13999,8 +13974,8 @@ window.HUB_EVENTS = {
       "town": "Davis",
       "website": "https://www.stumptownales.com/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.129070999999996,
+      "lng": -79.46474409999999,
       "schedule": null,
       "dates": [
         {
@@ -14022,7 +13997,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-dwv01"
     },
     {
       "id": "evt-415",
@@ -15725,8 +15701,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1700704131410605/1700704141410604/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.407894999999996,
+      "lng": -79.408295,
       "schedule": null,
       "dates": [
         {
@@ -15748,7 +15724,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak07"
     },
     {
       "id": "evt-474",
@@ -15761,8 +15738,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1159870960303091/1159870963636424/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.407894999999996,
+      "lng": -79.408295,
       "schedule": null,
       "dates": [
         {
@@ -15784,7 +15761,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak07"
     },
     {
       "id": "evt-475",
@@ -15797,8 +15775,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1516595456997876/1516595476997874/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.407894999999996,
+      "lng": -79.408295,
       "schedule": null,
       "dates": [
         {
@@ -15820,7 +15798,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak07"
     },
     {
       "id": "evt-476",
@@ -16325,8 +16304,8 @@ window.HUB_EVENTS = {
       "town": "Davis",
       "website": "https://www.facebook.com/events/1153105677477079/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
       "schedule": null,
       "dates": [
         {
@@ -16345,7 +16324,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
     },
     {
       "id": "evt-492",
@@ -16535,8 +16515,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/2603017920178072/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.148788499999995,
+      "lng": -79.4981743,
       "schedule": null,
       "dates": [
         {
@@ -16557,7 +16537,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw1102"
     },
     {
       "id": "evt-499",
@@ -16570,8 +16551,8 @@ window.HUB_EVENTS = {
       "town": "Thomas",
       "website": "https://www.facebook.com/events/2733797677051995/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.148788499999995,
+      "lng": -79.4981743,
       "schedule": null,
       "dates": [
         {
@@ -16592,7 +16573,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw1102"
     },
     {
       "id": "evt-500",
