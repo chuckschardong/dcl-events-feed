@@ -10948,14 +10948,14 @@ window.HUB_DATA={
     },
     {
       "id": "att-mch09",
-      "category": "attractions",
+      "category": "services",
       "name": "Garrett County Fairgrounds",
       "status": "open",
       "town": "McHenry",
       "address": "270 Mosser Rd",
       "website": "https://www.garrettcountyfair.org",
       "description": "Home of the Garrett County Agriculture Fair every summer, plus concerts, rodeos, truck and tractor pulls, livestock shows and festivals through the year.",
-      "phone": "(301) 387-5400",
+      "phone": "301-387-5400",
       "googleBusiness": "https://maps.google.com/?cid=283259227241657733",
       "lat": 39.5568404,
       "lng": -79.3502462,
@@ -10967,7 +10967,20 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairRestroom": true
-      }
+      },
+      "subcategory": "Public Library / Community Center",
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "hours": null,
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "act-grn02",
