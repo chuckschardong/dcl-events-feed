@@ -378,48 +378,6 @@
       "lastVerified": null
     },
     {
-      "id": "evt-012",
-      "type": "dated",
-      "name": "Wisp Resort (**tentative) Opening Day — Ski Season",
-      "description": "The first day of skiing and snowboarding at Wisp Resort — typically mid-December when snowmaking and natural conditions align. Opening day draws locals and loyal regulars. Check the resort's snow report for the official date.\n\n**Weather permitting.  DCL Tourism will be monitoring and providing updates closer to event time.",
-      "category": "Sports & Fitness",
-      "location": "Wisp Resort",
-      "address": "296 Marsh Hill Rd, McHenry, MD 21541",
-      "town": "McHenry",
-      "website": "https://wispresort.com",
-      "phone": "301-387-4911",
-      "lat": 39.55703727284126,
-      "lng": -79.36340368466048,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-31",
-          "time": "9:00 AM",
-          "notes": "Approximate — depends on snowmaking conditions"
-        }
-      ],
-      "tags": [
-        "Skiing",
-        "Winter",
-        "Resort",
-        "Opening Day",
-        "pulled",
-        "removal"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceUrl": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "lod-spc02"
-    },
-    {
       "id": "evt-013",
       "type": "dated",
       "name": "Garrett Pumpkin Festival",
