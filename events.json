@@ -47,48 +47,6 @@
       "lastVerified": null
     },
     {
-      "id": "evt-002",
-      "type": "recurring",
-      "name": "Wisp Resort — Friday Night Skiing",
-      "description": "Extended evening skiing and snowboarding at Wisp Resort every Friday and Saturday night through the ski season. Night skiing under the lights with fewer crowds than daytime.",
-      "category": "Sports & Fitness",
-      "location": "Wisp Resort",
-      "address": "296 Marsh Hill Rd, McHenry, MD 21541",
-      "town": "McHenry",
-      "website": "https://wispresort.com",
-      "phone": "301-387-4911",
-      "lat": 39.55703727284126,
-      "lng": -79.36340368466048,
-      "schedule": {
-        "frequency": "weekly",
-        "dayOfWeek": "Friday & Saturday",
-        "time": "4:00 PM – 9:00 PM",
-        "months": [
-          "December",
-          "January",
-          "February",
-          "March"
-        ]
-      },
-      "dates": [],
-      "tags": [
-        "Skiing",
-        "Winter",
-        "Night Life",
-        "Resort"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "venueId": "lod-spc02"
-    },
-    {
       "id": "evt-003",
       "type": "recurring",
       "name": "Sunday Brunch at the Lake",
