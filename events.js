@@ -16814,6 +16814,457 @@ window.HUB_EVENTS = {
       "id": "evt-508",
       "sourceUrl": "https://deepcreektimes.com/event/chorus-concert-cafe/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Wrestling – Home vs. Keyser/Petersburg",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-wrestling-home-vs-keyser-petersburg/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "time": "6:00 PM – 7:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-509",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-wrestling-home-vs-keyser-petersburg/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-510",
+      "type": "dated",
+      "name": "First Annual A Very Valley Christmas",
+      "description": "All-day Canaan Valley celebration: Christmas Market, Photos with Santa, Valley Wish Tree, Cindy Lou Who & Grinch, cocoa, Santa's mailbox, Community Tree Lighting 5:30 PM at The Inn at Canaan.",
+      "category": "Holiday",
+      "location": "The Inn at Canaan, 6526 Appalachian Highway, Davis, WV",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/4797429050543563",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "11:00 AM – 6:00 PM",
+          "notes": "Tree lighting 5:30 PM. Formal event https://www.facebook.com/events/4797429050543563"
+        }
+      ],
+      "tags": [
+        "christmas",
+        "canaan valley"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-511",
+      "type": "dated",
+      "name": "December Wine & Cheese Pairing — FireFly Market",
+      "description": "December Wine & Cheese Pairing at FireFly Market, seats 1 PM Dec 17-20.",
+      "category": "Food & Drink",
+      "location": "FireFly Market, 309 S Main St, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/reel/2060749537970939/",
+      "phone": null,
+      "lat": 39.6237488,
+      "lng": -79.3220132,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "time": "1:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-18",
+          "time": "1:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-19",
+          "time": "1:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-20",
+          "time": "1:00 PM",
+          "notes": "No price/end stated"
+        }
+      ],
+      "tags": [
+        "wine",
+        "cheese"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc05"
+    },
+    {
+      "id": "evt-512",
+      "type": "dated",
+      "name": "Book Swap — Chapter Three Bookscape",
+      "description": "Book swap at Brewery and the Beast Social House, Oakland — drinks, swap books, book lovers.",
+      "category": "Community",
+      "location": "Brewery and the Beast Social House, 215 E. Alder Street, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1184961504017166/",
+      "phone": null,
+      "lat": 39.40824984817967,
+      "lng": -79.407767101421,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-14",
+          "time": "6:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "books"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak23"
+    },
+    {
+      "id": "evt-513",
+      "type": "dated",
+      "name": "Mike Whitehead Live — American Legion Grantsville",
+      "description": "Live music with Mike Whitehead at American Legion Post 214, Grantsville.",
+      "category": "Music",
+      "location": "Grantsville American Legion Post 214, 108 Miller St, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1677385497173901/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "time": "6:30 PM – 9:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-514",
+      "type": "dated",
+      "name": "Soup to Coats / Healing Together",
+      "description": "Hot meal, warm clothes and winter gear, community help at The Possibility Shop / Mountain Haven, Oakland.",
+      "category": "Community",
+      "location": "The Possibility Shop / Mountain Haven, 360 West Liberty Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2068952347610299/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "time": "11:00 AM – 2:00 PM"
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-515",
+      "type": "dated",
+      "name": "240 Minutes of Margraff",
+      "description": "2nd annual 4-hour mountain bike and gravel race at Margraff Plantation Trails, Accident. Solo/team, max 65 racers, proceeds WGW Youth Charities.",
+      "category": "Sports & Fitness",
+      "location": "Margraff Plantation Trails, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/1678131427142288/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-06-06",
+          "time": "10:00 AM – 2:00 PM",
+          "notes": "Tentative, pending state signatures. Registration planned Feb 15, 2027."
+        }
+      ],
+      "tags": [
+        "bike race",
+        "tentative"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-516",
+      "type": "dated",
+      "name": "Reckart Hollow at Honi Honi Bar",
+      "description": "Reckart Hollow live at Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD, on Friday, December 18, 2026 at 8:00 PM, as announced on Honi Honi Bar's flyer (flyer spells the name \"Reckhart\"). No price was stated on the flyer. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1217332520628486/",
+      "phone": null,
+      "lat": 39.5067,
+      "lng": -79.3532,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "time": "8:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
+    },
+    {
+      "id": "evt-517",
+      "type": "dated",
+      "name": "Spaghetti Dinner & Murder Mystery Game",
+      "description": "Spaghetti dinner and murder mystery game at Pleasant Valley Community Center. $40 per group of four, all ages welcome, food, drinks and game included. Tickets via Eventbrite.",
+      "category": "Food & Drink",
+      "location": "Pleasant Valley Community Center, 975 Joni Miller Rd, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.eventbrite.com/e/spaghetti-dinner-murder-mystery-game-tickets-2006718514095",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-23",
+          "time": "4:00 PM – 7:00 PM",
+          "notes": "Doors 3:50 PM. $40 per group of four, all ages, food/drinks/game included."
+        }
+      ],
+      "tags": [
+        "murder mystery",
+        "spaghetti dinner",
+        "Pleasant Valley"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-518",
+      "type": "dated",
+      "name": "Rise & Dine New Year's Day Brunch — Ace's Run",
+      "description": "New Year's Day brunch at Ace's Run Restaurant & Pub. Omelet and French toast stations including Crème Brûlée French Toast, ham, roast pork loin/sauerkraut, sides, coffee/lattes/tea, fresh juices. $35/person (+tax/grat), kids 10 & under $16, reservations suggested 301-387-6688.",
+      "category": "Food & Drink",
+      "location": "Ace's Run Restaurant & Pub, 20160 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1579564934004384/",
+      "phone": null,
+      "lat": 39.5089341,
+      "lng": -79.3230997,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "11:00 AM – 2:00 PM",
+          "notes": "$35/person (+tax/grat), kids 10 & under $16, reservations suggested 301-387-6688"
+        }
+      ],
+      "tags": [
+        "brunch",
+        "new-years-day",
+        "aces-run"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mchaces"
+    },
+    {
+      "id": "evt-519",
+      "type": "dated",
+      "name": "Spaghetti Dinner for Operation Christmas Surprise",
+      "description": "Spaghetti dinner at VFW Post 10077, Oakland. Cost by donation or toy donation, all proceeds to Operation Christmas Surprise Garrett County. Raffle donations welcome.",
+      "category": "Community",
+      "location": "VFW Post 10077, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1720171159635871/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "time": "2:00 PM",
+          "notes": "Cost by donation or toy donation; proceeds to Operation Christmas Surprise Garrett County; raffle donations welcome"
+        }
+      ],
+      "tags": [
+        "spaghetti-dinner",
+        "operation-christmas-surprise",
+        "vfw",
+        "fundraiser"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-520",
+      "type": "dated",
+      "name": "Christmas Blessing Meal",
+      "description": "Christmas Blessing Meal at Brodak's Banquet Hall, 18268 Garrett Highway, Oakland. Meal Boxing Night Sun Dec 20 at 5 PM; meal pick-ups Mon Dec 21 at 6 PM.",
+      "category": "Food & Drink",
+      "location": "Brodak's Banquet Hall, 18268 Garrett Highway, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1225559783469731/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "time": "5:00 PM",
+          "notes": "Meal Boxing Night Dec 20 5 PM; meal pick-ups Mon Dec 21 6 PM"
+        }
+      ],
+      "tags": [
+        "christmas",
+        "blessing-meal",
+        "brodaks"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 };
