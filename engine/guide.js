@@ -548,6 +548,43 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   /* Check-out day (ROADMAP A43): a late brunch + last stops by the road home. Each "day" of the checkout plan is a
      route ("Heading east on I-68 (…)"); the guest picks theirs. Closed listings drop out like everywhere else. */
   function tpRouteShort(t){ var m = /heading (\w+) on ([^(]+)/i.exec(t || ''); return m ? m[1].charAt(0).toUpperCase() + m[1].slice(1) + ' · ' + m[2].trim() : (t || 'Route'); }
+  /* ---------- BEST NIGHTS FOR STARS (ROADMAP N2, 2026-12-15) ----------
+     Ranks the nights of the stay (or the next few nights, with no dates set) for stargazing.
+     Within about a week the score uses the cloud forecast (js/night-sky.js); further out it can
+     only use the moon, so those nights say so. Fails quietly when night-sky.js can't load. */
+  var TP_SKY_LOADING = false;
+  function tpStarNights(){
+    var s = tpStay(), from = s ? s.from : gsToday(), n = s && s.to ? Math.max(1, Math.round((isoDate(s.to) - isoDate(from)) / 864e5)) : Math.max(2, tp.days || 3);
+    var out = [], dt = isoDate(from);
+    for (var i = 0; i < Math.min(n, 14); i++) { var d = new Date(dt); d.setDate(dt.getDate() + i); out.push(d.getFullYear() + '-' + (d.getMonth() < 9 ? '0' : '') + (d.getMonth() + 1) + '-' + (d.getDate() < 10 ? '0' : '') + d.getDate()); }
+    return { dates: out, stay: !!s };
+  }
+  function tpStars(){
+    if (!window.NightSky) {
+      if (!TP_SKY_LOADING && typeof loadSiteJs === 'function') { TP_SKY_LOADING = true; loadSiteJs('night-sky.js', function(ok){ if (ok && window.NightSky) tpRender(); }); }
+      return '';
+    }
+    var loc = GUIDE_CONFIG.rental || { lat: 39.529, lng: -79.381 }, W = tpStarNights(), today = gsToday();
+    var rows = W.dates.filter(function(d){ return d >= today; }).map(function(iso){
+      var f = SKY && SKY.nights ? SKY.nights.filter(function(x){ return x.date === iso && x.score != null; })[0] : null;
+      if (f) return { iso: iso, score: f.score, emoji: f.emoji, label: f.label, text: f.text, fc: true, showers: f.showers || [] };
+      // moon only: share of full darkness with no moon in the sky
+      var nt = NightSky.nightOf(iso, loc.lat, loc.lng), dark = nt.steps.filter(function(x){ return x.dark; });
+      var free = dark.filter(function(x){ return x.moonAlt <= 0 || nt.moon.pct < 8; }).length, hrs = Math.round(free / 6);
+      var sc = dark.length ? Math.round(100 * free / dark.length) : 0;
+      return { iso: iso, score: sc, emoji: sc >= 80 ? '🌑' : sc >= 40 ? '🌗' : '🌕', label: sc >= 80 ? 'Dark sky' : sc >= 40 ? 'Some moonlight' : 'Bright moon',
+        text: (nt.moon.pct < 8 ? 'No moon' : nt.moon.pct + '% moon') + (hrs ? ', about ' + hrs + ' hour' + (hrs === 1 ? '' : 's') + ' of moon-free darkness' : ', up most of the night') + '. ' + ((isoDate(iso) - isoDate(today)) / 864e5 > 7 ? 'Clouds can\'t be forecast this far out.' : 'No cloud forecast right now.'), fc: false, showers: [] };
+    });
+    if (!rows.length) return '';
+    var best = rows.slice().sort(function(a, b){ return b.score - a.score || (a.iso < b.iso ? -1 : 1); }).slice(0, Math.min(3, rows.length));
+    if (best[0].score < 20 && best[0].fc) return '<div class="card tp-stars"><h3>✨ Best nights for stars</h3><p class="tp-note">Clouds look likely every night ' + (W.stay ? 'of your stay' : 'this week') + ', so it may not be a stargazing trip. Check back: forecasts change.</p></div>';
+    return '<div class="card tp-stars"><h3>✨ Best nights for stars ' + (W.stay ? 'during your stay' : 'coming up') + '</h3><ol>'
+      + best.map(function(r){
+          var sh = r.showers.slice().sort(function(a, b){ return Math.abs(a.daysToPeak) - Math.abs(b.daysToPeak); })[0];
+          return '<li><b>' + gsFmt(r.iso) + '</b> <span class="tp-star-sc">' + r.emoji + ' ' + _hesc(r.label) + (r.fc ? ' · ' + r.score + '/100' : '') + '</span><br><small>' + _hesc(r.text)
+            + (sh ? ' 🌠 ' + _hesc(sh.name) + ' meteor shower' + (sh.daysToPeak === 0 ? ' peaks tonight.' : ' is active.') : '') + '</small></li>';
+        }).join('') + '</ol><p class="tp-note">Get away from house and dock lights, give your eyes 20 minutes to adjust, and use a red light. <a href="' + SITE_URL + '/weather.html#sky" target="_blank" rel="noopener">Night-sky forecast ↗</a></p></div>';
+  }
   function tpCheckout(){
     var p = TP.checkout; if (!p) return '';
     var routes = p.days, r = Math.min(tp.route || 0, routes.length - 1), day = routes[r];
@@ -595,7 +632,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
                 + day.stops.map(function(st){ return tpStopL(st.listingId, st.time, st.note); }).join('') + '</div>';
             }).join('');
         })()
-      + tpCheckout()
+      + tpCheckout() + tpStars()
       + ((cur.tips || []).length ? '<div class="tp-tips"><b>Good to know</b><ul>' + cur.tips.slice(0, 3).map(function(x){ return '<li>' + _hesc(x) + '</li>'; }).join('') + '</ul></div>' : '')
       + '<p class="tp-note">From the <a href="' + SITE_URL + '/plans.html" target="_blank" rel="noopener">Deep Creek Lake trip planner ↗</a>, kept up to date as places open, close and change.</p>';
   }
@@ -646,7 +683,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var loc = GUIDE_CONFIG.rental || { lat: 39.529, lng: -79.381 };
     function go(){
       NightSky.css();
-      NightSky.load({ lat: loc.lat, lng: loc.lng, nights: 7, passNights: 4, eventDays: 30 }).then(function(d){ SKY = d; renderSky(); gsData(); }).catch(function(){});
+      NightSky.load({ lat: loc.lat, lng: loc.lng, nights: 7, passNights: 4, eventDays: 30 }).then(function(d){ SKY = d; renderSky(); gsData(); if ($('tpOut')) tpRender(); }).catch(function(){});
     }
     if (window.NightSky) go(); else loadSiteJs('night-sky.js', function(ok){ if (ok && window.NightSky) go(); });
   }
@@ -1065,6 +1102,20 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   // Print: open all collapsibles
   window.addEventListener('beforeprint', function(){ document.querySelectorAll('details').forEach(function(d){ d.dataset.was=d.open; d.open=true; }); });
   window.addEventListener('afterprint', function(){ document.querySelectorAll('details').forEach(function(d){ d.open = d.dataset.was==='true'; }); });
+  // Printed guidebook (ROADMAP GD4, 2026-12-15): a contents page after the cover, and a note that the live
+  // guide is the up-to-date one. Print → "Save as PDF" gives the host a PDF for a binder or an email.
+  window.addEventListener('beforeprint', function(){
+    var old = document.getElementById('gsPrintToc'); if (old) old.remove();
+    var secs = [].slice.call(document.querySelectorAll('main > section')).filter(function(x){ return !x.hidden && x.querySelector('h2'); });   // the same sections the print styles show
+    if (!secs.length) return;
+    var d = new Date().toLocaleDateString('en-US', { month:'long', day:'numeric', year:'numeric' });
+    var box = document.createElement('div'); box.id = 'gsPrintToc'; box.className = 'gs-ptoc';
+    box.innerHTML = '<h2>Contents</h2><ol>' + secs.map(function(x){ return '<li>' + _hesc(x.querySelector('h2').textContent.trim()) + '</li>'; }).join('') + '</ol>'
+      + '<p class="gs-pnote">Printed ' + d + '. Hours, events, specials and conditions change: the live guide at <b>' + _hesc(location.origin + location.pathname) + '</b> is always up to date.</p>';
+    var hero = document.querySelector('header.hero'), main = document.querySelector('main');
+    if (hero && hero.parentNode) hero.parentNode.insertBefore(box, hero.nextSibling); else if (main) main.parentNode.insertBefore(box, main);
+  });
+  window.addEventListener('afterprint', function(){ var t = document.getElementById('gsPrintToc'); if (t) t.remove(); });
 
   // Trip Concierge request (guests): Netlify form "concierge-request"
   (function(){
@@ -1363,7 +1414,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsRenderHosts(){
     var box = $('gsArea'); if (!box || $('gsHFrom')) return;          // already open: keep what the host typed when data refreshes
     var base = location.origin + location.pathname, t = gsToday();
-    box.innerHTML = '<span class="gs-tbub">' + gi('key-round', 24) + '</span><h1 class="gs-h1">Guest link with stay dates</h1>'
+    box.innerHTML = '<div class="gs-card gs-hprint"><b>' + gi('printer', 18) + ' Printed guidebook</b><small>Print the whole guide for a binder in the house, or choose "Save as PDF" in the print window to email it. It starts with a contents page; the printed copy notes that the live guide is the up-to-date one.</small><button type="button" class="gs-btn" onclick="window.print()">Print or save as PDF</button></div>'
+      + '<span class="gs-tbub">' + gi('key-round', 24) + '</span><h1 class="gs-h1">Guest link with stay dates</h1>'
       + '<p class="gs-hp">Optional. Send this link in your booking messages and the guide opens with the guest\'s dates already filled in: a countdown before they arrive, check-in steps on arrival day, the stay forecast, and the check-out list on their last morning.</p>'
       + '<div class="gs-card gs-hl"><label>Arriving<input type="date" id="gsHFrom" min="' + t + '"></label><label>Leaving<input type="date" id="gsHTo" min="' + t + '"></label>'
       + '<label class="gs-hout">Guest link<input type="text" id="gsHLink" readonly value="' + gsEsc(base) + '"></label>'

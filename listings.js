@@ -4093,7 +4093,8 @@ window.HUB_DATA={
         "guess": true
       },
       "imageCredit": null,
-      "indoor": false
+      "indoor": false,
+      "crowdTip": "From Memorial Day weekend through Labor Day you need a day-use reservation every day: book at parkdayuse.maryland.gov before you go. Herrington Manor State Park, about 5 minutes away, is a good backup."
     },
     {
       "id": "att-003",

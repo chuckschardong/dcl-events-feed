@@ -377,7 +377,7 @@
     if (town && !s.toLowerCase().includes(town.toLowerCase())) s = s ? s + ', ' + town : town;
     return unesc(s);
   }
-  const link = e => SITE + '/events.html#' + e.id;
+  const link = e => e.url || SITE + '/events.html#' + e.id;   // e.url: specials calendar points at the venue instead
   const canCalendar = e => isActive(e) && (e.type === 'dated' ? (e.dates || []).some(d => d && d.date) : isWeekly(e));
 
   function vevent(e, iso, time, notes, opts, rrule) {

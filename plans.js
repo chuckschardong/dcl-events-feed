@@ -170,9 +170,9 @@ window.HUB_PLANS = {
               "note": "The Casselman Inn — leisurely home-cooked breakfast in Grantsville, right by Grant's Mercantile"
             },
             {
-              "listingId": "att-011",
+              "listingId": "att-grn02",
               "time": "Midday",
-              "note": "Grant's Mercantile in Grantsville — pick up local honey, Amish cheese, and a quilt for the living room"
+              "note": "Spruce Forest Artisan Village in Grantsville: browse the artisans' studios and pick up something handmade to take home"
             },
             {
               "listingId": "att-008",
