@@ -6585,7 +6585,7 @@ window.HUB_DATA={
         "google": 4.8,
         "googleCount": 4
       },
-      "status": "open",
+      "status": "closed",
       "hours": null,
       "seasonalDates": null,
       "image": null,
@@ -6600,7 +6600,8 @@ window.HUB_DATA={
       "facebook": null,
       "email": null,
       "menuUrl": null,
-      "indoor": true
+      "indoor": true,
+      "specialFeatures": null
     },
     {
       "id": "att-013",
