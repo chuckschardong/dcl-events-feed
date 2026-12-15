@@ -703,3 +703,21 @@ body.sg-on::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:
 .gs-promo a{color:var(--accent);font-weight:600;text-decoration:none}
 .gs-promo a:hover{text-decoration:underline}
 @media print{.gs-promo{display:none}}
+
+/* Guest feedback form (ME3) */
+.gs-fb-act{margin-top:10px}
+.gs-fb{margin:10px 0 14px;padding:16px}
+.gs-fb fieldset{border:0;margin:0 0 10px;padding:0}
+.gs-fb legend{font-weight:700;margin-bottom:6px}
+.gs-fb-kind label{display:flex;align-items:center;gap:8px;min-height:36px;font-size:15px}
+.gs-fb-f{display:block;font-weight:600;font-size:14px;margin:8px 0}
+.gs-fb-f small{font-weight:400;color:var(--muted)}
+.gs-fb-f input,.gs-fb-f textarea{display:block;width:100%;margin-top:4px;font:inherit;font-size:16px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.gs-fb-urgent{font-size:13px;color:var(--muted);margin:4px 0 12px}
+.gs-fb-msg{margin:8px 0 0;font-size:14px;min-height:1em}
+.gs-fb-msg.ok{color:#1e6b3c}.gs-fb-msg.err{color:#b3261e}
+@media print{.gs-fb,.gs-fb-act{display:none}}
+/* Check-out day plan (A43) */
+.tp-checkout{border-color:var(--gold)}
+.tp-routes{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}
+.tp-rtitle{margin:6px 0 4px;font-weight:600;font-size:14px;color:var(--muted)}

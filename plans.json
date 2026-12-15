@@ -680,6 +680,119 @@
       "created": "2026-12-01",
       "status": "published",
       "image": null
+    },
+    {
+      "id": "plan-009",
+      "type": "checkout",
+      "name": "Check-out Day: Last Stops on the Way Home",
+      "tagline": "A late brunch, then a few good stops on whichever road takes you home",
+      "emoji": "🧭",
+      "duration": "Check-out day",
+      "bestFor": [
+        "Everyone",
+        "Last day"
+      ],
+      "seasons": [],
+      "description": "Check-out doesn't have to mean straight to the highway. Pick the road you're taking home, have a relaxed brunch, and break up the drive with a bakery, a country store or a short walk. Most of these are closed one or two days a week, so check today's hours before you go.",
+      "days": [
+        {
+          "day": 1,
+          "title": "Heading east on I-68 (Cumberland, Baltimore, DC)",
+          "stops": [
+            {
+              "listingId": "din-mch08",
+              "time": "Late Morning",
+              "note": "Brunch on the water after check-out at Canoe on the Run (breakfast and lunch every day until 2)."
+            },
+            {
+              "listingId": "din-acc02",
+              "time": "On the Way",
+              "note": "Detour into Accident, just off US 219, for baked goods and a deli lunch for the car (Tue–Sat until 2)."
+            },
+            {
+              "listingId": "din-grn05",
+              "time": "Grantsville",
+              "note": "The Casselman Inn in Grantsville, a minute from I-68 exit 22: Pennsylvania Dutch home cooking and a homemade bakery for something to take home (closed Sundays)."
+            },
+            {
+              "listingId": "att-grn02",
+              "time": "Grantsville",
+              "note": "Wander the log cabins of Spruce Forest Artisan Village next door and watch the artists at work (closed Sundays)."
+            },
+            {
+              "listingId": "att-008",
+              "time": "Stretch Your Legs",
+              "note": "Walk across the old stone arch bridge at Casselman River Bridge State Park before the long drive."
+            },
+            {
+              "listingId": "din-grn04",
+              "time": "Late Lunch",
+              "note": "Penn Alps for a home-cooked meal and its craft shop, open every day from 11."
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Heading west on I-68 (Morgantown, Pittsburgh)",
+          "stops": [
+            {
+              "listingId": "din-fri02",
+              "time": "Brunch",
+              "note": "The Root Cafe in Friendsville, right by I-68 exit 4 (Wed–Sat until 2; Sundays only until 10 AM)."
+            },
+            {
+              "listingId": "din-mch03",
+              "time": "On the Way",
+              "note": "Mountain State Brewing on Sang Run Road, the back way to Friendsville: pick up beer to take home (opens at noon Thu–Sun, 4 PM Mon–Wed)."
+            },
+            {
+              "listingId": "svc-fri01",
+              "time": "On the Way",
+              "note": "Schoolhouse Earth on Friendsville Road for local gifts and treats (every day 10–6)."
+            },
+            {
+              "listingId": "din-fri04",
+              "time": "Lunch",
+              "note": "Friendsville Public House for lunch before you hit the interstate (Tue–Sat from 11)."
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Heading north on US 219 (Meyersdale, Somerset, PA Turnpike)",
+          "stops": [
+            {
+              "listingId": "din-acc01",
+              "time": "Brunch",
+              "note": "Sunday brunch at MoonShadow Cafe (10–2). Other days, try Canoe on the Run."
+            },
+            {
+              "listingId": "din-acc05",
+              "time": "On the Way",
+              "note": "FireFly Market in Accident for fresh takeout and local goods for the road (Wed–Sun 10–4)."
+            },
+            {
+              "listingId": "din-acc04",
+              "time": "Lunch",
+              "note": "Brewery and the Beast in Accident: Cuban sandwiches and local beer (closed Tuesdays)."
+            },
+            {
+              "listingId": "din-acc03",
+              "time": "Weekends",
+              "note": "Branch Bender Cidery, just north of Accident, for a cider tasting and a bottle to take home (Fri–Sun from noon)."
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "Most check-outs are at 10 or 11 AM; brunch first, then load the car.",
+        "Many small places close Mondays and Tuesdays. Check today's hours on each stop before you drive out of your way.",
+        "Bring a cooler for bakery, market and brewery finds."
+      ],
+      "author": "DCL Tourism",
+      "created": "2026-12-15",
+      "status": "active",
+      "image": null
     }
   ]
 }

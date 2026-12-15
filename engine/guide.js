@@ -354,6 +354,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var src = GUIDE_CONFIG.plans || (SITE_URL + '/data/plans.json'), KEY = 'dclplans:' + src;
     function use(j){
       var all = (j.dcl_plans || j.plans || []).filter(function(p){ return p.status !== 'draft' && (p.days || []).length; });
+      // The check-out day plan (A43) isn't a trip type: it's offered for the last day, one route home at a time
+      TP.checkout = all.filter(function(p){ return p.type === 'checkout'; })[0] || null;
+      all = all.filter(function(p){ return p.type !== 'checkout'; });
       var want = GUIDE_CONFIG.tripPlans;
       if (want && want.length) all = want.map(function(id){ return all.filter(function(p){ return p.id === id; })[0]; }).filter(Boolean);
       else all = all.filter(tpInSeason).concat(all.filter(function(p){ return !tpInSeason(p); }));   // in season first
@@ -542,6 +545,27 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (w) { var lab = wxIcon(w.code)[1], ic = typeof GS_ICONS !== 'undefined' && GS_ICONS && typeof GS_WX === 'function' ? gi(GS_WX(w.code), 16) : wxIcon(w.code)[0]; wx = '<span class="tp-wx" title="' + lab + '">' + ic + w.hi + '° / ' + w.lo + '°' + (isSnow(w) ? ' · snow' : isRain(w) ? ' · rain' : '') + '</span>'; }
     return { label: dt.toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' }), wx: wx };
   }
+  /* Check-out day (ROADMAP A43): a late brunch + last stops by the road home. Each "day" of the checkout plan is a
+     route ("Heading east on I-68 (…)"); the guest picks theirs. Closed listings drop out like everywhere else. */
+  function tpRouteShort(t){ var m = /heading (\w+) on ([^(]+)/i.exec(t || ''); return m ? m[1].charAt(0).toUpperCase() + m[1].slice(1) + ' · ' + m[2].trim() : (t || 'Route'); }
+  function tpCheckout(){
+    var p = TP.checkout; if (!p) return '';
+    var routes = p.days, r = Math.min(tp.route || 0, routes.length - 1), day = routes[r];
+    var stops = (day.stops || []).filter(function(st){ var l = hubById(st.listingId); return l && l.status !== 'closed'; });
+    var s = tpStay(), when = s && s.to ? ' · ' + isoDate(s.to).toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' }) : '';
+    return '<div class="card tp-day tp-checkout" id="tpCheckout"><h3>' + _hesc((p.emoji ? p.emoji + ' ' : '') + 'Check-out day' + when + ': last stops on the way home') + '</h3>'
+      + '<div class="sub">Which way are you heading?</div>'
+      + '<div class="tp-routes" role="group" aria-label="Your road home">' + routes.map(function(d, i){ return '<button type="button" class="tp-chip tp-rchip" data-route="' + i + '" aria-pressed="' + (i === r) + '">' + _hesc(tpRouteShort(d.title)) + '</button>'; }).join('') + '</div>'
+      + '<p class="tp-rtitle">' + _hesc(day.title) + '</p>'
+      + stops.map(function(st){ return tpStopL(st.listingId, st.time, st.note); }).join('')
+      + ((p.tips || [])[1] ? '<p class="tp-note">' + _hesc(p.tips[1]) + '</p>' : '') + '</div>';
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('.tp-rchip'); if (!b) return;
+    e.stopPropagation(); tp.route = +b.getAttribute('data-route'); tpRender();
+    var c = $('tpCheckout'); if (c && c.scrollIntoView) c.scrollIntoView({ block:'nearest' });
+    if (window.gtag) gtag('event', 'guide_checkout_route', { route: tp.route });
+  }, true);
   function tpFreeDay(i, dd){
     var links = [];
     if (has('thisweek') && $('thisweek') && !$('thisweek').hidden) links.push('<a href="#thisweek">What\'s on this week</a>');
@@ -571,6 +595,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
                 + day.stops.map(function(st){ return tpStopL(st.listingId, st.time, st.note); }).join('') + '</div>';
             }).join('');
         })()
+      + tpCheckout()
       + ((cur.tips || []).length ? '<div class="tp-tips"><b>Good to know</b><ul>' + cur.tips.slice(0, 3).map(function(x){ return '<li>' + _hesc(x) + '</li>'; }).join('') + '</ul></div>' : '')
       + '<p class="tp-note">From the <a href="' + SITE_URL + '/plans.html" target="_blank" rel="noopener">Deep Creek Lake trip planner ↗</a>, kept up to date as places open, close and change.</p>';
   }
@@ -1437,6 +1462,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var co = gsFact('check-out');
       if (today === stay.from && gsAvail('arrival')) html += gsNow('key-round', 'Welcome! Start with check-in', 'Lock box, Wi-Fi, parking and a quick walk-through', '#arrival');
       else if (stay.to && today === stay.to && gsAvail('checkout')) html += gsNow('list-checks', 'Check-out day' + (co ? ' · by ' + co : ''), 'Your quick check-out list', '#checkout');
+      if (stay.to && today === stay.to && TP.checkout && gsAvail('planner')) html += gsNow('map', 'Heading home? Brunch and last stops', 'Good stops on your road home: east, west or north', '#planner');
       else if (today < stay.from) { var d = Math.round((isoDate(stay.from) - isoDate(today)) / 864e5); html += gsNow('calendar-days', 'See you in ' + d + ' day' + (d === 1 ? '' : 's'), 'Plan ahead: this week\'s events and trip plans', gsAvail('thisweek') ? '#thisweek' : '#explore'); }
     }
     var facts = [];
@@ -1480,9 +1506,47 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var wel = gsAvail('welcome') ? gsSec('welcome') : null; if (!wel) return '';
     var out = '', card = wel.querySelector('.card'), cb = wel.querySelector('.callout');
     if (card) out += '<div class="gs-hd"><h2>About the house</h2></div><div class="gs-card gs-about">' + card.innerHTML + '</div>';
-    if (cb) out += '<div class="callout gold">' + cb.innerHTML + '</div>';
+    if (cb) out += '<div class="callout gold">' + cb.innerHTML + '<div class="gs-fb-act"><button type="button" class="gs-btn" data-gs-feedback aria-expanded="false">' + gi('message-circle', 16) + ' Leave feedback</button></div></div>';
+    out += gsFeedbackForm();
     return out;
   }
+  // Guest feedback (ME3, 2026-12-15): Netlify form "guest-feedback" (declared in engine/forms.html so Netlify registers it).
+  // Guest book notes and "something needs attention" reports; urgent problems still go to the hosts directly.
+  function gsFeedbackForm(){
+    return '<form class="gs-card gs-fb" name="guest-feedback" hidden novalidate>'
+      + '<input type="hidden" name="form-name" value="guest-feedback"><p hidden><label>Leave empty <input name="bot-field"></label></p>'
+      + '<input type="hidden" name="guide"><input type="hidden" name="guide_url">'
+      + '<fieldset class="gs-fb-kind"><legend>What would you like to do?</legend>'
+      + '<label><input type="radio" name="kind" value="Guest book" checked> Sign the guest book</label>'
+      + '<label><input type="radio" name="kind" value="Needs attention"> Tell us something needs attention</label></fieldset>'
+      + '<label class="gs-fb-f">Your name <small>(optional)</small><input name="name" autocomplete="name" maxlength="80"></label>'
+      + '<label class="gs-fb-f">Your note<textarea name="message" rows="4" maxlength="2000" required></textarea></label>'
+      + '<p class="gs-fb-urgent">Something urgent, like no heat or a leak? Use <a href="#get-help" data-gs-link>Need Assistance?</a> to reach your hosts right away.</p>'
+      + '<button type="submit" class="gs-btn wide">Send</button><p class="gs-fb-msg" role="status"></p></form>';
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('[data-gs-feedback]'); if (!b) return;
+    var f = document.querySelector('form.gs-fb'); if (!f) return;
+    f.hidden = !f.hidden; b.setAttribute('aria-expanded', String(!f.hidden));
+    if (!f.hidden) setTimeout(function(){ f.querySelector('textarea').focus(); }, 30);
+  });
+  document.addEventListener('submit', function(e){
+    var f = e.target.closest && e.target.closest('form.gs-fb'); if (!f) return;
+    e.preventDefault();
+    var msg = f.querySelector('.gs-fb-msg'), btn = f.querySelector('button[type=submit]'), ta = f.querySelector('textarea');
+    if (!ta.value.trim()) { msg.className = 'gs-fb-msg err'; msg.textContent = 'Please write a short note first.'; ta.focus(); return; }
+    f.querySelector('[name=guide]').value = GS.name || document.title;
+    f.querySelector('[name=guide_url]').value = location.origin + location.pathname;   // no stay dates
+    var body = new URLSearchParams(new FormData(f)).toString();
+    btn.disabled = true; btn.textContent = 'Sending…';
+    fetch('/', { method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: body })
+      .then(function(r){ if (!r.ok) throw new Error(r.status);
+        msg.className = 'gs-fb-msg ok'; msg.textContent = 'Thank you! Your note is on its way to your hosts.';
+        f.querySelectorAll('input,textarea').forEach(function(x){ x.disabled = true; }); btn.textContent = 'Sent';
+        if (window.gtag) gtag('event', 'guide_feedback', { kind: (f.querySelector('[name=kind]:checked') || {}).value });
+      })
+      .catch(function(){ msg.className = 'gs-fb-msg err'; msg.textContent = 'Sorry, that didn\'t send. Please try again, or tell your hosts directly.'; btn.disabled = false; btn.textContent = 'Send'; });
+  });
   function gsNow(icon, title, text, href){ return '<a class="gs-card gs-now" href="' + href + '" data-gs-link><span class="gs-bub gold">' + gi(icon, 22) + '</span><span class="gs-rt"><b>' + gsEsc(title) + '</b><small>' + gsEsc(text) + '</small></span>' + gi('chevron-right', 18) + '</a>'; }
 
   /* ---------- search ---------- */
