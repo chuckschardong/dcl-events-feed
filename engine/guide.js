@@ -16,7 +16,7 @@
   var SYS = {
   "thisweek": "<!-- ============ PERK: This week at the lake (Kept Current and Open plans) ============ -->\n<section id=\"thisweek\" data-section=\"thisweek\" data-label=\"This week\" data-perk=\"kept\">\n  <div class=\"wrap\">\n    <h2>This week at the lake</h2>\n    <p class=\"lead\">The forecast for your stay and what's happening around Deep Creek, updated every day. Pick a view, a time, or one of our quick picks.</p>\n    <p class=\"tw-perk\" id=\"twPerk\" hidden>Included with the <b>Kept Current</b> and <b>Open</b> plans.</p>\n    <div class=\"card\">\n      <div class=\"tw-fc\" id=\"twFc\"><p class=\"tw-muted\">Loading the forecast…</p></div>\n      <div id=\"twRoad\"></div>\n    </div>\n    <div class=\"tw-sky\" id=\"twSky\" hidden></div>\n    <div class=\"card tw-evbox\">\n      <div class=\"tw-bar\">\n        <div class=\"tw-views\" role=\"group\" aria-label=\"Choose a view\">\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"list\" aria-pressed=\"true\">☰ List</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"calendar\" aria-pressed=\"false\">📅 Calendar</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"panes\" aria-pressed=\"false\">▤ Panes</button>\n        </div>\n        <div class=\"tw-ranges\" id=\"twRanges\" role=\"group\" aria-label=\"When\">\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"today\" aria-pressed=\"false\">Today</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"weekend\" aria-pressed=\"false\">This weekend</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"week\" aria-pressed=\"true\">Next 7 days</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"month\" aria-pressed=\"false\">Next 30 days</button>\n        </div>\n        <div class=\"tw-picks\" id=\"twPicks\" role=\"group\" aria-label=\"Quick picks\"></div>\n        <div class=\"tw-row\">\n          <select id=\"twCat\" aria-label=\"Category\"><option value=\"\">All categories</option></select>\n          <input type=\"search\" id=\"twQ\" placeholder=\"Search events…\" aria-label=\"Search events\">\n        </div>\n        <div class=\"tw-count\" id=\"twCount\"></div>\n      </div>\n      <div id=\"twEvents\" aria-live=\"polite\"><p class=\"tw-muted\">Loading this week's events…</p></div>\n    </div>\n    <dialog class=\"tw-dlg\" id=\"twDlg\" aria-label=\"Event details\"><button type=\"button\" class=\"tw-x\" data-close aria-label=\"Close\">×</button><div id=\"twDlgBody\"></div></dialog>\n    <p class=\"tw-more\"><a href=\"https://deepcreeklake-tourism.netlify.app/events.html\" target=\"_blank\" rel=\"noopener\">Full Deep Creek events calendar ↗</a></p>\n  </div>\n</section>\n",
   "planner": "<!-- ============ ADD-ON: Trip planner ============ -->\n<section id=\"planner\" data-section=\"planner\" data-label=\"Trip planner\">\n  <div class=\"wrap\">\n    <h2>Plan your days</h2>\n    <p class=\"lead\">Pick your kind of trip and how many days. Each plan uses real local businesses, with the drive time from the cabin and one tap to call, visit the website or get directions.</p>\n    <div class=\"card\">\n      <div class=\"tp-label\" id=\"tpTypeLbl\">Your trip</div>\n      <div class=\"tp-chips\" id=\"tpTypes\" role=\"group\" aria-labelledby=\"tpTypeLbl\"></div>\n      <div class=\"tp-label\" id=\"tpDaysLbl\">How many days?</div>\n      <div class=\"tp-chips\" id=\"tpDays\" role=\"group\" aria-labelledby=\"tpDaysLbl\"></div>\n    </div>\n    <!-- Trip Concierge: host add-on (PRICING.concierge per month, up to 4 custom plans a month; included in Open). Free for guests. -->\n    <div class=\"card tc\" id=\"tcCard\" hidden>\n      <p class=\"tw-perk\" id=\"tcPerk\" hidden>Trip Concierge add-on for hosts: <b>+$29/month</b>, up to 4 custom plans a month (included in <b>Open</b>). Free for your guests.</p>\n      <div class=\"tc-head\"><span class=\"e\" aria-hidden=\"true\">✨</span><div><b>Want a plan made just for you?</b><small>Free for guests of this home. Tell us about your trip and our local trip concierge will email you a day-by-day plan built from real Deep Creek places.</small></div></div>\n      <button type=\"button\" class=\"tc-open\" id=\"tcOpen\" aria-expanded=\"false\" aria-controls=\"tcForm\">Request my custom plan</button>\n      <form class=\"tc-form\" id=\"tcForm\" name=\"concierge-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\" hidden>\n        <input type=\"hidden\" name=\"form-name\" value=\"concierge-request\">\n        <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n        <input type=\"hidden\" name=\"guide\" id=\"tcGuide\">\n        <input type=\"hidden\" name=\"guide_url\" id=\"tcGuideUrl\">\n        <input type=\"hidden\" name=\"interests\" id=\"tcInterests\">\n        <div class=\"tc-grid\">\n          <label>Your name<input name=\"name\" id=\"tcName\" autocomplete=\"name\" required></label>\n          <label>Email<input name=\"email\" id=\"tcEmail\" type=\"email\" autocomplete=\"email\" required></label>\n          <label>Arriving<input name=\"arrival\" id=\"tcArrive\" type=\"date\"></label>\n          <label>Nights<select name=\"nights\"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option></select></label>\n        </div>\n        <label>Who's coming?<input name=\"group\" placeholder=\"e.g. 2 adults, kids 6 and 9, one dog\"></label>\n        <fieldset class=\"tc-int\"><legend>What sounds fun?</legend>\n          <label><input type=\"checkbox\" value=\"Outdoors &amp; hiking\"> 🌲 Outdoors &amp; hiking</label>\n          <label><input type=\"checkbox\" value=\"On the water\"> 🚤 On the water</label>\n          <label><input type=\"checkbox\" value=\"Skiing &amp; snow\"> ⛷️ Skiing &amp; snow</label>\n          <label><input type=\"checkbox\" value=\"Kids' activities\"> 👨‍👩‍👧 Kids' activities</label>\n          <label><input type=\"checkbox\" value=\"Food &amp; drink\"> 🍽️ Food &amp; drink</label>\n          <label><input type=\"checkbox\" value=\"Live music &amp; nightlife\"> 🎵 Live music &amp; nightlife</label>\n          <label><input type=\"checkbox\" value=\"Shopping &amp; local makers\"> 🛍️ Shopping &amp; makers</label>\n          <label><input type=\"checkbox\" value=\"Rainy-day ideas\"> 🌧️ Rainy-day ideas</label>\n        </fieldset>\n        <label>Anything else we should know?<textarea name=\"notes\" rows=\"3\" placeholder=\"Celebrating something? Mobility needs? Must-dos or don't-want-tos?\"></textarea></label>\n        <p class=\"tc-note\">Please ask at least 3 days before you arrive. We'll email your plan, usually within 1–2 days. We only use your details for this plan.</p>\n        <button type=\"submit\" class=\"tc-send\" id=\"tcSend\">Send my request</button>\n        <div id=\"tcMsg\" role=\"status\" aria-live=\"polite\"></div>\n      </form>\n    </div>\n\n    <div class=\"callout gold\"><b>Please call ahead.</b> Hours, menus and seasonal openings change, sometimes without notice. Use the phone number or website on each stop to confirm before you go.</div>\n    <div class=\"tw-hint\" id=\"tpHint\" hidden></div>\n    <div id=\"tpOut\" aria-live=\"polite\"></div>\n  </div>\n</section>\n",
-  "local": "<!-- ============ BASE: Local favorites ============ -->\n<section id=\"local\" data-section=\"local\" data-label=\"Local guide\">\n  <div class=\"wrap\">\n    <h2>Explore Deep Creek</h2>\n    <p class=\"lead\">An up-to-date directory of everything around the lake, all in one place.</p>\n    <div class=\"local\">\n      <a href=\"https://deepcreeklake-tourism.netlify.app/restaurants.html\"><span class=\"e\">🍽️</span>Restaurants<small>With map</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html\"><span class=\"e\">🛶</span>Activities<small>By season</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html?list=sights\"><span class=\"e\">🌲</span>Parks &amp; sights<small>Swallow Falls &amp; more</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/services.html\"><span class=\"e\">🛒</span>Services<small>Groceries, gear, firewood</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/hotels.html\"><span class=\"e\">🏡</span>Lodging<small>For your next visit</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/\"><span class=\"e\">⭐</span>Everything<small>Deep Creek guide</small></a>\n    </div>\n  </div>\n</section>\n",
+  "local": "<!-- ============ BASE: Explore Deep Creek (native directory, ROADMAP ME1 2026-12-15) ============ -->\n<section id=\"local\" data-section=\"local\" data-label=\"Local guide\">\n  <div class=\"wrap\">\n    <h2>Explore Deep Creek</h2>\n    <p class=\"lead\">Restaurants, things to do and services around the lake, closest to the house first. Updated every day.</p>\n    <div id=\"dirBox\" hidden>\n      <div class=\"dir-cats\" role=\"group\" aria-label=\"Category\">\n        <button type=\"button\" data-dir-cat=\"dining\" aria-pressed=\"true\"><span class=\"e\">🍽️</span>Restaurants</button>\n        <button type=\"button\" data-dir-cat=\"activities\" aria-pressed=\"false\"><span class=\"e\">🛶</span>Things to do</button>\n        <button type=\"button\" data-dir-cat=\"sights\" aria-pressed=\"false\"><span class=\"e\">🌲</span>Parks &amp; sights</button>\n        <button type=\"button\" data-dir-cat=\"services\" aria-pressed=\"false\"><span class=\"e\">🛒</span>Services</button>\n      </div>\n      <div class=\"dir-tools\"><input type=\"search\" id=\"dirQ\" placeholder=\"Search by name or kind (pizza, kayak, grocery…)\" aria-label=\"Search this category\"><div class=\"dir-chips\" id=\"dirChips\" role=\"group\" aria-label=\"Filters\"></div></div>\n      <p class=\"dir-count\" id=\"dirCount\" aria-live=\"polite\"></p>\n      <div class=\"dir-list\" id=\"dirList\"></div>\n      <button type=\"button\" class=\"dir-more-btn\" id=\"dirMore\" hidden>Show more</button>\n    </div>\n    <div class=\"local\" id=\"dirFallback\">\n      <a href=\"https://deepcreeklake-tourism.netlify.app/restaurants.html\"><span class=\"e\">🍽️</span>Restaurants<small>With map</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html\"><span class=\"e\">🛶</span>Activities<small>By season</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html?list=sights\"><span class=\"e\">🌲</span>Parks &amp; sights<small>Swallow Falls &amp; more</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/services.html\"><span class=\"e\">🛒</span>Services<small>Groceries, gear, firewood</small></a>\n    </div>\n    <p class=\"dir-site\"><a id=\"dirSite\" href=\"https://deepcreeklake-tourism.netlify.app/restaurants.html\" target=\"_blank\" rel=\"noopener\">See everything, with the map, on DCL Tourism ↗</a></p>\n  </div>\n</section>\n",
   "footer": "<footer>\n  <div class=\"wrap\">\n    <div style=\"font-family:Fraunces,Georgia,serif;font-weight:700;font-size:15px;color:var(--gold);margin-bottom:2px\">Deep Creek Lake Hosts</div>\n    <div style=\"font-size:12px;letter-spacing:.06em;opacity:.8;margin-bottom:18px\">Digital Guest Guides for Lakeside &amp; Mountainside Rentals</div>\n    <h3>Want a guide like this for your rental?</h3>\n    <p>Custom digital guest guides for Deep Creek Lake hosts, with a QR code for the fridge and a print-ready version.</p>\n    <a class=\"cta\" href=\"https://deepcreeklake-tourism.netlify.app/\">Learn more</a><br>\n    <button class=\"printbtn\" type=\"button\" onclick=\"window.print()\">Print this guide</button>\n    <p style=\"margin-top:18px;opacity:.7;max-width:520px;margin-left:auto;margin-right:auto\">Local business details change. Please confirm hours and availability before you go. For lock or gate codes, check your booking messages.</p>\n    <p style=\"opacity:.7\" data-sample-only hidden>Sample guide · Details shown for demonstration</p>\n  </div>\n</footer>\n",
   "cfg": "<!-- ============ CONFIGURATOR ============ -->\n<button class=\"cfg-fab\" id=\"cfgOpen\" type=\"button\" hidden>🎨 Customize this guide <span class=\"tot\" id=\"fabTotal\"></span></button>\n<div class=\"cfg-scrim\" id=\"cfgScrim\"></div>\n<aside class=\"cfg-panel\" id=\"cfgPanel\" aria-label=\"Customize this guide\">\n  <div class=\"cfg-head\">\n    <div><h2>Build your guide</h2><p>Pick a look and the sections your rental needs.</p></div>\n    <button class=\"cfg-x\" id=\"cfgClose\" type=\"button\" aria-label=\"Close\">×</button>\n  </div>\n  <div class=\"cfg-body\">\n   <div id=\"cfgReq\">\n    <form class=\"rq\" id=\"rqForm\" name=\"guide-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\">\n      <input type=\"hidden\" name=\"form-name\" value=\"guide-request\">\n      <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n      <h3 style=\"margin-top:12px\">Request this guide</h3>\n      <p style=\"margin:0;color:#4b5563;font-size:14px\">Send your setup and we'll reply within 1–2 business days to confirm details and next steps. No payment yet.</p>\n      <label for=\"rqName\">Your name</label>\n      <input id=\"rqName\" name=\"name\" autocomplete=\"name\" required>\n      <label for=\"rqEmail\">Email</label>\n      <input id=\"rqEmail\" name=\"email\" type=\"email\" autocomplete=\"email\" required>\n      <label for=\"rqPhone\">Phone <small>(optional)</small></label>\n      <input id=\"rqPhone\" name=\"phone\" type=\"tel\" autocomplete=\"tel\">\n      <label for=\"rqRental\">Rental name or area</label>\n      <input id=\"rqRental\" name=\"rental\" placeholder=\"e.g. Lakeview Chalet, McHenry\">\n      <label for=\"rqCount\">How many rentals?</label>\n      <select id=\"rqCount\" name=\"rental_count\"><option>1</option><option>2–3</option><option>4–10</option><option>More than 10</option></select>\n      <label for=\"rqNotes\">Anything else? <small>(optional)</small></label>\n      <textarea id=\"rqNotes\" name=\"notes\" placeholder=\"Timing, questions, special features…\"></textarea>\n      <input type=\"hidden\" name=\"setup\" id=\"rqSetup\">\n      <input type=\"hidden\" name=\"theme\" id=\"rqTheme\">\n      <input type=\"hidden\" name=\"sections\" id=\"rqSections\">\n      <input type=\"hidden\" name=\"plan\" id=\"rqPlan\">\n      <input type=\"hidden\" name=\"guest_insights\" id=\"rqIns\">\n      <input type=\"hidden\" name=\"trip_concierge\" id=\"rqCon\">\n      <input type=\"hidden\" name=\"monthly\" id=\"rqMonthly\">\n      <input type=\"hidden\" name=\"estimate\" id=\"rqEstimate\">\n      <input type=\"hidden\" name=\"config_link\" id=\"rqLink\">\n      <div class=\"rq-sum\" id=\"rqSum\"></div>\n      <div class=\"cfg-actions\" style=\"margin-top:14px\"><button class=\"pri\" type=\"submit\" id=\"rqSend\">Send request</button></div>\n      <p class=\"cfg-note\">By sending, you agree to our <a href=\"/terms.html\">Terms</a> and <a href=\"/privacy.html\">Privacy Policy</a>.</p>\n      <div id=\"rqMsg\" role=\"status\" aria-live=\"polite\"></div>\n      <button type=\"button\" class=\"rq-back\" id=\"rqBack\">← Back to customizing</button>\n    </form>\n   </div>\n   <div id=\"cfgBuild\">\n    <div class=\"cfg-opennote\" id=\"cfgOpenNote\" hidden><b>Open plan:</b> every section, the Trip planner and every theme are included. Pick what you want guests to see.</div>\n    <h3>Theme</h3>\n    <div class=\"cfg-themes\" id=\"cfgThemes\"></div>\n    <h3>Sections</h3>\n    <div id=\"cfgSections\"></div>\n    <h3>Plan</h3>\n    <div id=\"cfgPlans\" role=\"radiogroup\" aria-label=\"Plan\"></div>\n    <h3>Extras</h3>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgConLbl\"><input type=\"checkbox\" id=\"cfgConBox\"><div class=\"t\"><b>Trip Concierge <span class=\"badge add\" id=\"conBadge\"></span></b><small>Your guests request a custom day-by-day plan from the guide; we build it from real local places and email it to them. Up to 4 plans a month. Free for guests.</small></div></label>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgInsLbl\"><input type=\"checkbox\" id=\"cfgInsBox\"><div class=\"t\"><b>Guest Insights <span class=\"badge add\" id=\"insBadge\"></span></b><small>Launching spring 2027. A monthly report on how guests use your guide: opens, the sections they read, trip styles they pick, and the businesses they call. Counts only, no personal data.</small></div></label>\n   </div>\n  </div>\n  <div class=\"cfg-foot\">\n    <div id=\"cfgLines\"></div>\n    <div class=\"cfg-total\"><span>One-time setup</span><span id=\"cfgTotal\"></span></div>\n    <div class=\"cfg-total cfg-mo\" id=\"cfgMonthly\" hidden><span id=\"cfgMoLbl\">Monthly</span><span id=\"cfgMoAmt\"></span></div>\n    <div class=\"cfg-actions\">\n      <button class=\"sec\" id=\"cfgShare\" type=\"button\">Copy link</button>\n      <button class=\"pri\" id=\"cfgSummary\" type=\"button\">Request this guide</button>\n    </div>\n    <div class=\"cfg-note\">Setup includes QR code fridge card &amp; print version.</div>\n  </div>\n</aside>\n",
   "nav": "<nav class=\"chips\" aria-label=\"Guide sections\"><div class=\"wrap\" id=\"navchips\"></div></nav>"
@@ -76,7 +76,7 @@ var SECTIONS = [
   { id:'rules',     name:'House rules',              tier:'base', desc:'Quiet hours, smoking, trash, parking' },
   { id:'house',     name:'The house',                tier:'base', desc:'Rooms, heat/AC, TV, kitchen, laundry' },
   { id:'checkout',  name:'Check-out checklist',      tier:'base', desc:'Interactive tap-to-complete list' },
-  { id:'local',     name:'Explore Deep Creek',       tier:'base', desc:'Links to the full local directory' },
+  { id:'local',     name:'Explore Deep Creek',       tier:'base', desc:'Local directory, closest to the house first' },
   { id:'help',      name:'Help & emergencies',       tier:'base', desc:'Host contact, hospital, pharmacy' },
   { id:'outdoors',  name:'Outdoor amenities',        tier:'add',  desc:'Hot tub, deck, grills, fire pit' },
   { id:'community', name:'Community / HOA rules',    tier:'add',  desc:'Association rules and contact' },
@@ -496,7 +496,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         if (cached) { HUB.status = 'cached'; applyHub(cached.dcl_listings || cached.listings || []); }
         else HUB.status = 'failed';
       })
-      .then(function(){ document.body.setAttribute('data-hub-status', HUB.status); tpRender(); if (typeof evRender === 'function' && EV && EV.all.length) { EV_LOC = {}; evRender(); } renderSpecials(); });
+      .then(function(){ document.body.setAttribute('data-hub-status', HUB.status); tpRender(); dirRender(); if (typeof evRender === 'function' && EV && EV.all.length) { EV_LOC = {}; evRender(); } renderSpecials(); });
   }
   function tpChips(){
     var t = $('tpTypes'), d = $('tpDays');
@@ -729,9 +729,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      Locals nights are left out (guests are visitors). Shown inside "This week at the lake"; fails quietly. */
   var SPC = null;
   function loadSpecials(){
-    if (!$('twSky')) return;
+    if (!$('twSky') && !$('dirBox')) return;
     function go(){
-      feedFetchJSON(SITE + '/data/specials.json').then(function(j){ window.HUB_SPECIALS = j; SPC = true; renderSpecials(); }).catch(function(){});
+      feedFetchJSON(SITE + '/data/specials.json').then(function(j){ window.HUB_SPECIALS = j; SPC = true; renderSpecials(); dirRender(); }).catch(function(){});
     }
     if (window.DCLSpecials) go(); else loadSiteJs('specials.js', function(ok){ if (ok && window.DCLSpecials) go(); });
   }
@@ -770,6 +770,118 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return '<a class="gs-warn gs-slopes" href="#thisweek" data-gs-link>' + gsEsc(t) + ' ›</a>';
   }
 
+  /* ---------- EXPLORE DEEP CREEK: native directory (ROADMAP ME1, 2026-12-15) ----------
+     The hub's listings (already loaded for Picks and the planner) shown inside the guide: four categories,
+     closest to the house first, a few filters, and a tap-to-open card (call, directions, hours, today's
+     specials, crowd tip, venue fact). One link out at the bottom for the full site with the map.
+     Lodging is deliberately not offered: a host's guide shouldn't send guests to other rentals.
+     Falls back to the plain link tiles when the hub can't load. Deep links: #local/dining|activities|sights|services */
+  var DIR = { cat: 'dining', q: '', on: {}, shown: 20, open: null }, DIR_FACTS = null;
+  var DIR_CATS = {
+    dining:     { f: function(l){ return l.category === 'dining'; }, page: 'restaurants.html', word: 'restaurant' },
+    activities: { f: function(l){ return l.category === 'activities'; }, page: 'activities.html', word: 'thing to do', words: 'things to do' },
+    sights:     { f: function(l){ return l.category === 'attractions'; }, page: 'activities.html?list=sights', word: 'park or sight', words: 'parks & sights' },
+    services:   { f: function(l){ return l.category === 'services'; }, page: 'services.html', word: 'service' }
+  };
+  // Sort key: drive minutes from the rental; with no rental location set, distance from the middle of the lake
+  // (used only for order, never shown as a drive time).
+  function dirDist(l){
+    var m = driveMin(l); if (m != null) return m; if (l.lat == null) return 9999;
+    var dy = (l.lat - 39.51) * 69, dx = (l.lng + 79.33) * 53; return Math.sqrt(dx * dx + dy * dy);
+  }
+  function dirFeat(l, k){ return !!(l.features && l.features[k]); }
+  function dirKids(l){ return (l.vibes || []).indexOf('family') !== -1 || (l.tags || []).indexOf('Family') !== -1; }
+  function dirOpen(l){ if (!l.hours || !window.DCLHours) return null; var H = DCLHours, st = H.status(H.parse(l.hours), H.now(), l.seasonalDates); return st ? !!st.open : null; }
+  function dirSpecials(l){
+    if (!SPC || !window.DCLSpecials) return [];
+    if (!dirSpecials._m || dirSpecials._d !== DCLSpecials.today().date) { dirSpecials._d = DCLSpecials.today().date; dirSpecials._m = DCLSpecials.byListing(dirSpecials._d, { locals: false }); }
+    var its = []; (dirSpecials._m[l.id] || []).forEach(function(e){ e.items.forEach(function(i){ its.push(i); }); }); return its;
+  }
+  var DIR_CHIPS = {
+    any:        [['open', 'Open now', function(l){ return dirOpen(l) === true; }], ['dog', '🐕 Dog-friendly', function(l){ return dirFeat(l, 'dogFriendly') || dirFeat(l, 'petFriendly'); }]],
+    dining:     [['special', 'Special today', function(l){ return dirSpecials(l).length > 0; }], ['takeout', 'Takeout', function(l){ return ((l.features || {}).diningOptions || []).indexOf('takeout') !== -1; }], ['kids', 'Good for kids', dirKids], ['water', 'On the water', function(l){ return dirFeat(l, 'lakefront') || dirFeat(l, 'waterfront') || dirFeat(l, 'boatAccessible'); }]],
+    activities: [['kids', 'Good for kids', dirKids], ['indoor', 'Indoor', function(l){ return l.indoor === true; }], ['free', 'Free', function(l){ return (l.tags || []).indexOf('Free') !== -1; }]],
+    sights:     [['kids', 'Good for kids', dirKids], ['indoor', 'Indoor', function(l){ return l.indoor === true; }], ['free', 'Free', function(l){ return (l.tags || []).indexOf('Free') !== -1; }]],
+    services:   [['grocery', 'Groceries', function(l){ return /grocery|food/i.test(l.subcategory || ''); }], ['marina', 'Marinas & boats', function(l){ return /marina|boat/i.test(l.subcategory || ''); }], ['gear', 'Gear & rentals', function(l){ return /gear|rental/i.test(l.subcategory || ''); }]]
+  };
+  function dirChipsOf(cat){ return DIR_CHIPS.any.slice(0, 1).concat(DIR_CHIPS[cat] || [], cat === 'services' ? [] : DIR_CHIPS.any.slice(1)); }
+  function dirKind(l){
+    var k = (l.cuisines && l.cuisines.length ? l.cuisines.slice(0, 2).join(', ') : '') || l.subcategory || l.type || l.businessType || '';
+    return String(k).replace(/_/g, ' ');
+  }
+  function dirRow(l){
+    var min = driveMin(l), op = dirOpen(l), sp = dirSpecials(l), isOpen = DIR.open === l.id, tmp = l.status === 'temporarily-closed';
+    var H = window.DCLHours, tx = l.hours && H ? H.statusText(H.parse(l.hours), H.now(), l.seasonalDates) : '';
+    var meta = [dirKind(l), l.town, min != null ? '~' + min + ' min' : ''].filter(Boolean).map(_hesc).join(' · ');
+    var h = '<div class="dir-item' + (isOpen ? ' open' : '') + '" data-dir-id="' + _hesc(l.id) + '">'
+      + '<button type="button" class="dir-head" aria-expanded="' + isOpen + '" data-dir-toggle="' + _hesc(l.id) + '"><span class="dir-t"><b>' + _hesc(l.name) + '</b><small>' + meta + '</small>'
+      + (tmp ? '<small class="dir-st">Temporarily closed</small>' : tx ? '<small class="dir-st' + (op ? ' on' : '') + '">' + _hesc(tx) + '</small>' : '')
+      + (sp.length ? '<small class="dir-sp">⭐ Special today: ' + _hesc(sp[0].title.length > 70 ? sp[0].title.slice(0, 68) + '…' : sp[0].title) + '</small>' : '')
+      + '</span>' + gi('chevron-right', 18) + '</button>';
+    if (isOpen) h += dirDetail(l, sp);
+    return h + '</div>';
+  }
+  function dirDetail(l, sp){
+    var acts = [], dest = l.lat != null ? l.lat + ',' + l.lng : (l.address || l.name + ' ' + (l.town || '') + ' MD');
+    if (l.phone) acts.push('<a class="gs-btn" href="tel:' + _hesc(l.phone.replace(/[^0-9+]/g, '')) + '">' + gi('phone', 16) + 'Call</a>');
+    acts.push('<a class="gs-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=' + encodeURIComponent(dest) + '" target="_blank" rel="noopener">' + gi('map-pinned', 16) + 'Directions</a>');
+    if (l.menuUrl) acts.push('<a class="gs-btn" href="' + _hesc(l.menuUrl) + '" target="_blank" rel="noopener">Menu ↗</a>');
+    if (l.website) acts.push('<a class="gs-btn" href="' + _hesc(l.website) + '" target="_blank" rel="noopener">Website ↗</a>');
+    var h = '<div class="dir-detail">';
+    if (l.description) h += '<p>' + _hesc(l.description.length > 320 ? l.description.slice(0, 318).replace(/\s+\S*$/, '') + '…' : l.description) + '</p>';
+    if (l.address) h += '<p class="dir-addr">' + _hesc(l.address) + '</p>';
+    if (l.hours) {
+      var H = window.DCLHours, today = H ? H.todayText(H.parse(l.hours), H.now()) : '';
+      h += '<details class="dir-hours"><summary>Hours' + (today ? ': today ' + _hesc(today) : '') + '</summary><p>' + l.hours.split('|').map(function(x){ return _hesc(x.trim()); }).join('<br>') + '</p></details>';
+    }
+    if (sp.length) h += '<div class="dir-box"><b>⭐ Today\'s specials</b><ul>' + sp.slice(0, 4).map(function(i){ return '<li>' + _hesc(i.title) + (i.price ? ' · ' + _hesc(i.price) : '') + (i.time ? ' <small>(' + _hesc(i.time) + ')</small>' : '') + '</li>'; }).join('') + '</ul></div>';
+    if (l.crowdTip) h += '<div class="dir-box"><b>🕒 Beat the crowds</b> ' + _hesc(l.crowdTip) + '</div>';
+    var f = DIR_FACTS && DIR_FACTS.filter(function(x){ return x.listingId === l.id; })[0];
+    if (f) h += '<div class="dir-box dir-fact"><b>💡 Did you know?</b> ' + _hesc(f.title) + ' ' + _hesc(f.text) + '</div>';
+    h += '<div class="dir-acts">' + acts.join('') + '</div>';
+    var pg = DIR_CATS[DIR.cat].page.split('?')[0];
+    h += '<p class="dir-src"><a href="' + SITE_URL + '/' + pg + '#' + encodeURIComponent(l.id) + '" target="_blank" rel="noopener">More on DCL Tourism ↗</a></p>';
+    return h + '</div>';
+  }
+  function dirRender(){
+    var box = $('dirBox'); if (!box) return;
+    if (!HUB.list || !HUB.list.length) { box.hidden = true; if ($('dirFallback')) $('dirFallback').hidden = false; return; }
+    box.hidden = false; if ($('dirFallback')) $('dirFallback').hidden = true;
+    var C = DIR_CATS[DIR.cat], chips = dirChipsOf(DIR.cat), q = DIR.q.toLowerCase();
+    box.querySelectorAll('[data-dir-cat]').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-dir-cat') === DIR.cat ? 'true' : 'false'); });
+    $('dirChips').innerHTML = chips.map(function(c){ return '<button type="button" data-dir-chip="' + c[0] + '" aria-pressed="' + (DIR.on[c[0]] ? 'true' : 'false') + '">' + c[1] + '</button>'; }).join('');
+    var list = HUB.list.filter(function(l){ return l.status !== 'closed' && l.status !== 'removed' && C.f(l); })
+      .filter(function(l){ return !q || (l.name + ' ' + dirKind(l) + ' ' + (l.town || '') + ' ' + (l.tags || []).join(' ') + ' ' + (l.description || '')).toLowerCase().indexOf(q) !== -1; })
+      .filter(function(l){ return chips.every(function(c){ return !DIR.on[c[0]] || c[2](l); }); })
+      .map(function(l){ return { l: l, m: dirDist(l) }; })
+      .sort(function(a, b){ return (a.l.status === 'temporarily-closed') - (b.l.status === 'temporarily-closed') || a.m - b.m || a.l.name.localeCompare(b.l.name); })
+      .map(function(x){ return x.l; });
+    var n = list.length, words = C.words || C.word + 's';
+    $('dirCount').textContent = n ? n + ' ' + (n === 1 ? C.word : words) + (GUIDE_CONFIG.rental ? ', closest to the house first' : ', closest to the lake first') : '';
+    $('dirList').innerHTML = n ? list.slice(0, DIR.shown).map(dirRow).join('')
+      : '<p class="dir-none">Nothing matches. ' + (Object.keys(DIR.on).some(function(k){ return DIR.on[k]; }) || q ? '<button type="button" class="dir-clear" data-dir-clear>Clear the filters</button>' : '') + '</p>';
+    var more = $('dirMore'); more.hidden = n <= DIR.shown; more.textContent = 'Show more (' + (n - DIR.shown) + ')';
+    $('dirSite').href = SITE_URL + '/' + C.page;
+  }
+  (function dirWire(){
+    var box = $('dirBox'); if (!box) return;
+    box.addEventListener('click', function(e){
+      var t = e.target.closest('button'); if (!t) return;
+      if (t.hasAttribute('data-dir-cat')) { DIR.cat = t.getAttribute('data-dir-cat'); DIR.on = {}; DIR.q = ''; $('dirQ').value = ''; DIR.shown = 20; DIR.open = null; dirRender(); try { history.replaceState(null, '', '#local/' + DIR.cat); } catch (x) {} }
+      else if (t.hasAttribute('data-dir-chip')) { var k = t.getAttribute('data-dir-chip'); DIR.on[k] = !DIR.on[k]; DIR.shown = 20; dirRender(); }
+      else if (t.hasAttribute('data-dir-clear')) { DIR.on = {}; DIR.q = ''; $('dirQ').value = ''; dirRender(); }
+      else if (t.id === 'dirMore') { DIR.shown += 20; dirRender(); }
+      else if (t.hasAttribute('data-dir-toggle')) {
+        var id = t.getAttribute('data-dir-toggle'); DIR.open = DIR.open === id ? null : id; dirRender();
+        var row = box.querySelector('[data-dir-toggle="' + id + '"]'); if (row) row.focus();
+        if (DIR.open) try { if (window.gtag) gtag('event', 'guide_place_open', { listing_id: id, guide_dir: DIR.cat }); } catch (x) {}
+      }
+    });
+    var tq; $('dirQ').addEventListener('input', function(){ clearTimeout(tq); var v = this.value; tq = setTimeout(function(){ DIR.q = v.trim(); DIR.shown = 20; DIR.open = null; dirRender(); }, 200); });
+    function fromHash(){ var m = /^#local\/(dining|activities|sights|services)\b/.exec(location.hash); if (m && m[1] !== DIR.cat) { DIR.cat = m[1]; DIR.on = {}; DIR.q = ''; if ($('dirQ')) $('dirQ').value = ''; DIR.open = null; DIR.shown = 20; dirRender(); } }
+    window.addEventListener('hashchange', fromHash); fromHash();
+  })();
+
   /* ---------- DID YOU KNOW? (ROADMAP A48) ----------
      A local fact on the guide's Home screen, from the tourism site's facts (free data feed). One a day,
      this season's first; facts about the rental's town (GUIDE_CONFIG.rental.town) come first. Fails quietly. */
@@ -778,6 +890,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     feedFetchJSON(SITE + '/data/facts.json').then(function(j){
       var m = new Date().getMonth(), season = ['Winter','Winter','Spring','Spring','Spring','Summer','Summer','Summer','Fall','Fall','Fall','Winter'][m];
       var town = GUIDE_CONFIG.rental && GUIDE_CONFIG.rental.town;
+      DIR_FACTS = ((j && j.dcl_facts) || []).filter(function(f){ return f.status === 'active' && f.verified && f.listingId; });   // venue facts for the directory (ME1)
       var all = ((j && j.dcl_facts) || []).filter(function(f){ return f.status === 'active' && f.verified && (!(f.seasons || []).length || f.seasons.indexOf(season) !== -1); });
       var local = town ? all.filter(function(f){ return (f.places || []).indexOf(town) !== -1; }) : [];
       GFACTS = local.length >= 3 ? local : all;
@@ -1192,7 +1305,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       return n ? n + ' event' + (n === 1 ? '' : 's') + ' in the next 7 days · forecast' : 'Events and the forecast for your stay';
     }
     if (id === 'planner') return TP.plans && TP.plans.length ? TP.plans.slice(0, 2).map(function(p){ return p.name; }).join(' · ') + (TP.plans.length > 2 ? ' · +' + (TP.plans.length - 2) + ' more' : '') : 'Day-by-day plans with real local places';
-    if (id === 'local') return 'Restaurants, activities, services and a map';
+    if (id === 'local') return 'Restaurants, things to do and services, closest first';
     if (id === 'help') return 'Emergencies, your hosts, hospital, pharmacy';
     if (id === 'checkout') { var n2 = s.querySelectorAll('.checklist input').length, co = gsFact('check-out'); return n2 + ' quick step' + (n2 === 1 ? '' : 's') + (co ? ' · by ' + co : ''); }
     var parts = [];
