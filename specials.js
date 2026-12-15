@@ -2,6 +2,81 @@ window.HUB_SPECIALS = {
   "schemaVersion": 1,
   "dcl_specials": [
     {
+      "id": "spc-c53a0cb510",
+      "listingId": "din-oak18",
+      "venue": "3rd Street Diner",
+      "title": "3rd Street Diner",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-14",
+          "title": "Grilled ham & Swiss with homemade bread",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-15",
+          "title": "Chicken wrap",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "Meatloaf with mashed potatoes and gravy",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-17",
+          "title": "Lunch: crispy chicken Parmesan sandwich with fries; Dinner: chicken Parmesan over spaghetti with bread",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-18",
+          "title": "Lunch: fried shrimp basket with baked potato, coleslaw, beans",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Chicken salad with chips; scalloped potatoes",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Turkey dinner 8 AM-2 PM with stuffing, mashed potatoes, cranberry sauce",
+          "time": "8 AM–2 PM",
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid02tGNGrhDo1qn9PqnPvfzx47zVdtiEbfCz3RYT5JFeTqvYUYahJ9Zep7Z62Wy7bCWTl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-15"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -445,6 +520,73 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-6ebfb135eb",
+      "listingId": "din-grn05",
+      "venue": "The Casselman Inn and Restaurant",
+      "title": "The Casselman Inn and Restaurant",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-18",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-14",
+          "title": "Ultimate Grilled Cheese + Soup — $9.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-15",
+          "title": "Apple Butter BBQ Meatballs, mashed potatoes, corn, homemade bread — $10.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "AYCE soup + salad bar with grilled cheese + rolls — $11.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-17",
+          "title": "Chicken Tenders, mashed potatoes/gravy, green beans — $9.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-18",
+          "title": "Lunch: soup + salad bar, grilled cheese, rolls — $11.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-18",
+          "title": "Dinner buffet 4-8 PM — $16.99 (ham, turkey, fried cod, chicken tenders, mashed potatoes, gravy, more)",
+          "time": "4–8 PM",
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063505242517/posts/pfbid02WMvgh4PZHkCjphApneSdV8zZBGbd1p3cNpQbeSE7UtaXggpxiouamEtSdMjzK3zdl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "spc-3cf7738b88",
