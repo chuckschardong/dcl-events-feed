@@ -1,0 +1,1851 @@
+/* =========================================================
+   DEEP CREEK LAKE HOSTS — GUEST GUIDE ENGINE (shared by every guide)
+   A guide file holds only its own content (hero, quick facts, host sections) and a
+   GUIDE_CONFIG, then loads engine/guide.css and engine/guide.js. Everything shared lives
+   here, so an improvement made once reaches every guide on its next open:
+     · This Week at the Lake (events + stay forecast), Trip planner + Trip Concierge,
+       Explore Deep Creek, footer, and the Customize panel (sample guides only)
+     · live hub listings, trip plans, prices, themes and sections
+   Built by hub-admin's New Guide wizard (guides/engine/build-guide.js).
+   Netlify Forms: the guide-request and concierge-request forms are also declared in
+   guides/engine/forms.html so Netlify registers them at deploy.
+   ========================================================= */
+
+/* ---------- 1. Shared sections, added to the guide's page before the engine runs ---------- */
+(function(){
+  var SYS = {
+  "thisweek": "<!-- ============ PERK: This week at the lake (Kept Current and Open plans) ============ -->\n<section id=\"thisweek\" data-section=\"thisweek\" data-label=\"This week\" data-perk=\"kept\">\n  <div class=\"wrap\">\n    <h2>This week at the lake</h2>\n    <p class=\"lead\">The forecast for your stay and what's happening around Deep Creek, updated every day. Pick a view, a time, or one of our quick picks.</p>\n    <p class=\"tw-perk\" id=\"twPerk\" hidden>Included with the <b>Kept Current</b> and <b>Open</b> plans.</p>\n    <div class=\"card\">\n      <div class=\"tw-fc\" id=\"twFc\"><p class=\"tw-muted\">Loading the forecast…</p></div>\n      <div id=\"twRoad\"></div>\n    </div>\n    <div class=\"tw-sky\" id=\"twSky\" hidden></div>\n    <div class=\"card tw-evbox\">\n      <div class=\"tw-bar\">\n        <div class=\"tw-views\" role=\"group\" aria-label=\"Choose a view\">\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"list\" aria-pressed=\"true\">☰ List</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"calendar\" aria-pressed=\"false\">📅 Calendar</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"panes\" aria-pressed=\"false\">▤ Panes</button>\n        </div>\n        <div class=\"tw-ranges\" id=\"twRanges\" role=\"group\" aria-label=\"When\">\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"today\" aria-pressed=\"false\">Today</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"weekend\" aria-pressed=\"false\">This weekend</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"week\" aria-pressed=\"true\">Next 7 days</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"month\" aria-pressed=\"false\">Next 30 days</button>\n        </div>\n        <div class=\"tw-picks\" id=\"twPicks\" role=\"group\" aria-label=\"Quick picks\"></div>\n        <div class=\"tw-row\">\n          <select id=\"twCat\" aria-label=\"Category\"><option value=\"\">All categories</option></select>\n          <input type=\"search\" id=\"twQ\" placeholder=\"Search events…\" aria-label=\"Search events\">\n        </div>\n        <div class=\"tw-count\" id=\"twCount\"></div>\n      </div>\n      <div id=\"twEvents\" aria-live=\"polite\"><p class=\"tw-muted\">Loading this week's events…</p></div>\n    </div>\n    <dialog class=\"tw-dlg\" id=\"twDlg\" aria-label=\"Event details\"><button type=\"button\" class=\"tw-x\" data-close aria-label=\"Close\">×</button><div id=\"twDlgBody\"></div></dialog>\n    <p class=\"tw-more\"><a href=\"https://deepcreeklake-tourism.netlify.app/events.html\" target=\"_blank\" rel=\"noopener\">Full Deep Creek events calendar ↗</a></p>\n  </div>\n</section>\n",
+  "planner": "<!-- ============ ADD-ON: Trip planner ============ -->\n<section id=\"planner\" data-section=\"planner\" data-label=\"Trip planner\">\n  <div class=\"wrap\">\n    <h2>Plan your days</h2>\n    <p class=\"lead\">Pick your kind of trip and how many days. Each plan uses real local businesses, with the drive time from the cabin and one tap to call, visit the website or get directions.</p>\n    <div class=\"card\">\n      <div class=\"tp-label\" id=\"tpTypeLbl\">Your trip</div>\n      <div class=\"tp-chips\" id=\"tpTypes\" role=\"group\" aria-labelledby=\"tpTypeLbl\"></div>\n      <div class=\"tp-label\" id=\"tpDaysLbl\">How many days?</div>\n      <div class=\"tp-chips\" id=\"tpDays\" role=\"group\" aria-labelledby=\"tpDaysLbl\"></div>\n    </div>\n    <!-- Trip Concierge: host add-on (PRICING.concierge per month, up to 4 custom plans a month; included in Open). Free for guests. -->\n    <div class=\"card tc\" id=\"tcCard\" hidden>\n      <p class=\"tw-perk\" id=\"tcPerk\" hidden>Trip Concierge add-on for hosts: <b>+$29/month</b>, up to 4 custom plans a month (included in <b>Open</b>). Free for your guests.</p>\n      <div class=\"tc-head\"><span class=\"e\" aria-hidden=\"true\">✨</span><div><b>Want a plan made just for you?</b><small>Free for guests of this home. Tell us about your trip and our local trip concierge will email you a day-by-day plan built from real Deep Creek places.</small></div></div>\n      <button type=\"button\" class=\"tc-open\" id=\"tcOpen\" aria-expanded=\"false\" aria-controls=\"tcForm\">Request my custom plan</button>\n      <form class=\"tc-form\" id=\"tcForm\" name=\"concierge-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\" hidden>\n        <input type=\"hidden\" name=\"form-name\" value=\"concierge-request\">\n        <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n        <input type=\"hidden\" name=\"guide\" id=\"tcGuide\">\n        <input type=\"hidden\" name=\"guide_url\" id=\"tcGuideUrl\">\n        <input type=\"hidden\" name=\"interests\" id=\"tcInterests\">\n        <div class=\"tc-grid\">\n          <label>Your name<input name=\"name\" id=\"tcName\" autocomplete=\"name\" required></label>\n          <label>Email<input name=\"email\" id=\"tcEmail\" type=\"email\" autocomplete=\"email\" required></label>\n          <label>Arriving<input name=\"arrival\" id=\"tcArrive\" type=\"date\"></label>\n          <label>Nights<select name=\"nights\"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option></select></label>\n        </div>\n        <label>Who's coming?<input name=\"group\" placeholder=\"e.g. 2 adults, kids 6 and 9, one dog\"></label>\n        <fieldset class=\"tc-int\"><legend>What sounds fun?</legend>\n          <label><input type=\"checkbox\" value=\"Outdoors &amp; hiking\"> 🌲 Outdoors &amp; hiking</label>\n          <label><input type=\"checkbox\" value=\"On the water\"> 🚤 On the water</label>\n          <label><input type=\"checkbox\" value=\"Skiing &amp; snow\"> ⛷️ Skiing &amp; snow</label>\n          <label><input type=\"checkbox\" value=\"Kids' activities\"> 👨‍👩‍👧 Kids' activities</label>\n          <label><input type=\"checkbox\" value=\"Food &amp; drink\"> 🍽️ Food &amp; drink</label>\n          <label><input type=\"checkbox\" value=\"Live music &amp; nightlife\"> 🎵 Live music &amp; nightlife</label>\n          <label><input type=\"checkbox\" value=\"Shopping &amp; local makers\"> 🛍️ Shopping &amp; makers</label>\n          <label><input type=\"checkbox\" value=\"Rainy-day ideas\"> 🌧️ Rainy-day ideas</label>\n        </fieldset>\n        <label>Anything else we should know?<textarea name=\"notes\" rows=\"3\" placeholder=\"Celebrating something? Mobility needs? Must-dos or don't-want-tos?\"></textarea></label>\n        <p class=\"tc-note\">Please ask at least 3 days before you arrive. We'll email your plan, usually within 1–2 days. We only use your details for this plan.</p>\n        <button type=\"submit\" class=\"tc-send\" id=\"tcSend\">Send my request</button>\n        <div id=\"tcMsg\" role=\"status\" aria-live=\"polite\"></div>\n      </form>\n    </div>\n\n    <div class=\"callout gold\"><b>Please call ahead.</b> Hours, menus and seasonal openings change, sometimes without notice. Use the phone number or website on each stop to confirm before you go.</div>\n    <div class=\"tw-hint\" id=\"tpHint\" hidden></div>\n    <div id=\"tpOut\" aria-live=\"polite\"></div>\n  </div>\n</section>\n",
+  "local": "<!-- ============ BASE: Local favorites ============ -->\n<section id=\"local\" data-section=\"local\" data-label=\"Local guide\">\n  <div class=\"wrap\">\n    <h2>Explore Deep Creek</h2>\n    <p class=\"lead\">An up-to-date directory of everything around the lake, all in one place.</p>\n    <div class=\"local\">\n      <a href=\"https://deepcreeklake-tourism.netlify.app/restaurants.html\"><span class=\"e\">🍽️</span>Restaurants<small>With map</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html\"><span class=\"e\">🛶</span>Activities<small>By season</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html?list=sights\"><span class=\"e\">🌲</span>Parks &amp; sights<small>Swallow Falls &amp; more</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/services.html\"><span class=\"e\">🛒</span>Services<small>Groceries, gear, firewood</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/hotels.html\"><span class=\"e\">🏡</span>Lodging<small>For your next visit</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/\"><span class=\"e\">⭐</span>Everything<small>Deep Creek guide</small></a>\n    </div>\n  </div>\n</section>\n",
+  "footer": "<footer>\n  <div class=\"wrap\">\n    <div style=\"font-family:Fraunces,Georgia,serif;font-weight:700;font-size:15px;color:var(--gold);margin-bottom:2px\">Deep Creek Lake Hosts</div>\n    <div style=\"font-size:12px;letter-spacing:.06em;opacity:.8;margin-bottom:18px\">Digital Guest Guides for Lakeside &amp; Mountainside Rentals</div>\n    <h3>Want a guide like this for your rental?</h3>\n    <p>Custom digital guest guides for Deep Creek Lake hosts, with a QR code for the fridge and a print-ready version.</p>\n    <a class=\"cta\" href=\"https://deepcreeklake-tourism.netlify.app/\">Learn more</a><br>\n    <button class=\"printbtn\" type=\"button\" onclick=\"window.print()\">Print this guide</button>\n    <p style=\"margin-top:18px;opacity:.7;max-width:520px;margin-left:auto;margin-right:auto\">Local business details change. Please confirm hours and availability before you go. For lock or gate codes, check your booking messages.</p>\n    <p style=\"opacity:.7\" data-sample-only hidden>Sample guide · Details shown for demonstration</p>\n  </div>\n</footer>\n",
+  "cfg": "<!-- ============ CONFIGURATOR ============ -->\n<button class=\"cfg-fab\" id=\"cfgOpen\" type=\"button\" hidden>🎨 Customize this guide <span class=\"tot\" id=\"fabTotal\"></span></button>\n<div class=\"cfg-scrim\" id=\"cfgScrim\"></div>\n<aside class=\"cfg-panel\" id=\"cfgPanel\" aria-label=\"Customize this guide\">\n  <div class=\"cfg-head\">\n    <div><h2>Build your guide</h2><p>Pick a look and the sections your rental needs.</p></div>\n    <button class=\"cfg-x\" id=\"cfgClose\" type=\"button\" aria-label=\"Close\">×</button>\n  </div>\n  <div class=\"cfg-body\">\n   <div id=\"cfgReq\">\n    <form class=\"rq\" id=\"rqForm\" name=\"guide-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\">\n      <input type=\"hidden\" name=\"form-name\" value=\"guide-request\">\n      <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n      <h3 style=\"margin-top:12px\">Request this guide</h3>\n      <p style=\"margin:0;color:#4b5563;font-size:14px\">Send your setup and we'll reply within 1–2 business days to confirm details and next steps. No payment yet.</p>\n      <label for=\"rqName\">Your name</label>\n      <input id=\"rqName\" name=\"name\" autocomplete=\"name\" required>\n      <label for=\"rqEmail\">Email</label>\n      <input id=\"rqEmail\" name=\"email\" type=\"email\" autocomplete=\"email\" required>\n      <label for=\"rqPhone\">Phone <small>(optional)</small></label>\n      <input id=\"rqPhone\" name=\"phone\" type=\"tel\" autocomplete=\"tel\">\n      <label for=\"rqRental\">Rental name or area</label>\n      <input id=\"rqRental\" name=\"rental\" placeholder=\"e.g. Lakeview Chalet, McHenry\">\n      <label for=\"rqCount\">How many rentals?</label>\n      <select id=\"rqCount\" name=\"rental_count\"><option>1</option><option>2–3</option><option>4–10</option><option>More than 10</option></select>\n      <label for=\"rqNotes\">Anything else? <small>(optional)</small></label>\n      <textarea id=\"rqNotes\" name=\"notes\" placeholder=\"Timing, questions, special features…\"></textarea>\n      <input type=\"hidden\" name=\"setup\" id=\"rqSetup\">\n      <input type=\"hidden\" name=\"theme\" id=\"rqTheme\">\n      <input type=\"hidden\" name=\"sections\" id=\"rqSections\">\n      <input type=\"hidden\" name=\"plan\" id=\"rqPlan\">\n      <input type=\"hidden\" name=\"guest_insights\" id=\"rqIns\">\n      <input type=\"hidden\" name=\"trip_concierge\" id=\"rqCon\">\n      <input type=\"hidden\" name=\"monthly\" id=\"rqMonthly\">\n      <input type=\"hidden\" name=\"estimate\" id=\"rqEstimate\">\n      <input type=\"hidden\" name=\"config_link\" id=\"rqLink\">\n      <div class=\"rq-sum\" id=\"rqSum\"></div>\n      <div class=\"cfg-actions\" style=\"margin-top:14px\"><button class=\"pri\" type=\"submit\" id=\"rqSend\">Send request</button></div>\n      <p class=\"cfg-note\">By sending, you agree to our <a href=\"/terms.html\">Terms</a> and <a href=\"/privacy.html\">Privacy Policy</a>.</p>\n      <div id=\"rqMsg\" role=\"status\" aria-live=\"polite\"></div>\n      <button type=\"button\" class=\"rq-back\" id=\"rqBack\">← Back to customizing</button>\n    </form>\n   </div>\n   <div id=\"cfgBuild\">\n    <div class=\"cfg-opennote\" id=\"cfgOpenNote\" hidden><b>Open plan:</b> every section, the Trip planner and every theme are included. Pick what you want guests to see.</div>\n    <h3>Theme</h3>\n    <div class=\"cfg-themes\" id=\"cfgThemes\"></div>\n    <h3>Sections</h3>\n    <div id=\"cfgSections\"></div>\n    <h3>Plan</h3>\n    <div id=\"cfgPlans\" role=\"radiogroup\" aria-label=\"Plan\"></div>\n    <h3>Extras</h3>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgConLbl\"><input type=\"checkbox\" id=\"cfgConBox\"><div class=\"t\"><b>Trip Concierge <span class=\"badge add\" id=\"conBadge\"></span></b><small>Your guests request a custom day-by-day plan from the guide; we build it from real local places and email it to them. Up to 4 plans a month. Free for guests.</small></div></label>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgInsLbl\"><input type=\"checkbox\" id=\"cfgInsBox\"><div class=\"t\"><b>Guest Insights <span class=\"badge add\" id=\"insBadge\"></span></b><small>Launching spring 2027. A monthly report on how guests use your guide: opens, the sections they read, trip styles they pick, and the businesses they call. Counts only, no personal data.</small></div></label>\n   </div>\n  </div>\n  <div class=\"cfg-foot\">\n    <div id=\"cfgLines\"></div>\n    <div class=\"cfg-total\"><span>One-time setup</span><span id=\"cfgTotal\"></span></div>\n    <div class=\"cfg-total cfg-mo\" id=\"cfgMonthly\" hidden><span id=\"cfgMoLbl\">Monthly</span><span id=\"cfgMoAmt\"></span></div>\n    <div class=\"cfg-actions\">\n      <button class=\"sec\" id=\"cfgShare\" type=\"button\">Copy link</button>\n      <button class=\"pri\" id=\"cfgSummary\" type=\"button\">Request this guide</button>\n    </div>\n    <div class=\"cfg-note\">Setup includes QR code fridge card &amp; print version.</div>\n  </div>\n</aside>\n",
+  "nav": "<nav class=\"chips\" aria-label=\"Guide sections\"><div class=\"wrap\" id=\"navchips\"></div></nav>"
+};
+  function frag(html){ var t = document.createElement('template'); t.innerHTML = html.trim(); return t.content; }
+  function place(key, fallback){
+    var ph = document.querySelector('[data-system="' + key + '"]');
+    if (ph) { ph.parentNode.replaceChild(frag(SYS[key]), ph); return; }
+    fallback(frag(SYS[key]));
+  }
+  var main = document.querySelector('main') || document.body;
+  if (!document.getElementById('navchips')) place('nav', function(f){ main.parentNode.insertBefore(f, main); });
+  // This Week at the Lake: after Arrival (or Welcome), else at the top
+  place('thisweek', function(f){
+    var a = document.getElementById('arrival') || document.getElementById('welcome');
+    if (a) a.parentNode.insertBefore(f, a.nextSibling); else main.insertBefore(f, main.firstChild);
+  });
+  // Trip planner, then Explore Deep Creek: before Help (or at the end)
+  ['planner', 'local'].forEach(function(k){
+    place(k, function(f){ var h = document.getElementById('help'); if (h) h.parentNode.insertBefore(f, h); else main.appendChild(f); });
+  });
+  if (!document.querySelector('body > footer')) place('footer', function(f){ main.parentNode.insertBefore(f, main.nextSibling); });
+  place('cfg', function(f){ document.body.appendChild(f); });
+  if (window.GUIDE_CONFIG && window.GUIDE_CONFIG.sample) document.querySelectorAll('[data-sample-only]').forEach(function(el){ el.hidden = false; });
+})();
+
+/* =========================================================
+   SETTINGS: edit these to configure a client's guide
+   ========================================================= */
+// All 11 color themes are included. The Signature look (painted art, crest, weather motion) is a one-time add-on; Open includes it.
+var SG_PREVIEW_Q = '';
+var PRICING = { base: 199, addonSection: 29, signature: 69, keptCurrent: 19, openSetup: 449, openMonthly: 29, insights: 9, concierge: 29 };
+
+var PLANS = [
+  { id:'guide', name:'Guide',                desc:'We build it; later changes are $25 each.' },
+  { id:'kept',  name:'Guide + Kept Current', desc:'We keep it current: seasonal info, closures, new businesses, up to 2 changes a month. Adds This Week at the Lake: live events and the forecast for the guest\'s stay.' },
+  { id:'open',  name:'Open',                 desc:'Launching spring 2027. Everything included and fully customized. Unlimited changes: request any change and we apply it, usually within 1 business day. This Week at the Lake, Trip Concierge and Guest Insights included.' }
+];
+
+var THEMES = [
+  { id:'lakeside', name:'Lakeside',      tier:'base', sw:['#14304a','#1f8a8a','#d9a441','#f7f5f0'] },
+  { id:'pine',     name:'Mountain Pine', tier:'base', sw:['#23402f','#4f7d3a','#c8873a','#f5f2ea'] },
+  { id:'simple',   name:'Simple Light',  tier:'base', sw:['#1c1c1c','#2563eb','#93b4ff','#ffffff'] },
+  { id:'rustic',       name:'Rustic Cabin',    tier:'base',  sw:['#4a2c1a','#a0522d','#e0b25a','#f4ede1'] },
+  { id:'chalet',       name:'Ski Chalet',      tier:'base',  sw:['#0f1a26','#3b6a8c','#7cc4e8','#e8c27c'] },
+  { id:'groove',       name:'Retro Groove',    tier:'base',  sw:['#8a3b12','#d9601f','#e9a924','#fdf3e1'] },
+  { id:'modern',       name:'Modern',          tier:'base',  sw:['#0d0d0d','#3b5bdb','#e03131','#ffffff'] },
+  { id:'contemporary', name:'Contemporary',    tier:'base',  sw:['#1c1816','#9c6b4a','#5a7865','#faf7f3'] },
+  { id:'maryland',     name:'Maryland',        tier:'base',  sw:['#1a1a1a','#cf0a2c','#e8a820','#fafaf8'] },
+  { id:'coastal',      name:'Coastal',         tier:'base',  sw:['#0b3d5a','#2290b0','#e0a030','#f5f3ee'] },
+  { id:'woodland',     name:'Woodland Friends', tier:'base', sw:['#2f3b24','#c0622d','#d9a441','#f6f1e6'] }
+];
+
+var SECTIONS = [
+  { id:'welcome',   name:'Welcome & property intro', tier:'base', desc:'Your story, location, highlights' },
+  { id:'arrival',   name:'Arrival & check-in',       tier:'base', desc:'Check-in steps, Wi-Fi, parking, trash day' },
+  { id:'rules',     name:'House rules',              tier:'base', desc:'Quiet hours, smoking, trash, parking' },
+  { id:'house',     name:'The house',                tier:'base', desc:'Rooms, heat/AC, TV, kitchen, laundry' },
+  { id:'checkout',  name:'Check-out checklist',      tier:'base', desc:'Interactive tap-to-complete list' },
+  { id:'local',     name:'Explore Deep Creek',       tier:'base', desc:'Links to the full local directory' },
+  { id:'help',      name:'Help & emergencies',       tier:'base', desc:'Host contact, hospital, pharmacy' },
+  { id:'outdoors',  name:'Outdoor amenities',        tier:'add',  desc:'Hot tub, deck, grills, fire pit' },
+  { id:'community', name:'Community / HOA rules',    tier:'add',  desc:'Association rules and contact' },
+  { id:'lake',      name:'Lake & dock access',       tier:'add',  desc:'Directions, docks, beach rules' },
+  { id:'winter',    name:'Winter travel',            tier:'add',  desc:'Snow driving, parking, road links' },
+  { id:'pets',      name:'Pet guide',                tier:'add',  desc:'Pet rules, supplies, local vets' },
+  { id:'picks',     name:"Host's personal picks",    tier:'add',  desc:'Your curated favorites, in your voice' },
+  { id:'planner',   name:'Trip planner',             tier:'add',  desc:'Day-by-day plans by trip style, with call and website links', price: 49 }
+];
+
+/* Defaults. A guide's own GUIDE_CONFIG (set before this file loads) overrides any of these. */
+var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnProperty(k)) def[k] = own[k]; return def; })({
+  theme: 'lakeside',
+  plan: 'guide',          // 'guide' | 'kept' | 'open'
+  insights: false,
+  concierge: false,       // Trip Concierge add-on (host pays monthly; included in Open)
+  signature: false,       // Signature look add-on (one-time; included in Open). sigSeason: one-time guides keep this season's art
+  // crest: { est: '2016', place: 'Deep Creek Lake' }   (optional words around the Signature crest)
+  hub: 'https://deepcreeklake-tourism.netlify.app/data/listings.json',  // public hub feed (null = local content only)
+  rental: null,           // the rental's location for drive times, e.g. { lat: 39.50, lng: -79.33 }
+  // tripPlans: ['plan-003','plan-005'], eventPicks: [...], hideEventTypes: [...]   (optional)
+  sections: SECTIONS.map(function(s){ return s.id; }),
+  showConfigurator: false, // true only on the sales sample
+  sample: false
+}, window.GUIDE_CONFIG || {});
+
+/* =========================================================
+   ENGINE (no need to edit below)
+   ========================================================= */
+(function(){
+  var state = { theme: GUIDE_CONFIG.theme, sections: GUIDE_CONFIG.sections.slice(), plan: GUIDE_CONFIG.plan || 'guide', insights: !!GUIDE_CONFIG.insights, concierge: !!GUIDE_CONFIG.concierge, signature: !!GUIDE_CONFIG.signature };
+  var showCfg = GUIDE_CONFIG.showConfigurator;
+
+  // URL overrides: ?theme=rustic&s=welcome,house,pets
+  // Sales sample only (security review S2, 2026-12-02): on a client guide these switches would let anyone
+  // turn on add-ons the host didn't buy (e.g. ?con=1 showed Trip Concierge). Client guides show exactly GUIDE_CONFIG.
+  if (GUIDE_CONFIG.sample || GUIDE_CONFIG.showConfigurator) try {
+    var q = new URLSearchParams(location.search);
+    if (q.get('theme') && THEMES.some(function(t){return t.id===q.get('theme');})) state.theme = q.get('theme');
+    if (q.get('s') !== null) state.sections = q.get('s').split(',').filter(function(id){ return SECTIONS.some(function(s){return s.id===id;}); });
+    var qp = q.get('plan');
+    if (qp === '1') qp = 'kept';
+    if (qp && PLANS.some(function(x){return x.id===qp;})) state.plan = qp;
+    if (q.get('ins') === '1') state.insights = true;
+    if (q.get('con') === '1') state.concierge = true;
+    if (q.get('season')) SG_PREVIEW_Q = q.get('season');
+    if (q.get('sig') === '1') state.signature = true; else if (q.get('sig') === '0') state.signature = false;
+    if (q.get('demo') === '0') showCfg = false;
+  } catch(e){}
+
+  var $ = function(id){ return document.getElementById(id); };
+  var money = function(n){ return '$' + n.toLocaleString(); };
+  var has = function(id){ return state.sections.indexOf(id) !== -1; };
+
+  function price(){
+    var t = THEMES.filter(function(x){return x.id===state.theme;})[0];
+    var adds = SECTIONS.filter(function(s){ return s.tier==='add' && has(s.id); });
+    var addCost = adds.reduce(function(t,s){ return t + (s.price || PRICING.addonSection); }, 0);
+    var open = state.plan === 'open';
+    var sigCost = (!open && state.signature) ? PRICING.signature : 0, sigOn = open || state.signature;
+    var insOn = open || state.insights;
+    var planMo = open ? PRICING.openMonthly : (state.plan === 'kept' ? PRICING.keptCurrent : 0);
+    var insMo = (!open && state.insights) ? PRICING.insights : 0;
+    var conOn = open || state.concierge, conMo = (!open && state.concierge) ? PRICING.concierge : 0;
+    var plan = PLANS.filter(function(x){return x.id===state.plan;})[0];
+    return { theme:t, adds:adds, sigCost:sigCost, sigOn:sigOn, addCost:addCost, open:open, plan:plan, insOn:insOn,
+             planMo:planMo, insMo:insMo, conOn:conOn, conMo:conMo, monthly: planMo + insMo + conMo,
+             total: open ? PRICING.openSetup : PRICING.base + addCost + sigCost };
+  }
+
+  function apply(){
+    document.body.setAttribute('data-theme', state.theme);
+    var nav = $('navchips'); nav.innerHTML = '';
+    document.querySelectorAll('[data-section]').forEach(function(el){
+      // Perk sections come with the plan, not as a purchase; the sample's Customize panel always shows them
+      var on = el.getAttribute('data-perk') ? (state.plan !== 'guide' || showCfg) : has(el.getAttribute('data-section'));
+      el.hidden = !on;
+      if (on){ var a=document.createElement('a'); a.href='#'+el.id; a.textContent=el.getAttribute('data-label'); nav.appendChild(a); }
+    });
+    // theme buttons
+    document.querySelectorAll('.cfg-theme').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.id===state.theme ? 'true':'false'); });
+    // price
+    var p = price();
+    var lines;
+    if (p.open) {
+      lines = '<div class="cfg-line"><span>Open plan setup (all sections, Signature look)</span><span>'+money(PRICING.openSetup)+'</span></div>';
+    } else {
+      lines = '<div class="cfg-line"><span>Base package ('+SECTIONS.filter(function(x){return x.tier==='base';}).length+' core sections)</span><span>'+money(PRICING.base)+'</span></div>';
+      if (p.adds.length) lines += '<div class="cfg-line"><span>'+p.adds.length+' add-on section'+(p.adds.length>1?'s':'')+'</span><span>'+money(p.addCost)+'</span></div>';
+      if (p.sigCost) lines += '<div class="cfg-line"><span>Signature look: '+p.theme.name+'</span><span>'+money(p.sigCost)+'</span></div>';
+    }
+    if (p.planMo) lines += '<div class="cfg-line"><span>'+p.plan.name+' plan, monthly</span><span>'+money(p.planMo)+'/mo</span></div>';
+    if (p.insMo) lines += '<div class="cfg-line"><span>Guest Insights, monthly</span><span>'+money(p.insMo)+'/mo</span></div>';
+    if (p.conMo) lines += '<div class="cfg-line"><span>Trip Concierge, monthly</span><span>'+money(p.conMo)+'/mo</span></div>';
+    if (p.open) lines += '<div class="cfg-line"><span>Signature look</span><span>Included</span></div>';
+    if (p.open) lines += '<div class="cfg-line"><span>Guest Insights</span><span>Included</span></div>';
+    if (p.open) lines += '<div class="cfg-line"><span>Trip Concierge</span><span>Included</span></div>';
+    $('cfgLines').innerHTML = lines;
+    $('cfgTotal').textContent = money(p.total);
+    $('fabTotal').textContent = money(p.total) + (p.monthly ? ' + '+money(p.monthly)+'/mo' : '');
+    $('cfgMonthly').hidden = !p.monthly;
+    $('cfgMoAmt').textContent = money(p.monthly) + '/mo';
+    document.querySelectorAll('#cfgPlans input').forEach(function(i){ i.checked = i.value === state.plan; });
+    if ($('cfgInsBox')) {
+      $('cfgInsBox').checked = p.insOn; $('cfgInsBox').disabled = p.open;
+      $('insBadge').textContent = p.open ? 'Included' : '+'+money(PRICING.insights)+'/mo';
+      $('insBadge').className = 'badge ' + (p.open ? 'base' : 'add');
+    }
+    if ($('cfgSigBox')) {
+      if ($('cfgSeason')) { $('cfgSeason').hidden = !p.sigOn; $('cfgSeason').querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.season === sgSeason())); }); }
+      $('cfgSigBox').checked = p.sigOn; $('cfgSigBox').disabled = p.open;
+      $('sigBadge').textContent = p.open ? 'Included' : '+'+money(PRICING.signature);
+      $('sigBadge').className = 'badge ' + (p.open ? 'base' : 'add');
+    }
+    if ($('cfgConBox')) {
+      $('cfgConBox').checked = p.conOn; $('cfgConBox').disabled = p.open;
+      $('conBadge').textContent = p.open ? 'Included' : '+'+money(PRICING.concierge)+'/mo';
+      $('conBadge').className = 'badge ' + (p.open ? 'base' : 'add');
+    }
+    // Guests see the concierge card only when the host has it (or Open); the sample's Customize panel always shows it
+    if ($('tcCard')) {
+      $('tcCard').hidden = !(p.conOn || showCfg); $('tcPerk').hidden = p.conOn;
+      // It sits in the Trip planner; without the planner it moves to Explore Deep Creek (a core section)
+      var tc = $('tcCard'), call = document.querySelector('#planner .callout.gold');
+      if (has('planner') && call) { if (tc.nextElementSibling !== call) call.parentNode.insertBefore(tc, call); }
+      else { var lw = document.querySelector('#local .wrap'); if (lw && tc.parentNode !== lw) lw.appendChild(tc); }
+    }
+    if ($('cfgOpenNote')) $('cfgOpenNote').hidden = !p.open;
+    if ($('twPerk')) $('twPerk').hidden = state.plan !== 'guide';
+    // keep URL shareable
+    if (showCfg) try { history.replaceState(null,'', '?theme='+state.theme+'&s='+state.sections.join(',')+'&plan='+state.plan+(state.insights?'&ins=1':'')+(state.concierge?'&con=1':'')+(state.signature?'&sig=1':'')+location.hash); } catch(e){}
+    updChecklist();
+    gsRefresh();
+    sgRefresh();
+  }
+
+  function buildPanel(){
+    var th = $('cfgThemes');
+    THEMES.forEach(function(t){
+      var b = document.createElement('button'); b.type='button'; b.className='cfg-theme'; b.dataset.id=t.id;
+      b.innerHTML = '<div class="sw">'+t.sw.map(function(c){return '<i style="background:'+c+'"></i>';}).join('')+'</div>'+
+        '<div class="nm">'+t.name+'</div>';
+      b.addEventListener('click', function(){ state.theme=t.id; apply(); });
+      th.appendChild(b);
+    });
+    var sg = document.createElement('label'); sg.className = 'cfg-sec cfg-plan cfg-sig';
+    sg.innerHTML = '<input type="checkbox" id="cfgSigBox"><div class="t"><b>Signature look <span class="badge add" id="sigBadge"></span></b><small>Painted artwork for your theme, a crest with your property\'s name, and gentle motion that follows the real weather: snowfall on snowy days, rain, fireflies on summer nights. The art changes with the seasons on Kept Current and Open.</small></div>';
+    th.parentNode.insertBefore(sg, th.nextSibling);
+    $('cfgSigBox').addEventListener('change', function(e){ state.signature = e.target.checked; apply(); });
+    var pv = document.createElement('div'); pv.className = 'cfg-season'; pv.id = 'cfgSeason';
+    pv.innerHTML = '<span>Preview the art in</span>' + ['winter','spring','summer','fall'].map(function(x){ return '<button type="button" data-season="' + x + '">' + x.charAt(0).toUpperCase() + x.slice(1) + '</button>'; }).join('');
+    sg.parentNode.insertBefore(pv, sg.nextSibling);
+    pv.addEventListener('click', function(e){ var b = e.target.closest('[data-season]'); if (!b) return; SG.preview = SG.preview === b.dataset.season ? '' : b.dataset.season; if (!state.signature && state.plan !== 'open') state.signature = true; apply(); });
+    var pl = $('cfgPlans');
+    PLANS.forEach(function(x){
+      var pr = x.id==='open' ? money(PRICING.openSetup)+' + '+money(PRICING.openMonthly)+'/mo'
+             : x.id==='kept' ? 'Setup + '+money(PRICING.keptCurrent)+'/mo' : 'Setup only';
+      var l = document.createElement('label'); l.className = 'cfg-planopt';
+      l.innerHTML = '<input type="radio" name="cfgplan" value="'+x.id+'"><div class="t"><b>'+x.name+'</b><small>'+x.desc+'</small></div><div class="pr">'+pr+'</div>';
+      l.querySelector('input').addEventListener('change', function(){ state.plan = x.id; apply(); });
+      pl.appendChild(l);
+    });
+    $('cfgInsBox').addEventListener('change', function(e){ state.insights = e.target.checked; apply(); });
+    $('cfgConBox').addEventListener('change', function(e){ state.concierge = e.target.checked; apply(); });
+    var sc = $('cfgSections');
+    [['base','Base package'],['add','Add-ons']].forEach(function(g){
+      var h = document.createElement('div'); h.style.cssText='font-weight:700;margin:12px 0 2px;font-size:14px';
+      h.innerHTML = g[1] + (g[0]==='base' ? ' <span class="badge base">Included</span>' : ' <span class="badge add">+'+money(PRICING.addonSection)+' each unless marked</span>');
+      sc.appendChild(h);
+      SECTIONS.filter(function(s){return s.tier===g[0];}).forEach(function(s){
+        var l = document.createElement('label'); l.className='cfg-sec';
+        l.innerHTML = '<input type="checkbox" '+(has(s.id)?'checked':'')+'><div class="t"><b>'+s.name+(s.price ? ' <span class="badge add">+'+money(s.price)+'</span>' : '')+'</b><small>'+s.desc+'</small></div>';
+        l.querySelector('input').addEventListener('change', function(e){
+          if (e.target.checked){ if(!has(s.id)) state.sections.push(s.id); }
+          else state.sections = state.sections.filter(function(x){return x!==s.id;});
+          // keep page order
+          state.sections = SECTIONS.map(function(x){return x.id;}).filter(has);
+          apply();
+        });
+        sc.appendChild(l);
+      });
+    });
+  }
+
+  function copy(text, btn){
+    var done = function(){ var o=btn.textContent; btn.textContent='Copied!'; setTimeout(function(){btn.textContent=o;},1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function(){ prompt('Copy this:', text); });
+    else prompt('Copy this:', text);
+  }
+
+  if (showCfg){
+    buildPanel();
+    $('cfgOpen').hidden = false;
+    var open = function(){ document.body.classList.add('cfg-open'); };
+    var close = function(){ document.body.classList.remove('cfg-open'); };
+    $('cfgOpen').addEventListener('click', open);
+    $('cfgClose').addEventListener('click', close);
+    $('cfgScrim').addEventListener('click', close);
+    document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+    $('cfgShare').addEventListener('click', function(){ copy(location.href, this); });
+    function summary(){
+      var p = price();
+      var secs = SECTIONS.filter(function(s){return has(s.id);}).map(function(s){return s.name;});
+      return {
+        theme: p.theme.name + (p.sigOn ? ' + Signature look' : ''),
+        sections: secs.join(', '),
+        plan: p.plan.name,
+        insights: p.open ? 'Included' : (state.insights ? 'Yes' : 'No'),
+        concierge: p.open ? 'Included' : (state.concierge ? 'Yes' : 'No'),
+        monthly: p.monthly ? money(p.monthly) + '/mo' : 'None',
+        estimate: money(p.total) + ' one-time' + (p.monthly ? ' + ' + money(p.monthly) + '/mo' : ''),
+        link: location.href,
+        text: 'Theme: '+p.theme.name+(p.sigOn?' + Signature look':'')+'\nSections: '+secs.join(', ')+
+              '\nPlan: '+p.plan.name+(p.insOn ? ' · Guest Insights' : '')+(p.conOn ? ' · Trip Concierge' : '')+
+              '\nEstimate: '+money(p.total)+' one-time'+(p.monthly ? ' + '+money(p.monthly)+'/month' : '')
+      };
+    }
+    // Open the request form, filled with the current setup
+    $('cfgSummary').addEventListener('click', function(){
+      var s = summary();
+      $('rqSetup').value = s.text; $('rqTheme').value = s.theme; $('rqSections').value = s.sections;
+      $('rqPlan').value = s.plan; $('rqIns').value = s.insights; $('rqCon').value = s.concierge; $('rqMonthly').value = s.monthly; $('rqEstimate').value = s.estimate; $('rqLink').value = s.link;
+      $('rqSum').textContent = 'Your setup\n' + s.text;
+      $('rqMsg').innerHTML = ''; $('rqMsg').className = '';
+      document.body.classList.add('cfg-req');
+      document.querySelector('.cfg-foot').hidden = true;
+      $('cfgPanel').querySelector('.cfg-body').scrollTop = 0;
+      setTimeout(function(){ $('rqName').focus(); }, 50);
+    });
+    $('rqBack').addEventListener('click', function(){
+      document.body.classList.remove('cfg-req');
+      document.querySelector('.cfg-foot').hidden = false;
+    });
+    // Submit to Netlify Forms (works once the page is hosted on Netlify)
+    $('rqForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      var btn = $('rqSend'), msg = $('rqMsg');
+      btn.disabled = true; btn.textContent = 'Sending…';
+      var body = new URLSearchParams(new FormData(this)).toString();
+      fetch('/', { method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: body })
+        .then(function(r){ if(!r.ok) throw new Error(r.status);
+          msg.className = 'rq-msg ok';
+          msg.textContent = 'Thanks! Your request is in. We’ll be in touch within 1–2 business days.';
+          $('rqForm').querySelectorAll('input:not([type=hidden]),select,textarea').forEach(function(f){ f.disabled = true; });
+          btn.textContent = 'Sent';
+        })
+        .catch(function(){
+          msg.className = 'rq-msg err';
+          msg.innerHTML = 'Sorry, that didn’t go through. Please email us at <a href="mailto:hello@deepcreeklakehosts.com">hello@deepcreeklakehosts.com</a> and paste your setup.';
+          btn.disabled = false; btn.textContent = 'Send request';
+        });
+    });
+  } else {
+    $('cfgPanel').hidden = true; $('cfgScrim').hidden = true;
+  }
+
+  /* ---------- TRIP PLANNER ----------
+     Plans come from the tourism site's Trip Planner (data/plans.json, edited in hub-admin's 🗓 Plans tab)
+     and every stop is a real hub listing, so names, phones, websites and drive times stay current.
+     A host can pick and order plans: GUIDE_CONFIG.tripPlans = ['plan-003','plan-005']. */
+  var SITE_URL = 'https://deepcreeklake-tourism.netlify.app';
+  var TP = { plans: null, status: 'loading' };
+  var tp = { type: null, days: 2, picked: false };   // picked: the guest chose a day count (otherwise it follows their stay dates)
+  var TP_MAX = 7;
+  var SEASON_OF = ['Winter','Winter','Spring','Spring','Spring','Summer','Summer','Summer','Fall','Fall','Fall','Winter'];
+  // The stay's dates (from the host's guest link or the guest), if set and not over. Safe to call before the app layout starts.
+  function tpStay(){ try { return (typeof GS !== 'undefined' && GS && typeof gsStay === 'function') ? gsStay() : null; } catch (x) { return null; } }
+  function tpStayDays(){ var s = tpStay(); if (!s || !s.to) return 0; return Math.max(1, Math.min(TP_MAX, Math.round((isoDate(s.to) - isoDate(s.from)) / 864e5) + 1)); }
+  // Season follows the stay when there is one (a June booking opened in May gets summer plans)
+  function tpMonth(){ var s = tpStay(); return s ? isoDate(s.from).getMonth() : new Date().getMonth(); }
+  function tpInSeason(p){ return !(p.seasons || []).length || p.seasons.indexOf(SEASON_OF[tpMonth()]) !== -1; }
+  function tpPlan(id){ return (TP.plans || []).filter(function(p){ return p.id === id; })[0] || null; }
+  function tpFind(re){ return (TP.plans || []).filter(function(p){ return re.test(p.name + ' ' + (p.bestFor || []).join(' ')); })[0] || null; }
+  function loadPlans(){
+    var src = GUIDE_CONFIG.plans || (SITE_URL + '/data/plans.json'), KEY = 'dclplans:' + src;
+    function use(j){
+      var all = (j.dcl_plans || j.plans || []).filter(function(p){ return p.status !== 'draft' && (p.days || []).length; });
+      var want = GUIDE_CONFIG.tripPlans;
+      if (want && want.length) all = want.map(function(id){ return all.filter(function(p){ return p.id === id; })[0]; }).filter(Boolean);
+      else all = all.filter(tpInSeason).concat(all.filter(function(p){ return !tpInSeason(p); }));   // in season first
+      TP.plans = all;
+    }
+    feedFetchJSON(src)
+      .then(function(j){ use(j); TP.status = 'loaded'; try { localStorage.setItem(KEY, JSON.stringify(j)); } catch (x) {} })
+      .catch(function(){ var c = null; try { c = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (x) {} if (c) { use(c); TP.status = 'cached'; } else TP.status = 'failed'; })
+      .then(function(){ if (TP.plans && TP.plans.length && !tpPlan(tp.type)) tp.type = TP.plans[0].id; tpRender(); gsData(); });
+  }
+  var HUB_BY_ID = null, HUB_BY_LIST = null;
+  function hubById(id){
+    if (!HUB.list) return null;
+    if (HUB_BY_LIST !== HUB.list) { HUB_BY_ID = {}; HUB.list.forEach(function(l){ HUB_BY_ID[l.id] = l; }); HUB_BY_LIST = HUB.list; }
+    return HUB_BY_ID[id] || null;
+  }
+  // Plan notes often start with the business name ("Shop N Save — grab groceries…"); the card already shows it
+  function tpNote(l, note){
+    note = String(note || '');
+    var i = note.indexOf(' — '), w = (l.name.toLowerCase().match(/[a-z0-9]{4,}/) || [])[0];
+    if (i > 0 && i < 70 && w && note.slice(0, i).toLowerCase().indexOf(w) !== -1) note = note.slice(i + 3);
+    return note.charAt(0).toUpperCase() + note.slice(1);
+  }
+  function tpStopL(id, time, note){
+    var l = hubById(id); if (!l || l.status === 'closed') return '';
+    var m = driveMin(l), sp = !!(l.sponsor && (l.sponsor.tier === 'sponsored' || l.sponsor.label === 'Sponsored'));
+    var meta = [sp ? 'Sponsored' : '', l.type || l.subcategory || '', m ? 'about ' + m + ' min drive' : '', l.status === 'temporarily-closed' ? 'temporarily closed: call first' : ''].filter(Boolean).join(' · ');
+    var ph = String(l.phone || '').replace(/[^0-9]/g, ''), web = /^https?:\/\//i.test(l.website || '') ? l.website : '', acts = '';
+    if (ph.length === 10 || ph.length === 11) acts += '<a href="tel:' + ph + '">Call ' + _hesc(l.phone) + '</a>';
+    if (web) acts += '<a href="' + _hesc(web) + '" target="_blank" rel="noopener">Website</a>';
+    if (l.lat != null && l.lng != null) acts += '<a href="https://www.google.com/maps/dir/?api=1&destination=' + l.lat + ',' + l.lng + '" target="_blank" rel="noopener">Directions</a>';
+    return '<div class="tp-stop"><div class="tp-time">' + _hesc(time || '') + '</div><div><div class="tp-name">' + _hesc(l.name) + '</div>'
+      + (meta ? '<div class="tp-meta">' + _hesc(meta) + '</div>' : '') + (note ? '<p class="tp-tip">' + _hesc(tpNote(l, note)) + '</p>' : '')
+      + (acts ? '<div class="tp-acts">' + acts + '</div>' : '') + '</div></div>';
+  }
+
+
+  /* ---------- CENTRAL HUB ----------
+     Trip plan stops are hub listing ids. Live hub data fills in name, type, phone,
+     website and drive time; anything set locally (like a tip) stays. If the hub can't be
+     reached, the last copy this browser saw is used, then the local fallback text. */
+  /* Free data feed (ROADMAP A39): the site's public data files are also served by jsDelivr from the
+     dcl-events-feed repo, updated ~10 min after a hub-admin save with no Netlify deploy. A guide that points at
+     the site's /data/<file>.json reads the feed first and falls back to the site's own copy. */
+  var FEED_BASE = 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/';
+  function feedFetchJSON(url){
+    var m = /^https:\/\/deepcreeklake-tourism\.netlify\.app\/data\/(listings|plans|faq|sky|specials|facts|events)\.json$/.exec(url || '');
+    function get(u){ return fetch(u, { cache:'no-cache' }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }); }
+    if (!m) return get(url);
+    return get(FEED_BASE + m[1] + '.json?v=' + Math.floor(Date.now() / 6e5)).catch(function(){ return get(url); });
+  }
+  var HUB = { status: GUIDE_CONFIG.hub ? 'loading' : 'off', missing: [] };
+  function driveMin(l){
+    var rr = GUIDE_CONFIG.rental; if (!rr || l.lat == null) return null;
+    var R = 3958.8, toR = Math.PI/180, dLat = (l.lat-rr.lat)*toR, dLng = (l.lng-rr.lng)*toR;
+    var a = Math.sin(dLat/2)*Math.sin(dLat/2) + Math.cos(rr.lat*toR)*Math.cos(l.lat*toR)*Math.sin(dLng/2)*Math.sin(dLng/2);
+    var miles = 2*R*Math.asin(Math.sqrt(a)) * 1.35;          // road distance is roughly 1.35x straight-line here
+    return Math.max(2, Math.round(miles / 32 * 60));          // about 32 mph average on local roads
+  }
+  function hubContactCard(l) {
+    // Build a rich contact card for a service listing
+    var html = '<div style="margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--line)">';
+    var nameStr = '<b>' + _hesc(l.name) + '</b>';
+    var distStr = '';
+    var m = driveMin(l);
+    if (m) distStr = ' <span style="color:var(--muted);font-size:.88em">(~' + m + ' min)</span>';
+    html += '<div style="margin-bottom:4px">' + nameStr + distStr;
+    if (l.tags && l.tags.indexOf('24 Hours') !== -1) html += ' <span style="font-size:.8em;color:#2e7d32;font-weight:600">· 24 hrs</span>';
+    html += '</div>';
+    if (l.address) html += '<div style="font-size:.9em;color:var(--muted)">' + _hesc(l.address) + '</div>';
+    var contacts = [];
+    if (l.phone) contacts.push('<a href="tel:' + _hesc(l.phone.replace(/[^0-9+]/g,'')) + '" style="color:var(--gold)">' + _hesc(l.phone) + '</a>');
+    if (l.website) contacts.push('<a href="' + _hesc(l.website) + '" target="_blank" rel="noopener" style="color:var(--gold)">Website ↗</a>');
+    if (contacts.length) html += '<div style="font-size:.9em;margin-top:3px">' + contacts.join(' &nbsp;·&nbsp; ') + '</div>';
+    if (l.hours && window.DCLHours) {
+      // Open now / opens later / closed for the season — same wording as the site (js/hours.js, ROADMAP A51)
+      var H = window.DCLHours, hp = H.parse(l.hours), st = H.status(hp, H.now(), l.seasonalDates), tx = H.statusText(hp, H.now(), l.seasonalDates);
+      if (tx) html += '<div style="font-size:.85em;margin-top:3px;color:' + (st && st.open ? '#2e7d32' : 'var(--muted)') + ';font-weight:' + (st && st.open ? 600 : 400) + '">' + _hesc(tx) + (st && st.open ? '' : ' · today ' + _hesc(H.todayText(hp))) + '</div>';
+    } else if (l.hours) {
+      // Format pipe-separated hours into a compact display
+      var today = new Date().toLocaleDateString('en-US',{weekday:'long'});
+      var hParts = l.hours.split('|').map(function(s){return s.trim();});
+      var todayLine = hParts.filter(function(s){return s.indexOf(today)===0;})[0];
+      if (todayLine) html += '<div style="font-size:.85em;color:var(--muted);margin-top:3px">Today: ' + _hesc(todayLine.replace(today+': ','')) + '</div>';
+    }
+    html += '</div>';
+    return html;
+  }
+  function _hesc(s) {
+    if (!s) return '';
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function hubFillSection(elId, listings, fallback) {
+    var el = document.getElementById(elId);
+    if (!el) return;
+    if (!listings.length) return; // keep fallback text
+    var html = listings.map(hubContactCard).join('');
+    // Remove last border
+    html = html.replace(/<div style="margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var\(--line\)">([^]*?)<\/div>(?=\s*$)/, function(m){return m.replace('border-bottom:1px solid var(--line)','border-bottom:none;margin-bottom:0;padding-bottom:0');});
+    el.innerHTML = html;
+  }
+
+  function applyHub(listings){
+    HUB.list = listings;
+    var byId = {}; listings.forEach(function(l){ byId[l.id] = l; });
+    HUB.missing = []; HUB.unverified = [];
+    // Trip plan stops are matched to the hub when the planner draws (closed or missing stops are skipped and reported)
+    document.body.setAttribute('data-hub-missing', HUB.missing.join(','));
+    document.body.setAttribute('data-hub-unverified', HUB.unverified.join(','));
+
+    // Populate Help & Pets sections from hub listings by subcategory
+    var open = listings.filter(function(l){ return l.status !== 'closed' && l.category === 'services'; });
+    var vets     = open.filter(function(l){ return l.subcategory === 'Veterinary & Pets' || l.subcategory === 'Veterinary' || l.subcategory === 'Pet Services'; });
+    var medical  = open.filter(function(l){ return l.subcategory === 'Medical' || l.subcategory === 'Medical & Urgent Care'; });
+    var pharmacy = open.filter(function(l){ return l.subcategory === 'Pharmacy' || l.subcategory === 'Pharmacy & Health'; });
+    var grocery  = open.filter(function(l){ return l.subcategory === 'Grocery' || l.subcategory === 'Grocery & Food'; });
+    // Sort each group: outsideArea=false first, then by name
+    function sortSvc(a, b) { return (a.outsideArea ? 1 : 0) - (b.outsideArea ? 1 : 0) || a.name.localeCompare(b.name); }
+    hubFillSection('hub-vets-body',    vets.sort(sortSvc));
+    hubFillSection('hub-medical-body', medical.sort(sortSvc));
+    // Pharmacy and grocery share one panel — combine them
+    var pharmaGrocery = pharmacy.concat(grocery).sort(sortSvc);
+    hubFillSection('hub-grocery-body', pharmaGrocery);
+  }
+  function loadHub(){
+    if (!GUIDE_CONFIG.hub) { document.body.setAttribute('data-hub-status','off'); return; }
+    // the site's hours parser first (open now / tonight / closed for the season — ROADMAP A51); go on either way
+    if (!window.DCLHours && !loadHub._h) { loadHub._h = true; loadSiteJs('hours.js', function(){ loadHub(); }); return; }
+    var KEY = 'dclhub:' + GUIDE_CONFIG.hub;
+    feedFetchJSON(GUIDE_CONFIG.hub)
+      .then(function(j){
+        HUB.status = 'loaded'; applyHub(j.dcl_listings || j.listings || []);
+        try { localStorage.setItem(KEY, JSON.stringify(j)); } catch(e){}
+      })
+      .catch(function(){
+        var cached = null; try { cached = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch(e){}
+        if (cached) { HUB.status = 'cached'; applyHub(cached.dcl_listings || cached.listings || []); }
+        else HUB.status = 'failed';
+      })
+      .then(function(){ document.body.setAttribute('data-hub-status', HUB.status); tpRender(); if (typeof evRender === 'function' && EV && EV.all.length) { EV_LOC = {}; evRender(); } renderSpecials(); });
+  }
+  function tpChips(){
+    var t = $('tpTypes'), d = $('tpDays');
+    if (!t) return;
+    t.innerHTML = (TP.plans || []).map(function(p){ return '<button type="button" class="tp-chip" data-k="' + _hesc(p.id) + '" aria-pressed="' + (tp.type === p.id) + '">' + _hesc((p.emoji ? p.emoji + ' ' : '') + p.name) + '</button>'; }).join('');
+    var cur = tpPlan(tp.type), max = cur ? TP_MAX : 0;
+    if (!tp.picked) tp.days = tpStayDays() || Math.max(1, Math.min(2, cur ? cur.days.length : 2));   // match the stay, else the plan (up to 2)
+    var ns = []; for (var n = 1; n <= max; n++) ns.push(n);
+    d.innerHTML = ns.map(function(n){ return '<button type="button" class="tp-chip tp-n" data-n="' + n + '" aria-pressed="' + (tp.days === n) + '" aria-label="' + n + ' day' + (n > 1 ? 's' : '') + '">' + n + '</button>'; }).join('');
+    $('tpDaysLbl').hidden = !max; d.hidden = !max;
+  }
+  /* Build an N-day trip: the chosen plan's days first, then days from other in-season plans
+     (closest match first: shared "best for" and season, shorter plans first), never repeating a stop.
+     A day that would lose most of its stops is skipped. Anything still missing becomes an open day. */
+  function tpBuild(cur, n){
+    var used = {}, out = [], ok = function(st){ var l = hubById(st.listingId); return l && l.status !== 'closed'; };
+    function take(plan, day){
+      var all = (day.stops || []).filter(ok), fresh = all.filter(function(st){ return !used[st.listingId]; });
+      if (!fresh.length || (out.length && fresh.length < Math.ceil(all.length / 2))) return false;
+      fresh.forEach(function(st){ used[st.listingId] = 1; });
+      out.push({ plan: plan, title: day.title || '', stops: fresh });
+      return true;
+    }
+    cur.days.forEach(function(day){ if (out.length < n) take(cur, day); });
+    if (out.length < n) {
+      var tags = (cur.bestFor || []).concat(cur.seasons || []);
+      var others = (TP.plans || []).filter(function(p){ return p !== cur && tpInSeason(p); })
+        .map(function(p, i){ var sc = (p.bestFor || []).concat(p.seasons || []).filter(function(t){ return tags.indexOf(t) !== -1; }).length; return { p: p, sc: sc, i: i }; })
+        .sort(function(a, b){ return b.sc - a.sc || a.p.days.length - b.p.days.length || a.i - b.i; });
+      others.forEach(function(o){ o.p.days.forEach(function(day){ if (out.length < n) take(o.p, day); }); });
+    }
+    while (out.length < n) out.push({ free: true });
+    // A "…then home" day belongs on the last day of the trip, not in the middle
+    var LAST = /\b(then home|heading home|going home|head home|drive home|last day|last morning|farewell|departure|check-?out)\b/i;
+    var home = out.filter(function(d, i){ return d.title && LAST.test(d.title) && i < out.length - 1; });
+    if (home.length === 1) { out.splice(out.indexOf(home[0]), 1); out.push(home[0]); }
+    return out;
+  }
+  // "Fri, Dec 12" + that day's forecast, when the guest's stay dates are set
+  function tpDayDate(i){
+    var s = tpStay(); if (!s || !s.to) return null;
+    var dt = isoDate(s.from); dt.setDate(dt.getDate() + i);
+    var iso = dt.getFullYear() + '-' + (dt.getMonth() < 9 ? '0' : '') + (dt.getMonth() + 1) + '-' + (dt.getDate() < 10 ? '0' : '') + dt.getDate();
+    if (s.to && iso > s.to) return null;
+    var w = WX ? WX.filter(function(d){ return d.iso === iso; })[0] : null, wx = '';
+    if (w) { var lab = wxIcon(w.code)[1], ic = typeof GS_ICONS !== 'undefined' && GS_ICONS && typeof GS_WX === 'function' ? gi(GS_WX(w.code), 16) : wxIcon(w.code)[0]; wx = '<span class="tp-wx" title="' + lab + '">' + ic + w.hi + '° / ' + w.lo + '°' + (isSnow(w) ? ' · snow' : isRain(w) ? ' · rain' : '') + '</span>'; }
+    return { label: dt.toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' }), wx: wx };
+  }
+  function tpFreeDay(i, dd){
+    var links = [];
+    if (has('thisweek') && $('thisweek') && !$('thisweek').hidden) links.push('<a href="#thisweek">What\'s on this week</a>');
+    if (has('picks')) links.push('<a href="#picks">Our personal picks</a>');
+    links.push('<a href="#local">Explore Deep Creek</a>');
+    return '<div class="card tp-day tp-free"><h3>Day ' + (i + 1) + (dd ? ' · ' + dd.label : '') + ': Your choice</h3>' + (dd && dd.wx ? '<div class="sub">' + dd.wx + '</div>' : '')
+      + '<p>A slower day, or a second visit to a favorite. Ideas: ' + links.join(' · ') + '.</p></div>';
+  }
+  function tpRender(){
+    tpChips(); tpHint();
+    var out = $('tpOut'); if (!out) return;
+    if (TP.status === 'loading' || HUB.status === 'loading') { out.innerHTML = '<p class="tp-note">Loading trip plans…</p>'; return; }
+    var cur = tpPlan(tp.type);
+    if (!cur || !HUB.list) { out.innerHTML = '<p class="tp-note">Trip plans aren\'t available right now. See the <a href="' + SITE_URL + '/plans.html" target="_blank" rel="noopener">Deep Creek Lake trip planner ↗</a>.</p>'; return; }
+    var skipped = [];
+    (TP.plans || []).forEach(function(p){ p.days.forEach(function(day){ (day.stops || []).forEach(function(st){ var l = hubById(st.listingId); if (!l || l.status === 'closed') skipped.push(st.listingId); }); }); });
+    document.body.setAttribute('data-plan-skipped', skipped.filter(function(x, i, a){ return a.indexOf(x) === i; }).join(','));
+    out.innerHTML = '<div class="tp-head">' + (cur.tagline ? '<p class="tp-tag">' + _hesc(cur.tagline) + '</p>' : '')
+        + (!tpInSeason(cur) ? '<span class="tp-season">Best in ' + _hesc(cur.seasons.join(' & ')) + '</span>' : '') + '</div>'
+      + (function(){
+          var trip = tpBuild(cur, tp.days), mixed = trip.some(function(d){ return d.plan && d.plan !== cur; }), free = trip.filter(function(d){ return d.free; }).length;
+          return (mixed || free ? '<p class="tp-mix">' + (mixed ? 'Days beyond the ' + _hesc(cur.name) + ' plan come from other plans for this time of year, with no repeat stops.' : '') + (free ? (mixed ? ' ' : '') + 'We left ' + (free === 1 ? 'one day' : free + ' days') + ' open for you.' : '') + '</p>' : '')
+            + trip.map(function(day, i){
+              var dd = tpDayDate(i);
+              if (day.free) return tpFreeDay(i, dd);
+              return '<div class="card tp-day"><h3>Day ' + (i + 1) + (dd ? ' · ' + dd.label : '') + ': ' + _hesc(day.title) + '</h3><div class="sub">' + _hesc(day.plan.name) + (dd && dd.wx ? ' · ' + dd.wx : '') + '</div>'
+                + day.stops.map(function(st){ return tpStopL(st.listingId, st.time, st.note); }).join('') + '</div>';
+            }).join('');
+        })()
+      + ((cur.tips || []).length ? '<div class="tp-tips"><b>Good to know</b><ul>' + cur.tips.slice(0, 3).map(function(x){ return '<li>' + _hesc(x) + '</li>'; }).join('') + '</ul></div>' : '')
+      + '<p class="tp-note">From the <a href="' + SITE_URL + '/plans.html" target="_blank" rel="noopener">Deep Creek Lake trip planner ↗</a>, kept up to date as places open, close and change.</p>';
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('.tp-chip'); if (!b) return;
+    if (b.dataset.k) tp.type = b.dataset.k;
+    if (b.dataset.n) { tp.days = +b.dataset.n; tp.picked = true; }
+    tpRender();
+  });
+  tpRender();
+  loadHub();
+
+  /* ---------- THIS WEEK AT THE LAKE + STAY FORECAST ----------
+     Events come from the tourism site's public feed (same rules as its Events page, js/event-utils.js);
+     the forecast comes from Open-Meteo (free, no key) for the rental's location. Both fail quietly to a link. */
+  var SITE = 'https://deepcreeklake-tourism.netlify.app';
+  var WX = null;
+  function wxIcon(c){
+    if (c === 0) return ['☀️','Sunny']; if (c <= 2) return ['🌤️','Partly cloudy']; if (c === 3) return ['☁️','Cloudy'];
+    if (c === 45 || c === 48) return ['🌫️','Fog']; if ((c >= 71 && c <= 77) || c === 85 || c === 86) return ['❄️','Snow'];
+    if (c >= 95) return ['⛈️','Thunderstorms']; if (c >= 51) return ['🌧️','Rain']; return ['🌡️','Weather'];
+  }
+  function isSnow(d){ return (d.code >= 71 && d.code <= 77) || d.code === 85 || d.code === 86 || d.snow >= 0.5; }
+  function isRain(d){ return !isSnow(d) && ((d.code >= 51 && d.code <= 67) || (d.code >= 80 && d.code <= 82) || d.code >= 95 || d.pop >= 60); }
+  function isoDate(iso){ var p = iso.split('-'); return new Date(+p[0], p[1]-1, +p[2]); }
+  function dayShort(iso, i){ return i === 0 ? 'Today' : isoDate(iso).toLocaleDateString('en-US', { weekday:'short' }); }
+  function dayLong(iso){ return isoDate(iso).toLocaleDateString('en-US', { weekday:'long', month:'short', day:'numeric' }); }
+
+  function loadForecast(){
+    var loc = GUIDE_CONFIG.rental || { lat: 39.529, lng: -79.381 };   // the lake, when the rental's location isn't set
+    var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + loc.lat + '&longitude=' + loc.lng
+      + '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,snowfall_sum,sunset'
+      + '&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=America%2FNew_York&forecast_days=5';
+    fetch(url).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(j){
+        var d = j.daily;
+        WX = d.time.map(function(t, i){ return { iso:t, code:d.weather_code[i], hi:Math.round(d.temperature_2m_max[i]), lo:Math.round(d.temperature_2m_min[i]), pop:d.precipitation_probability_max[i] || 0, snow:d.snowfall_sum[i] || 0, sunset:(d.sunset || [])[i] || null }; });
+      })
+      .catch(function(){ WX = null; })
+      .then(renderForecast);
+  }
+  /* ---------- NIGHT SKY (ROADMAP A34) ----------
+     Tonight's stargazing score, the next nights, meteor showers / full moons and space-station flyovers,
+     from the tourism site's js/night-sky.js (free data, calculated in the browser). Fails quietly. */
+  var SKY = null;
+  function loadSky(){
+    if (!$('twSky')) return;   // only guides with the This Week section
+    var loc = GUIDE_CONFIG.rental || { lat: 39.529, lng: -79.381 };
+    function go(){
+      NightSky.css();
+      NightSky.load({ lat: loc.lat, lng: loc.lng, nights: 7, passNights: 4, eventDays: 30 }).then(function(d){ SKY = d; renderSky(); gsData(); }).catch(function(){});
+    }
+    if (window.NightSky) go(); else loadSiteJs('night-sky.js', function(ok){ if (ok && window.NightSky) go(); });
+  }
+  function renderSky(){
+    var box = $('twSky'); if (!box || !SKY) return;
+    var items = NightSky.passesAsEvents(SKY).filter(function(p){ return /^International/.test(p.title); }).slice(0, 3).concat(SKY.events)
+      .sort(function(a, b){ return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).slice(0, 6);
+    box.innerHTML = NightSky.tonightHTML(SKY) + NightSky.nightsHTML(SKY)
+      + (items.length ? '<h3 class="tw-skyh">Coming up in the sky</h3>' + NightSky.eventsHTML(items, 6) : '')
+      + '<p class="tw-more"><a href="' + SITE + '/weather.html#sky" target="_blank" rel="noopener">Stargazing tips and the full night-sky forecast ↗</a></p>';
+    box.hidden = false;
+  }
+
+  function renderForecast(){
+    var fc = $('twFc'), road = $('twRoad');
+    if (fc) fc.innerHTML = WX ? WX.map(function(d, i){
+      var w = wxIcon(d.code);
+      return '<div class="tw-d"><b>' + dayShort(d.iso, i) + '</b><div class="e" aria-hidden="true">' + w[0] + '</div><span class="sr-only">' + w[1] + ', </span>'
+        + d.hi + '° / ' + d.lo + '°<small>' + (d.pop ? d.pop + '% chance' : 'Dry') + '</small></div>';
+    }).join('') : '<p class="tw-muted" style="grid-column:1/-1">The forecast isn\'t available right now. <a href="' + SITE + '/weather.html" target="_blank" rel="noopener">Deep Creek weather ↗</a></p>';
+    var snowDays = WX ? WX.filter(isSnow) : [];
+    if (road) road.innerHTML = snowDays.length
+      ? '<div class="callout tw-road"><b>❄️ Snow in the forecast: ' + snowDays.map(function(d){ return dayShort(d.iso, WX.indexOf(d)); }).join(', ') + '.</b> Allow extra time on hills and back roads; four-wheel or all-wheel drive helps.'
+        + (has('winter') ? ' <a href="#winter">Winter driving tips</a>' : '') + '</div>'
+      : '';
+    tpRender();   // day dates in the planner pick up the forecast
+    gsData();
+  }
+  // Weather-aware Trip planner: point guests to the plan that fits the next few days
+  function tpHint(){
+    var h = $('tpHint'); if (!h) return;
+    var next = WX ? WX.slice(0, 3) : [];
+    var snow = next.filter(isSnow)[0], rain = next.filter(isRain)[0], d = snow || rain;
+    if (!d) { h.hidden = true; h.innerHTML = ''; return; }
+    var pl = tpFind(snow ? /\bski|snow/i : /rain/i), when = dayShort(d.iso, WX.indexOf(d));
+    h.innerHTML = (snow ? '❄️ Snow is forecast ' : '🌧️ Rain is likely ') + (when === 'Today' ? 'today' : 'on ' + when) + '.'
+      + (pl && tp.type !== pl.id ? '<button type="button" class="tp-chip" data-k="' + _hesc(pl.id) + '" aria-pressed="false">Show the ' + _hesc(pl.name) + ' plan</button>' : '');
+    h.hidden = false;
+  }
+
+  /* ---------- TONIGHT'S SPECIALS NEAR THE HOUSE (ROADMAP S8) ----------
+     Restaurant specials posted this week (tourism site → free data feed), nearest first with drive time.
+     Locals nights are left out (guests are visitors). Shown inside "This week at the lake"; fails quietly. */
+  var SPC = null;
+  function loadSpecials(){
+    if (!$('twSky')) return;
+    function go(){
+      feedFetchJSON(SITE + '/data/specials.json').then(function(j){ window.HUB_SPECIALS = j; SPC = true; renderSpecials(); }).catch(function(){});
+    }
+    if (window.DCLSpecials) go(); else loadSiteJs('specials.js', function(ok){ if (ok && window.DCLSpecials) go(); });
+  }
+  /* ---------- WISP SLOPES REPORT (ROADMAP A41) ----------
+     In "This week at the lake" (Kept Current / Open plans), right under the snow-road warning, and on the
+     Home screen next to the weather. Uses the site's js/slopes.js and the free data feed; ski season only;
+     fails quietly. Built after the page, so guides made before this version get it too. */
+  var SLOPES = null;
+  function loadSlopes(){
+    if (!$('twRoad')) return;
+    function go(){ window.DCLSlopes.load().then(function(s){ SLOPES = s || null; renderSlopes(); if (SLOPES) gsData(); }).catch(function(){}); }
+    if (window.DCLSlopes) go(); else loadSiteJs('slopes.js', function(ok){ if (ok && window.DCLSlopes) go(); });
+  }
+  function renderSlopes(){
+    var road = $('twRoad'); if (!road || !SLOPES || !window.DCLSlopes) return;
+    var box = $('twSlopes');
+    if (!box) { box = document.createElement('div'); box.id = 'twSlopes'; road.parentNode.insertBefore(box, road.nextSibling); }
+    box.innerHTML = window.DCLSlopes.html(SLOPES);
+  }
+  function gsSlopesLine(){
+    if (!SLOPES || !window.DCLSlopes || !gsAvail('thisweek')) return '';
+    var t = window.DCLSlopes.line(SLOPES); if (!t) return '';
+    return '<a class="gs-warn gs-slopes" href="#thisweek" data-gs-link>' + gsEsc(t) + ' ›</a>';
+  }
+
+  /* ---------- DID YOU KNOW? (ROADMAP A48) ----------
+     A local fact on the guide's Home screen, from the tourism site's facts (free data feed). One a day,
+     this season's first; facts about the rental's town (GUIDE_CONFIG.rental.town) come first. Fails quietly. */
+  var GFACTS = null;
+  function loadFacts(){
+    feedFetchJSON(SITE + '/data/facts.json').then(function(j){
+      var m = new Date().getMonth(), season = ['Winter','Winter','Spring','Spring','Spring','Summer','Summer','Summer','Fall','Fall','Fall','Winter'][m];
+      var town = GUIDE_CONFIG.rental && GUIDE_CONFIG.rental.town;
+      var all = ((j && j.dcl_facts) || []).filter(function(f){ return f.status === 'active' && f.verified && (!(f.seasons || []).length || f.seasons.indexOf(season) !== -1); });
+      var local = town ? all.filter(function(f){ return (f.places || []).indexOf(town) !== -1; }) : [];
+      GFACTS = local.length >= 3 ? local : all;
+      if (GFACTS.length) gsData();
+    }).catch(function(){});
+  }
+  function gsFactCard(){
+    if (!GFACTS || !GFACTS.length) return '';
+    var f = GFACTS[Math.floor(Date.now() / 864e5) % GFACTS.length], src = (f.sources || [])[0];
+    return '<div class="gs-hd"><h2>Did you know?</h2></div><div class="gs-card gs-about gs-factcard"><p><b>' + gsEsc(f.title) + '</b> ' + gsEsc(f.text) + '</p>'
+      + (src ? '<p class="gs-src"><a href="' + gsEsc(src.url) + '" target="_blank" rel="noopener">Source: ' + gsEsc(src.label) + ' ↗</a></p>' : '') + '</div>';
+  }
+  function renderSpecials(){
+    if (!SPC || !window.DCLSpecials || !$('twSky')) return;
+    var box = $('twSpecials');
+    if (!box) { box = document.createElement('div'); box.id = 'twSpecials'; box.className = 'card tw-spc'; box.hidden = true; $('twSky').parentNode.insertBefore(box, $('twSky')); }
+    var byId = {}; (HUB.list || []).forEach(function(l){ byId[l.id] = l; });
+    function pick(offset){
+      var d = DCLSpecials.today(); if (offset) { var t = new Date(d.date + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + offset); d = { date: t.toISOString().slice(0, 10) }; }
+      var m = DCLSpecials.byListing(d.date, { locals: false });
+      return Object.keys(m).filter(function(id){ var l = byId[id]; return l && l.status !== 'closed' && l.status !== 'removed'; })
+        .map(function(id){ return { l: byId[id], xs: m[id], min: driveMin(byId[id]) }; })
+        .sort(function(a, b){ return (a.min == null ? 999 : a.min) - (b.min == null ? 999 : b.min) || a.l.name.localeCompare(b.l.name); });
+    }
+    var list = pick(0), when = 'Today';
+    if (!list.length) { list = pick(1); when = 'Tomorrow'; }
+    if (!list.length) { box.hidden = true; return; }
+    var rows = list.slice(0, 3).map(function(x){
+      var its = []; x.xs.forEach(function(e){ e.items.forEach(function(i){ its.push(i); }); });
+      var i = its[0], txt = i.title.length > 100 ? i.title.slice(0, 98) + '…' : i.title;
+      return '<li><b>' + _hesc(x.l.name) + '</b>' + (x.min != null ? ' <span class="tw-spc-mi">· ' + x.min + ' min drive</span>' : '')
+        + '<br><span>' + _hesc(txt) + (i.time ? ' <small>(' + _hesc(i.time) + ')</small>' : '') + (its.length > 1 ? ' <small>+' + (its.length - 1) + ' more</small>' : '') + '</span></li>';
+    }).join('');
+    box.innerHTML = '<h3 class="tw-spch">🍽️ ' + when + '\'s specials near the house</h3><ul class="tw-spc-list">' + rows + '</ul>'
+      + '<p class="tw-more">' + (list.length > 3 ? list.length + ' places have specials ' + when.toLowerCase() + '. ' : '') + 'As posted by the restaurants; call to confirm. '
+      + '<a href="' + SITE + '/restaurants.html" target="_blank" rel="noopener">All specials and menus ↗</a></p>';
+    box.hidden = false;
+  }
+
+  var EV_FALLBACK = '<p class="tw-muted">See what\'s on this week in the <a href="' + SITE + '/events.html" target="_blank" rel="noopener">Deep Creek events calendar ↗</a>.</p>';
+  function loadScript(src, cb){ var sc = document.createElement('script'); sc.src = src; sc.onload = function(){ cb(true); }; sc.onerror = function(){ cb(false); }; document.head.appendChild(sc); }
+  // Site helpers (hours, slopes, specials, night sky, event utils): the free feed first, the deployed site copy if it fails.
+  function loadSiteJs(name, cb){
+    var site = (SITE || 'https://deepcreeklake-tourism.netlify.app') + '/js/' + name;
+    if (!window.GS_FEED) return loadScript(site, cb);
+    loadScript(window.GS_FEED + 'js/' + name + (window.GS_V || ''), function(ok){ if (ok) cb(true); else loadScript(site, cb); });
+  }
+  function loadEvents(){
+    var box = $('twEvents'); if (!box) return;
+    var src = GUIDE_CONFIG.events || (SITE + '/data/events.json');
+    function go(){
+      feedFetchJSON(src)   // the free data feed first (updated ~10 min after a hub-admin save), the deployed copy if it fails
+        .then(function(j){ startEvents(j.dcl_events || j.events || []); })
+        .catch(function(){ box.innerHTML = EV_FALLBACK; });
+    }
+    if (window.EventUtils) go();
+    else loadSiteJs('event-utils.js', function(ok){ if (ok && window.EventUtils) go(); else box.innerHTML = EV_FALLBACK; });
+  }
+  function shortTime(t){ return String(t).replace(/:00 (AM|PM)/g, ' $1'); }
+  // venue name only: drop the street address ("Last Chair Bar, Wisp Resort, 296 Marsh Hill Rd" -> "Last Chair Bar, Wisp Resort")
+  function venue(e){
+    var parts = String(e.location || e.town || '').split(/,\s*/), keep = [];
+    for (var i = 0; i < parts.length && !/^\d/.test(parts[i]); i++) keep.push(parts[i]);
+    return keep.slice(0, 2).join(', ');
+  }
+  function safeUrl(u){ return /^https?:\/\//i.test(u || '') ? u : ''; }
+
+  /* Events browser: List / Calendar / Panes, time chips, guest quick picks, category, search.
+     Hosts can set GUIDE_CONFIG.eventPicks (which quick picks show) and GUIDE_CONFIG.hideEventTypes
+     (categories or tags guests won't want; high-school sports are hidden by default). */
+  var EV = { all: [], view: 'list', range: 'week', cat: '', pick: '', q: '', month: null, day: null, sel: null };
+  try { var savedView = localStorage.getItem('dclguide-ev-view'); if (/^(list|calendar|panes)$/.test(savedView)) EV.view = savedView; } catch (x) {}
+  var EV_HIDE = GUIDE_CONFIG.hideEventTypes || ['Local High School Event'];
+  function evHas(e, catRe, textRe){ return catRe.test(e.category || '') || textRe.test(((e.tags || []).join(' ') + ' ' + e.name).toLowerCase()); }
+  var EV_PICKS = {
+    music:    { label:'🎵 Live music',      test:function(e){ return evHas(e, /^music$/i, /live music|concert|\bband\b|\bdj\b|open mic|karaoke/); } },
+    family:   { label:'👨‍👩‍👧 Kids & family',  test:function(e){ return evHas(e, /family|kids/i, /family|kids|children|story ?time|santa/); } },
+    food:     { label:'🍽️ Food & drink',    test:function(e){ return evHas(e, /food|dining|specials|market/i, /dining|food|brewery|wine|beer|tasting|farmers market/); } },
+    outdoors: { label:'🌲 Outdoors',         test:function(e){ return evHas(e, /outdoor|sports/i, /outdoor|state park|hike|hiking|\bski|snowshoe|paddle|fishing/); } },
+    arts:     { label:'🎭 Arts & theater',   test:function(e){ return evHas(e, /arts|theater|entertainment/i, /theater|theatre|\bart\b|gallery|comedy|trivia/); } },
+    holiday:  { label:'🎄 Holidays & festivals', test:function(e){ return evHas(e, /holiday|festival/i, /holiday|christmas|festival|fireworks|new year/); } },
+    near:     { label:'📍 Within 15 min',    test:function(e){ var m = evDrive(e); return m != null && m <= 15; }, needsRental:true }
+  };
+  var EV_PICK_IDS = (GUIDE_CONFIG.eventPicks || ['music','family','food','outdoors','arts','holiday','near'])
+    .filter(function(k){ return EV_PICKS[k] && (!EV_PICKS[k].needsRental || GUIDE_CONFIG.rental); });
+  var MONTH_NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+  // Most events have no map pin: borrow the location of the hub listing whose name appears in the event's venue
+  var EV_LOC = {};
+  function evNorm(x){ return String(x || '').toLowerCase().replace(/&amp;/g, '&').replace(/[’']/g, '').replace(/[^a-z0-9&]+/g, ' ').trim(); }
+  function evLoc(e){
+    if (e.lat != null && e.lng != null) return e;
+    if (e.id in EV_LOC) return EV_LOC[e.id];
+    var hay = ' ' + evNorm(e.location + ' ' + (e.address || '')) + ' ', best = null;
+    (HUB.list || []).forEach(function(l){
+      var n = evNorm(l.name); if (n.length < 5 || l.lat == null || l.status === 'closed') return;
+      if (hay.indexOf(' ' + n + ' ') !== -1 && (!best || n.length > evNorm(best.name).length)) best = l;
+    });
+    return (EV_LOC[e.id] = best);
+  }
+  function evDrive(e){ var l = evLoc(e); return l ? driveMin(l) : null; }
+  function evById(id){ for (var i = 0; i < EV.all.length; i++) if (EV.all[i].id === id) return EV.all[i]; return null; }
+  // Local community events (school, library, town meetings…): hidden unless the guest ticks "Include local community events".
+  // Same rule as the site's Events page: set in hub-admin (local: true/false), otherwise EventUtils guesses. 2026-12-15
+  try { EV.local = localStorage.getItem('dclguide-ev-local') === 'on'; } catch (x) { EV.local = false; }
+  function evIsLocal(e){ return e.local === true || (e.local !== false && !!window.EventUtils && !!window.EventUtils.audienceOf && window.EventUtils.audienceOf(e).local); }
+  function evHidden(e){ return EV_HIDE.indexOf(e.category) !== -1 || (e.tags || []).some(function(t){ return EV_HIDE.indexOf(t) !== -1; }) || (!EV.local && evIsLocal(e)); }
+  function evOk(e){
+    if (evHidden(e)) return false;
+    if (EV.cat && (e.category || 'Other') !== EV.cat) return false;
+    if (EV.pick && EV_PICKS[EV.pick] && !EV_PICKS[EV.pick].test(e)) return false;
+    if (EV.q) {
+      var hay = [e.name, e.description, e.category, e.location, e.town, (e.tags || []).join(' ')].join(' ').toLowerCase();
+      if (!EV.q.toLowerCase().split(/\s+/).every(function(w){ return hay.indexOf(w) !== -1; })) return false;
+    }
+    return true;
+  }
+  function rangeDays(){
+    var U = window.EventUtils, t = U.localISO(), wd = isoDate(t).getDay();
+    if (EV.range === 'today') return [t, t];
+    if (EV.range === 'weekend') return [wd === 0 || wd >= 5 ? t : U.addDays(t, 5 - wd), U.addDays(t, wd === 0 ? 0 : 7 - wd)];
+    if (EV.range === 'month') return [t, U.addDays(t, 29)];
+    return [t, U.addDays(t, 6)];
+  }
+  var RANGE_LABEL = { today:'today', weekend:'this weekend', week:'in the next 7 days', month:'in the next 30 days' };
+  function dayLabel(iso){ var U = window.EventUtils, t = U.localISO(); return iso === t ? 'Today' : iso === U.addDays(t, 1) ? 'Tomorrow' : dayLong(iso); }
+
+  // Each matching event once, under the first day it happens in the chosen time span
+  function evAgenda(){
+    var U = window.EventUtils, r = rangeDays(), list = EV.all.filter(evOk), t = U.localISO(), seen = {}, groups = [], seasonal = [];
+    var nowMin = new Date().getHours() * 60 + new Date().getMinutes();
+    for (var d = r[0]; d <= r[1]; d = U.addDays(d, 1)) {
+      var occ = U.occurrencesOn(list, d), season = occ.filter(function(o){ return o.kind === 'season'; });
+      occ = occ.filter(function(o){ return o.kind !== 'season'; });
+      if (d === t) { var B = U.dayBuckets(occ, nowMin); B.now.forEach(function(o){ o.now = true; }); occ = B.now.concat(B.allDay, B.later); }   // today: drop what's over
+      var g = { iso:d, items:[] };
+      occ.concat(season).forEach(function(o){
+        var it = seen[o.e.id];
+        if (it) { it.more++; return; }
+        it = seen[o.e.id] = { o:o, iso:d, more:0 };
+        (o.kind === 'season' ? seasonal : g.items).push(it);
+      });
+      if (g.items.length) groups.push(g);
+    }
+    return { groups:groups, seasonal:seasonal, count:Object.keys(seen).length };
+  }
+  function evKey(it){ return it.o.e.id + '|' + it.iso; }
+  function evRow(it, inlineDetail){
+    var e = it.o.e, sel = EV.sel === evKey(it), m = evDrive(e);
+    var meta = [venue(e), m ? 'about ' + m + ' min away' : '',
+      it.o.kind === 'weekly' && e.schedule && e.schedule.dayOfWeek ? 'every ' + e.schedule.dayOfWeek : '',
+      it.o.kind === 'dated' && it.more ? '+' + it.more + ' more date' + (it.more > 1 ? 's' : '') : ''].filter(Boolean).join(' · ');
+    var when = it.o.time ? shortTime(it.o.time) : (it.o.kind === 'season' ? 'All season' : 'All day');
+    return '<div class="tw-ev' + (sel ? ' sel' : '') + '" role="button" tabindex="0" aria-expanded="' + sel + '" data-ev="' + _hesc(e.id) + '" data-iso="' + it.iso + '" data-time="' + _hesc(it.o.time || '') + '">'
+      + '<div class="t">' + (it.o.now ? '<span class="now">● NOW</span><br>' : '') + _hesc(when) + '</div>'
+      + '<div class="b"><b>' + _hesc(e.name) + '</b>' + (evIsLocal(e) ? ' <span class="tw-local-tag">Local</span>' : '') + (meta ? '<div class="w">' + _hesc(meta) + '</div>' : '') + '</div>'
+      + '<span class="tw-cat">' + _hesc(e.category || 'Other') + '</span></div>'
+      + (inlineDetail && sel ? '<div class="tw-det">' + evDetail(e, it.iso, it.o.time, true) + '</div>' : '');
+  }
+  function evDetail(e, iso, time, inline){
+    var U = window.EventUtils, t = U.localISO(), when = '';
+    if (e.type === 'dated') {
+      var up = (e.dates || []).filter(function(d){ return d && d.date >= t; }).slice(0, 5);
+      if (up.length) when = up.map(function(d){ return _hesc(dayLong(d.date) + (d.time ? ' · ' + shortTime(d.time) : '')); }).join('<br>');
+    } else {
+      var sc = e.schedule || {}, ms = sc.months || [];
+      when = _hesc([sc.dayOfWeek ? (U.isWeekly(e) ? 'Every ' + sc.dayOfWeek : sc.dayOfWeek) : '', sc.time ? shortTime(sc.time) : '',
+        ms.length ? ms[0].slice(0, 3) + (ms.length > 1 ? '–' + ms[ms.length - 1].slice(0, 3) : '') : ''].filter(Boolean).join(' · '));
+    }
+    var where = [e.location, e.address && e.address !== e.location ? e.address : ''].filter(Boolean).join(', ');
+    var m = evDrive(e), web = safeUrl(e.website), phone = String(e.phone || '').replace(/[^0-9]/g, '');
+    var loc = e.lat != null && e.lng != null ? e : null;   // the event's own pin; otherwise search the address
+    var mapQ = loc ? loc.lat + ',' + loc.lng : (where ? encodeURIComponent(where) : '');
+    var cal = '';
+    if (iso && U.canCalendar && U.canCalendar(e)) {
+      try { var L = U.calendarLinks(e, iso, time || null);
+        cal = '<div class="tw-addcal">📅 Add to calendar: <button type="button" data-ics="' + _hesc(e.id) + '">Phone / Apple / Outlook</button> · <a href="' + _hesc(L.google) + '" target="_blank" rel="noopener">Google</a></div>'; } catch (x) {}
+    }
+    return (inline ? '' : '<span class="tw-cat">' + _hesc(e.category || 'Other') + '</span><h3 class="tw-dh">' + _hesc(e.name) + '</h3>')
+      + (e.description ? '<p>' + _hesc(String(e.description).slice(0, 500)) + (String(e.description).length > 500 ? '…' : '') + '</p>' : '')
+      + '<dl>' + (when ? '<dt>When</dt><dd>' + when + '</dd>' : '')
+      + (where ? '<dt>Where</dt><dd>' + _hesc(where) + (m ? ' <span class="tw-mi">(about ' + m + ' min away)</span>' : '') + '</dd>' : '')
+      + (phone.length === 10 || phone.length === 11 ? '<dt>Phone</dt><dd><a href="tel:' + phone + '">' + _hesc(e.phone) + '</a></dd>' : '') + '</dl>'
+      + '<div class="tw-acts">' + (web ? '<a class="tw-btn" href="' + _hesc(web) + '" target="_blank" rel="noopener">More info ↗</a>' : '')
+      + (mapQ ? '<a class="tw-btn alt" href="https://www.google.com/maps/search/?api=1&query=' + mapQ + '" target="_blank" rel="noopener">Directions</a>' : '')
+      + '<a class="tw-btn alt" href="' + SITE + '/events.html?day=' + (iso || t) + '#' + encodeURIComponent(e.id) + '" target="_blank" rel="noopener">On the events site ↗</a></div>' + cal;
+  }
+  function evCalendar(box){
+    var U = window.EventUtils, t = U.localISO();
+    if (!EV.month) EV.month = t.slice(0, 7);
+    if (!EV.day || EV.day.slice(0, 7) !== EV.month) EV.day = EV.month === t.slice(0, 7) ? t : EV.month + '-01';
+    var y = +EV.month.slice(0, 4), mo = +EV.month.slice(5, 7) - 1, startOff = new Date(y, mo, 1).getDay(), nDays = new Date(y, mo + 1, 0).getDate();
+    var list = EV.all.filter(evOk), ids = {}, cells = '';
+    ['S','M','T','W','T','F','S'].forEach(function(d){ cells += '<div class="tw-dow" aria-hidden="true">' + d + '</div>'; });
+    for (var i = 0; i < startOff; i++) cells += '<div class="tw-cell other"></div>';
+    for (var d = 1; d <= nDays; d++) {
+      var iso = EV.month + '-' + (d < 10 ? '0' : '') + d;
+      var occ = U.occurrencesOn(list, iso).filter(function(o){ return o.kind !== 'season'; });
+      occ.forEach(function(o){ ids[o.e.id] = 1; });
+      cells += '<button type="button" class="tw-cell' + (iso < t ? ' past' : '') + (iso === t ? ' today' : '') + (iso === EV.day ? ' sel' : '') + '" data-day="' + iso + '" aria-pressed="' + (iso === EV.day) + '" aria-label="' + dayLong(iso) + ': ' + occ.length + ' event' + (occ.length === 1 ? '' : 's') + '">'
+        + '<span class="n">' + d + '</span>' + (occ.length ? '<span class="dots">' + new Array(Math.min(occ.length, 4) + 1).join('<i></i>') + '</span>' : '') + '</button>';
+    }
+    var season = U.occurrencesOn(list, EV.month + '-15').filter(function(o){ return o.kind === 'season'; });
+    var dayOcc = U.occurrencesOn(list, EV.day).filter(function(o){ return o.kind !== 'season'; });
+    var n = Object.keys(ids).length + season.length;
+    $('twCount').textContent = n + ' event' + (n === 1 ? '' : 's') + ' in ' + MONTH_NAMES[mo];
+    box.innerHTML = '<div class="tw-calhead"><button type="button" class="tw-chip" data-mon="-1" aria-label="Previous month">‹</button><h4>' + MONTH_NAMES[mo] + ' ' + y + '</h4>'
+      + '<button type="button" class="tw-chip" data-mon="1" aria-label="Next month">›</button><button type="button" class="tw-chip" data-mon="0">Today</button></div>'
+      + (season.length ? '<p class="tw-note">Also during ' + MONTH_NAMES[mo] + ': ' + season.map(function(o){ return '<button type="button" class="tw-link" data-open="' + _hesc(o.e.id) + '">' + _hesc(o.e.name) + '</button>'; }).join(', ') + '</p>' : '')
+      + '<div class="tw-grid">' + cells + '</div>'
+      + '<div class="tw-day"><h4>' + dayLabel(EV.day) + '</h4>' + (dayOcc.length ? dayOcc.map(function(o){ return evRow({ o:o, iso:EV.day, more:0 }, false); }).join('') : '<p class="tw-muted">Nothing listed for this day.</p>') + '</div>';
+  }
+  function evRender(){
+    var box = $('twEvents'); if (!box || !window.EventUtils) return;
+    document.querySelectorAll('#thisweek [data-tv]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-tv') === EV.view)); });
+    document.querySelectorAll('#thisweek [data-tr]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-tr') === EV.range)); });
+    document.querySelectorAll('#thisweek [data-tp]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-tp') === EV.pick)); });
+    $('twRanges').hidden = EV.view === 'calendar';
+    if (EV.view === 'calendar') return evCalendar(box);
+    var a = evAgenda(), flat = [];
+    a.groups.forEach(function(g){ g.items.forEach(function(it){ flat.push(it); }); });
+    a.seasonal.forEach(function(it){ flat.push(it); });
+    $('twCount').textContent = a.count + ' event' + (a.count === 1 ? '' : 's') + ' ' + RANGE_LABEL[EV.range];
+    if (!flat.length) {
+      box.innerHTML = '<p class="tw-muted">No events match.' + (EV.cat || EV.pick || EV.q || EV.range !== 'month' ? ' <button type="button" class="tw-link" data-clear>Show everything in the next 30 days</button>' : '') + '</p>';
+      return;
+    }
+    var panes = EV.view === 'panes', cur = null;
+    if (panes) { cur = flat.filter(function(it){ return evKey(it) === EV.sel; })[0] || flat[0]; EV.sel = evKey(cur); }
+    var CAP = 6, html = a.groups.map(function(g){
+      return '<div class="tw-day"><h4>' + dayLabel(g.iso) + '</h4>' + g.items.slice(0, CAP).map(function(it){ return evRow(it, !panes); }).join('')
+        + (g.items.length > CAP ? '<p class="tw-more"><a href="' + SITE + '/events.html?day=' + g.iso + '" target="_blank" rel="noopener">+ ' + (g.items.length - CAP) + ' more that day ↗</a></p>' : '') + '</div>';
+    }).join('') + (a.seasonal.length ? '<div class="tw-day"><h4>Going on all season</h4>' + a.seasonal.map(function(it){ return evRow(it, !panes); }).join('') + '</div>' : '');
+    box.innerHTML = panes
+      ? '<div class="tw-panes"><div class="tw-pdet" id="twPdet">' + evDetail(cur.o.e, cur.o.kind === 'season' ? null : cur.iso, cur.o.time) + '</div><div class="tw-plist">' + html + '</div></div>'
+      : html;
+  }
+  function evDialog(e, iso, time){
+    $('twDlgBody').innerHTML = evDetail(e, iso, time, false);
+    var dl = $('twDlg'); if (dl.showModal) dl.showModal(); else dl.setAttribute('open', '');
+  }
+  function evCloseDialog(){ var dl = $('twDlg'); if (dl.close) dl.close(); else dl.removeAttribute('open'); }
+  function evLocalBox(){   // the checkbox is added here, so guides built before it existed get it too
+    if ($('twLocal')) return;
+    var row = document.querySelector('#thisweek .tw-row'); if (!row) return;
+    var lab = document.createElement('label'); lab.className = 'tw-local';
+    lab.title = 'School, library, town and other local community events';
+    lab.innerHTML = '<input type="checkbox" id="twLocal"' + (EV.local ? ' checked' : '') + '> Include local community events';
+    row.parentNode.insertBefore(lab, row.nextSibling);
+    $('twLocal').addEventListener('change', function(){
+      EV.local = this.checked; try { localStorage.setItem('dclguide-ev-local', EV.local ? 'on' : 'off'); } catch (x) {}
+      startEvents(EV.all);
+      if (window.gtag) gtag('event', 'guide_local_toggle', { on: EV.local });
+    });
+  }
+  function startEvents(list){
+    EV.all = list;
+    evLocalBox();
+    var t = window.EventUtils.localISO(), cats = {};
+    list.forEach(function(e){ if (!evHidden(e) && !/cancelled|removed|completed/.test(e.status || '') && (e.type !== 'dated' || (e.dates || []).some(function(d){ return d && d.date >= t; }))) cats[e.category || 'Other'] = 1; });
+    if (EV.cat && !cats[EV.cat]) EV.cat = '';
+    $('twCat').innerHTML = '<option value="">All categories</option>' + Object.keys(cats).sort().map(function(c){ return '<option>' + _hesc(c) + '</option>'; }).join(''); $('twCat').value = EV.cat;
+    $('twPicks').innerHTML = EV_PICK_IDS.map(function(k){ return '<button type="button" class="tw-chip" data-tp="' + k + '" aria-pressed="false">' + EV_PICKS[k].label + '</button>'; }).join('');
+    evRender();
+    gsData();
+  }
+  (function(){
+    var sec = $('thisweek'); if (!sec) return;
+    sec.addEventListener('click', function(ev){
+      var t = ev.target, b;
+      if ((b = t.closest('[data-ics]'))) { var ie = evById(b.getAttribute('data-ics')); if (ie && window.EventUtils) window.EventUtils.downloadICS([ie], ie.name, { from: window.EventUtils.localISO() }); return; }
+      if (t.closest('a[href]')) return;                          // real links work as links
+      if (t.closest('[data-close]') || t === $('twDlg')) { evCloseDialog(); return; }
+      if ((b = t.closest('[data-tv]'))) { EV.view = b.getAttribute('data-tv'); try { localStorage.setItem('dclguide-ev-view', EV.view); } catch (x) {} evRender(); return; }
+      if ((b = t.closest('[data-tr]'))) { EV.range = b.getAttribute('data-tr'); evRender(); return; }
+      if ((b = t.closest('[data-tp]'))) { EV.pick = EV.pick === b.getAttribute('data-tp') ? '' : b.getAttribute('data-tp'); evRender(); return; }
+      if (t.closest('[data-clear]')) { EV.cat = EV.pick = EV.q = ''; EV.range = 'month'; $('twCat').value = ''; $('twQ').value = ''; evRender(); return; }
+      if ((b = t.closest('[data-mon]'))) {
+        var step = +b.getAttribute('data-mon'), cur = new Date(+EV.month.slice(0, 4), +EV.month.slice(5, 7) - 1 + step, 1);
+        EV.month = step ? cur.getFullYear() + '-' + (cur.getMonth() < 9 ? '0' : '') + (cur.getMonth() + 1) : window.EventUtils.localISO().slice(0, 7);
+        EV.day = null; evRender(); return;
+      }
+      if ((b = t.closest('[data-day]'))) { EV.day = b.getAttribute('data-day'); evRender(); return; }
+      if ((b = t.closest('[data-open]'))) { var se = evById(b.getAttribute('data-open')); if (se) evDialog(se, null, null); return; }
+      if ((b = t.closest('.tw-ev'))) {
+        var e = evById(b.getAttribute('data-ev')), iso = b.getAttribute('data-iso'), tm = b.getAttribute('data-time') || null;
+        if (!e) return;
+        if (EV.view === 'calendar') { evDialog(e, iso, tm); return; }
+        var key = e.id + '|' + iso;
+        EV.sel = EV.view === 'list' && EV.sel === key ? null : key;
+        evRender();
+        if (EV.view === 'panes' && window.innerWidth < 640 && $('twPdet')) $('twPdet').scrollIntoView({ block:'nearest', behavior:'smooth' });
+      }
+    });
+    sec.addEventListener('keydown', function(ev){ if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.classList && ev.target.classList.contains('tw-ev')) { ev.preventDefault(); ev.target.click(); } });
+    $('twCat').addEventListener('change', function(){ EV.cat = this.value; evRender(); });
+    $('twQ').addEventListener('input', function(){ EV.q = this.value.trim(); evRender(); });
+  })();
+  loadForecast();
+  loadSky();
+  loadSpecials();
+  loadFacts();
+  loadSlopes();
+  loadEvents();
+  loadPlans();
+
+  // Wi-Fi copy
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){ copy(btn.getAttribute('data-copy'), btn); });
+  });
+
+  // Check-out progress
+  var boxes = document.querySelectorAll('.checklist input');
+  function updChecklist(){
+    var n = Array.prototype.filter.call(boxes, function(b){return b.checked;}).length;
+    $('bar').style.width = (n/boxes.length*100)+'%';
+    $('count').textContent = n===boxes.length ? 'All done. Safe travels! 👋' : n+' of '+boxes.length+' done';
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', updChecklist); });
+
+  // Print: open all collapsibles
+  window.addEventListener('beforeprint', function(){ document.querySelectorAll('details').forEach(function(d){ d.dataset.was=d.open; d.open=true; }); });
+  window.addEventListener('afterprint', function(){ document.querySelectorAll('details').forEach(function(d){ d.open = d.dataset.was==='true'; }); });
+
+  // Trip Concierge request (guests): Netlify form "concierge-request"
+  (function(){
+    var open = $('tcOpen'), form = $('tcForm'); if (!open || !form) return;
+    open.addEventListener('click', function(){ var show = form.hidden; form.hidden = !show; open.setAttribute('aria-expanded', String(show)); if (show) setTimeout(function(){ $('tcName').focus(); }, 30); });
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var btn = $('tcSend'), msg = $('tcMsg');
+      $('tcGuide').value = document.title; $('tcGuideUrl').value = location.href.split(/[?#]/)[0];
+      $('tcInterests').value = Array.prototype.filter.call(form.querySelectorAll('.tc-int input'), function(c){ return c.checked; }).map(function(c){ return c.value; }).join(', ');
+      var fd = new FormData(form); fd.delete && fd.delete('');
+      var body = new URLSearchParams(fd).toString();
+      btn.disabled = true; btn.textContent = 'Sending…';
+      fetch('/', { method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: body })
+        .then(function(r){ if (!r.ok) throw new Error(r.status);
+          msg.className = 'rq-msg ok'; msg.textContent = 'Thanks! Your request is in. Watch your email for your custom plan.';
+          form.querySelectorAll('input:not([type=hidden]),select,textarea').forEach(function(f){ f.disabled = true; }); btn.textContent = 'Sent';
+        })
+        .catch(function(){ msg.className = 'rq-msg err'; msg.textContent = 'Sorry, that didn\'t send. Please try again, or ask your host.'; btn.disabled = false; btn.textContent = 'Send my request'; });
+    });
+  })();
+
+
+  /* =========================================================
+     APP LAYOUT (guide redesign, Dec 2026)
+     Turns the long page into an app: Home · The Stay · Explore · Help, each topic on its own screen.
+     Phones and portrait tablets: app bar + bottom tabs. 960px and wider: side menu (+ "On this page" from 1200px).
+     It only regroups the guide's existing sections, so guide files and the wizard don't change.
+     Links: #home, #stay, #explore, #get-help, #<section id>, #<section id>/<topic slug>, #concierge.
+     Printing still prints every included section as one document.
+     Icons: Lucide (lucide.dev, ISC licence), embedded so the guide works offline.
+     ========================================================= */
+  var GS_ICONS = {"house":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /> <path d=\"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" /> </svg>","bed-double":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8\" /> <path d=\"M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4\" /> <path d=\"M12 4v6\" /> <path d=\"M2 18h20\" /> </svg>","compass":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z\" /> <circle cx=\"12\" cy=\"12\" r=\"10\" /> </svg>","life-buoy":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m4.93 4.93 4.24 4.24\" /> <path d=\"m14.83 9.17 4.24-4.24\" /> <path d=\"m14.83 14.83 4.24 4.24\" /> <path d=\"m9.17 14.83-4.24 4.24\" /> <circle cx=\"12\" cy=\"12\" r=\"4\" /> </svg>","wifi":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M12 20h.01\" /> <path d=\"M2 8.82a15 15 0 0 1 20 0\" /> <path d=\"M5 12.859a10 10 0 0 1 14 0\" /> <path d=\"M8.5 16.429a5 5 0 0 1 7 0\" /> </svg>","copy":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\" /> <path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\" /> </svg>","check":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M20 6 9 17l-5-5\" /> </svg>","log-out":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4\" /> <polyline points=\"16 17 21 12 16 7\" /> <line x1=\"21\" x2=\"9\" y1=\"12\" y2=\"12\" /> </svg>","moon":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z\" /> </svg>","trash-2":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M3 6h18\" /> <path d=\"M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6\" /> <path d=\"M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2\" /> <line x1=\"10\" x2=\"10\" y1=\"11\" y2=\"17\" /> <line x1=\"14\" x2=\"14\" y1=\"11\" y2=\"17\" /> </svg>","cloud":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\" /> </svg>","cloud-rain":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242\" /> <path d=\"M16 14v6\" /> <path d=\"M8 14v6\" /> <path d=\"M12 16v6\" /> </svg>","cloud-snow":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242\" /> <path d=\"M8 15h.01\" /> <path d=\"M8 19h.01\" /> <path d=\"M12 17h.01\" /> <path d=\"M12 21h.01\" /> <path d=\"M16 15h.01\" /> <path d=\"M16 19h.01\" /> </svg>","cloud-sun":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M12 2v2\" /> <path d=\"m4.93 4.93 1.41 1.41\" /> <path d=\"M20 12h2\" /> <path d=\"m19.07 4.93-1.41 1.41\" /> <path d=\"M15.947 12.65a4 4 0 0 0-5.925-4.128\" /> <path d=\"M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z\" /> </svg>","sun":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <circle cx=\"12\" cy=\"12\" r=\"4\" /> <path d=\"M12 2v2\" /> <path d=\"M12 20v2\" /> <path d=\"m4.93 4.93 1.41 1.41\" /> <path d=\"m17.66 17.66 1.41 1.41\" /> <path d=\"M2 12h2\" /> <path d=\"M20 12h2\" /> <path d=\"m6.34 17.66-1.41 1.41\" /> <path d=\"m19.07 4.93-1.41 1.41\" /> </svg>","cloud-fog":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242\" /> <path d=\"M16 17H7\" /> <path d=\"M17 21H9\" /> </svg>","cloud-lightning":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M6 16.326A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 .5 8.973\" /> <path d=\"m13 12-3 5h4l-3 5\" /> </svg>","snowflake":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"m10 20-1.25-2.5L6 18\" /> <path d=\"M10 4 8.75 6.5 6 6\" /> <path d=\"m14 20 1.25-2.5L18 18\" /> <path d=\"m14 4 1.25 2.5L18 6\" /> <path d=\"m17 21-3-6h-4\" /> <path d=\"m17 3-3 6 1.5 3\" /> <path d=\"M2 12h6.5L10 9\" /> <path d=\"m20 10-1.5 2 1.5 2\" /> <path d=\"M22 12h-6.5L14 15\" /> <path d=\"m4 10 1.5 2L4 14\" /> <path d=\"m7 21 3-6-1.5-3\" /> <path d=\"m7 3 3 6h4\" /> </svg>","message-circle":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\" /> </svg>","phone":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\" /> </svg>","key-round":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z\" /> <circle cx=\"16.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\" /> </svg>","sofa":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3\" /> <path d=\"M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z\" /> <path d=\"M4 18v2\" /> <path d=\"M20 18v2\" /> <path d=\"M12 4v9\" /> </svg>","flame":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z\" /> </svg>","waves":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\" /> <path d=\"M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\" /> <path d=\"M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\" /> </svg>","paw-print":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <circle cx=\"11\" cy=\"4\" r=\"2\" /> <circle cx=\"18\" cy=\"8\" r=\"2\" /> <circle cx=\"20\" cy=\"16\" r=\"2\" /> <path d=\"M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z\" /> </svg>","scroll-text":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M15 12h-5\" /> <path d=\"M15 8h-5\" /> <path d=\"M19 17V5a2 2 0 0 0-2-2H4\" /> <path d=\"M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3\" /> </svg>","users":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\" /> <circle cx=\"9\" cy=\"7\" r=\"4\" /> <path d=\"M22 21v-2a4 4 0 0 0-3-3.87\" /> <path d=\"M16 3.13a4 4 0 0 1 0 7.75\" /> </svg>","list-checks":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"m3 17 2 2 4-4\" /> <path d=\"m3 7 2 2 4-4\" /> <path d=\"M13 6h8\" /> <path d=\"M13 12h8\" /> <path d=\"M13 18h8\" /> </svg>","chevron-right":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"m9 18 6-6-6-6\" /> </svg>","chevron-left":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"m15 18-6-6 6-6\" /> </svg>","chevron-down":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"m6 9 6 6 6-6\" /> </svg>","search":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <circle cx=\"11\" cy=\"11\" r=\"8\" /> <path d=\"m21 21-4.3-4.3\" /> </svg>","x":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" /> </svg>","calendar-days":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M8 2v4\" /> <path d=\"M16 2v4\" /> <rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\" /> <path d=\"M3 10h18\" /> <path d=\"M8 14h.01\" /> <path d=\"M12 14h.01\" /> <path d=\"M16 14h.01\" /> <path d=\"M8 18h.01\" /> <path d=\"M12 18h.01\" /> <path d=\"M16 18h.01\" /> </svg>","map":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z\" /> <path d=\"M15 5.764v15\" /> <path d=\"M9 3.236v15\" /> </svg>","sparkles":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z\" /> <path d=\"M20 3v4\" /> <path d=\"M22 5h-4\" /> <path d=\"M4 17v2\" /> <path d=\"M5 18H3\" /> </svg>","star":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" /> </svg>","map-pinned":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0\" /> <circle cx=\"12\" cy=\"8\" r=\"2\" /> <path d=\"M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712\" /> </svg>","siren":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M7 18v-6a5 5 0 1 1 10 0v6\" /> <path d=\"M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z\" /> <path d=\"M21 12h1\" /> <path d=\"M18.5 4.5 18 5\" /> <path d=\"M2 12h1\" /> <path d=\"M12 2v1\" /> <path d=\"m4.929 4.929.707.707\" /> <path d=\"M12 12v6\" /> </svg>","car":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2\" /> <circle cx=\"7\" cy=\"17\" r=\"2\" /> <path d=\"M9 17h6\" /> <circle cx=\"17\" cy=\"17\" r=\"2\" /> </svg>","printer":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2\" /> <path d=\"M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6\" /> <rect x=\"6\" y=\"14\" width=\"12\" height=\"8\" rx=\"1\" /> </svg>","info":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M12 16v-4\" /> <path d=\"M12 8h.01\" /> </svg>","cigarette-off":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M12 12H3a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h13\" /> <path d=\"M18 8c0-2.5-2-2.5-2-5\" /> <path d=\"m2 2 20 20\" /> <path d=\"M21 12a1 1 0 0 1 1 1v2a1 1 0 0 1-.5.866\" /> <path d=\"M22 8c0-2.5-2-2.5-2-5\" /> <path d=\"M7 12v4\" /> </svg>","ban":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m4.9 4.9 14.2 14.2\" /> </svg>","lightbulb":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5\" /> <path d=\"M9 18h6\" /> <path d=\"M10 22h4\" /> </svg>","triangle-alert":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\" /> <path d=\"M12 9v4\" /> <path d=\"M12 17h.01\" /> </svg>","dog":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M11.25 16.25h1.5L12 17z\" /> <path d=\"M16 14v.5\" /> <path d=\"M4.42 11.247A13.152 13.152 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444a11.702 11.702 0 0 0-.493-3.309\" /> <path d=\"M8 14v.5\" /> <path d=\"M8.5 8.5c-.384 1.05-1.083 2.028-2.344 2.5-1.931.722-3.576-.297-3.656-1-.113-.994 1.177-6.53 4-7 1.923-.321 3.651.845 3.651 2.235A7.497 7.497 0 0 1 14 5.277c0-1.39 1.844-2.598 3.767-2.277 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5\" /> </svg>","utensils":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\" /> <path d=\"M7 2v20\" /> <path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7\" /> </svg>","coffee":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M10 2v2\" /> <path d=\"M14 2v2\" /> <path d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\" /> <path d=\"M6 2v2\" /> </svg>","thermometer":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z\" /> </svg>","sunset":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M12 10V2\" /> <path d=\"m4.93 10.93 1.41 1.41\" /> <path d=\"M2 18h2\" /> <path d=\"M20 18h2\" /> <path d=\"m19.07 10.93-1.41 1.41\" /> <path d=\"M22 22H2\" /> <path d=\"m16 6-4 4-4-4\" /> <path d=\"M16 18a4 4 0 0 0-8 0\" /> </svg>","sailboat":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M22 18H2a4 4 0 0 0 4 4h12a4 4 0 0 0 4-4Z\" /> <path d=\"M21 14 10 2 3 14h18Z\" /> <path d=\"M10 2v16\" /> </svg>","gauge":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"m12 14 4-4\" /> <path d=\"M3.34 19a10 10 0 1 1 17.32 0\" /> </svg>","droplets":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z\" /> <path d=\"M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97\" /> </svg>","trees":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z\" /> <path d=\"M7 16v6\" /> <path d=\"M13 19v3\" /> <path d=\"M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5\" /> </svg>","shopping-cart":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <circle cx=\"8\" cy=\"21\" r=\"1\" /> <circle cx=\"19\" cy=\"21\" r=\"1\" /> <path d=\"M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12\" /> </svg>","bed":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M2 4v16\" /> <path d=\"M2 8h18a2 2 0 0 1 2 2v10\" /> <path d=\"M2 17h20\" /> <path d=\"M6 8v9\" /> </svg>","tv":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <rect width=\"20\" height=\"15\" x=\"2\" y=\"7\" rx=\"2\" ry=\"2\" /> <polyline points=\"17 2 12 7 7 2\" /> </svg>","shield-check":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /> <path d=\"m9 12 2 2 4-4\" /> </svg>","clock":"<svg class=\"gi\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <circle cx=\"12\" cy=\"12\" r=\"10\" /> <polyline points=\"12 6 12 12 16 14\" /> </svg>"};
+  function gi(n, s){ var svg = GS_ICONS[n] || GS_ICONS.info; return svg.replace('<svg ', '<svg width="' + (s || 20) + '" height="' + (s || 20) + '" aria-hidden="true" focusable="false" '); }
+  var GS_AREAS = [
+    { id:'home',    route:'home',     label:'Hub',      icon:'house' },
+    { id:'stay',    route:'stay',     label:'The Stay', icon:'bed-double', groups:[['Arriving',['arrival','rules']], ['The property',['house','outdoors','lake','pets','community']], ['Leaving',['checkout']]] },
+    { id:'explore', route:'explore',  label:'Explore',  icon:'compass',    groups:[['',['thisweek','planner','picks','local']]] },
+    { id:'help',    route:'get-help', label:'Need Assistance?', tab:'Assistance', icon:'life-buoy',  groups:[['',['help','winter']]] }
+  ];
+  var GS_ICON_OF = { arrival:'key-round', rules:'scroll-text', house:'sofa', outdoors:'flame', lake:'waves', pets:'paw-print', community:'users', checkout:'list-checks',
+    thisweek:'calendar-days', planner:'map', picks:'star', local:'map-pinned', help:'siren', winter:'snowflake' };
+  var GS_EMOJI = { '🌙':'moon','🚭':'cigarette-off','🐻':'triangle-alert','🚗':'car','🗑️':'trash-2','🗑':'trash-2','🐕':'dog','🦮':'dog','🥣':'utensils','💩':'trash-2','🛋️':'sofa','🛋':'sofa',
+    '🚫':'ban','💡':'lightbulb','👥':'users','🔥':'flame','♨️':'flame','♨':'flame','🍖':'utensils','🌅':'sunset','🛶':'sailboat','🚽':'droplets','🚸':'gauge','🗝️':'key-round','🗝':'key-round',
+    '📶':'wifi','🌡️':'thermometer','🌡':'thermometer','🍽️':'utensils','🍽':'utensils','🛏️':'bed','🛏':'bed','❄️':'snowflake','❄':'snowflake','✔️':'check','✔':'check','🧭':'compass','☕':'coffee',
+    '🌊':'waves','🌧️':'cloud-rain','🌧':'cloud-rain','🛒':'shopping-cart','🏡':'house','🌲':'trees','⭐':'star','✨':'sparkles','🐾':'paw-print','📺':'tv','🔑':'key-round' };
+  var GS_EMOJI_RE = /^\s*((?:\p{Extended_Pictographic}|️|‍)+)\s*/u;
+  var GS = { ready:false, area:'home', topic:null, first:true };
+  var gsEsc = _hesc;
+  function gsSlug(t){ return String(t || '').toLowerCase().replace(GS_EMOJI_RE, '').replace(/&amp;|&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40); }
+  function gsClean(t){ return String(t || '').replace(/(?:\p{Extended_Pictographic}|️|‍)+/gu, '').replace(/\s+/g, ' ').trim(); }
+  function gsSec(id){ var el = document.getElementById(id); return el && el.tagName === 'SECTION' && el.parentNode && el.parentNode.tagName === 'MAIN' ? el : null; }
+  function gsAvail(id){ var el = gsSec(id); return !!el && !el.hidden; }
+  function gsAreaOf(id){
+    for (var i = 0; i < GS_AREAS.length; i++) for (var g = 0; g < (GS_AREAS[i].groups || []).length; g++) if (GS_AREAS[i].groups[g][1].indexOf(id) !== -1) return GS_AREAS[i];
+    return id === 'welcome' ? GS_AREAS[0] : GS_AREAS[1];   // a section the layout doesn't know yet goes with The Stay
+  }
+  var GS_HOSTS = { id:'hosts', route:'for-hosts', label:'For hosts', icon:'key-round' };   // link-only screen: make a guest link with stay dates
+  function gsArea(key){ if (key === 'hosts' || key === 'for-hosts') return GS_HOSTS; for (var i = 0; i < GS_AREAS.length; i++) if (GS_AREAS[i].id === key || GS_AREAS[i].route === key) return GS_AREAS[i]; return null; }
+  function gsTitle(id){ var s = gsSec(id), h = s && s.querySelector('h2'); return h ? gsClean(h.textContent) : id; }
+  function gsTopicsOf(area){
+    var out = [];
+    (area.groups || []).forEach(function(g){ g[1].forEach(function(id){ if (gsAvail(id)) out.push(id); }); });
+    document.querySelectorAll('main > section[data-section]').forEach(function(s){   // unknown sections land in The Stay
+      if (area.id === 'stay' && !s.hidden && s.id !== 'welcome' && out.indexOf(s.id) === -1 && !GS_AREAS.some(function(a){ return (a.groups || []).some(function(g){ return g[1].indexOf(s.id) !== -1; }); })) out.push(s.id);
+    });
+    return out;
+  }
+  function gsSummary(id){
+    var s = gsSec(id); if (!s) return '';
+    if (id === 'thisweek') {
+      var n = gsUpcoming(7).length;
+      return n ? n + ' event' + (n === 1 ? '' : 's') + ' in the next 7 days · forecast' : 'Events and the forecast for your stay';
+    }
+    if (id === 'planner') return TP.plans && TP.plans.length ? TP.plans.slice(0, 2).map(function(p){ return p.name; }).join(' · ') + (TP.plans.length > 2 ? ' · +' + (TP.plans.length - 2) + ' more' : '') : 'Day-by-day plans with real local places';
+    if (id === 'local') return 'Restaurants, activities, services and a map';
+    if (id === 'help') return 'Emergencies, your hosts, hospital, pharmacy';
+    if (id === 'checkout') { var n2 = s.querySelectorAll('.checklist input').length, co = gsFact('check-out'); return n2 + ' quick step' + (n2 === 1 ? '' : 's') + (co ? ' · by ' + co : ''); }
+    var parts = [];
+    s.querySelectorAll('details > summary, .card > h3, .rule b, .pick b, .contact-row b').forEach(function(e){
+      var t = gsClean(e.textContent).replace(/\s+[—–-]\s.*$/, ''); if (t && parts.indexOf(t) === -1 && t.length < 40) parts.push(t);
+    });
+    if (!parts.length) { var lead = s.querySelector('.lead'); return lead ? gsClean(lead.textContent).slice(0, 70) : ''; }
+    var txt = parts.slice(0, 3).join(', ');
+    return txt.length > 64 ? txt.slice(0, 62).replace(/[ ,]+\S*$/, '') + '…' : txt;
+  }
+  function gsFact(label){
+    var out = '';
+    document.querySelectorAll('.quick .qc').forEach(function(q){ var l = q.querySelector('.lbl'), v = q.querySelector('.val'); if (l && v && gsClean(l.textContent).toLowerCase() === label) out = gsClean(v.textContent); });
+    return out;
+  }
+  function gsHost(){
+    var a = document.querySelector('#help .contact-row a.btn'), b = document.querySelector('#help .contact-row b');
+    var href = a ? a.getAttribute('href') || '' : '';
+    return { label: b ? gsClean(b.textContent) : 'Your hosts', href: /^(sms|tel):/.test(href) ? href : '#get-help', verb: /^tel:/.test(href) ? 'Call' : 'Text' };
+  }
+
+  /* ---------- build the layout once ---------- */
+  function gsInit(){
+    if (GS.ready) return; GS.ready = true;
+    gsApplyLink();
+    var main = document.querySelector('main'); if (!main) return;
+    document.body.classList.add('gs-on');
+    var hero = document.querySelector('.hero'), q = document.querySelector('.quick');
+    if (q && q.parentNode && q.parentNode !== document.body) q.parentNode.classList.add('gs-legacy');
+    GS.name = gsClean(hero && hero.querySelector('h1') ? hero.querySelector('h1').textContent : document.title.replace(/\s*[–-]\s*Guest Guide.*$/i, ''));
+    GS.eyebrow = gsClean(hero && hero.querySelector('.eyebrow') ? hero.querySelector('.eyebrow').textContent.replace(/^Guest Guide\s*·\s*/i, '') : 'Deep Creek Lake');
+    GS.tagline = gsClean(hero && hero.querySelector('p') ? hero.querySelector('p').textContent : '');
+    var sub = 'Guest guide · Deep Creek Lake';
+
+    var bar = document.createElement('header'); bar.className = 'gs-bar';
+    bar.innerHTML = '<a class="gs-back" href="#home" data-gs-link hidden>' + gi('chevron-left', 22) + '<span>Back</span></a>'
+      + '<div class="gs-ttl"><b>' + gsEsc(GS.name) + '</b><small>' + sub + '</small></div>'
+      + '<button type="button" class="gs-icbtn" data-gs-search aria-label="Search the guide">' + gi('search', 19) + '</button>';
+    var side = document.createElement('aside'); side.className = 'gs-side'; side.setAttribute('aria-label', 'Guide menu');
+    side.innerHTML = '<div class="gs-brand"><b>' + gsEsc(GS.name) + '</b><small>' + sub + '</small></div>'
+      + '<button type="button" class="gs-sbox" data-gs-search>' + gi('search', 16) + '<span>Search the guide…</span></button>'
+      + '<nav class="gs-snav" aria-label="Guide areas"></nav><div class="gs-sfoot"></div>';
+    var tabs = document.createElement('nav'); tabs.className = 'gs-tabs'; tabs.setAttribute('aria-label', 'Guide areas');
+    tabs.innerHTML = GS_AREAS.map(function(a){ return '<a href="#' + a.route + '" data-gs-link data-gs-area="' + a.id + '">' + gi(a.icon, 23) + '<span>' + (a.tab || a.label) + '</span></a>'; }).join('');
+    document.body.insertBefore(side, document.body.firstChild);
+    document.body.insertBefore(bar, side);
+    document.body.appendChild(tabs);
+
+    var home = document.createElement('div'); home.id = 'gsHome'; home.className = 'gs-view';
+    var area = document.createElement('div'); area.id = 'gsArea'; area.className = 'gs-view';
+    var toc = document.createElement('aside'); toc.className = 'gs-toc'; toc.setAttribute('aria-label', 'On this page');
+    main.insertBefore(area, main.firstChild); main.insertBefore(home, area); main.appendChild(toc);
+    main.setAttribute('tabindex', '-1');
+
+    var srch = document.createElement('div'); srch.className = 'gs-search'; srch.hidden = true; srch.setAttribute('role', 'dialog'); srch.setAttribute('aria-label', 'Search the guide');
+    srch.innerHTML = '<div class="gs-spanel"><div class="gs-sinput">' + gi('search', 18) + '<input type="search" id="gsQ" placeholder="Search the guide — hot tub, trash, Wi-Fi…" autocomplete="off" aria-label="Search the guide"><button type="button" class="gs-icbtn" data-gs-close aria-label="Close search">' + gi('x', 18) + '</button></div><div class="gs-sres" id="gsRes" aria-live="polite"></div></div>';
+    document.body.appendChild(srch);
+
+    var dates = document.createElement('dialog'); dates.className = 'gs-dlg'; dates.id = 'gsDates'; dates.setAttribute('aria-label', 'Your stay dates');
+    dates.innerHTML = '<h3>Your stay dates</h3><p class="gs-dnote" id="gsDNote" hidden>' + gi('check', 15) + 'Your hosts added these dates. Change them if your plans change.</p><p>We\'ll show what matters each day: check-in on arrival day, the check-out list on your last morning. Saved on this device only.</p>'
+      + '<label>Arriving<input type="date" id="gsFrom"></label><label>Leaving<input type="date" id="gsTo"></label>'
+      + '<div class="gs-dlgacts"><button type="button" class="gs-btn2" data-gs-dates-clear>Clear</button><button type="button" class="gs-btn" data-gs-dates-save>Save</button></div>';
+    document.body.appendChild(dates);
+
+    // The event pop-up lives in This Week; move it to the page so it also opens from Home
+    var tw = $('twDlg');
+    if (tw) {
+      document.body.appendChild(tw);
+      tw.addEventListener('click', function(ev){
+        var t = ev.target, b;
+        if ((b = t.closest('[data-ics]'))) { var ie = evById(b.getAttribute('data-ics')); if (ie && window.EventUtils) window.EventUtils.downloadICS([ie], ie.name, { from: window.EventUtils.localISO() }); return; }
+        if (t.closest('[data-close]') || t === tw) evCloseDialog();
+      });
+    }
+    gsDecorate();
+    document.addEventListener('click', gsClick);
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !srch.hidden) gsSearchClose(); if (e.key === '/' && srch.hidden && !/input|textarea|select/i.test((e.target.tagName || ''))) { e.preventDefault(); gsSearchOpen(); } });
+    $('gsQ').addEventListener('input', function(){ gsSearchRun(this.value); });
+    $('gsQ').addEventListener('keydown', function(e){ if (e.key === 'Enter') { var f = $('gsRes').querySelector('a'); if (f) f.click(); } });
+    window.addEventListener('hashchange', gsRoute);
+  }
+
+  // Line icons for the section headers, fold-out arrows, and the emoji in guide content
+  function gsDecorate(){
+    document.querySelectorAll('main > section[data-section]').forEach(function(s){
+      var h = s.querySelector('h2'); if (!h || s.querySelector('.gs-tbub') || s.id === 'welcome') return;
+      var b = document.createElement('span'); b.className = 'gs-tbub'; b.innerHTML = gi(GS_ICON_OF[s.id] || 'info', 24); h.parentNode.insertBefore(b, h);
+      h.setAttribute('tabindex', '-1');
+    });
+    document.querySelectorAll('main summary').forEach(function(sm){ if (!sm.querySelector('.gs-chev')) sm.insertAdjacentHTML('beforeend', '<span class="gs-chev">' + gi('chevron-down', 18) + '</span>'); });
+    document.querySelectorAll('.rule .ic, .pick .e, .local .e, .tc-head .e').forEach(gsIconify);
+    document.querySelectorAll('main .card > h3').forEach(function(h){
+      var m = h.innerHTML.match(GS_EMOJI_RE); if (!m || !GS_EMOJI[m[1]]) return;
+      h.innerHTML = '<span class="gs-hi">' + gi(GS_EMOJI[m[1]], 18) + '</span>' + h.innerHTML.slice(m[0].length);
+    });
+  }
+  function gsIconify(el){
+    var t = (el.textContent || '').trim(); if (!t || el.querySelector('svg')) return;
+    var n = GS_EMOJI[t] || GS_EMOJI[t.replace(/️/g, '')]; if (n) { el.innerHTML = gi(n, 20); el.classList.add('gs-gi'); }
+  }
+
+  /* ---------- views ---------- */
+  function gsRoute(){
+    var h = decodeURIComponent(location.hash.slice(1) || ''), parts = h.split('/'), key = parts[0] || 'home';
+    if (key === 'welcome') key = 'home';
+    var a = gsSec(key) ? null : gsArea(key);           // a section id wins (#help is the Help topic; #get-help is the Help tab)
+    if (a) return gsShow(a, null);
+    if (key === 'concierge') { var tc = $('tcCard'); var sec = tc && tc.closest('main > section'); if (sec && !tc.hidden) { gsShow(gsAreaOf(sec.id), sec.id); setTimeout(function(){ tc.scrollIntoView({ block:'start' }); }, 30); return; } return gsShow(GS_AREAS[2], null); }
+    if (gsSec(key)) return gsShow(gsAreaOf(key), key, parts[1]);
+    var target = document.getElementById(key), host = target && target.closest && target.closest('main > section');
+    if (host && host.id) { gsShow(gsAreaOf(host.id), host.id); setTimeout(function(){ target.scrollIntoView({ block:'start' }); }, 30); return; }
+    gsShow(GS_AREAS[0], null);
+  }
+  function gsShow(area, topic, sub){
+    if (topic && !gsAvail(topic)) topic = null;
+    GS.area = area.id; GS.topic = topic;
+    document.body.setAttribute('data-gs-view', topic ? 'topic' : (area.id === 'home' ? 'home' : 'area'));
+    document.querySelectorAll('main > section').forEach(function(s){ s.classList.toggle('gs-cur', s.id === topic); });
+    if (!topic) { if (area.id === 'home') gsRenderHome(); else gsRenderArea(area); }
+    document.querySelectorAll('[data-gs-area]').forEach(function(x){ var on = x.getAttribute('data-gs-area') === area.id; x.classList.toggle('on', on); if (on) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); });
+    gsSideNav();
+    var back = document.querySelector('.gs-back');
+    back.hidden = !topic; back.setAttribute('href', '#' + area.route); back.querySelector('span').textContent = area.label;
+    gsToc(topic);
+    if (topic && sub) {
+      var hit = null;
+      gsSec(topic).querySelectorAll('details').forEach(function(d){ var sm = d.querySelector('summary'); if (sm && gsSlug(sm.textContent) === sub) hit = d; });
+      if (!hit) gsSec(topic).querySelectorAll('.card, .rule').forEach(function(c){ var t = c.querySelector('h3, b'); if (!hit && t && gsSlug(t.textContent) === sub) hit = c; });
+      if (hit) { if (hit.tagName === 'DETAILS') hit.open = true; hit.classList.add('gs-flash'); setTimeout(function(){ hit.scrollIntoView({ block:'center' }); }, 30); setTimeout(function(){ hit.classList.remove('gs-flash'); }, 2200); }
+    } else window.scrollTo(0, 0);
+    if (!GS.first) { var f = topic ? gsSec(topic).querySelector('h2') : document.querySelector(area.id === 'home' ? '#gsHome h1' : '#gsArea h1'); if (f) { f.setAttribute('tabindex', '-1'); f.focus({ preventScroll: !!sub }); } }
+    GS.first = false;
+    try { if (window.gtag) gtag('event', 'guide_view', { guide_area: area.id, guide_topic: topic || '' }); } catch (x) {}
+  }
+  function gsRow(id){
+    return '<a class="gs-row" href="#' + id + '" data-gs-link><span class="gs-bub">' + gi(GS_ICON_OF[id] || 'info', 20) + '</span><span class="gs-rt"><b>' + gsEsc(gsTitle(id)) + '</b><small>' + gsEsc(gsSummary(id)) + '</small></span>' + gi('chevron-right', 18) + '</a>';
+  }
+  function gsHostCard(){
+    var h = gsHost();
+    return '<div class="gs-card gs-host"><span class="gs-bub gold">' + gi('message-circle', 20) + '</span><div><b>' + gsEsc(h.label) + '</b><small>Questions about the house? We\'re happy to help.</small></div><a class="gs-btn" href="' + gsEsc(h.href) + '"' + (h.href.charAt(0) === '#' ? ' data-gs-link' : '') + '>' + gi(h.verb === 'Call' ? 'phone' : 'message-circle', 16) + h.verb + '</a></div>';
+  }
+  function gsRenderArea(area){
+    if (area.id === 'hosts') return gsRenderHosts();
+    var html = (sgOn() ? sgBand() : '') + '<h1 class="gs-h1">' + area.label + '</h1>';
+    if (area.id === 'stay') html += '<button type="button" class="gs-sfield" data-gs-search>' + gi('search', 17) + '<span>Search the guide — hot tub, trash, Wi-Fi…</span></button>';
+    if (area.id === 'help') html += '<a class="gs-card gs-sos" href="tel:911">' + gi('siren', 24) + '<div><b>Emergency? Call 911</b><small>Fire, police or ambulance</small></div></a>' + gsHostCard();
+    if (area.id === 'explore') {
+      html += gsRainyTile();
+      html += gsTopicsOf(area).map(gsTile).join('');
+      var tc = $('tcCard');
+      if (tc && !tc.hidden) html += '<a class="gs-card gs-tile" href="#concierge" data-gs-link><span class="gs-tt"><span class="gs-bub gold">' + gi('sparkles', 22) + '</span><span class="gs-rt"><b>Trip concierge</b><small>A day-by-day plan made just for you, free</small></span>' + gi('chevron-right', 18) + '</span></a>';
+      html += gsSitePromo();
+    } else {
+      (area.groups || [['', []]]).forEach(function(g, i){
+        var ids = i === 0 && area.id === 'stay' ? g[1].filter(gsAvail) : g[1].filter(gsAvail);
+        if (area.id === 'stay' && i === area.groups.length - 1) gsTopicsOf(area).forEach(function(x){ if (ids.indexOf(x) === -1 && !area.groups.some(function(gg){ return gg[1].indexOf(x) !== -1; })) ids.unshift(x); });
+        if (!ids.length) return;
+        html += (g[0] ? '<div class="gs-grp">' + g[0] + '</div>' : '') + '<div class="gs-card gs-list">' + ids.map(gsRow).join('') + '</div>';
+      });
+    }
+    if (area.id === 'help') html += gsSitePromo();
+    if (area.id === 'help') html += '<button type="button" class="gs-print" onclick="window.print()">' + gi('printer', 16) + 'Print the whole guide</button>';
+    $('gsArea').innerHTML = html;
+  }
+  // "Powered by DCL Tourism" (2026-12-14): where this guide's live local info comes from, and what else the site has.
+  // Numbers come from what this guide actually loaded, so they're never made up; a number that isn't known is left out.
+  function gsSitePromo(){
+    var today = window.EventUtils ? EventUtils.localISO() : new Date().toISOString().slice(0, 10);
+    var places = HUB.list ? HUB.list.filter(function(l){ return l.status !== 'closed' && l.status !== 'removed'; }).length : 0;
+    var events = EV.all.filter(function(e){ return !evHidden(e) && (e.end || e.start || '') >= today; }).length;
+    var bits = [places ? places + ' local places' : 'Every local business', events ? events + ' upcoming events' : 'Upcoming events', 'trip plans', 'live weather, slopes & cams', 'tonight\'s specials'];
+    return '<div class="gs-promo">'
+      + '<div class="gs-promo-h">' + gi('compass', 16) + '<span>Powered by <b>Deep Creek Lake Tourism</b></span></div>'
+      + '<p>The local places, events and conditions in this guide come live from the independent visitor guide to the whole lake: every business, not just paid members, updated daily.</p>'
+      + '<p class="gs-promo-bits">' + bits.map(gsEsc).join(' · ') + '</p>'
+      + '<a href="' + SITE + '/" target="_blank" rel="noopener" data-gs-promo>Explore the full site ↗</a>'
+      + '</div>';
+  }
+  document.addEventListener('click', function(e){ if (e.target.closest && e.target.closest('[data-gs-promo]') && window.gtag) gtag('event', 'guide_site_promo'); });
+  // Rainy day switch (ROADMAP A50): indoor picks on the tourism site + this guide's Rainy Day plan.
+  // Shown on top and highlighted when rain is forecast today or tomorrow; a quiet tile otherwise.
+  function gsRainyTile(){
+    var next = WX ? WX.slice(0, 2) : [], wet = next.filter(isRain)[0], when = wet ? (WX.indexOf(wet) === 0 ? 'today' : 'tomorrow') : '';
+    var pl = typeof tpFind === 'function' && TP && TP.plans ? tpFind(/rain/i) : null;
+    var title = wet ? 'Rain ' + when + '? Indoor things to do' : 'Rainy day? Indoor things to do';
+    var sub = 'Museums, bowling, breweries, shops and more' + (pl ? ' · or follow the ' + pl.name + ' plan' : '');
+    var out = '<a class="gs-card gs-tile' + (wet ? ' gs-rainy' : '') + '" href="' + SITE + '/activities.html?list=rain" target="_blank" rel="noopener"><span class="gs-tt"><span class="gs-bub' + (wet ? ' gold' : '') + '">' + gi('cloud-rain', 22) + '</span><span class="gs-rt"><b>' + gsEsc(title) + '</b><small>' + gsEsc(sub) + ' ↗</small></span></span></a>';
+    if (pl && has('planner')) out += '<a class="gs-card gs-tile" href="#planner" data-gs-link data-gs-plan="' + gsEsc(pl.id) + '"><span class="gs-tt"><span class="gs-bub">' + gi('map', 22) + '</span><span class="gs-rt"><b>' + gsEsc(pl.name) + '</b><small>A ready-made rainy day, stop by stop</small></span></span></a>';
+    return wet ? out : '';
+  }
+  function gsTile(id){
+    var extra = '';
+    if (id === 'thisweek') {
+      var up = gsUpcoming(7).slice(0, 3);
+      if (up.length) extra = '<span class="gs-mini">' + up.map(function(o){ return '<span><i>' + gsEsc(o.when) + '</i>' + gsEsc(o.e.name) + '</span>'; }).join('') + '</span>';
+    }
+    return '<a class="gs-card gs-tile" href="#' + id + '" data-gs-link><span class="gs-tt"><span class="gs-bub">' + gi(GS_ICON_OF[id] || 'info', 22) + '</span><span class="gs-rt"><b>' + gsEsc(gsTitle(id)) + '</b><small>' + gsEsc(gsSummary(id)) + '</small></span>' + gi('chevron-right', 18) + '</span>' + extra + '</a>';
+  }
+  function gsSideNav(){
+    var nav = document.querySelector('.gs-snav'); if (!nav) return;
+    nav.innerHTML = GS_AREAS.map(function(a){
+      var on = a.id === GS.area, subs = on && a.id !== 'home' ? gsTopicsOf(a) : [];
+      return '<a class="gs-nav' + (on ? ' on' : '') + '" href="#' + a.route + '" data-gs-link data-gs-area="' + a.id + '"' + (on ? ' aria-current="page"' : '') + '>' + gi(a.icon, 20) + a.label + '</a>'
+        + (subs.length ? '<div class="gs-sub">' + subs.map(function(id){ return '<a href="#' + id + '" data-gs-link' + (id === GS.topic ? ' class="on" aria-current="page"' : '') + '>' + gsEsc(gsTitle(id)) + '</a>'; }).join('') + '</div>' : '');
+    }).join('');
+    var h = gsHost(), f = document.querySelector('.gs-sfoot');
+    f.innerHTML = '<small>Questions about the house?</small><a class="gs-btn wide" href="' + gsEsc(h.href) + '"' + (h.href.charAt(0) === '#' ? ' data-gs-link' : '') + '>' + gi(h.verb === 'Call' ? 'phone' : 'message-circle', 16) + h.verb + ' your hosts</a>';
+  }
+  function gsToc(topic){
+    var toc = document.querySelector('.gs-toc'); if (!toc) return;
+    if (!topic) { toc.innerHTML = ''; return; }
+    var items = [];
+    gsSec(topic).querySelectorAll('details > summary, .card > h3').forEach(function(e){ var t = gsClean(e.textContent); if (t && items.length < 10) items.push('<a href="#' + topic + '/' + gsSlug(t) + '" data-gs-link>' + gsEsc(t) + '</a>'); });
+    toc.innerHTML = (items.length > 1 ? '<div class="gs-card"><h3>On this page</h3>' + items.join('') + '</div>' : '') + gsHostCard();
+  }
+
+  /* ---------- For hosts: guest link with stay dates (#for-hosts; not in the menus) ---------- */
+  function gsRenderHosts(){
+    var box = $('gsArea'); if (!box || $('gsHFrom')) return;          // already open: keep what the host typed when data refreshes
+    var base = location.origin + location.pathname, t = gsToday();
+    box.innerHTML = '<span class="gs-tbub">' + gi('key-round', 24) + '</span><h1 class="gs-h1">Guest link with stay dates</h1>'
+      + '<p class="gs-hp">Optional. Send this link in your booking messages and the guide opens with the guest\'s dates already filled in: a countdown before they arrive, check-in steps on arrival day, the stay forecast, and the check-out list on their last morning.</p>'
+      + '<div class="gs-card gs-hl"><label>Arriving<input type="date" id="gsHFrom" min="' + t + '"></label><label>Leaving<input type="date" id="gsHTo" min="' + t + '"></label>'
+      + '<label class="gs-hout">Guest link<input type="text" id="gsHLink" readonly value="' + gsEsc(base) + '"></label>'
+      + '<div class="gs-dlgacts"><a class="gs-btn2" id="gsHTry" href="' + gsEsc(base) + '" target="_blank" rel="noopener">Preview</a><button type="button" class="gs-btn" id="gsHCopy" data-gs-copy="' + gsEsc(base) + '">' + gi('copy', 16) + 'Copy link</button></div></div>'
+      + '<div class="gs-card gs-about"><p><b>No dates? No problem.</b> The plain guide link works exactly the same. Guests can tap <i>Set my stay dates</i> themselves, or skip it and Home shows today\'s events and weather.</p>'
+      + '<p>Dates are saved only on the guest\'s phone, never sent anywhere, and clear themselves after check-out. A new link for the next booking replaces the old dates.</p>'
+      + '<p class="gs-hfmt">Typing a link by hand works too: <code>' + gsEsc(base) + '?stay=2026-12-12..2026-12-15</code> (12/12/2026 style dates are fine).</p></div>';
+    var upd = function(){
+      var f = $('gsHFrom').value, to = $('gsHTo').value;
+      if (f && to && to < f) { var x = f; f = to; to = x; }
+      if (f) $('gsHTo').min = f;
+      var u = f ? base + '?stay=' + f + (to ? '..' + to : '') : base;
+      $('gsHLink').value = u; $('gsHCopy').setAttribute('data-gs-copy', u); $('gsHTry').href = u;
+    };
+    $('gsHFrom').addEventListener('change', upd); $('gsHTo').addEventListener('change', upd);
+    $('gsHLink').addEventListener('focus', function(){ this.select(); });
+  }
+
+  /* ---------- Home ---------- */
+  /* Stay dates. Three sources, all optional:
+     1. A guest link from the hosts: ?stay=2026-12-12..2026-12-15 (also ?in=…&out=…, and 12/12/2026 style dates).
+     2. The guest's own "Set my stay dates".
+     3. Neither: Home simply shows today (no "your stay" features), exactly as before.
+     A link fills the dates once; the guest can still change them, and the same link won't undo that.
+     A different link (a new booking) replaces them. Dates clear themselves after check-out day. Kept on this device only. */
+  var GS_STAY_KEY = 'dclguide-stay:' + location.pathname;
+  function gsRead(){ try { return JSON.parse(localStorage.getItem(GS_STAY_KEY) || 'null'); } catch (x) { return null; } }
+  function gsWrite(o){ try { if (o) localStorage.setItem(GS_STAY_KEY, JSON.stringify(o)); else localStorage.removeItem(GS_STAY_KEY); } catch (x) {} GS.mem = o; }
+  function gsToday(){ return window.EventUtils ? window.EventUtils.localISO() : new Date().toISOString().slice(0, 10); }
+  function gsParseDate(v){
+    v = String(v || '').trim(); var m, y, mo, d;
+    if ((m = v.match(/^(\d{4})-?(\d{1,2})-?(\d{1,2})$/))) { y = +m[1]; mo = +m[2]; d = +m[3]; }
+    else if ((m = v.match(/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{2,4})$/))) { mo = +m[1]; d = +m[2]; y = +m[3]; if (y < 100) y += 2000; }
+    else return null;
+    var dt = new Date(y, mo - 1, d);
+    if (dt.getFullYear() !== y || dt.getMonth() !== mo - 1 || dt.getDate() !== d) return null;
+    return y + '-' + (mo < 10 ? '0' : '') + mo + '-' + (d < 10 ? '0' : '') + d;
+  }
+  function gsLinkStay(){
+    var p; try { p = new URLSearchParams(location.search); } catch (x) { return null; }
+    var raw = p.get('stay'), a, b;
+    if (raw) { var parts = raw.split(/\.\.|_|,|\s+to\s+|~/); a = parts[0]; b = parts[1]; } else { a = p.get('in') || p.get('checkin'); b = p.get('out') || p.get('checkout'); }
+    var from = gsParseDate(a), to = b ? gsParseDate(b) : '';
+    if (!from || to === null) return null;
+    if (to && to < from) { var t = from; from = to; to = t; }
+    if (to && (isoDate(to) - isoDate(from)) / 864e5 > 60) return null;        // not a real stay
+    return { from: from, to: to || '', key: from + '..' + (to || '') };
+  }
+  // Security review S6: once the guide has read a host's stay link, take the dates out of the address bar,
+  // so they aren't passed on when the guest shares or bookmarks the page.
+  function gsStripLink(){
+    try {
+      var u = new URL(location.href), had = false;
+      ['stay','in','out','checkin','checkout'].forEach(function(k){ if (u.searchParams.has(k)) { u.searchParams.delete(k); had = true; } });
+      if (had && history.replaceState) history.replaceState(history.state, '', u.pathname + (u.searchParams.toString() ? '?' + u.searchParams.toString() : '') + u.hash);
+    } catch (x) {}
+  }
+  function gsApplyLink(){
+    var L = gsLinkStay(); gsStripLink(); if (!L) return;
+    var s = gsRead();
+    if (s && s.link === L.key) return;                                         // already applied (the guest may have changed them since)
+    if ((L.to || L.from) < gsToday()) return;                                  // an old link: ignore
+    gsWrite({ from: L.from, to: L.to, src: 'host', link: L.key });
+    try { if (window.gtag) gtag('event', 'guide_stay_link', { nights: L.to ? Math.round((isoDate(L.to) - isoDate(L.from)) / 864e5) : 0 }); } catch (x) {}
+  }
+  function gsStay(){
+    var s = gsRead(); if (s === null && GS.mem !== undefined) s = GS.mem;      // private browsing: keep for this visit
+    if (!s || !s.from) return null;
+    if ((s.to || s.from) < gsToday()) { gsWrite(s.link ? { link: s.link } : null); return null; }   // the stay is over
+    return s;
+  }
+  function gsFmt(iso){ return isoDate(iso).toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' }); }
+  function gsUpcoming(days){
+    if (!window.EventUtils || !EV.all.length || !gsAvail('thisweek')) return [];
+    var U = window.EventUtils, t = U.localISO(), out = [], seen = {}, list = EV.all.filter(function(e){ return !evHidden(e); });
+    var nowMin = new Date().getHours() * 60 + new Date().getMinutes();
+    for (var i = 0; i < days; i++) {
+      var iso = U.addDays(t, i), occ = U.occurrencesOn(list, iso).filter(function(o){ return o.kind !== 'season'; });
+      if (i === 0) { var B = U.dayBuckets(occ, nowMin); B.now.forEach(function(o){ o.now = true; }); occ = B.now.concat(B.allDay, B.later); }
+      occ.forEach(function(o){ if (seen[o.e.id]) return; seen[o.e.id] = 1; o.iso = iso; o.when = i === 0 ? 'Today' : i === 1 ? 'Tmrw' : isoDate(iso).toLocaleDateString('en-US', { weekday:'short' }); out.push(o); });
+    }
+    return out;
+  }
+  function gsFactIcon(l){ l = l.toLowerCase(); return /wi-?fi/.test(l) ? 'wifi' : /check-?out/.test(l) ? 'log-out' : /quiet/.test(l) ? 'moon' : /trash/.test(l) ? 'trash-2' : /check-?in/.test(l) ? 'key-round' : 'info'; }
+  var GS_WX = function(c){ return c === 0 ? 'sun' : c <= 2 ? 'cloud-sun' : c === 3 ? 'cloud' : (c === 45 || c === 48) ? 'cloud-fog' : ((c >= 71 && c <= 77) || c === 85 || c === 86) ? 'cloud-snow' : c >= 95 ? 'cloud-lightning' : c >= 51 ? 'cloud-rain' : 'cloud'; };
+  function gsRenderHome(){
+    var box = $('gsHome'); if (!box || !GS.ready) return;
+    var stay = gsStay(), U = window.EventUtils, today = U ? U.localISO() : null, wel = gsAvail('welcome') ? gsSec('welcome') : null;
+    var title = wel && wel.querySelector('h2') ? gsClean(wel.querySelector('h2').textContent) : 'Welcome to ' + GS.name;
+    var inner = '<div class="gs-ey">' + gsEsc(GS.eyebrow) + '</div><h1>' + gsEsc(title) + '</h1>' + (GS.tagline ? '<p>' + gsEsc(GS.tagline) + '</p>' : '')
+      + '<button type="button" class="gs-dates" data-gs-dates>' + gi('calendar-days', 16) + (stay ? 'Your stay · ' + gsFmt(stay.from) + (stay.to ? ' – ' + gsFmt(stay.to) : '') : 'Set my stay dates') + '</button>';
+    var html = sgOn() ? sgHello(inner) : '<section class="gs-hello">' + inner + '</section>';
+    // The one thing that matters today
+    if (stay && today) {
+      var co = gsFact('check-out');
+      if (today === stay.from && gsAvail('arrival')) html += gsNow('key-round', 'Welcome! Start with check-in', 'Lock box, Wi-Fi, parking and a quick walk-through', '#arrival');
+      else if (stay.to && today === stay.to && gsAvail('checkout')) html += gsNow('list-checks', 'Check-out day' + (co ? ' · by ' + co : ''), 'Your quick check-out list', '#checkout');
+      else if (today < stay.from) { var d = Math.round((isoDate(stay.from) - isoDate(today)) / 864e5); html += gsNow('calendar-days', 'See you in ' + d + ' day' + (d === 1 ? '' : 's'), 'Plan ahead: this week\'s events and trip plans', gsAvail('thisweek') ? '#thisweek' : '#explore'); }
+    }
+    var facts = [];
+    document.querySelectorAll('.quick .qc').forEach(function(q){
+      var l = q.querySelector('.lbl'), v = q.querySelector('.val'), c = q.querySelector('[data-copy]'); if (!l || !v) return;
+      facts.push('<div class="gs-fact"><span class="gs-bub">' + gi(gsFactIcon(l.textContent), 18) + '</span><div><small>' + gsEsc(gsClean(l.textContent)) + '</small><b>' + gsEsc(gsClean(v.textContent)) + '</b>'
+        + (c ? '<button type="button" class="gs-copy" data-gs-copy="' + gsEsc(c.getAttribute('data-copy')) + '">' + gi('copy', 13) + 'Copy password</button>' : '') + '</div></div>');
+    });
+    if (facts.length) html += '<div class="gs-facts n' + facts.length + '">' + facts.join('') + '</div>';
+    var left = '', right = '';
+    var up = gsUpcoming(2).slice(0, 4);
+    if (gsAvail('thisweek') && up.length) {
+      left += '<div class="gs-hd"><h2>' + (up[0].when === 'Today' ? 'Happening today' : 'Coming up') + '</h2><a href="#thisweek" data-gs-link>This week ›</a></div><div class="gs-card gs-list">'
+        + up.map(function(o){ var m = evDrive(o.e); return '<button type="button" class="gs-ev" data-gs-ev="' + gsEsc(o.e.id) + '" data-iso="' + o.iso + '" data-time="' + gsEsc(o.time || '') + '"><span class="tm">' + (o.now ? '<i>● NOW</i>' : (o.when !== 'Today' ? '<i class="d">' + o.when + '</i>' : '')) + gsEsc(o.time ? shortTime(o.time) : 'All day') + '</span><span class="gs-rt"><b>' + gsEsc(o.e.name) + '</b><small>' + gsEsc([venue(o.e), m ? m + ' min' : ''].filter(Boolean).join(' · ')) + '</small></span></button>'; }).join('') + '</div>';
+    }
+    if (gsAvail('thisweek') && WX) {
+      right += '<div class="gs-hd"><h2>Weather</h2><a href="#thisweek" data-gs-link>Forecast ›</a></div><div class="gs-card gs-wx">'
+        + WX.map(function(d, i){ var inStay = stay && d.iso >= stay.from && (!stay.to || d.iso <= stay.to); return '<div' + (inStay ? ' class="st"' : '') + '><b>' + dayShort(d.iso, i) + '</b>' + gi(GS_WX(d.code), 22) + '<span><em>' + d.hi + '°</em> / ' + d.lo + '°</span></div>'; }).join('') + '</div>';
+      var sn = WX.filter(isSnow)[0];
+      if (sn) right += '<a class="gs-warn" href="#winter" data-gs-link>' + gi('snowflake', 16) + 'Snow ' + (WX.indexOf(sn) === 0 ? 'today' : dayShort(sn.iso, WX.indexOf(sn))) + ' — allow extra time on the hills</a>';
+      right += gsSlopesLine();
+    }
+    if (gsAvail('thisweek') && SKY && SKY.nights[0]) {   // Night sky (ROADMAP A34)
+      var sk = SKY.nights[0], ps = (SKY.passes || []).filter(function(p){ return p.short === 'ISS' && NightSky.etISO(p.start) === sk.date && p.start > new Date(); })[0];
+      var skEv = SKY.events.filter(function(x){ return x.date === sk.date; })[0];
+      right += '<div class="gs-hd"><h2>Tonight\'s sky</h2><a href="#thisweek" data-gs-link>Night sky ›</a></div><a class="gs-card gs-now" href="#thisweek" data-gs-link><span class="gs-bub gold" style="font-weight:800">' + (sk.score == null ? '–' : sk.score) + '</span><span class="gs-rt"><b>' + gsEsc(sk.label + ' ' + sk.emoji) + '</b><small>'
+        + gsEsc(sk.text) + (ps ? ' 🛰 Space station overhead at ' + NightSky.etTime(ps.start) + '.' : '') + (skEv ? ' ' + gsEsc(skEv.title) + '.' : '') + (SKY.aurora ? ' 🟢 Northern lights possible.' : '') + '</small></span>' + gi('chevron-right', 18) + '</a>';
+    }
+    if (gsAvail('planner') && TP.plans && TP.plans.length) {
+      right += '<div class="gs-hd"><h2>Plan your days</h2><a href="#planner" data-gs-link>All plans ›</a></div><div class="gs-card gs-list">'
+        + TP.plans.slice(0, 2).map(function(p){ return '<a class="gs-row" href="#planner" data-gs-link data-gs-plan="' + gsEsc(p.id) + '"><span class="gs-bub">' + gi(/ski|snow/i.test(p.name) ? 'snowflake' : /rain/i.test(p.name) ? 'cloud-rain' : /famil/i.test(p.name) ? 'users' : 'map', 20) + '</span><span class="gs-rt"><b>' + gsEsc(p.name) + '</b><small>' + gsEsc(p.tagline || p.duration || '') + '</small></span>' + gi('chevron-right', 18) + '</a>'; }).join('') + '</div>';
+    }
+    left += gsFactCard();
+    right += '<div class="gs-hostwrap">' + gsHostCard() + '</div>';
+    right += gsSitePromo();
+    if (wel) { var card = wel.querySelector('.card'); if (card) left += '<div class="gs-hd"><h2>About the house</h2></div><div class="gs-card gs-about">' + card.innerHTML + '</div>'; var cb = wel.querySelector('.callout'); if (cb) left += '<div class="callout gold">' + cb.innerHTML + '</div>'; }
+    html += '<div class="gs-cols"><div>' + left + '</div><div>' + right + '</div></div>';
+    box.innerHTML = html;
+  }
+  function gsNow(icon, title, text, href){ return '<a class="gs-card gs-now" href="' + href + '" data-gs-link><span class="gs-bub gold">' + gi(icon, 22) + '</span><span class="gs-rt"><b>' + gsEsc(title) + '</b><small>' + gsEsc(text) + '</small></span>' + gi('chevron-right', 18) + '</a>'; }
+
+  /* ---------- search ---------- */
+  function gsSearchOpen(){ var s = document.querySelector('.gs-search'); s.hidden = false; document.body.classList.add('gs-noscroll'); var i = $('gsQ'); i.value = ''; gsSearchRun(''); setTimeout(function(){ i.focus(); }, 20); }
+  function gsSearchClose(){ document.querySelector('.gs-search').hidden = true; document.body.classList.remove('gs-noscroll'); }
+  function gsIndex(){
+    var idx = [];
+    document.querySelectorAll('.quick .qc').forEach(function(q){ idx.push({ topic:'home', route:'#home', title:gsClean(q.textContent.replace(/Copy password/, '')), text:'' }); });
+    document.querySelectorAll('main > section[data-section]').forEach(function(s){
+      if (s.hidden) return;
+      var topic = s.id === 'welcome' ? 'home' : s.id, title = s.id === 'welcome' ? 'Hub' : gsTitle(s.id);
+      idx.push({ topic:topic, route:'#' + (topic === 'home' ? 'home' : topic), title:title, text:gsClean((s.querySelector('.lead') || {}).textContent || ''), top:true });
+      s.querySelectorAll('details, .card, .rule, .pick, .checklist label, .contact-row').forEach(function(b){
+        if (b.closest('.tw-evbox, #tpOut, .tc-form') || (b.classList.contains('card') && b.querySelector('details, .card'))) return;
+        var h = b.querySelector('summary, h3, b'), t = h ? gsClean(h.textContent) : '', body = gsClean(b.textContent).replace(t, '').trim();
+        if (!t && !body) return;
+        idx.push({ topic:topic, route:'#' + topic + (t && topic !== 'home' ? '/' + gsSlug(t) : ''), title:t || title, text:body.slice(0, 400), sec:title });
+      });
+    });
+    return idx;
+  }
+  function gsSearchRun(q){
+    var res = $('gsRes'); q = String(q || '').trim().toLowerCase();
+    if (!q) { res.innerHTML = '<p class="gs-hint">Try <button type="button" data-gs-try>hot tub</button> <button type="button" data-gs-try>trash</button> <button type="button" data-gs-try>Wi-Fi</button> <button type="button" data-gs-try>check-out</button> <button type="button" data-gs-try>vet</button></p>'; return; }
+    var words = q.split(/\s+/), hits = gsIndex().map(function(it){
+      var tl = it.title.toLowerCase(), hay = tl + ' ' + it.text.toLowerCase() + ' ' + (it.sec || '').toLowerCase();
+      if (!words.every(function(w){ return hay.indexOf(w) !== -1 || hay.indexOf(w.replace(/-/g, ' ')) !== -1 || hay.replace(/-/g, '').indexOf(w.replace(/-/g, '')) !== -1; })) return null;
+      return { it:it, score:(words.every(function(w){ return tl.indexOf(w) !== -1; }) ? 10 : 0) + (it.top ? 3 : 0) - it.text.length / 1000 };
+    }).filter(Boolean).sort(function(a, b){ return b.score - a.score; }).slice(0, 12);
+    if (!hits.length) { res.innerHTML = '<p class="gs-hint">Nothing found for "' + gsEsc(q) + '". <a href="#get-help" data-gs-link>Ask your hosts</a></p>'; return; }
+    res.innerHTML = hits.map(function(h){
+      var it = h.it, i = it.text.toLowerCase().indexOf(words[0]), snip = it.text ? (i > 40 ? '…' + it.text.slice(i - 30, i + 90) : it.text.slice(0, 120)) : '';
+      var mark = gsEsc(snip).replace(new RegExp('(' + words.map(function(w){ return w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')', 'ig'), '<mark>$1</mark>');
+      return '<a href="' + gsEsc(it.route) + '" data-gs-link data-gs-close><span class="gs-bub">' + gi(it.topic === 'home' ? 'house' : (GS_ICON_OF[it.topic] || 'info'), 18) + '</span><span class="gs-rt"><b>' + gsEsc(it.title) + '</b><small>' + (it.sec && it.sec !== it.title ? '<i>' + gsEsc(it.sec) + '</i> · ' : '') + mark + '</small></span></a>';
+    }).join('');
+  }
+
+  /* ---------- clicks ---------- */
+  function gsClick(e){
+    var t = e.target, b;
+    if ((b = t.closest('[data-gs-search]'))) { gsSearchOpen(); return; }
+    if ((b = t.closest('[data-gs-try]'))) { $('gsQ').value = b.textContent; gsSearchRun(b.textContent); return; }
+    if (t.closest('.gs-search') && (t.closest('[data-gs-close]') || t === document.querySelector('.gs-search'))) { gsSearchClose(); if (!t.closest('a')) return; }
+    if ((b = t.closest('[data-gs-copy]'))) { copy(b.getAttribute('data-gs-copy'), b); return; }
+    if ((b = t.closest('[data-gs-ev]'))) { var ev = evById(b.getAttribute('data-gs-ev')); if (ev) evDialog(ev, b.getAttribute('data-iso'), b.getAttribute('data-time') || null); return; }
+    if ((b = t.closest('[data-gs-plan]'))) { tp.type = b.getAttribute('data-gs-plan'); tpRender(); }
+    if ((b = t.closest('[data-gs-dates]'))) { var s = gsStay() || {}; $('gsFrom').value = s.from || ''; $('gsTo').value = s.to || ''; $('gsDNote').hidden = s.src !== 'host'; var d = $('gsDates'); if (d.showModal) d.showModal(); else d.setAttribute('open', ''); return; }
+    if (t.closest('[data-gs-dates-save]') || t.closest('[data-gs-dates-clear]')) {
+      var clear = !!t.closest('[data-gs-dates-clear]'), from = $('gsFrom').value, to = $('gsTo').value;
+      if (!clear && to && from && to < from) { var x = from; from = to; to = x; }
+      var lk = (gsRead() || GS.mem || {}).link;
+      if (clear || !from) gsWrite(lk ? { link: lk } : null); else gsWrite({ from: from, to: to || '', src: 'guest', link: lk });
+      var dl = $('gsDates'); if (dl.close) dl.close(); else dl.removeAttribute('open');
+      tp.picked = false; gsRenderHome(); tpRender(); return;   // the planner follows the new stay length
+    }
+    if (t === $('gsDates')) { $('gsDates').close(); return; }
+    // Re-tapping the current link (e.g. Home while on Home) still resets the view
+    if ((b = t.closest('a[data-gs-link]')) && b.getAttribute('href') === location.hash) { e.preventDefault(); gsRoute(); }
+  }
+
+  // Re-draw after the Customize panel, hub data, events, plans or forecast change
+  function gsRefresh(){
+    gsInit(); if (!GS.ready) return;
+    if (GS.first) { gsRoute(); return; }
+    if (GS.topic && !gsAvail(GS.topic)) { location.hash = '#' + gsArea(GS.area).route; return; }
+    if (!GS.topic) { if (GS.area === 'home') gsRenderHome(); else gsRenderArea(gsArea(GS.area)); }
+    gsSideNav(); gsToc(GS.topic);
+  }
+  function gsData(){ if (!GS.ready || GS.first) return; document.querySelectorAll('.tw-d .e').forEach(function(e){ var d = WX && WX[[].indexOf.call(e.closest('.tw-fc').children, e.parentNode)]; if (d) e.innerHTML = gi(GS_WX(d.code), 24); }); if (!GS.topic) { if (GS.area === 'home') gsRenderHome(); else gsRenderArea(gsArea(GS.area)); } gsSideNav(); }
+
+
+  /* =========================================================
+     SIGNATURE LOOK (v1.4): painted scene per theme and season, property crest, section dividers,
+     and motion tied to the real forecast (snow, rain) and season (fireflies, falling leaves).
+     Paid add-on (PRICING.signature, one-time; included in Open). Seasonal scenes: Kept Current and Open;
+     one-time guides keep the season they were made in (GUIDE_CONFIG.sigSeason).
+     All art is drawn here in code: no image files, original artwork, recolors with the theme.
+     Scenes are drawn on a wide 800x260 canvas so phones show the middle and computers show it all.
+     Static art and moving parts are separate layers so phones don't repaint the painted filters.
+     ========================================================= */
+  var SG_SEASONS = ['winter','winter','spring','spring','spring','summer','summer','summer','fall','fall','fall','winter'];
+  var SG = { cache: {}, preview: SG_PREVIEW_Q };
+  function sgOn(){ return !!(state.signature || state.plan === 'open'); }
+  function sgSeason(){
+    if (showCfg && SG_SEASONS.indexOf(SG.preview) !== -1) return SG.preview;   // sample only: the Customize panel's season preview
+    if (state.plan === 'kept' || state.plan === 'open') return SG_SEASONS[new Date().getMonth()];
+    return SG_SEASONS.indexOf(GUIDE_CONFIG.sigSeason) !== -1 ? GUIDE_CONFIG.sigSeason : SG_SEASONS[new Date().getMonth()];
+  }
+  function sgR(seed){ var x = seed; return function(){ x = (x * 9301 + 49297) % 233280; return x / 233280; }; }
+  function sgRidge(y, amp, seed, w, x0){ var r = sgR(seed), d = 'M' + (x0 || 0) + ' ' + y, x = x0 || 0; w = w || 800; while (x < w) { x += 22 + r() * 34; d += ' L' + x.toFixed(0) + ' ' + (y - r() * amp).toFixed(0); } return d + ' L' + w + ' 300 L' + (x0 || 0) + ' 300Z'; }
+  function sgPines(y, n, seed, col, h, w, snow, x0){
+    var r = sgR(seed), out = ''; w = w || 800; x0 = x0 || 0;
+    for (var i = 0; i < n; i++) { var x = x0 + (i + r() * .8) * (w / n), hh = h * (.6 + r() * .6), b = y + r() * 6;
+      out += '<path d="M' + x.toFixed(1) + ' ' + (b - hh).toFixed(1) + 'L' + (x - hh * .32).toFixed(1) + ' ' + b.toFixed(1) + 'L' + (x + hh * .32).toFixed(1) + ' ' + b.toFixed(1) + 'Z" fill="' + col + '"/>';
+      if (snow) out += '<path d="M' + x.toFixed(1) + ' ' + (b - hh).toFixed(1) + 'L' + (x - hh * .12).toFixed(1) + ' ' + (b - hh * .62).toFixed(1) + 'L' + (x + hh * .12).toFixed(1) + ' ' + (b - hh * .62).toFixed(1) + 'Z" fill="' + snow + '"/>'; }
+    return out;
+  }
+  function sgBlobs(y, n, seed, cols, rad, w, x0){ var r = sgR(seed), out = ''; w = w || 800; x0 = x0 || 0;
+    for (var i = 0; i < n; i++) out += '<circle cx="' + (x0 + r() * w).toFixed(0) + '" cy="' + (y + r() * 16).toFixed(0) + '" r="' + (rad * (.6 + r() * .7)).toFixed(1) + '" fill="' + cols[i % cols.length] + '"/>';
+    return out; }
+  function sgGrad(id, stops, horiz){ return '<linearGradient id="' + id + '" x1="0" y1="0" x2="' + (horiz ? 1 : 0) + '" y2="' + (horiz ? 0 : 1) + '">' + stops.map(function(c, i){ return '<stop offset="' + (i / (stops.length - 1)).toFixed(2) + '" stop-color="' + c + '"/>'; }).join('') + '</linearGradient>'; }
+  var W1 = ' filter="url(#sg-wc)"', W2 = ' filter="url(#sg-wc2)"';
+  // Shared season looks for land and trees
+  var SG_F = {
+    winter:{ sky:['#b9cde0','#e8eef5','#f4f1ea'], far:'#a9bccf', mid:'#7d97ae', tree:'#3f5b6e', leaf:['#6f8798'], ground:'#eef3f7', snow:'#ffffff', water:['#dbe7f1','#a8c0d4'], glint:'#ffffff' },
+    spring:{ sky:['#bfe0d6','#f6efe0','#f4dce3'], far:'#a7c7b2', mid:'#7fb27c', tree:'#4f8a52', leaf:['#8cc47a','#a7d38f'], bloom:'#f2a7bd', ground:'#9cc98a', water:['#5aa5a4','#2f6f7e'], glint:'#fff1c8' },
+    summer:{ sky:['#9fd0d2','#f3dfc0','#f6c98f'], far:'#8fb3b9', mid:'#4f8a7f', tree:'#2c5a4b', leaf:['#4f8a5a','#3f7a4c'], ground:'#6fa565', water:['#3f8f90','#1f5068'], glint:'#ffe3a3' },
+    fall:{ sky:['#c9d8c8','#f5d9b2','#f2b88a'], far:'#b9a38a', mid:'#c46a2f', tree:'#3c5a40', leaf:['#d9802e','#c9472a','#e0a63a'], ground:'#b9a06a', water:['#4c7d82','#24485a'], glint:'#ffd08a' }
+  };
+  function sgSky(id, F){ return '<defs>' + sgGrad(id + 's', F.sky) + sgGrad(id + 'w', F.water) + '</defs><rect width="800" height="260" fill="url(#' + id + 's)"/>'
+    + sgBlobs(40, 7, 17, ['#ffffff'], 60, 800).replace(/<circle /g, '<ellipse ry="14" ').replace(/ r="/g, ' rx="').replace(/fill="#ffffff"/g, 'fill="#ffffff" opacity=".28"' + W1); }
+  function sgLake(id, F, y){ return '<rect x="-10" y="' + y + '" width="820" height="' + (270 - y) + '" fill="url(#' + id + 'w)"' + W1 + '/>'; }
+  function sgGlints(F, cx, y, n){ var r = sgR(3), m = ''; for (var i = 0; i < n; i++) { var w = 18 + r() * 44; m += '<rect class="sg-shim" style="animation-delay:' + (i * .35).toFixed(2) + 's" x="' + (cx - w / 2 + (r() - .5) * 40).toFixed(0) + '" y="' + (y + i * 8) + '" width="' + w.toFixed(0) + '" height="2" rx="1" fill="' + F.glint + '"/>'; } return m; }
+
+  var SG_SCENES = {
+    lakeside: function(S, F){
+      var b = sgSky('lk', F) + '<circle cx="540" cy="126" r="22" fill="#ffd98a" opacity=".85"' + W2 + '/>'
+        + '<path d="' + sgRidge(150, 46, 3) + '" fill="' + F.far + '" opacity=".78"' + W1 + '/>'
+        + '<path d="' + sgRidge(162, 28, 8) + '" fill="' + F.mid + '" opacity=".85"' + W1 + '/>'
+        + '<g' + W2 + '>' + sgPines(176, 46, 5, F.tree, 34, 800, F.snow) + (F.bloom ? sgBlobs(150, 20, 3, [F.bloom], 5) : '') + (S === 'fall' ? sgBlobs(146, 30, 13, F.leaf, 8) : '') + '</g>'
+        + sgLake('lk', F, 180)
+        + (S === 'winter' ? '<path d="M120 212L220 206M360 236L470 228M560 250L690 244" stroke="#fff" stroke-width="1.5" opacity=".6"/>'
+          : '<g' + W2 + '><rect x="250" y="190" width="80" height="5" fill="#6b4a33"/><rect x="258" y="190" width="3" height="18" fill="#5a3d29"/><rect x="320" y="190" width="3" height="18" fill="#5a3d29"/></g>');
+      var m = sgGlints(F, 540, 188, 9) + (S === 'winter' ? '' : '<g class="sg-bob"><path d="M372 212Q398 221 428 212Q400 216 372 212Z" fill="#b5532e"/></g><ellipse class="sg-rip" cx="400" cy="216" rx="34" ry="4" fill="none" stroke="#fff" stroke-opacity=".7"/><ellipse class="sg-rip" style="animation-delay:2s" cx="400" cy="216" rx="34" ry="4" fill="none" stroke="#fff" stroke-opacity=".7"/>')
+        + '<g class="sg-drift" opacity=".55"><ellipse cx="120" cy="66" rx="50" ry="10" fill="#fff"/><ellipse cx="160" cy="58" rx="32" ry="8" fill="#fff"/></g>';
+      return [b, m];
+    },
+    pine: function(S, F){
+      var tones = { winter:['#cfdbe5','#b3c5d4','#93abbf','#6f8aa1','#4a6378'], spring:['#d5e6cf','#b5d3a8','#8fbb83','#6a9c62','#467a45'], summer:['#c9dccc','#9fc3a6','#73a17f','#4c7c5c','#2c5a40'], fall:['#e8d6bd','#d9b48a','#c48a55','#9a5a33','#5e3a24'] }[S];
+      var b = sgSky('pn', F);
+      tones.forEach(function(c, i){ b += '<path d="' + sgRidge(110 + i * 26, 46 - i * 5, 30 + i * 7) + '" fill="' + c + '"' + W1 + '/>'; if (i === 2) b += '<rect x="0" y="150" width="800" height="22" fill="#fff" opacity=".35" filter="url(#sg-soft)"/>'; });
+      b += '<g' + W2 + '>' + sgPines(222, 40, 11, tones[4], 52, 800, F.snow) + sgPines(252, 30, 19, '#20352a', 70, 800, F.snow) + (S === 'fall' ? sgBlobs(206, 26, 7, F.leaf, 9) : '') + '</g>';
+      var m = '<g class="sg-drift" opacity=".5"><rect x="0" y="176" width="260" height="10" rx="5" fill="#fff" filter="url(#sg-soft)"/></g>'
+        + '<g class="sg-glide"><path d="M0 0q8-7 16 0q8-7 16 0" fill="none" stroke="#2a2a2a" stroke-width="2.2" stroke-linecap="round" transform="translate(470 58)"/></g>';
+      return [b, m];
+    },
+    simple: function(S, F){
+      var ink = '#1c1c1c', ac = '#2563eb';
+      var motif = { winter:'<path d="M0-12V12M-10.4-6L10.4 6M10.4-6L-10.4 6" stroke="' + ac + '" stroke-width="2" stroke-linecap="round"/>',
+        spring:'<g fill="none" stroke="' + ac + '" stroke-width="2"><circle r="3"/><circle cx="0" cy="-8" r="5"/><circle cx="7.6" cy="-2.5" r="5"/><circle cx="4.7" cy="6.5" r="5"/><circle cx="-4.7" cy="6.5" r="5"/><circle cx="-7.6" cy="-2.5" r="5"/></g>',
+        summer:'<g stroke="' + ac + '" stroke-width="2" stroke-linecap="round"><path d="M0-15V-10M0 10V15M-15 0H-10M10 0H15M-10.6-10.6l3.5 3.5M7.1 7.1l3.5 3.5M10.6-10.6l-3.5 3.5M-7.1 7.1l-3.5 3.5"/></g>',
+        fall:'<path d="M0 12C-10 4-10-8 0-14C10-8 10 4 0 12ZM0 12V-10" fill="none" stroke="' + ac + '" stroke-width="2" stroke-linejoin="round"/>' }[S];
+      var b = '<rect width="800" height="260" fill="#ffffff"/>'
+        + '<path d="M0 182L150 120L230 150L340 80L430 150L500 112L610 168L700 132L800 170" fill="none" stroke="' + ink + '" stroke-width="2.2" stroke-linejoin="round"/>'
+        + (S === 'winter' ? '<path d="M318 92L340 80L362 96M484 120L500 112L518 122" fill="none" stroke="' + ink + '" stroke-width="2.2"/>' : '')
+        + '<circle cx="560" cy="86" r="26" fill="none" stroke="' + ac + '" stroke-width="2.2"/><g transform="translate(560 86)">' + motif + '</g>'
+        + '<path d="M0 200H800" stroke="' + ink + '" stroke-width="1.6"/>';
+      var m = '<path class="sg-shim" d="M330 218H470M370 230H430" stroke="' + ac + '" stroke-width="1.6" stroke-linecap="round"/>'
+        + '<g class="sg-bob"><path d="M380 196L420 196L412 204L388 204Z M400 196V176L414 194" fill="none" stroke="' + ink + '" stroke-width="1.8" stroke-linejoin="round"/></g>';
+      return [b, m];
+    },
+    rustic: function(S, F){
+      var b = sgSky('ru', F) + '<path d="' + sgRidge(150, 40, 41) + '" fill="' + F.far + '" opacity=".8"' + W1 + '/>'
+        + '<path d="M0 205Q200 175 400 190T800 180V270H0Z" fill="' + F.ground + '"' + W1 + '/>'
+        + '<g' + W2 + '>' + sgPines(200, 14, 23, F.tree, 70, 300, F.snow) + sgPines(196, 14, 29, F.tree, 70, 300, F.snow, 500) + (S !== 'winter' ? sgBlobs(170, 10, 5, F.leaf, 16, 200, 270) : '') + '</g>'
+        // cabin
+        + '<g' + W2 + '><rect x="340" y="168" width="120" height="58" fill="#7a4a2a"/>'
+        + [0,1,2,3,4].map(function(i){ return '<rect x="336" y="' + (170 + i * 11) + '" width="128" height="8" rx="4" fill="#8f5a34"/>'; }).join('')
+        + '<path d="M326 170L400 124L474 170Z" fill="' + (S === 'winter' ? '#ffffff' : '#4a2c1a') + '"/><rect x="430" y="126" width="14" height="30" fill="#5a3d29"/>'
+        + '<rect x="388" y="194" width="22" height="32" fill="#3d2416"/></g>'
+        + '<rect x="352" y="188" width="20" height="16" fill="#ffcf7a"/><rect x="428" y="188" width="20" height="16" fill="#ffcf7a"/>'
+        + '<g' + W2 + '>' + [0,1,2].map(function(r){ return [0,1,2,3].map(function(c){ return c + r > 4 ? '' : '<circle cx="' + (486 + c * 11 + r * 5.5) + '" cy="' + (222 - r * 10) + '" r="5.5" fill="#b07a4a" stroke="#6b4a33" stroke-width="1.5"/>'; }).join(''); }).join('') + '</g>'
+        + (S === 'winter' ? '<path d="M0 230Q400 214 800 226V270H0Z" fill="#ffffff"' + W1 + '/>' : '');
+      var m = '<g class="sg-smoke"><circle cx="437" cy="112" r="6" fill="#e9e4dc" opacity=".7"/><circle cx="444" cy="96" r="8" fill="#e9e4dc" opacity=".5"/><circle cx="452" cy="76" r="10" fill="#e9e4dc" opacity=".35"/></g>'
+        + '<rect class="sg-glow" x="352" y="188" width="20" height="16" fill="#ffe2a0"/><rect class="sg-glow" style="animation-delay:1.3s" x="428" y="188" width="20" height="16" fill="#ffe2a0"/>';
+      return [b, m];
+    },
+    chalet: function(S, F){
+      var snowy = S === 'winter', r = sgR(21), stars = '';
+      for (var i = 0; i < 80; i++) stars += '<circle' + (i % 5 ? '' : ' class="sg-twinkle" style="animation-delay:' + (r() * 4).toFixed(1) + 's"') + ' cx="' + (r() * 800).toFixed(0) + '" cy="' + (r() * 120).toFixed(0) + '" r="' + (r() * 1.1 + .3).toFixed(2) + '" fill="#fff" opacity="' + (.4 + r() * .5).toFixed(2) + '"/>';
+      var b = '<defs>' + sgGrad('chs', ['#0a1420','#1c3550','#3b6a8c']) + '<radialGradient id="chm"><stop offset="0" stop-color="#fff8e0"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/></radialGradient></defs>'
+        + '<rect width="800" height="260" fill="url(#chs)"/>' + '<circle cx="560" cy="64" r="40" fill="url(#chm)" opacity=".6"/><circle cx="560" cy="64" r="15" fill="#fbf3dc"' + W2 + '/>'
+        + '<path d="M0 190L120 120L200 150L300 92L400 60L480 132L560 98L660 150L740 116L800 150V300H0Z" fill="' + (snowy ? '#cfe0ee' : '#5c7d99') + '"' + W1 + '/>'
+        + '<path d="M300 92L330 120L318 128L360 118L400 60L430 100L418 108L480 132" fill="none" stroke="#eef4f9" stroke-width="' + (snowy ? 0 : 6) + '"' + W2 + '/>'
+        + '<path d="' + sgRidge(206, 22, 31) + '" fill="' + (snowy ? '#eaf2f8' : '#2b4a3e') + '"' + W1 + '/>'
+        + '<g' + W2 + '>' + sgPines(214, 40, 9, '#14293b', 48, 800, snowy ? '#f4f8fb' : null) + '</g>'
+        + '<g' + W2 + '><path d="M362 228L400 200L438 228Z" fill="' + (snowy ? '#eef4f9' : '#5a3d29') + '"/><rect x="368" y="226" width="64" height="32" fill="#3b2a20"/><rect x="394" y="238" width="11" height="20" fill="#22160f"/></g>'
+        + '<rect x="374" y="232" width="10" height="10" fill="#ffd38a"/><rect x="416" y="232" width="10" height="10" fill="#ffd38a"/>'
+        + '<path d="M-10 250H810V270H-10Z" fill="' + (snowy ? '#f4f8fb' : '#1f3a30') + '"' + W1 + '/>';
+      var m = stars.replace(/<circle cx[^>]*\/>/g, '') + '<circle class="sg-glow" cx="379" cy="237" r="16" fill="#ffcf7a" opacity=".35" filter="url(#sg-soft)"/><circle class="sg-glow" style="animation-delay:1.2s" cx="421" cy="237" r="16" fill="#ffcf7a" opacity=".35" filter="url(#sg-soft)"/>';
+      b = b.replace('<rect width="800" height="260" fill="url(#chs)"/>', '<rect width="800" height="260" fill="url(#chs)"/>' + stars.replace(/<circle class="sg-twinkle"[^>]*\/>/g, ''));
+      return [b, m];
+    },
+    groove: function(S, F){
+      var C = { summer:['#fde6bf','#f7cf8a','#ffd166','#e9762b','#e9a924','#d9601f','#a8431a','#7a3410'],
+        fall:['#f6dcb4','#eec48a','#f2b04a','#c96a24','#c9852b','#a8431a','#7a3410','#4f2410'],
+        winter:['#e3efe9','#c9e2dc','#ffd166','#e9a924','#7fb6b0','#3f8f8a','#e9a924','#7a3410'],
+        spring:['#fde8e4','#f7cdc6','#ffd166','#f28c6b','#f2a7bd','#e9a924','#8cc47a','#4f8a52'] }[S];
+      var rays = ''; for (var i = 0; i < 28; i++) { var a = i * (360 / 28) * Math.PI / 180, a2 = (i + .5) * (360 / 28) * Math.PI / 180;
+        rays += '<path d="M400 168L' + (400 + Math.cos(a) * 600).toFixed(0) + ' ' + (168 + Math.sin(a) * 600).toFixed(0) + 'L' + (400 + Math.cos(a2) * 600).toFixed(0) + ' ' + (168 + Math.sin(a2) * 600).toFixed(0) + 'Z" fill="' + C[1] + '" opacity=".6"/>'; }
+      var b = '<rect width="800" height="260" fill="' + C[0] + '"/>';
+      var sun = '<defs><clipPath id="sgsun"><circle cx="400" cy="150" r="64"/></clipPath>' + sgGrad('sgsg', [C[2], C[3]]) + '</defs><g clip-path="url(#sgsun)"' + W2 + '><rect x="330" y="80" width="140" height="140" fill="url(#sgsg)"/>';
+      for (var k = 0; k < 5; k++) sun += '<rect x="330" y="' + (160 + k * 11) + '" width="140" height="' + (3 + k * 1.4).toFixed(1) + '" fill="' + C[0] + '"/>';
+      sun += '</g>';
+      var m = '<g class="sg-spin" style="transform-origin:400px 168px">' + rays + '</g>' + sun;
+      [4,5,6,7].forEach(function(ci, k){ var y = 184 + k * 20, d = 'M-40 ' + y; for (var x = -40; x <= 860; x += 60) d += ' q30 ' + (k % 2 ? -14 : 14) + ' 60 0';
+        m += '<g class="sg-sway" style="animation-delay:' + (k * .6) + 's;animation-duration:' + (5 + k) + 's"><path d="' + d + ' L860 300 L-40 300Z" fill="' + C[ci] + '"/></g>'; });
+      return [b, m];
+    },
+    modern: function(S, F){
+      var ac = { winter:'#3b5bdb', spring:'#2f9e44', summer:'#e03131', fall:'#e8590c' }[S];
+      var b = '<rect width="800" height="260" fill="#ffffff"/>'
+        + '<path d="M180 200L300 70L420 200Z" fill="#0d0d0d"/><path d="M340 200L470 100L600 200Z" fill="#3b5bdb"/><path d="M520 200L610 130L700 200Z" fill="#0d0d0d" opacity=".85"/>'
+        + (S === 'winter' ? '<path d="M300 70L334 107L266 107Z" fill="#fff"/><path d="M470 100L504 126L436 126Z" fill="#fff"/>' : '')
+        + '<rect x="0" y="200" width="800" height="60" fill="#0d0d0d"/>' + [0,1,2,3].map(function(i){ return '<rect x="' + (220 + i * 40) + '" y="' + (214 + i * 10) + '" width="' + (360 - i * 80) + '" height="3" fill="#fff" opacity=".7"/>'; }).join('')
+        + '<rect x="120" y="40" width="10" height="160" fill="' + ac + '"/>';
+      var m = '<g class="sg-float"><circle cx="560" cy="72" r="34" fill="' + ac + '"/></g><g class="sg-spin" style="transform-origin:560px 72px"><circle cx="560" cy="72" r="48" fill="none" stroke="#0d0d0d" stroke-width="2" stroke-dasharray="4 10"/></g>';
+      return [b, m];
+    },
+    contemporary: function(S, F){
+      var C = { winter:['#f3efe9','#c9d3d6','#8fa3a8','#9c6b4a'], spring:['#faf3ec','#c7d8c2','#7f9d84','#c98b6a'], summer:['#faf1e6','#b9cfb6','#5a7865','#9c6b4a'], fall:['#f8ede2','#e2c4a3','#b47a52','#7a4a32'] }[S];
+      var b = '<rect width="800" height="260" fill="' + C[0] + '"/>'
+        + '<g transform="translate(400 210)">' + [96,72,48].map(function(r, i){ return '<path d="M-' + r + ' 0A' + r + ' ' + r + ' 0 0 1 ' + r + ' 0Z" fill="' + [C[3],'#e8c9a8',C[3]][i] + '" opacity="' + [1,.9,.75][i] + '"/>'; }).join('') + '</g>'
+        + '<path d="M-20 214Q140 150 300 206T620 196T820 200V270H-20Z" fill="' + C[1] + '"' + W2 + '/>'
+        + '<path d="M-20 236Q200 196 420 228T820 222V270H-20Z" fill="' + C[2] + '"' + W2 + '/>'
+        + '<g fill="none" stroke="' + C[2] + '" stroke-width="2"><path d="M140 140V206M140 160q-12-6-16-18M140 172q12-6 16-18"/><path d="M660 150V200M660 168q-10-5-14-15M660 180q10-5 14-15"/></g>';
+      var m = '<g class="sg-float"><circle cx="540" cy="80" r="18" fill="' + C[3] + '" opacity=".85"/></g><g class="sg-float" style="animation-delay:-3s"><ellipse cx="250" cy="70" rx="40" ry="10" fill="#fff" opacity=".7"/></g>';
+      return [b, m];
+    },
+    maryland: function(S, F){
+      var b = sgSky('md', F) + '<path d="' + sgRidge(150, 30, 51) + '" fill="' + F.far + '" opacity=".8"' + W1 + '/>'
+        + '<g' + W2 + '>' + sgPines(168, 40, 53, F.tree, 26, 800, F.snow) + '</g>' + sgLake('md', F, 170)
+        + '<g' + W2 + ' transform="translate(100 0)"><rect x="150" y="96" width="4" height="120" fill="#5a3d29"/><rect x="120" y="206" width="90" height="6" fill="#6b4a33"/></g>';
+      if (S === 'winter') b += '<path d="M-10 236Q400 220 810 232V270H-10Z" fill="#fff"' + W1 + '/>';
+      // Maryland-style pennant: gold/black quarters and red/white quarters
+      var flag = '<g transform="translate(100 0)"><g class="sg-flag" style="transform-origin:254px 100px"><rect x="154" y="98" width="40" height="26" fill="#1a1a1a"/>'
+        + [0,1,2].map(function(i){ return '<rect x="' + (156 + i * 6) + '" y="98" width="3" height="13" fill="#e8a820"/>'; }).join('')
+        + '<rect x="174" y="98" width="20" height="13" fill="#cf0a2c"/><rect x="182" y="98" width="4" height="13" fill="#fff"/><rect x="174" y="103" width="20" height="3" fill="#fff"/>'
+        + '<rect x="154" y="111" width="20" height="13" fill="#cf0a2c"/><rect x="162" y="111" width="4" height="13" fill="#fff"/><rect x="154" y="116" width="20" height="3" fill="#fff"/>'
+        + [0,1,2].map(function(i){ return '<rect x="' + (176 + i * 6) + '" y="111" width="3" height="13" fill="#e8a820"/>'; }).join('') + '</g></g>';
+      var boat = '<g class="sg-bob"><path d="M440 212L520 212L506 226L452 226Z" fill="#fafaf8"/><rect x="478" y="130" width="3" height="82" fill="#5a3d29"/>'
+        + '<path d="M482 134L482 206L530 206Z" fill="#1a1a1a"/><path d="M482 150L482 206L512 206Z" fill="#e8a820" opacity=".9"/><path d="M476 140L476 206L442 206Z" fill="#cf0a2c"/></g>';
+      var flowers = '';
+      if (S !== 'winter') { var r = sgR(61); for (var i = 0; i < 15; i++) { var x = 20 + i * 54 + r() * 20, y = 232 + r() * 14;
+        flowers += '<g class="sg-sway" style="animation-delay:' + (r() * 3).toFixed(1) + 's"><path d="M' + x.toFixed(0) + ' 262V' + y.toFixed(0) + '" stroke="#3f7a3a" stroke-width="2"/>'
+          + [0,1,2,3,4,5,6,7].map(function(p){ var a = p * Math.PI / 4; return '<ellipse cx="' + (x + Math.cos(a) * 10).toFixed(1) + '" cy="' + (y + Math.sin(a) * 10).toFixed(1) + '" rx="7" ry="3.3" transform="rotate(' + (p * 45) + ' ' + (x + Math.cos(a) * 10).toFixed(1) + ' ' + (y + Math.sin(a) * 10).toFixed(1) + ')" fill="' + (S === 'fall' ? '#d99a1e' : '#e8a820') + '"/>'; }).join('')
+          + '<circle cx="' + x.toFixed(0) + '" cy="' + y.toFixed(0) + '" r="5" fill="#3b2414"/></g>'; } }
+      return [b, sgGlints(F, 600, 186, 7) + flag + boat + flowers];
+    },
+    coastal: function(S, F){
+      var b = sgSky('co', F) + '<path d="M0 170Q200 160 400 166T800 164V200H0Z" fill="' + F.far + '" opacity=".6"' + W1 + '/>' + sgLake('co', F, 172)
+        + '<path d="M-10 236Q160 222 330 236T810 232V270H-10Z" fill="' + (S === 'winter' ? '#f4f1ea' : '#e9d9b6') + '"' + W1 + '/>'
+        + '<g' + W2 + '>' + [0,1,2,3,4].map(function(i){ return '<rect x="' + (90 + i * 26) + '" y="' + (196 + (i % 2) * 6) + '" width="9" height="44" rx="3" fill="#6b4a33"/>'; }).join('') + '<rect x="80" y="196" width="130" height="6" fill="#8a6a4a"/></g>';
+      var boat = function(x, s, c, d){ return '<g class="sg-bob" style="animation-delay:' + d + 's"><g transform="translate(' + x + ' 206) scale(' + s + ')"><path d="M-30 0L30 0L22 10L-22 10Z" fill="#fff"/><rect x="-1.5" y="-62" width="3" height="62" fill="#5a3d29"/><path d="M2-58L2-4L32-4Z" fill="' + c + '"/><path d="M-3-50L-3-4L-26-4Z" fill="#fff"/></g></g>'; };
+      var grass = ''; if (S !== 'winter') { var r = sgR(71); for (var i = 0; i < 26; i++) { var x = 560 + i * 9 + r() * 6; grass += '<path class="sg-sway" style="animation-delay:' + (r() * 3).toFixed(1) + 's" d="M' + x.toFixed(0) + ' 248q' + (r() * 10 - 5).toFixed(0) + ' -18 ' + (r() * 14 - 7).toFixed(0) + ' -34" fill="none" stroke="' + (S === 'fall' ? '#b8913f' : '#7c9a4a') + '" stroke-width="2"/>'; } }
+      var m = sgGlints(F, 420, 182, 6) + boat(380, 1, '#2290b0', 0) + boat(560, .7, '#e0a030', 1.4)
+        + '<g class="sg-glide"><path d="M0 0q7-6 14 0q7-6 14 0" fill="none" stroke="#33414a" stroke-width="2" stroke-linecap="round" transform="translate(300 70)"/></g>'
+        + '<g class="sg-bob" style="animation-delay:.7s"><path d="M700 214L708 190L716 214Z" fill="#cf3b2c"/><rect x="702" y="200" width="12" height="4" fill="#fff"/></g>' + grass;
+      return [b, m];
+    },
+    woodland: function(S, F){
+      var winter = S === 'winter';
+      var b = sgSky('wd', F) + '<path d="' + sgRidge(140, 34, 81) + '" fill="' + F.far + '" opacity=".75"' + W1 + '/>'
+        + '<g' + W2 + '>' + sgPines(176, 18, 83, F.tree, 70, 300, F.snow) + sgBlobs(150, 14, 85, F.leaf, 20, 260, 10) + '</g>'
+        + sgLake('wd', F, 186).replace('x="-10"', 'x="545"').replace('width="820"', 'width="275"')
+        + '<path d="M-10 200Q180 186 380 198T560 196Q580 230 540 270H-10Z" fill="' + F.ground + '"' + W1 + '/>'
+        + '<g' + W2 + '>' + sgBlobs(206, 12, 87, winter ? ['#e9f0f5','#d5e0e8'] : [F.leaf[0], F.tree], 12, 130, 20) + '</g>'
+        // tree stump for the squirrel
+        + '<g' + W2 + '><rect x="498" y="206" width="34" height="30" rx="4" fill="#8a5a34"/><ellipse cx="515" cy="206" rx="17" ry="5" fill="#c99a6a"/></g>';
+      // bear cub peeking from the bushes (away for the winter)
+      var bear = winter ? '' : '<g class="sg-peek"><g transform="translate(222 198)"><circle cx="-13" cy="-15" r="7" fill="#2a2420"/><circle cx="13" cy="-15" r="7" fill="#2a2420"/><circle cx="-13" cy="-15" r="3.4" fill="#6b5a4a"/><circle cx="13" cy="-15" r="3.4" fill="#6b5a4a"/>'
+        + '<ellipse cx="0" cy="0" rx="20" ry="18" fill="#2a2420"/><ellipse cx="0" cy="7" rx="9" ry="7" fill="#c9a27a"/><ellipse cx="0" cy="3.6" rx="3.4" ry="2.4" fill="#1a1410"/><circle cx="-7.5" cy="-4" r="2.3" fill="#fff"/><circle cx="7.5" cy="-4" r="2.3" fill="#fff"/><circle cx="-7.2" cy="-4" r="1.3" fill="#111"/><circle cx="7.8" cy="-4" r="1.3" fill="#111"/></g></g>'
+        + '<g' + W2 + '>' + sgBlobs(208, 7, 89, [F.leaf[0], F.tree], 14, 70, 186) + '</g>';
+      // deer (facing left)
+      var deer = '<g transform="translate(300 236)"><g fill="#a8693a"><rect x="-22" y="-30" width="5" height="30" rx="2"/><rect x="-12" y="-30" width="5" height="30" rx="2"/><rect x="12" y="-30" width="5" height="30" rx="2"/><rect x="22" y="-30" width="5" height="30" rx="2"/>'
+        + '<ellipse cx="2" cy="-40" rx="28" ry="15"/><path d="M-18-48Q-24-58-24-64L-12-62Q-10-54-8-46Z"/></g>'
+        + '<g class="sg-ear"><ellipse cx="-15" cy="-77" rx="5" ry="10" transform="rotate(40 -15 -77)" fill="#a8693a"/><ellipse cx="-15" cy="-77" rx="2.4" ry="6.5" transform="rotate(40 -15 -77)" fill="#e8c9a8"/></g><ellipse cx="-35" cy="-79" rx="5" ry="10" transform="rotate(-40 -35 -79)" fill="#94592f"/>'
+        + '<circle cx="-25" cy="-68" r="11.5" fill="#a8693a"/><ellipse cx="-34" cy="-63" rx="7" ry="5.4" fill="#d9b48a"/><ellipse cx="-39" cy="-64" rx="2.6" ry="2" fill="#2a1a10"/><circle cx="-25" cy="-70" r="2.6" fill="#111"/><circle cx="-24.2" cy="-70.9" r=".9" fill="#fff"/>'
+        + '<ellipse cx="32" cy="-48" rx="5" ry="6" fill="#fff"/>' + (S === 'spring' || S === 'summer' ? '<g fill="#fff" opacity=".85"><circle cx="0" cy="-46" r="2"/><circle cx="10" cy="-44" r="2"/><circle cx="-8" cy="-42" r="1.8"/><circle cx="16" cy="-48" r="1.8"/></g>' : '') + '<ellipse cx="2" cy="-30" rx="24" ry="5" fill="#d9b48a" opacity=".6"/></g>';
+      // turkey
+      var turkey = '<g transform="translate(380 238)"><g' + W2 + '>' + ['#6b3a1e','#8a5a2a','#b07a3a','#6b3a1e','#8a5a2a'].map(function(c, i){ return '<ellipse cx="' + (8 + (i - 2) * 9) + '" cy="-40" rx="9" ry="26" transform="rotate(' + ((i - 2) * 22) + ' 8 -24)" fill="' + c + '"/>'; }).join('') + '</g>'
+        + '<g fill="#c99a3a"><rect x="-6" y="-14" width="3" height="14"/><rect x="5" y="-14" width="3" height="14"/></g><ellipse cx="0" cy="-24" rx="17" ry="14" fill="#4a2a18"/><path d="M-12-30Q-20-44-16-54" stroke="#4a2a18" stroke-width="6" fill="none" stroke-linecap="round"/>'
+        + '<circle cx="-16" cy="-56" r="6" fill="#7aa6c9"/><circle cx="-17.5" cy="-57.5" r="1.4" fill="#111"/><path d="M-22-56L-27-54L-22-52Z" fill="#e0a63a"/><path d="M-21-52q-2 6 1 9" stroke="#d64535" stroke-width="3" fill="none" stroke-linecap="round"/></g>';
+      // fox sitting
+      var fox = '<g transform="translate(450 238)"><g class="sg-tail" style="transform-origin:12px -6px"><path d="M10-4Q44-2 40-30Q36-12 14-12Z" fill="#d9692a"/><path d="M40-30Q44-20 36-14Q38-24 40-30Z" fill="#fff"/></g>'
+        + '<path d="M-16 0Q-18-30 0-40Q18-30 16 0Z" fill="#d9692a"/><path d="M-7 0Q-8-22 0-30Q8-22 7 0Z" fill="#fff"/>'
+        + '<path d="M-14-46L-12-62L-4-50Z" fill="#d9692a"/><path d="M14-46L12-62L4-50Z" fill="#d9692a"/><path d="M-11-49L-11-58L-6-51Z" fill="#3a2418"/><path d="M11-49L11-58L6-51Z" fill="#3a2418"/>'
+        + '<path d="M-15-44Q0-56 15-44Q12-30 0-26Q-12-30-15-44Z" fill="#d9692a"/><path d="M-12-38Q0-32 12-38Q8-28 0-26Q-8-28-12-38Z" fill="#fff"/><circle cx="0" cy="-28" r="2.2" fill="#1a1410"/><circle cx="-6" cy="-42" r="1.9" fill="#111"/><circle cx="6" cy="-42" r="1.9" fill="#111"/>'
+        + '<g fill="#3a2418"><ellipse cx="-7" cy="0" rx="4" ry="2.4"/><ellipse cx="7" cy="0" rx="4" ry="2.4"/></g></g>';
+      // squirrel on the stump
+      var squirrel = '<g transform="translate(516 204)"><g class="sg-tail" style="transform-origin:8px -6px;animation-duration:1.8s"><path d="M8-4Q30-4 26-26Q22-40 10-34Q20-28 16-18Q12-10 6-10Z" fill="#8a6a4a"/></g>'
+        + '<ellipse cx="0" cy="-10" rx="8" ry="10" fill="#9a7654"/><ellipse cx="-1" cy="-7" rx="4" ry="6" fill="#e9d5b5"/><circle cx="-4" cy="-22" r="6.5" fill="#9a7654"/><path d="M-6-27L-5-33L-2-28Z" fill="#9a7654"/><circle cx="-6.5" cy="-23" r="1.4" fill="#111"/>'
+        + '<circle cx="-7" cy="-12" r="3.2" fill="#7a4a2a"/><path d="M-9-15h4" stroke="#5a3a22" stroke-width="1.4"/></g>';
+      // trout jumping in the lake (lake frozen in winter)
+      var fish = winter ? '<path d="M560 214L700 208M580 236L760 230" stroke="#fff" stroke-width="1.5" opacity=".7"/>'
+        : '<g class="sg-jump"><g transform="translate(588 212) rotate(-28)"><path d="M-20 0Q-6-10 12-4L22-12L20 0L22 12L12 4Q-6 10-20 0Z" fill="#7f9a6a"/><path d="M-16 1Q-2 6 12 3" stroke="#e58a8a" stroke-width="2.4" fill="none"/><g fill="#3a4a2a"><circle cx="-6" cy="-3" r="1"/><circle cx="0" cy="-4" r="1"/><circle cx="5" cy="-2" r="1"/></g><circle cx="-14" cy="-1" r="1.4" fill="#111"/></g></g>'
+          + '<ellipse class="sg-rip" cx="588" cy="226" rx="26" ry="3.5" fill="none" stroke="#fff" stroke-opacity=".75"/>';
+      var snowLine = winter ? '<path d="M-10 238Q300 226 545 236V270H-10Z" fill="#fff" opacity=".9"/>' : '';
+      return [b, bear + snowLine + deer + turkey + fox + squirrel + sgGlints(F, 690, 196, 4) + fish];
+    }
+  };
+
+  /* Crest: the property's name around a badge with the theme's emblem; colors come from the theme. */
+  var SG_EMBLEM = {
+    lakeside:'<path d="M-15 6L-6-8L0 0L6-11L15 6Z" class="sg-c-ac"/><path d="M-18 9q4.5-3 9 0t9 0t9 0t9 0" class="sg-c-ln"/><path d="M-14 15q4.5-3 9 0t9 0t9 0" class="sg-c-ln" opacity=".6"/>',
+    pine:'<path d="M0-18L-11 0H-5L-13 12H13L5 0H11Z" class="sg-c-ac"/><rect x="-2" y="12" width="4" height="6" class="sg-c-ink"/>',
+    simple:'<circle cx="7" cy="-7" r="5" class="sg-c-ln"/><path d="M-16 10L-5-6L3 4L8-2L16 10Z" class="sg-c-ln"/>',
+    rustic:'<path d="M-14 0L0-13L14 0Z" class="sg-c-ac"/><rect x="-10" y="0" width="20" height="13" class="sg-c-ink"/><rect x="-3" y="5" width="6" height="8" class="sg-c-bgf"/><rect x="6" y="-12" width="4" height="8" class="sg-c-ink"/>',
+    chalet:'<g class="sg-c-ln2"><path d="M0-16V16M-13.9-8L13.9 8M13.9-8L-13.9 8"/><path d="M-4-12.5L0-9L4-12.5M-4 12.5L0 9L4 12.5"/></g>',
+    groove:'<circle r="13" class="sg-c-gold"/><rect x="-13" y="2" width="26" height="2.4" class="sg-c-bgf"/><rect x="-13" y="7" width="26" height="3" class="sg-c-bgf"/>',
+    modern:'<circle cx="6" cy="-6" r="7" class="sg-c-ac"/><path d="M-15 12L-3-10L9 12Z" class="sg-c-ink"/>',
+    contemporary:'<path d="M-14 12A14 14 0 0 1 14 12Z" class="sg-c-ac"/><path d="M-8 12A8 8 0 0 1 8 12Z" class="sg-c-gold"/><circle cx="0" cy="-10" r="3.5" class="sg-c-ink"/>',
+    maryland:'<g>' + [0,1,2,3,4,5,6,7].map(function(p){ return '<ellipse cx="0" cy="-9" rx="3.4" ry="6.5" transform="rotate(' + (p * 45) + ')" class="sg-c-gold"/>'; }).join('') + '<circle r="4.6" class="sg-c-ink"/></g>',
+    coastal:'<path d="M-14 8L14 8L10 13L-10 13Z" class="sg-c-ink"/><path d="M1-16L1 6L15 6Z" class="sg-c-ac"/><path d="M-2-11L-2 6L-13 6Z" class="sg-c-gold"/>',
+    woodland:'<path d="M-15-14L-6-4L0-8L6-4L15-14L12 4Q6 14 0 15Q-6 14-12 4Z" class="sg-c-ac"/><path d="M-6 6Q0 10 6 6Q3 13 0 14Q-3 13-6 6Z" class="sg-c-bgf"/><circle cx="-5.5" cy="-1" r="1.8" class="sg-c-ink"/><circle cx="5.5" cy="-1" r="1.8" class="sg-c-ink"/><circle cx="0" cy="12" r="1.8" class="sg-c-ink"/>'
+  };
+  function sgCrest(size){
+    var name = String(GS && GS.name || document.title.split(/\s[–-]\s/)[0] || 'Our place').toUpperCase().replace(/'/g, '’');
+    var cr = GUIDE_CONFIG.crest || {}, low = ((cr.est ? 'EST. ' + cr.est + ' · ' : '') + (cr.place || 'Deep Creek Lake')).toUpperCase();
+    var fs = Math.max(5.4, Math.min(8.4, 132 / (name.length * .74))), fs2 = Math.max(5, Math.min(7, 140 / (low.length * .72)));
+    var id = 'sgc' + (++SG.n || (SG.n = 1));
+    return '<svg class="sg-crest" viewBox="0 0 120 120" width="' + size + '" height="' + size + '" role="img" aria-label="' + _hesc(name) + '"><defs><path id="' + id + 't" d="M60 60m-41 0a41 41 0 1 1 82 0"/><path id="' + id + 'b" d="M60 60m-47 0a47 47 0 0 0 94 0"/></defs>'
+      + '<circle cx="60" cy="60" r="57" class="sg-c-bgf"/><circle cx="60" cy="60" r="53" class="sg-c-ring" stroke-width="2"/><circle cx="60" cy="60" r="31" class="sg-c-ring" stroke-width="1.2" opacity=".7"/>'
+      + '<text class="sg-c-txt" font-size="' + fs.toFixed(1) + '" font-weight="700" letter-spacing=".9"><textPath href="#' + id + 't" startOffset="50%" text-anchor="middle">' + _hesc(name) + '</textPath></text>'
+      + '<text class="sg-c-txt2" font-size="' + fs2.toFixed(1) + '" font-weight="700" letter-spacing="1.2"><textPath href="#' + id + 'b" startOffset="50%" text-anchor="middle">' + _hesc(low) + '</textPath></text>'
+      + '<g transform="translate(60 60)">' + (SG_EMBLEM[state.theme] || SG_EMBLEM.lakeside) + '</g><circle cx="19" cy="60" r="1.8" class="sg-c-dot"/><circle cx="101" cy="60" r="1.8" class="sg-c-dot"/></svg>';
+  }
+  /* Small decoration placed before section headings */
+  function sgDivider(){
+    var t = state.theme;
+    var d = { lakeside:'<path d="M0 16q20-8 40 0t40 0t40 0M210 16q20-8 40 0t40 0t40 0" class="sg-d-ln"/><g transform="translate(165 13)"><path d="M-16 4Q-6-2 4 2Q10-6 15-3Q11 0 8 3Q-2 8-16 4Z" class="sg-d-ink"/></g>',
+      pine: sgPines(24, 22, 4, 'currentColor', 18, 330), simple:'<path d="M0 14H140M190 14H330" class="sg-d-ln"/><circle cx="165" cy="14" r="5" class="sg-d-ln"/>',
+      rustic:'<path d="M0 14H130M200 14H330" class="sg-d-ln" stroke-dasharray="10 5"/><g transform="translate(165 14)"><circle r="7" class="sg-d-ac"/><circle r="4" class="sg-d-ln"/></g>',
+      chalet: sgPines(24, 22, 4, 'currentColor', 18, 330), groove:'<path d="M0 8q27.5-8 55 0t55 0t55 0t55 0t55 0t55 0" class="sg-d-g"/><path d="M0 15q27.5-8 55 0t55 0t55 0t55 0t55 0t55 0" class="sg-d-a"/><path d="M0 22q27.5-8 55 0t55 0t55 0t55 0t55 0t55 0" class="sg-d-i"/>',
+      modern:'<rect x="0" y="12" width="150" height="3" class="sg-d-ink"/><circle cx="165" cy="13.5" r="6" class="sg-d-ac"/><rect x="180" y="12" width="150" height="3" class="sg-d-ink"/>',
+      contemporary:'<path d="M0 18Q80 4 165 14T330 12" class="sg-d-ln"/><path d="M150 22A15 15 0 0 1 180 22Z" class="sg-d-ac"/>',
+      maryland:'<path d="M0 14H140M190 14H330" class="sg-d-ln"/><g transform="translate(165 14)">' + [0,1,2,3,4,5,6,7].map(function(p){ return '<ellipse cx="0" cy="-6" rx="2.4" ry="4.4" transform="rotate(' + (p * 45) + ')" class="sg-d-g"/>'; }).join('') + '<circle r="3" class="sg-d-ink"/></g>',
+      coastal:'<path d="M0 16q15-7 30 0t30 0t30 0t30 0t30 0M200 16q15-7 30 0t30 0t30 0t30 0" class="sg-d-ln"/><g transform="translate(165 14)"><path d="M-10 4L10 4L7 8L-7 8Z" class="sg-d-ink"/><path d="M1-10L1 3L9 3Z" class="sg-d-ac"/></g>',
+      woodland:'<path d="M0 16q20-6 40 0t40 0t40 0M210 16q20-6 40 0t40 0t40 0" class="sg-d-ln"/><g class="sg-d-ac" transform="translate(150 6)"><ellipse cx="0" cy="8" rx="3" ry="4.2"/><ellipse cx="5.4" cy="3" rx="2.4" ry="3.2"/><ellipse cx="11" cy="3" rx="2.4" ry="3.2"/><ellipse cx="16" cy="8" rx="3" ry="4.2"/><ellipse cx="8" cy="12" rx="5.4" ry="4.6"/></g><g class="sg-d-ac" opacity=".6" transform="translate(176 12) scale(.7)"><ellipse cx="0" cy="8" rx="3" ry="4.2"/><ellipse cx="5.4" cy="3" rx="2.4" ry="3.2"/><ellipse cx="11" cy="3" rx="2.4" ry="3.2"/><ellipse cx="16" cy="8" rx="3" ry="4.2"/><ellipse cx="8" cy="12" rx="5.4" ry="4.6"/></g>' }[t] || '';
+    return '<div class="sg-div" aria-hidden="true"><svg viewBox="0 0 330 28" preserveAspectRatio="xMidYMid meet">' + d + '</svg></div>';
+  }
+  /* Weather and season motion, from today's forecast: snow, rain; otherwise fireflies (summer evenings) or falling leaves (fall) */
+  function sgFx(){
+    var w = WX && WX[0], m = new Date().getMonth(), h = new Date().getHours(), S = sgSeason(), r = sgR(5), out = '', i, kind = '';
+    if (w && isSnow(w)) kind = 'snow'; else if (w && isRain(w)) kind = 'rain';
+    else if (S === 'summer' && m >= 5 && m <= 7 && (h >= 19 || h < 4)) kind = 'fireflies'; else if (S === 'fall' && m >= 8 && m <= 10) kind = 'leaves';
+    if (kind === 'snow') for (i = 0; i < 60; i++) { var sz = 1.5 + r() * 3.2; out += '<i class="sg-flake" style="left:' + (r() * 100).toFixed(1) + '%;width:' + sz.toFixed(1) + 'px;height:' + sz.toFixed(1) + 'px;opacity:' + (.55 + r() * .45).toFixed(2) + ';--dx:' + ((r() - .5) * 60).toFixed(0) + 'px;animation-duration:' + (7 + r() * 8).toFixed(1) + 's;animation-delay:-' + (r() * 14).toFixed(1) + 's"></i>'; }
+    if (kind === 'rain') for (i = 0; i < 46; i++) out += '<i class="sg-drop" style="left:' + (r() * 100).toFixed(1) + '%;animation-duration:' + (.7 + r() * .5).toFixed(2) + 's;animation-delay:-' + (r() * 2).toFixed(2) + 's"></i>';
+    if (kind === 'fireflies') for (i = 0; i < 16; i++) out += '<i class="sg-fly" style="left:' + (5 + r() * 90).toFixed(1) + '%;top:' + (35 + r() * 55).toFixed(1) + '%;animation-duration:' + (4 + r() * 5).toFixed(1) + 's;animation-delay:-' + (r() * 6).toFixed(1) + 's"></i>';
+    if (kind === 'leaves') for (i = 0; i < 12; i++) out += '<i class="sg-leaf" style="left:' + (r() * 100).toFixed(1) + '%;background:' + ['#d9802e','#c9472a','#e0a63a'][i % 3] + ';--dx:' + ((r() - .2) * 120).toFixed(0) + 'px;animation-duration:' + (8 + r() * 7).toFixed(1) + 's;animation-delay:-' + (r() * 14).toFixed(1) + 's"></i>';
+    return out ? '<div class="sg-fx sg-fx-' + kind + '" aria-hidden="true">' + out + '</div>' : '';
+  }
+  // One line about today on the art: snow, rain, sunset, or tonight's low
+  function sgChip(){
+    var w = WX && WX[0]; if (!w) return '';
+    var txt, ic;
+    if (isSnow(w)) { ic = 'snowflake'; txt = 'Snow today' + (w.snow >= .5 ? ' · ' + (Math.round(w.snow * 10) / 10) + '″' : ''); }
+    else if (isRain(w)) { ic = 'cloud-rain'; txt = 'Rain today · ' + w.hi + '°'; }
+    else if (w.sunset && new Date() < new Date(w.sunset)) { ic = 'sunset'; txt = 'Sunset ' + new Date(w.sunset).toLocaleTimeString('en-US', { hour:'numeric', minute:'2-digit' }); }
+    else { ic = 'moon'; txt = 'Tonight ' + w.lo + '°'; }
+    return '<span class="sg-chip">' + gi(ic, 15) + txt + '</span>';
+  }
+  function sgScene(){
+    var S = sgSeason(), key = state.theme + ':' + S;
+    if (!SG.cache[key]) { var fn = SG_SCENES[state.theme] || SG_SCENES.lakeside, parts = fn(S, SG_F[S]);
+      SG.cache[key] = '<svg class="sg-base" viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + parts[0] + '</svg>'
+        + '<svg class="sg-move" viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + parts[1] + '</svg>'; }
+    return SG.cache[key];
+  }
+  function sgDefs(){
+    if ($('sgDefs')) return;
+    var d = document.createElement('div'); d.id = 'sgDefs'; d.setAttribute('aria-hidden', 'true'); d.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden';
+    d.innerHTML = '<svg width="0" height="0"><defs>'
+      + '<filter id="sg-wc" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="3" seed="4" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="14" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation=".7" result="b"/><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="9" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.15" result="ga"/><feComposite in="b" in2="ga" operator="in"/></filter>'
+      + '<filter id="sg-wc2" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="11" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="8" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation=".4"/></filter>'
+      + '<filter id="sg-soft"><feGaussianBlur stdDeviation="6"/></filter></defs></svg>';
+    document.body.appendChild(d);
+  }
+  // Home banner with the Signature look
+  function sgHello(inner){
+    sgDefs();
+    return '<section class="gs-hello sg-hello"><div class="sg-art">' + sgScene() + sgFx() + sgChip() + '</div><div class="sg-row">' + sgCrest(96) + '<div class="sg-txt">' + inner + '</div></div></section>';
+  }
+  function sgBand(){ sgDefs(); return '<div class="sg-band" aria-hidden="true">' + sgScene() + '</div>'; }
+  // Called from apply(): body class, sidebar crest, dividers in each section
+  function sgRefresh(){
+    var on = sgOn();
+    document.body.classList.toggle('sg-on', on);
+    var brand = document.querySelector('.gs-brand');
+    if (brand) { var c = brand.querySelector('.sg-crest'); if (c) c.remove(); if (on) brand.insertAdjacentHTML('afterbegin', sgCrest(52)); }
+    document.querySelectorAll('main > section[data-section] .sg-div').forEach(function(x){ x.remove(); });
+    if (on) document.querySelectorAll('main > section[data-section]').forEach(function(s){
+      var lead = s.querySelector('p.lead') || s.querySelector('h2'); if (lead && s.id !== 'welcome') lead.insertAdjacentHTML('afterend', sgDivider());
+    });
+  }
+
+  gsApplyLink();   // read a host's ?stay= link before the Customize panel (demo only) rewrites the address
+  apply();
+})();
+
