@@ -6,13 +6,13 @@ window.HUB_EVENTS = {
       "name": "Garrett County Farmers Market",
       "description": "Fresh produce, baked goods, local honey, handmade crafts, and artisan vendors from across Garrett County. One of the best Saturday morning traditions at Deep Creek Lake.",
       "category": "Market",
-      "location": "Oakland Fairgrounds",
-      "address": "Oakland Fairgrounds, Oakland, MD 21550",
+      "location": "Mountain Fresh Farmers Market (Mountain Fresh Pavilion)",
+      "address": "Town Park Lane at South 1st St, Oakland, MD 21550",
       "town": "Oakland",
       "website": "https://garrettcountyfarmersmarket.com",
       "phone": null,
-      "lat": 39.408,
-      "lng": -79.388,
+      "lat": 39.408673799999995,
+      "lng": -79.4095981,
       "schedule": {
         "frequency": "weekly",
         "dayOfWeek": "Saturday",
@@ -44,7 +44,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "att-003"
     },
     {
       "id": "evt-003",
@@ -7493,13 +7494,13 @@ window.HUB_EVENTS = {
       "name": "Santa Claus Makes a Layover at the Visitors Center!",
       "description": "Santa is making a layover at the Visitors Center! Stop by on Monday, November 30, from 2:00 to 5:00 PM for an afternoon of holiday fun. It’s free to attend.  Here’s what’s in store:   Photos with Santa & The Grinch Cookies & Crafts Goodie Bags Write Letters to Santa Help Spread the Cheer  Sponsored by Deep Creek Shop ‘n Save Fresh, Mountain Flour Baking Co., Hook, Line & Lake Outdoor Store, Christmas Chalet, 1 Real Estate Source and Humberson Homes.",
       "category": "Holiday",
-      "location": "GC Visitor Center",
-      "address": "GC Visitor Center, 15 Visitor Center Drive, McHenry, MD, United States",
+      "location": "Garrett County Visitor Center",
+      "address": "15 Visitors Center Dr, McHenry, MD 21541",
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/santa-makes-a-layover-at-the-visitors-center/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5617155,
+      "lng": -79.3584004,
       "schedule": null,
       "dates": [
         {
@@ -7524,7 +7525,8 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "id": "evt-225",
       "sourceUrl": "https://deepcreektimes.com/event/santa-makes-a-layover-at-the-visitors-center/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-mch14"
     },
     {
       "type": "dated",

@@ -4678,7 +4678,7 @@ window.HUB_DATA={
       "price": null,
       "multipleLocations": true,
       "menuUrl": null,
-      "description": null,
+      "description": "Self-service gelato shack on Gorman Road. No posted hours.",
       "tags": [],
       "sponsor": {
         "tier": "free"
