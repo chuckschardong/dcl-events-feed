@@ -7711,8 +7711,8 @@ window.HUB_DATA={
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=6189977430658769221",
-      "lat": 39.50741292124897,
-      "lng": -79.32823409635601,
+      "lat": 39.5015986,
+      "lng": -79.3281367,
       "ratings": {
         "google": 3.5,
         "googleCount": 759
@@ -7763,8 +7763,8 @@ window.HUB_DATA={
         ]
       },
       "priceLevel": "$",
-      "lat": 39.419944905222884,
-      "lng": -79.4051383847704,
+      "lat": 39.410984,
+      "lng": -79.4048177,
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
