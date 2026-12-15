@@ -9339,8 +9339,8 @@
       "googleBusiness": "https://maps.google.com/?cid=14676210136929195967",
       "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 11:00 AM – 5:00 PM | Thursday: 11:00 AM – 5:00 PM | Friday: 11:00 AM – 5:00 PM | Saturday: 11:00 AM – 5:00 PM | Sunday: 11:00 AM – 5:00 PM",
       "price": null,
-      "lat": 39.550688699999995,
-      "lng": -79.350736,
+      "lat": 39.59513831759265,
+      "lng": -79.38325971675344,
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
@@ -9362,7 +9362,8 @@
         "google": 4.8,
         "googleCount": 32
       },
-      "indoor": true
+      "indoor": true,
+      "businessType": "local"
     },
     {
       "id": "att-oak03",
@@ -9687,8 +9688,8 @@
         "dogFriendly": true
       },
       "googleBusiness": "https://maps.google.com/?cid=13053799740424658643",
-      "lat": 39.5243957,
-      "lng": -79.3006309,
+      "lat": 39.67841223335947,
+      "lng": -79.26500613208951,
       "ratings": {
         "google": 4.7,
         "googleCount": 1494
@@ -9698,7 +9699,21 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "indoor": false
+      "indoor": true,
+      "subcategory": "Marina & Boat Service",
+      "type": "Appointment",
+      "facebook": "https://www.facebook.com/mountainmarylandmarine",
+      "email": "jes@mountainmarylandmarine.com",
+      "price": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "description": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-mch07",
@@ -11333,8 +11348,8 @@
         "dogFriendly": true
       },
       "googleBusiness": "https://maps.google.com/?cid=13053799740424658643",
-      "lat": 39.5243957,
-      "lng": -79.3006309,
+      "lat": 39.57320161959696,
+      "lng": -79.33566400325871,
       "ratings": {
         "google": 4.7,
         "googleCount": 1494
@@ -11345,7 +11360,7 @@
         "wheelchairRestroom": true
       },
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/deepcreeklions",
       "email": null,
       "price": null,
       "indoor": false,
@@ -11358,7 +11373,8 @@
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null
+      "lastVerified": null,
+      "businessType": "local"
     },
     {
       "id": "att-acc02",
