@@ -47,6 +47,7 @@
     const today = now.toISOString().slice(0, 10);
     if (s.status !== 'open') {
       if (s.openingDate && s.openingDate > today) return { head: `Wisp opens for the season ${DAY(s.openingDate)}`, sub: 'Projected opening date — it depends on snow and snowmaking weather.', open: false };
+      if (s.openingTbd) return { head: 'Wisp hasn\'t opened for the season yet', sub: 'Opening day depends on snow and snowmaking weather; it will show here once Wisp opens.', open: false };
       if (s.closingDate && s.closingDate < today) return null;
       return { head: 'Wisp slopes are closed today', sub: 'Check Wisp\'s report for snow tubing and other activities.', open: false };
     }

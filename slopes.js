@@ -5,7 +5,7 @@ window.HUB_SLOPES = {
   "details": "https://www.wispresort.com/mountain-report-cams/",
   "status": "closed",
   "reportedAt": "2026-12-14T14:32:41+00:00",
-  "openingDate": "2026-12-19",
+  "openingDate": null,
   "closingDate": "2027-03-14",
   "runs": {
     "open": 0,
@@ -69,5 +69,6 @@ window.HUB_SLOPES = {
     "base": null,
     "summit": null
   },
-  "note": ""
+  "note": "",
+  "openingTbd": true
 };
