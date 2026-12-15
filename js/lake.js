@@ -1,0 +1,172 @@
+/* Lake & river report — ROADMAP A52 (2026-12-15)
+ *
+ * One shared piece for the Weather page and the guest guides (guides load it from the free data feed):
+ *   - live lake level and water temperature from the lake's own USGS gauge (03075871, Deep Creek Lake near Thayerville)
+ *   - Upper Yough whitewater releases from the Deep Creek dam, from hub/whitewater.json (→ feed), which Chuck updates
+ *     once a year from Brookfield's Safe Waters page. Releases always depend on lake levels; the card says so and
+ *     links to Safe Waters for the live schedule.
+ *
+ *   DCLLake.load()                → Promise<{ lake, ww }>   (each part null if it couldn't be loaded)
+ *   DCLLake.card(lake, ww, opts)  → compact card HTML (guides, Weather page)
+ *   DCLLake.releasesHTML(ww)      → the season list with "add to calendar" (Weather page)
+ *   DCLLake.upcoming(ww, now, n)  → next n releases (one running now counts)
+ * Styles are added by this file, so it looks right on the site and in guides.
+ */
+(function (w) {
+  'use strict';
+  var me = document.currentScript;
+  var ROOT = me && me.src ? me.src.replace(/js\/lake\.js(\?.*)?$/, '') : '';
+  if (/cdn\.jsdelivr\.net/.test(ROOT)) ROOT = 'https://deepcreeklake-tourism.netlify.app/';   // loaded from the feed by a guide
+  var FEED = 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/';
+  var GAUGE = '03075871', FULL_POOL = 2462;
+  var SAFE_WATERS = 'https://www.safewaters.com/facility/deep-creek/';
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  var isoDay = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
+  var dayName = function (iso) { return new Date(iso + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }); };
+  function t12(hm) { var p = String(hm || '').split(':'), h = +p[0], m = +(p[1] || 0); return (h % 12 || 12) + (m ? ':' + pad(m) : '') + ' ' + (h < 12 ? 'AM' : 'PM'); }
+  function span(r) { return t12(r.start) + '–' + t12(r.end); }
+
+  // ── data ──
+  function getJSON(u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function loadReleases() {
+    if (w.HUB_WHITEWATER) return Promise.resolve(w.HUB_WHITEWATER);
+    var v = '?v=' + Math.floor(Date.now() / 6e5);
+    return getJSON(FEED + 'whitewater.json' + v).catch(function () { return getJSON(ROOT + 'data/whitewater.json'); }).catch(function () { return null; });
+  }
+  function loadLake() {
+    var base = 'https://waterservices.usgs.gov/nwis/iv/?format=json&sites=' + GAUGE + '&siteStatus=all';
+    function series(j, code) {
+      var ts = (j && j.value && j.value.timeSeries) || [];
+      for (var i = 0; i < ts.length; i++) if (ts[i].variable && ts[i].variable.variableCode && ts[i].variable.variableCode[0].value === code) {
+        return ((ts[i].values && ts[i].values[0] && ts[i].values[0].value) || []).filter(function (v) { return v.value !== '' && +v.value > -999; });
+      }
+      return [];
+    }
+    return Promise.all([getJSON(base + '&parameterCd=00062,00010'), getJSON(base + '&parameterCd=00062&period=P8D').catch(function () { return null; })]).then(function (res) {
+      var lv = series(res[0], '00062'), tp = series(res[0], '00010'), wk = series(res[1], '00062');
+      var out = {};
+      if (lv.length) { var l = lv[lv.length - 1]; out.levelFt = +l.value; out.levelTime = l.dateTime; }
+      if (tp.length) { var t = tp[tp.length - 1], c = +t.value; if (c > -2 && c < 40) { out.tempF = Math.round(c * 9 / 5 + 32); out.tempTime = t.dateTime; } }
+      if (wk.length > 1 && out.levelFt != null) out.change7d = out.levelFt - +wk[0].value;
+      return out.levelFt != null || out.tempF != null ? out : null;
+    }).catch(function () { return null; });
+  }
+  var cache = null;
+  function load() { if (!cache) cache = Promise.all([loadLake(), loadReleases()]).then(function (r) { return { lake: r[0], ww: r[1] }; }); return cache; }
+
+  // ── releases ──
+  function upcoming(ww, now, n) {
+    now = now || new Date();
+    var today = isoDay(now), hm = pad(now.getHours()) + ':' + pad(now.getMinutes());
+    var list = ((ww && ww.releases) || []).filter(function (r) { return r.date > today || (r.date === today && (r.end || '23:59') > hm); })
+      .sort(function (a, b) { return (a.date + a.start).localeCompare(b.date + b.start); });
+    return n ? list.slice(0, n) : list;
+  }
+  function releaseLine(ww, now) {
+    now = now || new Date();
+    if (!ww) return '';
+    var next = upcoming(ww, now, 1)[0], today = isoDay(now), hm = pad(now.getHours()) + ':' + pad(now.getMinutes());
+    if (!next) {
+      var lastYear = Math.max.apply(null, (ww.releases || []).map(function (r) { return +r.date.slice(0, 4); }).concat([0]));
+      return '<b>Whitewater releases:</b> the season runs April–October' + (lastYear && lastYear <= now.getFullYear() ? '; the ' + (now.getMonth() > 8 ? now.getFullYear() + 1 : now.getFullYear()) + ' schedule is usually posted by spring' : '') + '.';
+    }
+    if (next.date === today && next.start <= hm) return '<b>🛶 Whitewater release on now</b> until ' + t12(next.end) + ' (Upper Yough).';
+    if (next.date === today) return '<b>🛶 Whitewater release today</b>, ' + span(next) + ' (Upper Yough).';
+    return '<b>Next whitewater release:</b> ' + dayName(next.date) + ', ' + span(next) + '.';
+  }
+
+  // ── HTML ──
+  function card(lake, ww, opts) {
+    opts = opts || {};
+    addStyles();
+    var rows = [];
+    if (lake && lake.levelFt != null) {
+      var below = FULL_POOL - lake.levelFt, ch = lake.change7d;
+      rows.push('<div class="lk-stat"><span>Lake level</span><b>' + lake.levelFt.toFixed(1) + ' ft</b><small>' + (below > 0.05 ? below.toFixed(1) + ' ft below full pool' : 'at full pool')
+        + (ch != null && Math.abs(ch) >= 0.1 ? ' · ' + (ch > 0 ? '▲ up ' : '▼ down ') + Math.abs(ch).toFixed(1) + ' ft this week' : '') + '</small></div>');
+    }
+    if (lake && lake.tempF != null) rows.push('<div class="lk-stat"><span>Water</span><b>' + lake.tempF + '°F</b><small>' + (lake.tempF < 60 ? 'too cold to swim comfortably' : lake.tempF < 70 ? 'brisk' : 'good for swimming') + '</small></div>');
+    var rel = releaseLine(ww, opts.now);
+    if (!rows.length && !rel) return '';
+    return '<div class="lk-card">'
+      + (opts.title === false ? '' : '<div class="lk-h">🌊 Lake &amp; river</div>')
+      + (rows.length ? '<div class="lk-stats">' + rows.join('') + '</div>' : '')
+      + (rel ? '<p class="lk-rel">' + rel + '</p>' : '')
+      + '<p class="lk-src">Lake: USGS gauge' + (ww ? ' · Releases: Brookfield (dam owner); all releases depend on lake levels and can change. <a href="' + SAFE_WATERS + '" target="_blank" rel="noopener">Live schedule ↗</a>' : '') + '</p>'
+      + '</div>';
+  }
+  function releasesHTML(ww, opts) {
+    opts = opts || {};
+    addStyles();
+    var list = upcoming(ww, opts.now);
+    if (!ww) return '';
+    var head = '<p class="lk-rel">' + releaseLine(ww, opts.now) + '</p>';
+    if (!list.length) return head + '<p class="lk-src">' + esc(ww.note || '') + ' <a href="' + SAFE_WATERS + '" target="_blank" rel="noopener">Brookfield Safe Waters ↗</a></p>';
+    var byMonth = {};
+    list.forEach(function (r) { var k = r.date.slice(0, 7); (byMonth[k] = byMonth[k] || []).push(r); });
+    var html = Object.keys(byMonth).map(function (k) {
+      var label = new Date(k + '-15T12:00:00').toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+      return '<div class="lk-month"><h4>' + label + '</h4><ul>' + byMonth[k].map(function (r) {
+        return '<li><b>' + dayName(r.date) + '</b> ' + span(r) + (r.note ? '<small>' + esc(r.note) + '</small>' : '') + '</li>';
+      }).join('') + '</ul></div>';
+    }).join('');
+    return head + '<div class="lk-months">' + html + '</div>'
+      + '<p class="lk-actions"><button type="button" class="lk-ics" data-lk-ics>⬇ Add these ' + list.length + ' releases to my calendar</button></p>'
+      + '<p class="lk-src">' + esc(ww.note || '') + ' Source: <a href="' + SAFE_WATERS + '" target="_blank" rel="noopener">Brookfield Safe Waters ↗</a> (checked ' + esc(ww.checked || '') + ').</p>';
+  }
+
+  // ── calendar file for the upcoming releases ──
+  function ics(ww) {
+    var stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//DCL Tourism//Upper Yough releases//EN', 'CALSCALE:GREGORIAN',
+      'BEGIN:VTIMEZONE', 'TZID:America/New_York', 'BEGIN:DAYLIGHT', 'TZOFFSETFROM:-0500', 'TZOFFSETTO:-0400', 'TZNAME:EDT', 'DTSTART:19700308T020000', 'RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU', 'END:DAYLIGHT',
+      'BEGIN:STANDARD', 'TZOFFSETFROM:-0400', 'TZOFFSETTO:-0500', 'TZNAME:EST', 'DTSTART:19701101T020000', 'RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU', 'END:STANDARD', 'END:VTIMEZONE'];
+    upcoming(ww).forEach(function (r) {
+      var d = r.date.replace(/-/g, ''), s = r.start.replace(':', '') + '00', e = r.end.replace(':', '') + '00';
+      lines.push('BEGIN:VEVENT', 'UID:yough-' + d + '-' + s + '@deepcreeklake-tourism', 'DTSTAMP:' + stamp,
+        'DTSTART;TZID=America/New_York:' + d + 'T' + s, 'DTEND;TZID=America/New_York:' + d + 'T' + e,
+        'SUMMARY:Upper Yough whitewater release (Deep Creek dam)',
+        'DESCRIPTION:' + ((r.note ? r.note + '. ' : '') + 'Releases depend on lake levels and can change. Check ' + SAFE_WATERS).replace(/[,;]/g, function (c) { return '\\' + c; }),
+        'LOCATION:Upper Youghiogheny River\\, Sang Run to Friendsville\\, MD', 'END:VEVENT');
+    });
+    lines.push('END:VCALENDAR');
+    return lines.join('\r\n') + '\r\n';
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-lk-ics]'); if (!b) return;
+    load().then(function (s) {
+      if (!s.ww) return;
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([ics(s.ww)], { type: 'text/calendar' }));
+      a.download = 'upper-yough-releases.ics'; document.body.appendChild(a); a.click(); a.remove();
+      if (w.gtag) w.gtag('event', 'yough_releases_ics');
+    });
+  });
+
+  var styled = false;
+  function addStyles() {
+    if (styled) return; styled = true;
+    var st = document.createElement('style');
+    st.textContent = '.lk-card{border:1px solid #cfe3ea;border-radius:12px;padding:.75rem .9rem;background:#f5fafb;color:inherit;margin-top:.6rem}'
+      + '.lk-h{font-weight:700;margin-bottom:.4rem}'
+      + '.lk-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.5rem}'
+      + '.lk-stat span{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;opacity:.7}'
+      + '.lk-stat b{display:block;font-size:1.25rem}'
+      + '.lk-stat small{display:block;font-size:.78rem;opacity:.8}'
+      + '.lk-rel{margin:.55rem 0 0;font-size:.92rem}'
+      + '.lk-src{margin:.4rem 0 0;font-size:.75rem;opacity:.75}'
+      + '.lk-src a{color:#1f6f7e}'
+      + '.lk-months{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.5rem 1.2rem;margin-top:.6rem}'
+      + '.lk-month h4{margin:.2rem 0 .25rem;font-size:.9rem}'
+      + '.lk-month ul{list-style:none;margin:0;padding:0;font-size:.85rem}'
+      + '.lk-month li{padding:.15rem 0}'
+      + '.lk-month li small{display:block;font-size:.72rem;opacity:.75}'
+      + '.lk-actions{margin:.7rem 0 0}'
+      + '.lk-ics{min-height:40px;padding:.35rem .9rem;border-radius:999px;border:1px solid #9cc7d0;background:#fff;color:#1f6f7e;font:inherit;font-weight:600;font-size:.85rem;cursor:pointer}'
+      + '.lk-ics:focus-visible{outline:3px solid #2a7f8f;outline-offset:2px}';
+    document.head.appendChild(st);
+  }
+
+  w.DCLLake = { load: load, card: card, releasesHTML: releasesHTML, upcoming: upcoming, releaseLine: releaseLine, ics: ics, FULL_POOL: FULL_POOL, SAFE_WATERS: SAFE_WATERS };
+})(window);

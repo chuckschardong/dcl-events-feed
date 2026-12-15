@@ -689,6 +689,19 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (!box) { box = document.createElement('div'); box.id = 'twSlopes'; road.parentNode.insertBefore(box, road.nextSibling); }
     box.innerHTML = window.DCLSlopes.html(SLOPES);
   }
+  /* ---------- LAKE & RIVER (ROADMAP A52) ----------
+     Live lake level + water temperature (USGS gauge) and the next Upper Yough whitewater release, in the
+     "This week at the lake" forecast card under the road / slopes notes. js/lake.js from the free feed. Fails quietly. */
+  function loadLake(){
+    if (!$('twRoad')) return;
+    function go(){ window.DCLLake.load().then(function(s){
+      var h = window.DCLLake.card(s.lake, s.ww); if (!h) return;
+      var box = $('twLake'), after = $('twSlopes') || $('twRoad');
+      if (!box) { box = document.createElement('div'); box.id = 'twLake'; after.parentNode.insertBefore(box, after.nextSibling); }
+      box.innerHTML = h;
+    }); }
+    if (window.DCLLake) go(); else loadSiteJs('lake.js', function(ok){ if (ok && window.DCLLake) go(); });
+  }
   function gsSlopesLine(){
     if (!SLOPES || !window.DCLSlopes || !gsAvail('thisweek')) return '';
     var t = window.DCLSlopes.line(SLOPES); if (!t) return '';
@@ -1006,6 +1019,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   loadSpecials();
   loadFacts();
   loadSlopes();
+  loadLake();
   loadEvents();
   loadPlans();
 
