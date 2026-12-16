@@ -825,3 +825,34 @@ body.sg-on::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:
 .ns-list .ns-ev{position:relative}
 .ns-list .ns-ev .ml-btn{margin-left:auto;align-self:flex-start;flex:0 0 auto}
 button.tw-link{background:none;border:0;padding:0;color:var(--primary);font:inherit;font-weight:600;cursor:pointer;text-decoration:underline}
+
+/* GD10 (Dec 16): live host's picks */
+.pick-live{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-top:6px;font-size:13px}
+.pick-live .pl-st{font-weight:600;color:var(--muted,#5a6b72)}
+.pick-live .pl-st.on{color:#2e7d32}.pick-live .pl-st.off{color:#a12a1f}
+.pick-live .pl-mi{color:var(--muted,#5a6b72)}
+.pick-live .pl-sp{flex-basis:100%;color:#8a5a00}
+.pick-live .pl-acts{flex-basis:100%;display:flex;gap:14px}
+.pick-live .pl-acts a{font-weight:600;color:var(--primary);text-decoration:none}
+
+/* A46 (Dec 16): Come back card */
+.gs-comeback{border:2px solid var(--gold,#c9a227);background:linear-gradient(0deg,rgba(201,162,39,.06),rgba(201,162,39,.06))}
+.gs-comeback .cb-h{display:flex;align-items:center;gap:8px;font-size:17px;color:var(--primary);margin-bottom:4px}
+.gs-comeback .cb-list{list-style:none;padding:0;margin:8px 0 12px}
+.gs-comeback .cb-list li{display:flex;align-items:center;gap:8px;padding:5px 0;border-top:1px solid rgba(0,0,0,.06)}
+.gs-comeback .cb-list small{color:var(--muted,#5a6b72)}
+.gs-comeback .cb-note{color:var(--muted,#5a6b72);margin:6px 0 0}
+
+/* GA3 (Dec 16): Guest insights on the host screen */
+.gs-ins .ins-demo{background:#fff6dd;border:1px solid #e8d48b;border-radius:8px;padding:6px 10px;font-size:13px;color:#6b5300}
+.gs-ins .ins-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:10px 0}
+.gs-ins .ins-n{background:rgba(0,0,0,.035);border-radius:10px;padding:8px 10px;text-align:center}
+.gs-ins .ins-n b{display:block;font-size:22px;color:var(--primary)}
+.gs-ins .ins-n small{color:var(--muted,#5a6b72);font-size:12px}
+.gs-ins h3{font-size:15px;margin:14px 0 6px}
+.gs-ins .ins-t{width:100%;border-collapse:collapse;font-size:13px}
+.gs-ins .ins-t th,.gs-ins .ins-t td{text-align:left;padding:5px 6px;border-bottom:1px solid rgba(0,0,0,.07)}
+.gs-ins .ins-t th:not(:first-child),.gs-ins .ins-t td:not(:first-child){text-align:right}
+.gs-ins .ins-l{list-style:none;padding:0;margin:0;font-size:14px}
+.gs-ins .ins-l li{padding:4px 0}
+.gs-ins .ins-l small{color:var(--muted,#5a6b72)}
