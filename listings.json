@@ -5759,7 +5759,6 @@
       "name": "Deep Creek Outfitters",
       "type": "Hardware & Bait",
       "town": "McHenry",
-      "multipleLocations": false,
       "address": "32 Outfitters Way, McHenry, MD 21541",
       "phone": "301-387-2200",
       "website": null,
@@ -5778,12 +5777,11 @@
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "features": {},
       "ratings": {
         "google": 4.2,
         "googleCount": 18
       },
-      "status": "open",
+      "status": "closed",
       "hours": null,
       "seasonalDates": null,
       "image": null,
@@ -5791,9 +5789,12 @@
       "sponsor": {
         "tier": "free"
       },
-      "outsideArea": false,
       "googleBusiness": "https://maps.google.com/?cid=14203583918762331700",
-      "indoor": true
+      "indoor": true,
+      "facebook": null,
+      "email": null,
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "svc-008",
