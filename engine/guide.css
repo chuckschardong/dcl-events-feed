@@ -814,3 +814,14 @@ body.sg-on::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:
 .pick{position:relative}.pick > .ml-btn.sm{position:absolute;top:8px;right:8px}
 .gs-sub .gs-sub-ml{font-weight:600;color:#7a5200}
 @media print{.tp-saveday{display:none!important}}
+
+/* Dec 16: menu expand indicator, season / weather flags, sky saves */
+.gs-nav .gs-caret{margin-left:auto;display:inline-flex;opacity:.55;transform:rotate(-90deg);transition:transform .18s}
+.gs-nav.on .gs-caret,.gs-nav[aria-expanded="true"] .gs-caret{transform:none;opacity:.8}
+.tp-flag{display:inline-block;margin:4px 0 2px;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600}
+.tp-flag.wx{background:#e8f1f8;color:#245a80}
+.tp-flag.off{background:#fdecea;color:#a12a1f}
+.dir-wx{display:block;color:#245a80;font-size:12px}
+.ns-list .ns-ev{position:relative}
+.ns-list .ns-ev .ml-btn{margin-left:auto;align-self:flex-start;flex:0 0 auto}
+button.tw-link{background:none;border:0;padding:0;color:var(--primary);font:inherit;font-weight:600;cursor:pointer;text-decoration:underline}

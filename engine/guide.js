@@ -14,10 +14,10 @@
 /* ---------- 1. Shared sections, added to the guide's page before the engine runs ---------- */
 (function(){
   var SYS = {
-  "thisweek": "<!-- ============ PERK: This week at the lake (Kept Current and Open plans) ============ -->\n<section id=\"thisweek\" data-section=\"thisweek\" data-label=\"This week\" data-perk=\"kept\">\n  <div class=\"wrap\">\n    <h2>This week at the lake</h2>\n    <p class=\"lead\">The forecast for your stay and what's happening around Deep Creek, updated every day. Pick a view, a time, or one of our quick picks.</p>\n    <p class=\"tw-perk\" id=\"twPerk\" hidden>Included with the <b>Kept Current</b> and <b>Open</b> plans.</p>\n    <div class=\"card\">\n      <div class=\"tw-fc\" id=\"twFc\"><p class=\"tw-muted\">Loading the forecast…</p></div>\n      <div id=\"twRoad\"></div>\n    </div>\n    <div class=\"tw-sky\" id=\"twSky\" hidden></div>\n    <div class=\"card tw-evbox\">\n      <div class=\"tw-bar\">\n        <div class=\"tw-views\" role=\"group\" aria-label=\"Choose a view\">\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"list\" aria-pressed=\"true\">☰ List</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"calendar\" aria-pressed=\"false\">📅 Calendar</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"panes\" aria-pressed=\"false\">▤ Panes</button>\n        </div>\n        <div class=\"tw-ranges\" id=\"twRanges\" role=\"group\" aria-label=\"When\">\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"today\" aria-pressed=\"false\">Today</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"weekend\" aria-pressed=\"false\">This weekend</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"week\" aria-pressed=\"true\">Next 7 days</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"month\" aria-pressed=\"false\">Next 30 days</button>\n        </div>\n        <div class=\"tw-picks\" id=\"twPicks\" role=\"group\" aria-label=\"Quick picks\"></div>\n        <div class=\"tw-row\">\n          <select id=\"twCat\" aria-label=\"Category\"><option value=\"\">All categories</option></select>\n          <input type=\"search\" id=\"twQ\" placeholder=\"Search events…\" aria-label=\"Search events\">\n        </div>\n        <div class=\"tw-count\" id=\"twCount\"></div>\n      </div>\n      <div id=\"twEvents\" aria-live=\"polite\"><p class=\"tw-muted\">Loading this week's events…</p></div>\n    </div>\n    <dialog class=\"tw-dlg\" id=\"twDlg\" aria-label=\"Event details\"><button type=\"button\" class=\"tw-x\" data-close aria-label=\"Close\">×</button><div id=\"twDlgBody\"></div></dialog>\n    <p class=\"tw-more\"><a href=\"https://deepcreeklake-tourism.netlify.app/events.html\" target=\"_blank\" rel=\"noopener\">Full Deep Creek events calendar ↗</a></p>\n  </div>\n</section>\n",
+  "thisweek": "<!-- ============ PERK: This week at the lake (Kept Current and Open plans) ============ -->\n<section id=\"thisweek\" data-section=\"thisweek\" data-label=\"This week\" data-perk=\"kept\">\n  <div class=\"wrap\">\n    <h2>This week at the lake</h2>\n    <p class=\"lead\">The forecast for your stay and what's happening around Deep Creek, updated every day. Pick a view, a time, or one of our quick picks.</p>\n    <p class=\"tw-perk\" id=\"twPerk\" hidden>Included with the <b>Kept Current</b> and <b>Open</b> plans.</p>\n    <div class=\"card\">\n      <div class=\"tw-fc\" id=\"twFc\"><p class=\"tw-muted\">Loading the forecast…</p></div>\n      <div id=\"twRoad\"></div>\n    </div>\n    <div class=\"tw-sky\" id=\"twSky\" hidden></div>\n    <div class=\"card tw-evbox\">\n      <div class=\"tw-bar\">\n        <div class=\"tw-views\" role=\"group\" aria-label=\"Choose a view\">\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"list\" aria-pressed=\"true\">☰ List</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"calendar\" aria-pressed=\"false\">📅 Calendar</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"panes\" aria-pressed=\"false\">▤ Panes</button>\n        </div>\n        <div class=\"tw-ranges\" id=\"twRanges\" role=\"group\" aria-label=\"When\">\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"today\" aria-pressed=\"false\">Today</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"weekend\" aria-pressed=\"false\">This weekend</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"week\" aria-pressed=\"true\">Next 7 days</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"month\" aria-pressed=\"false\">Next 30 days</button>\n        </div>\n        <div class=\"tw-picks\" id=\"twPicks\" role=\"group\" aria-label=\"Quick picks\"></div>\n        <div class=\"tw-row\">\n          <select id=\"twCat\" aria-label=\"Category\"><option value=\"\">All categories</option></select>\n          <input type=\"search\" id=\"twQ\" placeholder=\"Search events…\" aria-label=\"Search events\">\n        </div>\n        <div class=\"tw-count\" id=\"twCount\"></div>\n      </div>\n      <div id=\"twEvents\" aria-live=\"polite\"><p class=\"tw-muted\">Loading this week's events…</p></div>\n    </div>\n    <dialog class=\"tw-dlg\" id=\"twDlg\" aria-label=\"Event details\"><button type=\"button\" class=\"tw-x\" data-close aria-label=\"Close\">×</button><div id=\"twDlgBody\"></div></dialog>\n    \n  </div>\n</section>\n",
   "planner": "<!-- ============ ADD-ON: Trip planner ============ -->\n<section id=\"planner\" data-section=\"planner\" data-label=\"Trip planner\">\n  <div class=\"wrap\">\n    <h2>Plan your days</h2>\n    <p class=\"lead\">Pick your kind of trip and how many days. Each plan uses real local businesses, with the drive time from the cabin and one tap to call, visit the website or get directions.</p>\n    <div class=\"card\">\n      <div class=\"tp-label\" id=\"tpTypeLbl\">Your trip</div>\n      <div class=\"tp-chips\" id=\"tpTypes\" role=\"group\" aria-labelledby=\"tpTypeLbl\"></div>\n      <div class=\"tp-label\" id=\"tpDaysLbl\">How many days?</div>\n      <div class=\"tp-chips\" id=\"tpDays\" role=\"group\" aria-labelledby=\"tpDaysLbl\"></div>\n    </div>\n    <!-- Trip Concierge: host add-on (PRICING.concierge per month, up to 4 custom plans a month; included in Open). Free for guests. -->\n    <div class=\"card tc\" id=\"tcCard\" hidden>\n      <p class=\"tw-perk\" id=\"tcPerk\" hidden>Trip Concierge add-on for hosts: <b>+$29/month</b>, up to 4 custom plans a month (included in <b>Open</b>). Free for your guests.</p>\n      <div class=\"tc-head\"><span class=\"e\" aria-hidden=\"true\">✨</span><div><b>Want a plan made just for you?</b><small>Free for guests of this home. Tell us about your trip and our local trip concierge will email you a day-by-day plan built from real Deep Creek places.</small></div></div>\n      <button type=\"button\" class=\"tc-open\" id=\"tcOpen\" aria-expanded=\"false\" aria-controls=\"tcForm\">Request my custom plan</button>\n      <form class=\"tc-form\" id=\"tcForm\" name=\"concierge-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\" hidden>\n        <input type=\"hidden\" name=\"form-name\" value=\"concierge-request\">\n        <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n        <input type=\"hidden\" name=\"guide\" id=\"tcGuide\">\n        <input type=\"hidden\" name=\"guide_url\" id=\"tcGuideUrl\">\n        <input type=\"hidden\" name=\"interests\" id=\"tcInterests\">\n        <div class=\"tc-grid\">\n          <label>Your name<input name=\"name\" id=\"tcName\" autocomplete=\"name\" required></label>\n          <label>Email<input name=\"email\" id=\"tcEmail\" type=\"email\" autocomplete=\"email\" required></label>\n          <label>Arriving<input name=\"arrival\" id=\"tcArrive\" type=\"date\"></label>\n          <label>Nights<select name=\"nights\"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option></select></label>\n        </div>\n        <label>Who's coming?<input name=\"group\" placeholder=\"e.g. 2 adults, kids 6 and 9, one dog\"></label>\n        <fieldset class=\"tc-int\"><legend>What sounds fun?</legend>\n          <label><input type=\"checkbox\" value=\"Outdoors &amp; hiking\"> 🌲 Outdoors &amp; hiking</label>\n          <label><input type=\"checkbox\" value=\"On the water\"> 🚤 On the water</label>\n          <label><input type=\"checkbox\" value=\"Skiing &amp; snow\"> ⛷️ Skiing &amp; snow</label>\n          <label><input type=\"checkbox\" value=\"Kids' activities\"> 👨‍👩‍👧 Kids' activities</label>\n          <label><input type=\"checkbox\" value=\"Food &amp; drink\"> 🍽️ Food &amp; drink</label>\n          <label><input type=\"checkbox\" value=\"Live music &amp; nightlife\"> 🎵 Live music &amp; nightlife</label>\n          <label><input type=\"checkbox\" value=\"Shopping &amp; local makers\"> 🛍️ Shopping &amp; makers</label>\n          <label><input type=\"checkbox\" value=\"Rainy-day ideas\"> 🌧️ Rainy-day ideas</label>\n        </fieldset>\n        <label>Anything else we should know?<textarea name=\"notes\" rows=\"3\" placeholder=\"Celebrating something? Mobility needs? Must-dos or don't-want-tos?\"></textarea></label>\n        <p class=\"tc-note\">Please ask at least 3 days before you arrive. We'll email your plan, usually within 1–2 days. We only use your details for this plan.</p>\n        <button type=\"submit\" class=\"tc-send\" id=\"tcSend\">Send my request</button>\n        <div id=\"tcMsg\" role=\"status\" aria-live=\"polite\"></div>\n      </form>\n    </div>\n\n    <div class=\"callout gold\"><b>Please call ahead.</b> Hours, menus and seasonal openings change, sometimes without notice. Use the phone number or website on each stop to confirm before you go.</div>\n    <div class=\"tw-hint\" id=\"tpHint\" hidden></div>\n    <div id=\"tpOut\" aria-live=\"polite\"></div>\n  </div>\n</section>\n",
   "local": "<!-- ============ BASE: Explore Deep Creek (native directory, ROADMAP ME1 2026-12-15) ============ -->\n<section id=\"local\" data-section=\"local\" data-label=\"Local guide\">\n  <div class=\"wrap\">\n    <h2>Explore Deep Creek</h2>\n    <p class=\"lead\">Restaurants, things to do and services around the lake, closest to the house first. Updated every day.</p>\n    <div id=\"dirBox\" hidden>\n      <div class=\"dir-cats\" role=\"group\" aria-label=\"Category\">\n        <button type=\"button\" data-dir-cat=\"dining\" aria-pressed=\"true\"><span class=\"e\">🍽️</span>Restaurants</button>\n        <button type=\"button\" data-dir-cat=\"activities\" aria-pressed=\"false\"><span class=\"e\">🛶</span>Things to do</button>\n        <button type=\"button\" data-dir-cat=\"sights\" aria-pressed=\"false\"><span class=\"e\">🌲</span>Parks &amp; sights</button>\n        <button type=\"button\" data-dir-cat=\"services\" aria-pressed=\"false\"><span class=\"e\">🛒</span>Services</button>\n      </div>\n      <div class=\"dir-tools\"><input type=\"search\" id=\"dirQ\" placeholder=\"Search by name or kind (pizza, kayak, grocery…)\" aria-label=\"Search this category\"><div class=\"dir-chips\" id=\"dirChips\" role=\"group\" aria-label=\"Filters\"></div></div>\n      <p class=\"dir-count\" id=\"dirCount\" aria-live=\"polite\"></p>\n      <div class=\"dir-list\" id=\"dirList\"></div>\n      <button type=\"button\" class=\"dir-more-btn\" id=\"dirMore\" hidden>Show more</button>\n    </div>\n    <div class=\"local\" id=\"dirFallback\">\n      <a href=\"https://deepcreeklake-tourism.netlify.app/restaurants.html\"><span class=\"e\">🍽️</span>Restaurants<small>With map</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html\"><span class=\"e\">🛶</span>Activities<small>By season</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html?list=sights\"><span class=\"e\">🌲</span>Parks &amp; sights<small>Swallow Falls &amp; more</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/services.html\"><span class=\"e\">🛒</span>Services<small>Groceries, gear, firewood</small></a>\n    </div>\n    <p class=\"dir-site\"><a id=\"dirSite\" href=\"https://deepcreeklake-tourism.netlify.app/restaurants.html\" target=\"_blank\" rel=\"noopener\">See everything, with the map, on DCL Tourism ↗</a></p>\n  </div>\n</section>\n",
-  "footer": "<footer>\n  <div class=\"wrap\">\n    <div style=\"font-family:Fraunces,Georgia,serif;font-weight:700;font-size:15px;color:var(--gold);margin-bottom:2px\">Deep Creek Lake Hosts</div>\n    <div style=\"font-size:12px;letter-spacing:.06em;opacity:.8;margin-bottom:18px\">Digital Guest Guides for Lakeside &amp; Mountainside Rentals</div>\n    <h3>Want a guide like this for your rental?</h3>\n    <p>Custom digital guest guides for Deep Creek Lake hosts, with a QR code for the fridge and a print-ready version.</p>\n    <a class=\"cta\" href=\"https://deepcreeklake-tourism.netlify.app/\">Learn more</a><br>\n    <button class=\"printbtn\" type=\"button\" onclick=\"window.print()\">Print this guide</button>\n    <p style=\"margin-top:18px;opacity:.7;max-width:520px;margin-left:auto;margin-right:auto\">Local business details change. Please confirm hours and availability before you go. For lock or gate codes, check your booking messages.</p>\n    <p style=\"opacity:.7\" data-sample-only hidden>Sample guide · Details shown for demonstration</p>\n  </div>\n</footer>\n",
+  "footer": "<footer>\n  <div class=\"wrap\">\n    <button class=\"printbtn\" type=\"button\" onclick=\"window.print()\">Print this guide</button>\n    <p style=\"margin-top:18px;opacity:.7;max-width:520px;margin-left:auto;margin-right:auto\">Local business details change. Please confirm hours and availability before you go. For lock or gate codes, check your booking messages.</p>\n    <p style=\"opacity:.7\" data-sample-only hidden>Sample guide · Details shown for demonstration</p>\n  </div>\n</footer>\n",
   "cfg": "<!-- ============ CONFIGURATOR ============ -->\n<button class=\"cfg-fab\" id=\"cfgOpen\" type=\"button\" hidden>🎨 Customize this guide <span class=\"tot\" id=\"fabTotal\"></span></button>\n<div class=\"cfg-scrim\" id=\"cfgScrim\"></div>\n<aside class=\"cfg-panel\" id=\"cfgPanel\" aria-label=\"Customize this guide\">\n  <div class=\"cfg-head\">\n    <div><h2>Build your guide</h2><p>Pick a look and the sections your rental needs.</p></div>\n    <button class=\"cfg-x\" id=\"cfgClose\" type=\"button\" aria-label=\"Close\">×</button>\n  </div>\n  <div class=\"cfg-body\">\n   <div id=\"cfgReq\">\n    <form class=\"rq\" id=\"rqForm\" name=\"guide-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\">\n      <input type=\"hidden\" name=\"form-name\" value=\"guide-request\">\n      <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n      <h3 style=\"margin-top:12px\">Request this guide</h3>\n      <p style=\"margin:0;color:#4b5563;font-size:14px\">Send your setup and we'll reply within 1–2 business days to confirm details and next steps. No payment yet.</p>\n      <label for=\"rqName\">Your name</label>\n      <input id=\"rqName\" name=\"name\" autocomplete=\"name\" required>\n      <label for=\"rqEmail\">Email</label>\n      <input id=\"rqEmail\" name=\"email\" type=\"email\" autocomplete=\"email\" required>\n      <label for=\"rqPhone\">Phone <small>(optional)</small></label>\n      <input id=\"rqPhone\" name=\"phone\" type=\"tel\" autocomplete=\"tel\">\n      <label for=\"rqRental\">Rental name or area</label>\n      <input id=\"rqRental\" name=\"rental\" placeholder=\"e.g. Lakeview Chalet, McHenry\">\n      <label for=\"rqCount\">How many rentals?</label>\n      <select id=\"rqCount\" name=\"rental_count\"><option>1</option><option>2–3</option><option>4–10</option><option>More than 10</option></select>\n      <label for=\"rqNotes\">Anything else? <small>(optional)</small></label>\n      <textarea id=\"rqNotes\" name=\"notes\" placeholder=\"Timing, questions, special features…\"></textarea>\n      <input type=\"hidden\" name=\"setup\" id=\"rqSetup\">\n      <input type=\"hidden\" name=\"theme\" id=\"rqTheme\">\n      <input type=\"hidden\" name=\"sections\" id=\"rqSections\">\n      <input type=\"hidden\" name=\"plan\" id=\"rqPlan\">\n      <input type=\"hidden\" name=\"guest_insights\" id=\"rqIns\">\n      <input type=\"hidden\" name=\"trip_concierge\" id=\"rqCon\">\n      <input type=\"hidden\" name=\"monthly\" id=\"rqMonthly\">\n      <input type=\"hidden\" name=\"estimate\" id=\"rqEstimate\">\n      <input type=\"hidden\" name=\"config_link\" id=\"rqLink\">\n      <div class=\"rq-sum\" id=\"rqSum\"></div>\n      <div class=\"cfg-actions\" style=\"margin-top:14px\"><button class=\"pri\" type=\"submit\" id=\"rqSend\">Send request</button></div>\n      <p class=\"cfg-note\">By sending, you agree to our <a href=\"/terms.html\">Terms</a> and <a href=\"/privacy.html\">Privacy Policy</a>.</p>\n      <div id=\"rqMsg\" role=\"status\" aria-live=\"polite\"></div>\n      <button type=\"button\" class=\"rq-back\" id=\"rqBack\">← Back to customizing</button>\n    </form>\n   </div>\n   <div id=\"cfgBuild\">\n    <div class=\"cfg-opennote\" id=\"cfgOpenNote\" hidden><b>Open plan:</b> every section, the Trip planner and every theme are included. Pick what you want guests to see.</div>\n    <h3>Theme</h3>\n    <div class=\"cfg-themes\" id=\"cfgThemes\"></div>\n    <h3>Sections</h3>\n    <div id=\"cfgSections\"></div>\n    <h3>Plan</h3>\n    <div id=\"cfgPlans\" role=\"radiogroup\" aria-label=\"Plan\"></div>\n    <h3>Extras</h3>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgConLbl\"><input type=\"checkbox\" id=\"cfgConBox\"><div class=\"t\"><b>Trip Concierge <span class=\"badge add\" id=\"conBadge\"></span></b><small>Your guests request a custom day-by-day plan from the guide; we build it from real local places and email it to them. Up to 4 plans a month. Free for guests.</small></div></label>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgInsLbl\"><input type=\"checkbox\" id=\"cfgInsBox\"><div class=\"t\"><b>Guest Insights <span class=\"badge add\" id=\"insBadge\"></span></b><small>Launching spring 2027. A monthly report on how guests use your guide: opens, the sections they read, trip styles they pick, and the businesses they call. Counts only, no personal data.</small></div></label>\n   </div>\n  </div>\n  <div class=\"cfg-foot\">\n    <div id=\"cfgLines\"></div>\n    <div class=\"cfg-total\"><span>One-time setup</span><span id=\"cfgTotal\"></span></div>\n    <div class=\"cfg-total cfg-mo\" id=\"cfgMonthly\" hidden><span id=\"cfgMoLbl\">Monthly</span><span id=\"cfgMoAmt\"></span></div>\n    <div class=\"cfg-actions\">\n      <button class=\"sec\" id=\"cfgShare\" type=\"button\">Copy link</button>\n      <button class=\"pri\" id=\"cfgSummary\" type=\"button\">Request this guide</button>\n    </div>\n    <div class=\"cfg-note\">Setup includes QR code fridge card &amp; print version.</div>\n  </div>\n</aside>\n",
   "nav": "<nav class=\"chips\" aria-label=\"Guide sections\"><div class=\"wrap\" id=\"navchips\"></div></nav>"
 };
@@ -367,6 +367,17 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function tpStayDays(){ var s = tpStay(); if (!s || !s.to) return 0; return Math.max(1, Math.min(TP_MAX, Math.round((isoDate(s.to) - isoDate(s.from)) / 864e5) + 1)); }
   // Season follows the stay when there is one (a June booking opened in May gets summer plans)
   function tpMonth(){ var s = tpStay(); return s ? isoDate(s.from).getMonth() : new Date().getMonth(); }
+  // Out of season on a date? Returns the season text ("Memorial Day–Labor Day", "Summer") or '' (Dec 16)
+  function gsSeasonOff(l, iso){
+    if (!l) return '';
+    iso = iso || (window.EventUtils ? EventUtils.localISO() : new Date().toISOString().slice(0, 10));
+    var H = window.DCLHours;
+    if (l.seasonalDates && H) { var r = H.inSeason(l.seasonalDates, iso); if (r === false) return l.seasonalDates; if (r === true) return ''; }
+    var ss = l.seasons || [];
+    if (ss.length && ss.length < 4 && ss.indexOf(SEASON_OF[+iso.slice(5, 7) - 1]) === -1) return ss.join(', ');
+    return '';
+  }
+  function gsOutdoor(l){ return !!l && l.indoor === false && l.category !== 'dining' && l.category !== 'services' && l.category !== 'lodging'; }
   function tpInSeason(p){ return !(p.seasons || []).length || p.seasons.indexOf(SEASON_OF[tpMonth()]) !== -1; }
   function tpPlan(id){ return (TP.plans || []).filter(function(p){ return p.id === id; })[0] || null; }
   function tpFind(re){ return (TP.plans || []).filter(function(p){ return re.test(p.name + ' ' + (p.bestFor || []).join(' ')); })[0] || null; }
@@ -378,8 +389,14 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       TP.checkout = all.filter(function(p){ return p.type === 'checkout'; })[0] || null;
       all = all.filter(function(p){ return p.type !== 'checkout'; });
       var want = GUIDE_CONFIG.tripPlans;
+      // Every plan ticked = "all plans", so keep the in-season order (Dec 16: the wizard saved all ticked in file order)
+      if (want && want.length && all.every(function(p){ return want.indexOf(p.id) !== -1; })) want = null;
       if (want && want.length) all = want.map(function(id){ return all.filter(function(p){ return p.id === id; })[0]; }).filter(Boolean);
-      else all = all.filter(tpInSeason).concat(all.filter(function(p){ return !tpInSeason(p); }));   // in season first
+      else {   // in season first; within that, plans made for this season before all-year ones (Dec 16: no summer plan in December)
+        var ins = all.filter(tpInSeason).map(function(p, i){ return { p: p, i: i, n: (p.seasons || []).length || 4 }; })
+          .sort(function(a, b){ return a.n - b.n || a.i - b.i; }).map(function(x){ return x.p; });
+        all = ins.concat(all.filter(function(p){ return !tpInSeason(p); }));
+      }
       TP.plans = all;
     }
     feedFetchJSON(src)
@@ -403,13 +420,15 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function tpStopL(id, time, note, iso){
     var l = hubById(id); if (!l || l.status === 'closed') return '';
     var m = driveMin(l), sp = !!(l.sponsor && (l.sponsor.tier === 'sponsored' || l.sponsor.label === 'Sponsored'));
+    var off = gsSeasonOff(l, iso);
     var meta = [sp ? 'Sponsored' : '', l.type || l.subcategory || '', m ? 'about ' + m + ' min drive' : '', l.status === 'temporarily-closed' ? 'temporarily closed: call first' : ''].filter(Boolean).join(' · ');
+    var flag = off ? '<span class="tp-flag off">Closed for the season (' + _hesc(off) + ')</span>' : gsOutdoor(l) ? '<span class="tp-flag wx">Weather permitting</span>' : '';
     var ph = String(l.phone || '').replace(/[^0-9]/g, ''), web = /^https?:\/\//i.test(l.website || '') ? l.website : '', acts = '';
     if (ph.length === 10 || ph.length === 11) acts += '<a href="tel:' + ph + '">Call ' + _hesc(l.phone) + '</a>';
     if (web) acts += '<a href="' + _hesc(web) + '" target="_blank" rel="noopener">Website</a>';
     if (l.lat != null && l.lng != null) acts += '<a href="https://www.google.com/maps/dir/?api=1&destination=' + l.lat + ',' + l.lng + '" target="_blank" rel="noopener">Directions</a>';
     return '<div class="tp-stop"><div class="tp-time">' + _hesc(time || '') + '</div><div><div class="tp-name">' + _hesc(l.name) + '</div>'
-      + (meta ? '<div class="tp-meta">' + _hesc(meta) + '</div>' : '') + (note ? '<p class="tp-tip">' + _hesc(tpNote(l, note)) + '</p>' : '')
+      + (meta ? '<div class="tp-meta">' + _hesc(meta) + '</div>' : '') + flag + (note ? '<p class="tp-tip">' + _hesc(tpNote(l, note)) + '</p>' : '')
       + (acts ? '<div class="tp-acts">' + acts + '</div>' : '') + '</div>' + mlBtn(tpItem(l, time, iso), true) + '</div>';
   }
   // A plan stop as a saveable item: on its day of the stay when the guide knows the dates, otherwise a place to try
@@ -610,7 +629,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
           var sh = r.showers.slice().sort(function(a, b){ return Math.abs(a.daysToPeak) - Math.abs(b.daysToPeak); })[0];
           return '<li><b>' + gsFmt(r.iso) + '</b> <span class="tp-star-sc">' + r.emoji + ' ' + _hesc(r.label) + (r.fc ? ' · ' + r.score + '/100' : '') + '</span><br><small>' + _hesc(r.text)
             + (sh ? ' 🌠 ' + _hesc(sh.name) + ' meteor shower' + (sh.daysToPeak === 0 ? ' peaks tonight.' : ' is active.') : '') + '</small></li>';
-        }).join('') + '</ol><p class="tp-note">Get away from house and dock lights, give your eyes 20 minutes to adjust, and use a red light. <a href="' + SITE_URL + '/weather.html#sky" target="_blank" rel="noopener">Night-sky forecast ↗</a></p></div>';
+        }).join('') + '</ol><p class="tp-note">Get away from house and dock lights, give your eyes 20 minutes to adjust, and use a red light.</p></div>';
   }
   function tpCheckout(){
     var p = TP.checkout; if (!p) return '';
@@ -664,7 +683,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         })()
       + tpCheckout() + tpStars()
       + ((cur.tips || []).length ? '<div class="tp-tips"><b>Good to know</b><ul>' + cur.tips.slice(0, 3).map(function(x){ return '<li>' + _hesc(x) + '</li>'; }).join('') + '</ul></div>' : '')
-      + '<p class="tp-note">From the <a href="' + SITE_URL + '/plans.html" target="_blank" rel="noopener">Deep Creek Lake trip planner ↗</a>, kept up to date as places open, close and change.</p>';
+      + '<p class="tp-note">From the Deep Creek Lake trip planner, kept up to date as places open, close and change.</p>';
   }
   document.addEventListener('click', function(e){
     var b = e.target.closest && e.target.closest('.tp-chip'); if (!b) return;
@@ -723,8 +742,16 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       .sort(function(a, b){ return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).slice(0, 6);
     box.innerHTML = NightSky.tonightHTML(SKY) + NightSky.nightsHTML(SKY)
       + (items.length ? '<h3 class="tw-skyh">Coming up in the sky</h3>' + NightSky.eventsHTML(items, 6) : '')
-      + '<p class="tw-more"><a href="' + SITE + '/weather.html#sky" target="_blank" rel="noopener">Stargazing tips and the full night-sky forecast ↗</a></p>';
+      + '<p class="tw-more">Tip: get away from house and dock lights, give your eyes 20 minutes to adjust, and use a red light.</p>';
     box.hidden = false;
+    // Save a sky event to My list (Dec 16)
+    var lis = box.querySelectorAll('.ns-list .ns-ev');
+    items.slice(0, 6).forEach(function(x, i){
+      var li = lis[i]; if (!li || li.querySelector('.ml-btn')) return;
+      var it = { k: 'sky', id: String(x.id || ('sky-' + x.date + '-' + String(x.title).toLowerCase().replace(/[^a-z0-9]+/g, '-'))).slice(0, 80), iso: x.date, name: x.title };
+      if (x.time) it.time = x.time;
+      li.insertAdjacentHTML('beforeend', mlBtn(it, true));
+    });
   }
 
   function renderForecast(){
@@ -908,8 +935,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var tm = /\d/.test(it.time || '') ? it.time : '';
       if (it.k === 'event') { var e = evById(it.id); if (e) { var c = JSON.parse(JSON.stringify(e)); c.type = 'dated'; c.dates = [{ date: it.iso, time: tm }]; delete c.schedule; out.push(c); } return; }
       var l = mlPlace(it.k === 'place' ? it.id : it.listingId) || {};
-      out.push({ id: it.id + '-' + it.iso, name: it.name + (it.time && !tm ? ' (' + it.time + ')' : ''), type: 'dated', dates: [{ date: it.iso, time: tm }], category: it.k === 'place' ? 'Plan' : 'Specials', status: 'active',
-        location: l.name || '', address: l.address || '', town: l.town || '', description: it.sub || '', url: it.k === 'place' ? SITE_URL + '/activities.html' : SITE_URL + '/restaurants.html' + (it.listingId ? '#' + encodeURIComponent(it.listingId) : '') });
+      out.push({ id: it.id + '-' + it.iso, name: it.name + (it.time && !tm ? ' (' + it.time + ')' : ''), type: 'dated', dates: [{ date: it.iso, time: tm }], category: it.k === 'place' ? 'Plan' : it.k === 'sky' ? 'Night sky' : 'Specials', status: 'active',
+        location: l.name || '', address: l.address || '', town: l.town || '', description: it.sub || '', url: '' });   // (Dec 16) calendar entries don't point to the website
     });
     return out;
   }
@@ -935,7 +962,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function mlSorted(){ return ML.slice().sort(function(a, b){ return (a.iso || '9999') < (b.iso || '9999') ? -1 : (a.iso || '9999') > (b.iso || '9999') ? 1 : mlTimeRank(a.time) - mlTimeRank(b.time) || a.name.localeCompare(b.name); }); }
   function mlRow(it, past){
-    var l = it.k === 'place' ? mlPlace(it.id) : mlPlace(it.listingId), m = l ? driveMin(l) : null, kind = { event: 'Event', special: 'Special', place: 'Place', pick: "Host's pick" }[it.k] || '';
+    var l = it.k === 'place' ? mlPlace(it.id) : mlPlace(it.listingId), m = l ? driveMin(l) : null, kind = { event: 'Event', special: 'Special', place: 'Place', pick: "Host's pick", sky: 'Night sky' }[it.k] || '';
     var sub = [it.time ? shortTime(it.time) : '', kind, it.k === 'place' && l ? dirKind(l) : it.sub || '', m != null ? '~' + m + ' min' : ''].filter(Boolean).map(_hesc).join(' · ');
     var dest = l && l.lat != null ? l.lat + ',' + l.lng : '';
     return '<div class="ml-row' + (past ? ' past' : '') + '"><div class="ml-t"><b>' + _hesc(it.name) + '</b><small>' + sub + '</small></div>'
@@ -1012,7 +1039,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      specials, crowd tip, venue fact). One link out at the bottom for the full site with the map.
      Lodging is deliberately not offered: a host's guide shouldn't send guests to other rentals.
      Falls back to the plain link tiles when the hub can't load. Deep links: #local/dining|activities|sights|services */
-  var DIR = { cat: 'dining', q: '', on: {}, shown: 20, open: null }, DIR_FACTS = null;
+  var DIR = { cat: 'dining', q: '', on: {}, shown: 20, open: null }, DIR_FACTS = null, EV_MORE = {};
   var DIR_CATS = {
     dining:     { f: function(l){ return l.category === 'dining'; }, page: 'restaurants.html', word: 'restaurant' },
     activities: { f: function(l){ return l.category === 'activities'; }, page: 'activities.html', word: 'thing to do', words: 'things to do' },
@@ -1050,12 +1077,13 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return { k: 'special', id: (i._sid || 'sp') + '-' + String(i.title).toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 30), iso: d, time: i.time || '', name: l.name + ': ' + i.title, sub: i.price || '', listingId: l.id };
   }
   function dirRow(l){
-    var min = driveMin(l), op = dirOpen(l), sp = dirSpecials(l), isOpen = DIR.open === l.id, tmp = l.status === 'temporarily-closed';
+    var min = driveMin(l), op = dirOpen(l), sp = dirSpecials(l), isOpen = DIR.open === l.id, tmp = l.status === 'temporarily-closed', off = gsSeasonOff(l);
     var H = window.DCLHours, tx = l.hours && H ? H.statusText(H.parse(l.hours), H.now(), l.seasonalDates) : '';
     var meta = [dirKind(l), l.town, min != null ? '~' + min + ' min' : ''].filter(Boolean).map(_hesc).join(' · ');
     var h = '<div class="dir-item' + (isOpen ? ' open' : '') + '" data-dir-id="' + _hesc(l.id) + '">'
       + '<button type="button" class="dir-head" aria-expanded="' + isOpen + '" data-dir-toggle="' + _hesc(l.id) + '"><span class="dir-t"><b>' + _hesc(l.name) + '</b><small>' + meta + '</small>'
-      + (tmp ? '<small class="dir-st">Temporarily closed</small>' : tx ? '<small class="dir-st' + (op ? ' on' : '') + '">' + _hesc(tx) + '</small>' : '')
+      + (tmp ? '<small class="dir-st">Temporarily closed</small>' : off && !/season/i.test(tx) ? '<small class="dir-st">Closed for the season · ' + _hesc(off) + '</small>' : tx ? '<small class="dir-st' + (op ? ' on' : '') + '">' + _hesc(tx) + '</small>' : '')
+      + (!off && !tmp && gsOutdoor(l) && DIR.cat !== 'dining' ? '<small class="dir-wx">Outdoors · weather permitting</small>' : '')
       + (sp.length ? '<small class="dir-sp">⭐ Special today: ' + _hesc(sp[0].title.length > 70 ? sp[0].title.slice(0, 68) + '…' : sp[0].title) + '</small>' : '')
       + '</span>' + gi('chevron-right', 18) + '</button>';
     if (isOpen) h += dirDetail(l, sp);
@@ -1083,7 +1111,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (f) h += '<div class="dir-box dir-fact"><b>💡 Did you know?</b> ' + _hesc(f.title) + ' ' + _hesc(f.text) + '</div>';
     h += '<div class="dir-acts">' + acts.join('') + '</div>';
     var pg = DIR_CATS[DIR.cat].page.split('?')[0];
-    h += '<p class="dir-src"><a href="' + SITE_URL + '/' + pg + '#' + encodeURIComponent(l.id) + '" target="_blank" rel="noopener">More on DCL Tourism ↗</a></p>';
+    // (Dec 16) no link out to the website: everything stays in the guide
     return h + '</div>';
   }
   function dirRender(){
@@ -1097,14 +1125,14 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       .filter(function(l){ return !q || (l.name + ' ' + dirKind(l) + ' ' + (l.town || '') + ' ' + (l.tags || []).join(' ') + ' ' + (l.description || '')).toLowerCase().indexOf(q) !== -1; })
       .filter(function(l){ return chips.every(function(c){ return !DIR.on[c[0]] || c[2](l); }); })
       .map(function(l){ return { l: l, m: dirDist(l) }; })
-      .sort(function(a, b){ return (a.l.status === 'temporarily-closed') - (b.l.status === 'temporarily-closed') || a.m - b.m || a.l.name.localeCompare(b.l.name); })
+      .sort(function(a, b){ return (a.l.status === 'temporarily-closed') - (b.l.status === 'temporarily-closed') || (!!gsSeasonOff(a.l)) - (!!gsSeasonOff(b.l)) || a.m - b.m || a.l.name.localeCompare(b.l.name); })
       .map(function(x){ return x.l; });
     var n = list.length, words = C.words || C.word + 's';
     $('dirCount').textContent = n ? n + ' ' + (n === 1 ? C.word : words) + (GUIDE_CONFIG.rental ? ', closest to the house first' : ', closest to the lake first') : '';
     $('dirList').innerHTML = n ? list.slice(0, DIR.shown).map(dirRow).join('')
       : '<p class="dir-none">Nothing matches. ' + (Object.keys(DIR.on).some(function(k){ return DIR.on[k]; }) || q ? '<button type="button" class="dir-clear" data-dir-clear>Clear the filters</button>' : '') + '</p>';
     var more = $('dirMore'); more.hidden = n <= DIR.shown; more.textContent = 'Show more (' + (n - DIR.shown) + ')';
-    $('dirSite').href = SITE_URL + '/' + C.page;
+    if ($('dirSite')) { var ds = $('dirSite').closest('p') || $('dirSite'); ds.hidden = true; }   // stays in the guide (Dec 16)
   }
   (function dirWire(){
     var box = $('dirBox'); if (!box) return;
@@ -1170,7 +1198,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }).join('');
     box.innerHTML = '<h3 class="tw-spch">🍽️ ' + when + '\'s specials near the house</h3><ul class="tw-spc-list">' + rows + '</ul>'
       + '<p class="tw-more">' + (list.length > 3 ? list.length + ' places have specials ' + when.toLowerCase() + '. ' : '') + 'As posted by the restaurants; call to confirm. '
-      + '<a href="' + SITE + '/restaurants.html" target="_blank" rel="noopener">All specials and menus ↗</a></p>';
+      + '<button type="button" class="tw-link" data-gs-specials>See all ' + when.toLowerCase() + '\'s specials</button></p>';
     box.hidden = false;
   }
 
@@ -1320,7 +1348,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + (phone.length === 10 || phone.length === 11 ? '<dt>Phone</dt><dd><a href="tel:' + phone + '">' + _hesc(e.phone) + '</a></dd>' : '') + '</dl>'
       + '<div class="tw-acts">' + (web ? '<a class="tw-btn" href="' + _hesc(web) + '" target="_blank" rel="noopener">More info ↗</a>' : '')
       + (mapQ ? '<a class="tw-btn alt" href="https://www.google.com/maps/search/?api=1&query=' + mapQ + '" target="_blank" rel="noopener">Directions</a>' : '')
-      + '<a class="tw-btn alt" href="' + SITE + '/events.html?day=' + (iso || t) + '#' + encodeURIComponent(e.id) + '" target="_blank" rel="noopener">On the events site ↗</a>'
+      + ''   // (Dec 16) no "On the events site" link: the event's details are all here
       + mlBtn({ k: 'event', id: e.id, iso: iso || t, time: time || '', name: e.name, sub: venue(e), listingId: e.venueId || '' }) + '</div>' + cal;
   }
   function evCalendar(box){
@@ -1365,9 +1393,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     var panes = EV.view === 'panes', cur = null;
     if (panes) { cur = flat.filter(function(it){ return evKey(it) === EV.sel; })[0] || flat[0]; EV.sel = evKey(cur); }
-    var CAP = 6, html = a.groups.map(function(g){
-      return '<div class="tw-day"><h4>' + dayLabel(g.iso) + '</h4>' + g.items.slice(0, CAP).map(function(it){ return evRow(it, !panes); }).join('')
-        + (g.items.length > CAP ? '<p class="tw-more"><a href="' + SITE + '/events.html?day=' + g.iso + '" target="_blank" rel="noopener">+ ' + (g.items.length - CAP) + ' more that day ↗</a></p>' : '') + '</div>';
+    var CAP = 6, html = a.groups.map(function(g){   // EV_MORE: days the guest opened in full (Dec 16)
+      return '<div class="tw-day"><h4>' + dayLabel(g.iso) + '</h4>' + g.items.slice(0, EV_MORE[g.iso] ? 999 : CAP).map(function(it){ return evRow(it, !panes); }).join('')
+        + (g.items.length > CAP && !EV_MORE[g.iso] ? '<p class="tw-more"><button type="button" class="tw-link" data-ev-more="' + g.iso + '">+ ' + (g.items.length - CAP) + ' more that day</button></p>' : '') + '</div>';
     }).join('') + (a.seasonal.length ? '<div class="tw-day"><h4>Going on all season</h4>' + a.seasonal.map(function(it){ return evRow(it, !panes); }).join('') + '</div>' : '');
     box.innerHTML = panes
       ? '<div class="tw-panes"><div class="tw-pdet" id="twPdet">' + evDetail(cur.o.e, cur.o.kind === 'season' ? null : cur.iso, cur.o.time) + '</div><div class="tw-plist">' + html + '</div></div>'
@@ -1499,7 +1527,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
 
   /* =========================================================
      APP LAYOUT (guide redesign, Dec 2026)
-     Turns the long page into an app: Hub · Your Stay · Explore · Need Assistance?, each topic on its own screen.
+     Turns the long page into an app: Hub · Your Stay · Explore · Assistance, each topic on its own screen.
      Phones and portrait tablets: app bar + bottom tabs. 960px and wider: side menu (+ "On this page" from 1200px).
      It only regroups the guide's existing sections, so guide files and the wizard don't change.
      Links: #home, #stay, #explore, #get-help, #<section id>, #<section id>/<topic slug>, #concierge.
@@ -1513,7 +1541,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     { id:'home',    route:'home',     label:'Hub',      icon:'house', desc:'Your home base for the trip: today at the lake, what\'s coming up, and the quickest way to everything else.' },
     { id:'stay',    route:'stay',     label:'Your Stay', icon:'bed-double', desc:'Everything about the house: arriving, house rules, how things work, and checking out.', groups:[['Arriving',['arrival','rules']], ['The property',['house','outdoors','lake','pets','community']], ['Leaving',['checkout']]] },
     { id:'explore', route:'explore',  label:'Explore',  icon:'compass',    desc:'Things to do, places to eat and what\'s happening around Deep Creek Lake, updated every day.', groups:[['',['thisweek','planner','picks','local']]] },
-    { id:'help',    route:'get-help', label:'Need Assistance?', tab:'Assistance', icon:'life-buoy', desc:'Who to contact, from your hosts to emergencies, plus the nearest hospital and pharmacy.', groups:[['',['help','winter']]] }
+    { id:'help',    route:'get-help', label:'Assistance', tab:'Assistance', icon:'life-buoy', desc:'Who to contact, from your hosts to emergencies, plus the nearest hospital and pharmacy.', groups:[['',['help','winter']]] }
   ];
   var GS_ICON_OF = { arrival:'key-round', rules:'scroll-text', house:'sofa', outdoors:'flame', lake:'waves', pets:'paw-print', community:'users', checkout:'list-checks',
     thisweek:'calendar-days', planner:'map', picks:'star', local:'map-pinned', help:'siren', winter:'snowflake' };
@@ -1727,9 +1755,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return '<div class="gs-promo">'
       + '<div class="gs-promo-h">' + gi('compass', 16) + '<span>Powered by <b>Deep Creek Lake Tourism</b></span></div>'
       + '<p>The local places, events and conditions in this guide come live from the independent visitor guide to the whole lake: every business, not just paid members, updated daily.</p>'
-      + '<p class="gs-promo-bits">' + bits.map(gsEsc).join(' · ') + '</p>'
-      + '<a href="' + SITE + '/" target="_blank" rel="noopener" data-gs-promo>Explore the full site ↗</a>'
-      + '</div>';
+      + '</div>';   // (Dec 16) no site pitch or link: guests stay in the guide
   }
   document.addEventListener('click', function(e){ if (e.target.closest && e.target.closest('[data-gs-promo]') && window.gtag) gtag('event', 'guide_site_promo'); });
   // Rainy day switch (ROADMAP A50): indoor picks on the tourism site + this guide's Rainy Day plan.
@@ -1739,7 +1765,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var pl = typeof tpFind === 'function' && TP && TP.plans ? tpFind(/rain/i) : null;
     var title = wet ? 'Rain ' + when + '? Indoor things to do' : 'Rainy day? Indoor things to do';
     var sub = 'Museums, bowling, breweries, shops and more' + (pl ? ' · or follow the ' + pl.name + ' plan' : '');
-    var out = '<a class="gs-card gs-tile' + (wet ? ' gs-rainy' : '') + '" href="' + SITE + '/activities.html?list=rain" target="_blank" rel="noopener"><span class="gs-tt"><span class="gs-bub' + (wet ? ' gold' : '') + '">' + gi('cloud-rain', 22) + '</span><span class="gs-rt"><b>' + gsEsc(title) + '</b><small>' + gsEsc(sub) + ' ↗</small></span></span></a>';
+    var out = '<a class="gs-card gs-tile' + (wet ? ' gs-rainy' : '') + '" href="#local" data-gs-indoor><span class="gs-tt"><span class="gs-bub' + (wet ? ' gold' : '') + '">' + gi('cloud-rain', 22) + '</span><span class="gs-rt"><b>' + gsEsc(title) + '</b><small>' + gsEsc(sub) + ' ↗</small></span></span></a>';
     if (pl && has('planner')) out += '<a class="gs-card gs-tile" href="#planner" data-gs-link data-gs-plan="' + gsEsc(pl.id) + '"><span class="gs-tt"><span class="gs-bub">' + gi('map', 22) + '</span><span class="gs-rt"><b>' + gsEsc(pl.name) + '</b><small>A ready-made rainy day, stop by stop</small></span></span></a>';
     return wet ? out : '';
   }
@@ -1754,9 +1780,10 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsSideNav(){
     var nav = document.querySelector('.gs-snav'); if (!nav) return;
     nav.innerHTML = GS_AREAS.map(function(a){
-      var on = a.id === GS.area, subs = on && a.id !== 'home' ? gsTopicsOf(a) : [];
+      var on = a.id === GS.area, all = a.id !== 'home' ? gsTopicsOf(a) : [], subs = on ? all : [];
+      var caret = all.length || a.id === 'explore' ? '<span class="gs-caret" aria-hidden="true">' + gi('chevron-down', 16) + '</span>' : '';   // more inside (Dec 16)
       var ml = a.id === 'explore' ? '<a href="#my-list" data-gs-link class="gs-sub-ml' + (GS.myList ? ' on" aria-current="page' : '') + '">★ My list' + (ML.length ? ' (' + ML.length + ')' : '') + '</a>' : '';
-      return '<a class="gs-nav' + (on && !GS.myList ? ' on' : '') + '" href="#' + a.route + '" data-gs-link data-gs-area="' + a.id + '"' + (on && !GS.myList ? ' aria-current="page"' : '') + '>' + gi(a.icon, 20) + a.label + '</a>'
+      return '<a class="gs-nav' + (on && !GS.myList ? ' on' : '') + '" href="#' + a.route + '" data-gs-link data-gs-area="' + a.id + '"' + (on && !GS.myList ? ' aria-current="page"' : '') + (caret ? ' aria-expanded="' + on + '"' : '') + '>' + gi(a.icon, 20) + a.label + caret + '</a>'
         + (subs.length || ml ? '<div class="gs-sub">' + ml + subs.map(function(id){ return '<a href="#' + id + '" data-gs-link' + (id === GS.topic ? ' class="on" aria-current="page"' : '') + '>' + gsEsc(gsTitle(id)) + '</a>'; }).join('') + '</div>' : '');
     }).join('');
     var f = document.querySelector('.gs-sfoot');
@@ -2017,6 +2044,14 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if ((b = t.closest('[data-gs-copy]'))) { copy(b.getAttribute('data-gs-copy'), b); return; }
     if ((b = t.closest('[data-gs-ev]'))) { var ev = evById(b.getAttribute('data-gs-ev')); if (ev) evDialog(ev, b.getAttribute('data-iso'), b.getAttribute('data-time') || null); return; }
     if ((b = t.closest('[data-gs-plan]'))) { tp.type = b.getAttribute('data-gs-plan'); tpRender(); }
+    if ((b = t.closest('[data-ev-more]'))) { EV_MORE[b.getAttribute('data-ev-more')] = true; evRender(); }
+    if ((b = t.closest('[data-gs-indoor]'))) {   // rainy-day tile → indoor things to do, inside the guide (Dec 16)
+      e.preventDefault(); DIR.cat = 'activities'; DIR.on = { indoor: true }; DIR.q = ''; DIR.shown = 50; DIR.open = null; dirRender(); location.hash = '#local';
+    }
+    if ((b = t.closest('[data-gs-specials]'))) {   // all of today's specials, inside the guide (Dec 16)
+      DIR.cat = 'dining'; DIR.on = { special: true }; DIR.q = ''; DIR.shown = 50; DIR.open = null; dirRender();
+      location.hash = '#local';
+    }
     if ((b = t.closest('[data-gs-dates]'))) { var s = gsStay() || {}; $('gsFrom').value = s.from || ''; $('gsTo').value = s.to || ''; $('gsDNote').hidden = s.src !== 'host'; var d = $('gsDates'); if (d.showModal) d.showModal(); else d.setAttribute('open', ''); return; }
     if (t.closest('[data-gs-dates-save]') || t.closest('[data-gs-dates-clear]')) {
       var clear = !!t.closest('[data-gs-dates-clear]'), from = $('gsFrom').value, to = $('gsTo').value;
