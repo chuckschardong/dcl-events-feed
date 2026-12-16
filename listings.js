@@ -2529,7 +2529,7 @@ window.HUB_DATA={
       "name": "Lake Pointe Inn",
       "type": "Luxury Bed & Breakfast",
       "town": "McHenry",
-      "address": "Lake Pointe Community, McHenry, MD 21541",
+      "address": "174 Lake Pointe Dr #1534, McHenry, MD 21541",
       "phone": "240-615-3589",
       "website": "https://deepcreekinns.com",
       "description": "#1 rated on TripAdvisor for 10+ years. Couples-focused luxury retreat with private beach, pontoon boat tours, and gourmet breakfast on Deep Creek Lake.",
@@ -5181,7 +5181,7 @@ window.HUB_DATA={
       "name": "Precision Rafting",
       "type": "Whitewater Rafting",
       "town": "Friendsville",
-      "address": "Friendsville, MD 21531",
+      "address": "715 Morris Ave, Friendsville, MD 21531",
       "phone": "800-477-3723",
       "website": "https://precisionrafting.com",
       "description": "Guided whitewater rafting on the Youghiogheny River just north of the lake. Trips range from family-friendly flatwater to Class IV rapids. One of the premier whitewater destinations in the Eastern US.",
@@ -5445,8 +5445,7 @@ window.HUB_DATA={
       "name": "Funland Family Fun Center",
       "type": "Family Entertainment",
       "town": "McHenry",
-      "multipleLocations": false,
-      "address": "Route 219, McHenry, MD 21541",
+      "address": "24450 Garrett Hwy, McHenry, MD 21541",
       "phone": "301-387-2000",
       "website": "http://www.deepcreekfunland.com/",
       "description": "Outdoor family fun park with 18-hole mini golf, go-karts, bumper cars, a climbing wall, and a carousel. Seasonal operation — perfect for summer evenings with kids after a day on the water.",
@@ -5466,7 +5465,6 @@ window.HUB_DATA={
       "seasons": [
         "Summer"
       ],
-      "features": {},
       "ratings": {
         "google": 4.5,
         "googleCount": 496
@@ -5479,7 +5477,6 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "outsideArea": false,
       "googleBusiness": "https://maps.google.com/?cid=5950940512984394019",
       "accessibility": {
         "wheelchairEntrance": true,
@@ -5491,8 +5488,6 @@ window.HUB_DATA={
         "time": "1–2 hrs",
         "setting": "outdoor",
         "ages": "All ages",
-        "reservation": false,
-        "bookingUrl": null,
         "moods": [
           "kids"
         ],
@@ -5500,7 +5495,11 @@ window.HUB_DATA={
         "guess": true
       },
       "imageCredit": null,
-      "indoor": false
+      "indoor": false,
+      "facebook": null,
+      "email": null,
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "act-020",
@@ -10680,7 +10679,7 @@ window.HUB_DATA={
       "name": "Exit Strategy Escape Room",
       "type": "Indoor",
       "town": "Cumberland",
-      "address": "Cumberland, MD",
+      "address": "3 Pershing St Rm 306, 3rd floor, Cumberland, MD 21502",
       "phone": "301-876-7964",
       "website": "http://www.exitstrategyescaperoom.com/",
       "description": "Cumberland's escape room with four different rooms, about an hour east of the lake.",
@@ -10692,7 +10691,6 @@ window.HUB_DATA={
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "features": {},
       "status": "open",
       "hours": "Monday: Closed | Tuesday: Closed | Wednesday: Closed | Thursday: 11:00 AM – 7:00 PM | Friday: 11:00 AM – 7:00 PM | Saturday: 11:00 AM – 7:00 PM | Sunday: Closed",
       "seasonalDates": null,
@@ -10709,8 +10707,6 @@ window.HUB_DATA={
         "moods": [
           "rainy"
         ],
-        "reservation": null,
-        "bookingUrl": null,
         "emoji": "🔐"
       },
       "outsideArea": true,
@@ -10722,7 +10718,11 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairParking": true,
         "wheelchairRestroom": true
-      }
+      },
+      "facebook": null,
+      "email": null,
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "act-ind04",
@@ -10731,7 +10731,7 @@ window.HUB_DATA={
       "name": "Morgantown Escape Room",
       "type": "Indoor",
       "town": "Morgantown",
-      "address": "Morgantown, WV",
+      "address": "63 Wharf St Ste 50, Morgantown, WV 26505",
       "phone": "304-241-4207",
       "website": "http://morgantownescaperoom.com/",
       "description": "Escape rooms in Morgantown, WV, about an hour west of the lake.",
@@ -10743,7 +10743,6 @@ window.HUB_DATA={
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "features": {},
       "status": "open",
       "hours": "Monday: 5:00 – 9:00 PM | Tuesday: Closed | Wednesday: 5:00 – 9:00 PM | Thursday: 5:00 – 9:00 PM | Friday: 5:00 – 9:00 PM | Saturday: 11:00 AM – 11:00 PM | Sunday: 1:00 – 7:00 PM",
       "seasonalDates": null,
@@ -10760,8 +10759,6 @@ window.HUB_DATA={
         "moods": [
           "rainy"
         ],
-        "reservation": null,
-        "bookingUrl": null,
         "emoji": "🔐"
       },
       "outsideArea": true,
@@ -10773,7 +10770,11 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairParking": true,
         "wheelchairRestroom": true
-      }
+      },
+      "facebook": null,
+      "email": null,
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "act-ind05",
@@ -10782,7 +10783,7 @@ window.HUB_DATA={
       "name": "XSCAPE Live Escape Room",
       "type": "Indoor",
       "town": "Morgantown",
-      "address": "Morgantown, WV",
+      "address": "63 Wharf St Ste 50, Morgantown, WV 26505",
       "phone": "304-680-2665",
       "website": "http://www.escape.cool/",
       "description": "Private escape rooms in Morgantown, WV, about an hour west of the lake.",
@@ -10794,7 +10795,6 @@ window.HUB_DATA={
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "features": {},
       "status": "open",
       "hours": "Monday: 5:00 – 9:00 PM | Tuesday: Closed | Wednesday: 5:00 – 9:00 PM | Thursday: 5:00 – 9:00 PM | Friday: 5:00 – 9:00 PM | Saturday: 11:00 AM – 11:00 PM | Sunday: 1:00 – 7:00 PM",
       "seasonalDates": null,
@@ -10811,8 +10811,6 @@ window.HUB_DATA={
         "moods": [
           "rainy"
         ],
-        "reservation": null,
-        "bookingUrl": null,
         "emoji": "🔐"
       },
       "outsideArea": true,
@@ -10824,7 +10822,11 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairParking": true,
         "wheelchairRestroom": true
-      }
+      },
+      "facebook": null,
+      "email": null,
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "act-ind07",
@@ -10939,7 +10941,7 @@ window.HUB_DATA={
       "name": "Massage at the Lake",
       "type": "Indoor",
       "town": "McHenry",
-      "address": "McHenry, MD",
+      "address": "1591 Mosser Rd, McHenry, MD 21541",
       "phone": "301-387-4477",
       "website": "http://www.massageatthelake.com/",
       "description": "Day spa and massage near the lake.",
@@ -10951,7 +10953,6 @@ window.HUB_DATA={
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "features": {},
       "status": "open",
       "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 9:00 AM – 5:00 PM | Thursday: 9:00 AM – 5:00 PM | Friday: 9:00 AM – 5:00 PM | Saturday: 9:00 AM – 5:00 PM | Sunday: Closed",
       "seasonalDates": null,
@@ -10969,8 +10970,6 @@ window.HUB_DATA={
           "rainy",
           "date"
         ],
-        "reservation": null,
-        "bookingUrl": null,
         "emoji": "💆"
       },
       "googleBusiness": "https://maps.google.com/?cid=1490630028469450471",
@@ -10982,7 +10981,11 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairRestroom": true
-      }
+      },
+      "facebook": null,
+      "email": null,
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "act-ind10",
@@ -10991,7 +10994,7 @@ window.HUB_DATA={
       "name": "Himalayan Salt Cave and Spa - Bruceton Wellness Center & ",
       "type": "Indoor",
       "town": "Bruceton Mills",
-      "address": "Bruceton Mills, WV",
+      "address": "15630 N Preston Hwy, Bruceton Mills, WV 26525",
       "phone": "304-379-7000",
       "website": "http://www.brucetonwellness.com/",
       "description": "Wellness center with a Himalayan salt cave, about 35 minutes northwest of the lake.",
