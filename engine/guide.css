@@ -804,3 +804,6 @@ body.sg-on::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:
 .gs-fb-lead{margin:0 0 8px;font-size:14.5px}
 .gs-hl select{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--card);color:inherit}
 .gs-hsrc{grid-column:1/-1;font-size:13px;color:var(--muted);margin:2px 0 0}
+
+.gs-fb-card{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.gs-fb-card small{display:block;color:var(--muted);font-size:13.5px}

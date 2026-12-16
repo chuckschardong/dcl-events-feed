@@ -1860,7 +1860,13 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var wel = gsAvail('welcome') ? gsSec('welcome') : null; if (!wel) return '';
     var out = '', card = wel.querySelector('.card'), cb = wel.querySelector('.callout');
     if (card) out += '<div class="gs-hd"><h2>About the house</h2></div><div class="gs-card gs-about">' + card.innerHTML + '</div>';
-    if (cb) out += '<div class="callout gold">' + cb.innerHTML + '<div class="gs-fb-act"><button type="button" class="gs-btn" data-gs-feedback aria-expanded="false">' + gi('message-circle', 16) + (gsPlatformSafe() ? ' Report a problem' : ' Leave feedback') + '</button></div></div>';
+    // Safe mode (GD7): the host's own note stands alone (a paper guest book in the house is fine); the online
+    // "Report a problem" form gets its own card so it doesn't read as a request for feedback or a review.
+    var fbBtn = function(label){ return '<button type="button" class="gs-btn" data-gs-feedback aria-expanded="false">' + gi('message-circle', 16) + ' ' + label + '</button>'; };
+    if (gsPlatformSafe()) {
+      if (cb) out += '<div class="callout gold">' + cb.innerHTML + '</div>';
+      out += '<div class="gs-card gs-fb-card"><div><b>Something not working?</b><small>Tell the hosts here. No name needed.</small></div>' + fbBtn('Report a problem') + '</div>';
+    } else if (cb) out += '<div class="callout gold">' + cb.innerHTML + '<div class="gs-fb-act">' + fbBtn('Leave feedback') + '</div></div>';
     out += gsFeedbackForm();
     return out;
   }
@@ -1872,7 +1878,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + '<input type="hidden" name="guide"><input type="hidden" name="guide_url">'
       // GD7: no name or contact fields for anyone; the guest book is offered only to guests who booked direct
       + (gsPlatformSafe()
-        ? '<input type="hidden" name="kind" value="Needs attention"><p class="gs-fb-lead">Something broken, missing or not working? Tell the hosts here. No name needed.</p>'
+        ? '<input type="hidden" name="kind" value="Needs attention">'
         : '<fieldset class="gs-fb-kind"><legend>What would you like to do?</legend>'
           + '<label><input type="radio" name="kind" value="Guest book" checked> Sign the guest book</label>'
           + '<label><input type="radio" name="kind" value="Needs attention"> Tell us something needs attention</label></fieldset>')
