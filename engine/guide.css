@@ -807,3 +807,10 @@ body.sg-on::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:
 
 .gs-fb-card{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .gs-fb-card small{display:block;color:var(--muted);font-size:13.5px}
+
+/* Save on plan stops and host picks (Dec 16) */
+.tp-stop{grid-template-columns:78px 1fr auto}.tp-stop > .ml-btn.sm{align-self:start}
+.tp-saveday{margin:10px 0 0;border:1px dashed #e0b64a;background:#fffaf0;color:#7a5200;border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.pick{position:relative}.pick > .ml-btn.sm{position:absolute;top:8px;right:8px}
+.gs-sub .gs-sub-ml{font-weight:600;color:#7a5200}
+@media print{.tp-saveday{display:none!important}}

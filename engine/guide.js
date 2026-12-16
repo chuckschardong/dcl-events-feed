@@ -400,7 +400,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (i > 0 && i < 70 && w && note.slice(0, i).toLowerCase().indexOf(w) !== -1) note = note.slice(i + 3);
     return note.charAt(0).toUpperCase() + note.slice(1);
   }
-  function tpStopL(id, time, note){
+  function tpStopL(id, time, note, iso){
     var l = hubById(id); if (!l || l.status === 'closed') return '';
     var m = driveMin(l), sp = !!(l.sponsor && (l.sponsor.tier === 'sponsored' || l.sponsor.label === 'Sponsored'));
     var meta = [sp ? 'Sponsored' : '', l.type || l.subcategory || '', m ? 'about ' + m + ' min drive' : '', l.status === 'temporarily-closed' ? 'temporarily closed: call first' : ''].filter(Boolean).join(' · ');
@@ -410,7 +410,14 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (l.lat != null && l.lng != null) acts += '<a href="https://www.google.com/maps/dir/?api=1&destination=' + l.lat + ',' + l.lng + '" target="_blank" rel="noopener">Directions</a>';
     return '<div class="tp-stop"><div class="tp-time">' + _hesc(time || '') + '</div><div><div class="tp-name">' + _hesc(l.name) + '</div>'
       + (meta ? '<div class="tp-meta">' + _hesc(meta) + '</div>' : '') + (note ? '<p class="tp-tip">' + _hesc(tpNote(l, note)) + '</p>' : '')
-      + (acts ? '<div class="tp-acts">' + acts + '</div>' : '') + '</div></div>';
+      + (acts ? '<div class="tp-acts">' + acts + '</div>' : '') + '</div>' + mlBtn(tpItem(l, time, iso), true) + '</div>';
+  }
+  // A plan stop as a saveable item: on its day of the stay when the guide knows the dates, otherwise a place to try
+  function tpItem(l, time, iso){ return iso ? { k: 'place', id: l.id, iso: iso, time: time || '', name: l.name } : { k: 'place', id: l.id, name: l.name }; }
+  function tpSaveDay(btn){
+    var items = JSON.parse(btn.getAttribute('data-ml-day') || '[]'), added = 0;
+    items.forEach(function(it){ if (!mlHas(it)) { it.saved = new Date().toISOString(); ML.push(it); added++; gsTrack('save', it); } });
+    mlSave(); mlBadge(); tpRender(); mlWirePicks(); mlToast(added ? added + ' saved to My list' : 'Already in My list');
   }
 
 
@@ -516,7 +523,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         if (cached) { HUB.status = 'cached'; applyHub(cached.dcl_listings || cached.listings || []); }
         else HUB.status = 'failed';
       })
-      .then(function(){ document.body.setAttribute('data-hub-status', HUB.status); tpRender(); dirRender(); if (typeof evRender === 'function' && EV && EV.all.length) { EV_LOC = {}; evRender(); } renderSpecials(); });
+      .then(function(){ document.body.setAttribute('data-hub-status', HUB.status); tpRender(); dirRender(); mlWirePicks(); if (typeof evRender === 'function' && EV && EV.all.length) { EV_LOC = {}; evRender(); } renderSpecials(); });
   }
   function tpChips(){
     var t = $('tpTypes'), d = $('tpDays');
@@ -563,7 +570,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (s.to && iso > s.to) return null;
     var w = WX ? WX.filter(function(d){ return d.iso === iso; })[0] : null, wx = '';
     if (w) { var lab = wxIcon(w.code)[1], ic = typeof GS_ICONS !== 'undefined' && GS_ICONS && typeof GS_WX === 'function' ? gi(GS_WX(w.code), 16) : wxIcon(w.code)[0]; wx = '<span class="tp-wx" title="' + lab + '">' + ic + w.hi + '° / ' + w.lo + '°' + (isSnow(w) ? ' · snow' : isRain(w) ? ' · rain' : '') + '</span>'; }
-    return { label: dt.toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' }), wx: wx };
+    return { label: dt.toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' }), wx: wx, iso: iso };
   }
   /* Check-out day (ROADMAP A43): a late brunch + last stops by the road home. Each "day" of the checkout plan is a
      route ("Heading east on I-68 (…)"); the guest picks theirs. Closed listings drop out like everywhere else. */
@@ -649,7 +656,10 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
               var dd = tpDayDate(i);
               if (day.free) return tpFreeDay(i, dd);
               return '<div class="card tp-day"><h3>Day ' + (i + 1) + (dd ? ' · ' + dd.label : '') + ': ' + _hesc(day.title) + '</h3><div class="sub">' + _hesc(day.plan.name) + (dd && dd.wx ? ' · ' + dd.wx : '') + '</div>'
-                + day.stops.map(function(st){ return tpStopL(st.listingId, st.time, st.note); }).join('') + '</div>';
+                + day.stops.map(function(st){ return tpStopL(st.listingId, st.time, st.note, dd && dd.iso); }).join('')
+                + (function(){ var its = day.stops.map(function(st){ var l = hubById(st.listingId); return l && l.status !== 'closed' ? tpItem(l, st.time, dd && dd.iso) : null; }).filter(Boolean);
+                    return its.length > 1 ? '<button type="button" class="tp-saveday" data-ml-day="' + _hesc(JSON.stringify(its)) + '">☆ Save this day to My list</button>' : ''; })()
+                + '</div>';
             }).join('');
         })()
       + tpCheckout() + tpStars()
@@ -777,7 +787,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function loadLake(){
     if (!$('twRoad')) return;
     function go(){ window.DCLLake.load().then(function(s){
-      var h = window.DCLLake.card(s.lake, s.ww); if (!h) return;
+      var h = window.DCLLake.card(s.lake, s.ww, { cams: !!window.DCLLake.camsHTML }); if (!h) return;   // A59: lake cams in the guide's lake card
       var box = $('twLake'), after = $('twSlopes') || $('twRoad');
       if (!box) { box = document.createElement('div'); box.id = 'twLake'; after.parentNode.insertBefore(box, after.nextSibling); }
       box.innerHTML = h;
@@ -812,15 +822,30 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   // last stay's list moves to "From your last visit" (last 3 stays kept, on this phone only).
   var ML_PAST_KEY = 'dclguide-past:' + GS_GUIDE, ML_PAST = [];
   try { ML_PAST = JSON.parse(localStorage.getItem(ML_PAST_KEY) || '[]') || []; } catch (x) { ML_PAST = []; }
+  // How long saves last (Chuck asked, Dec 16): everything stays on the guest's phone only.
+  //  - With stay dates: the list belongs to that stay. A new stay moves it to "From your last visit".
+  //  - Without dates: a visit ends after 14 days without opening the guide; the next visit starts a fresh list
+  //    and the old one moves to "From your last visit".
+  //  - "From your last visit" keeps the last 3 visits, and drops any older than 18 months.
+  var ML_IDLE_DAYS = 14, ML_KEEP_MONTHS = 18;
+  function mlArchive(label){
+    if (ML.length) { ML_PAST.unshift({ stay: label, items: ML }); ML = []; mlSave(); gsTrack('repeat_visit', { k: 'list', id: String(ML_PAST.length) }); }
+    var cut = new Date(); cut.setMonth(cut.getMonth() - ML_KEEP_MONTHS); cut = cut.toISOString().slice(0, 10);
+    ML_PAST = ML_PAST.filter(function(p){ return (p.stay || '') >= cut; }).slice(0, 3);
+    try { localStorage.setItem(ML_PAST_KEY, JSON.stringify(ML_PAST)); } catch (x) {}
+  }
   function mlRollStay(){
-    var st = typeof gsStay === 'function' ? gsStay() : null; if (!st || !st.from) return;
+    var st = typeof gsStay === 'function' ? gsStay() : null, today = typeof gsToday === 'function' ? gsToday() : new Date().toISOString().slice(0, 10);
+    var seen = null; try { seen = localStorage.getItem(ML_KEY + ':seen'); localStorage.setItem(ML_KEY + ':seen', today); } catch (x) {}
+    if (!st || !st.from) {
+      var cur0 = null; try { cur0 = localStorage.getItem(ML_KEY + ':stay'); } catch (x) {}
+      if (seen && !cur0 && (isoDate(today) - isoDate(seen)) / 864e5 > ML_IDLE_DAYS) mlArchive(seen);
+      return;
+    }
     var cur = null; try { cur = localStorage.getItem(ML_KEY + ':stay'); } catch (x) {}
     if (cur === st.from) return;
-    if (cur && ML.length) {
-      ML_PAST.unshift({ stay: cur, items: ML }); ML_PAST = ML_PAST.slice(0, 3); ML = [];
-      try { localStorage.setItem(ML_PAST_KEY, JSON.stringify(ML_PAST)); } catch (x) {}
-      mlSave(); gsTrack('repeat_visit', { k: 'list', id: String(ML_PAST.length) });
-    }
+    if (!cur && ML.length && seen && (isoDate(st.from) - isoDate(seen)) / 864e5 > ML_IDLE_DAYS) { mlArchive(seen); try { localStorage.setItem(ML_KEY + ':stay', st.from); } catch (x) {} return; }
+    if (cur && ML.length) mlArchive(cur);
     try { localStorage.setItem(ML_KEY + ':stay', st.from); } catch (x) {}
   }
   function gsTrack(action, it){
@@ -866,7 +891,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       if (mlKey(mlFromBtn(b)) !== k) return; var on = !had, sm = b.classList.contains('sm');
       b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', (on ? 'Saved: ' : 'Save: ') + it.name); b.textContent = (on ? '★' : '☆') + (sm ? '' : on ? ' Saved' : ' Save');
     });
-    mlBadge(); if (GS.area === 'my-list') mlRender();
+    mlBadge(); if (GS.myList) mlRender();
     mlToast(had ? 'Removed from My list' : 'Saved to My list');
   }
   function mlToast(msg){
@@ -874,16 +899,17 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     t.innerHTML = _hesc(msg) + (/Saved/.test(msg) ? ' · <a href="#my-list" data-gs-link>Open</a>' : ''); t.classList.add('on');
     clearTimeout(mlToast._t); mlToast._t = setTimeout(function(){ t.classList.remove('on'); }, 2600);
   }
-  function mlBadge(){ document.querySelectorAll('[data-ml-count]').forEach(function(x){ x.textContent = ML.length ? ML.length + ' saved' : 'Nothing saved yet'; }); }
+  function mlBadge(){ document.querySelectorAll('[data-ml-count]').forEach(function(x){ x.textContent = ML.length ? ML.length + ' saved' : 'Nothing saved yet'; }); if (typeof gsSideNav === 'function' && GS.ready) gsSideNav(); }
   function mlPlace(id){ return id && typeof hubListing === 'function' ? hubListing(id) : (HUB.list || []).filter(function(l){ return l.id === id; })[0]; }
   function mlIcsEvents(items){
     var out = [];
     items.forEach(function(it){
       if (!it.iso) return;
-      if (it.k === 'event') { var e = evById(it.id); if (e) { var c = JSON.parse(JSON.stringify(e)); c.type = 'dated'; c.dates = [{ date: it.iso, time: it.time || '' }]; delete c.schedule; out.push(c); } return; }
-      var l = mlPlace(it.listingId) || {};
-      out.push({ id: it.id + '-' + it.iso, name: it.name, type: 'dated', dates: [{ date: it.iso, time: it.time || '' }], category: 'Specials', status: 'active',
-        location: l.name || '', address: l.address || '', town: l.town || '', description: it.sub || '', url: SITE_URL + '/restaurants.html' + (it.listingId ? '#' + encodeURIComponent(it.listingId) : '') });
+      var tm = /\d/.test(it.time || '') ? it.time : '';
+      if (it.k === 'event') { var e = evById(it.id); if (e) { var c = JSON.parse(JSON.stringify(e)); c.type = 'dated'; c.dates = [{ date: it.iso, time: tm }]; delete c.schedule; out.push(c); } return; }
+      var l = mlPlace(it.k === 'place' ? it.id : it.listingId) || {};
+      out.push({ id: it.id + '-' + it.iso, name: it.name + (it.time && !tm ? ' (' + it.time + ')' : ''), type: 'dated', dates: [{ date: it.iso, time: tm }], category: it.k === 'place' ? 'Plan' : 'Specials', status: 'active',
+        location: l.name || '', address: l.address || '', town: l.town || '', description: it.sub || '', url: it.k === 'place' ? SITE_URL + '/activities.html' : SITE_URL + '/restaurants.html' + (it.listingId ? '#' + encodeURIComponent(it.listingId) : '') });
     });
     return out;
   }
@@ -900,9 +926,16 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     mlSorted().forEach(function(it){ lines.push('• ' + (it.iso ? gsFmt(it.iso) + (it.time ? ' ' + shortTime(it.time) : '') + ': ' : '') + it.name); });
     return lines.join('\n') + '\n\n' + location.origin + location.pathname;
   }
-  function mlSorted(){ return ML.slice().sort(function(a, b){ return (a.iso || '9999') < (b.iso || '9999') ? -1 : (a.iso || '9999') > (b.iso || '9999') ? 1 : String(a.time || '').localeCompare(String(b.time || '')) || a.name.localeCompare(b.name); }); }
+  var ML_WORDS = ['early morning', 'morning', 'late morning', 'midday', 'lunch', 'early afternoon', 'afternoon', 'late afternoon', 'dinner', 'evening', 'night'];
+  function mlTimeRank(t){
+    t = String(t || '').toLowerCase().trim(); if (!t) return 9999;
+    var m = t.match(/^(\d{1,2})(?::(\d\d))?\s*(am|pm)?/);
+    if (m) { var h = +m[1] % 12 + (m[3] === 'pm' ? 12 : (!m[3] && +m[1] < 8 ? 12 : 0)); return h * 60 + (+m[2] || 0); }
+    var i = ML_WORDS.indexOf(t); return i === -1 ? 9000 : [360, 540, 660, 720, 750, 780, 870, 960, 1080, 1170, 1260][i];
+  }
+  function mlSorted(){ return ML.slice().sort(function(a, b){ return (a.iso || '9999') < (b.iso || '9999') ? -1 : (a.iso || '9999') > (b.iso || '9999') ? 1 : mlTimeRank(a.time) - mlTimeRank(b.time) || a.name.localeCompare(b.name); }); }
   function mlRow(it, past){
-    var l = it.k === 'place' ? mlPlace(it.id) : mlPlace(it.listingId), m = l ? driveMin(l) : null, kind = { event: 'Event', special: 'Special', place: 'Place' }[it.k] || '';
+    var l = it.k === 'place' ? mlPlace(it.id) : mlPlace(it.listingId), m = l ? driveMin(l) : null, kind = { event: 'Event', special: 'Special', place: 'Place', pick: "Host's pick" }[it.k] || '';
     var sub = [it.time ? shortTime(it.time) : '', kind, it.k === 'place' && l ? dirKind(l) : it.sub || '', m != null ? '~' + m + ' min' : ''].filter(Boolean).map(_hesc).join(' · ');
     var dest = l && l.lat != null ? l.lat + ',' + l.lng : '';
     return '<div class="ml-row' + (past ? ' past' : '') + '"><div class="ml-t"><b>' + _hesc(it.name) + '</b><small>' + sub + '</small></div>'
@@ -932,10 +965,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       if (back.length) html += '<h3 class="ml-day">From your last visit' + (ML_PAST[0].stay ? ' (' + _hesc(gsFmt(ML_PAST[0].stay)) + ')' : '') + '</h3><div class="gs-card ml-list">'
         + back.slice(0, 8).map(function(it){ return mlRow(it); }).join('') + '</div>';
     }
-    html += '<p class="ml-privacy">Your list stays on this phone. To learn what guests enjoy, we count saves and taps anonymously: never your name, email or stay details.</p>';
+    html += '<p class="ml-privacy">' + (stay ? 'Your list is kept for this stay; next visit it moves to "From your last visit".' : 'Your list is kept until you haven\'t opened the guide for two weeks; then it moves to "From your last visit".') + ' It stays on this phone. To learn what guests enjoy, we count saves and taps anonymously: never your name, email or stay details. <a href="' + SITE_URL + '/privacy.html" target="_blank" rel="noopener">Privacy</a></p>';
     box.innerHTML = html;
   }
   document.addEventListener('click', function(e){
+    var sd = e.target.closest && e.target.closest('.tp-saveday'); if (sd) { tpSaveDay(sd); return; }
     var b = e.target.closest && e.target.closest('.ml-btn'); if (b) { e.preventDefault(); e.stopPropagation(); mlToggle(mlFromBtn(b)); return; }
     if (e.target.closest && e.target.closest('[data-ml-ics]')) { var t = window.EventUtils ? EventUtils.localISO() : ''; mlDownload(ML.filter(function(i){ return i.iso && i.iso >= t; })); mlToast('Calendar file downloaded'); return; }
     if (e.target.closest && e.target.closest('[data-ml-share]')) {
@@ -947,6 +981,30 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var tr = e.target.closest && e.target.closest('[data-gs-track]');
     if (tr) gsTrack(tr.getAttribute('data-gs-track'), { k: 'place', id: tr.getAttribute('data-ml-lid') || '', listingId: tr.getAttribute('data-ml-lid') || '' });
   }, true);
+
+  /* Host's picks (Chuck, Dec 16): every pick gets ☆ Save, plus "Save all our picks". A pick that matches a hub
+     listing by name saves as that place (live hours, directions in My list); otherwise it saves as the host's note.
+     Placeholder picks in a sample guide are skipped. */
+  function mlNorm(x){ return String(x || '').toLowerCase().replace(/&/g, 'and').replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').replace(/\b(the|restaurant|state park|park|cafe|bar|grill)\b/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function mlPickItem(name){
+    var n = mlNorm(name), hit = null;
+    if (n && HUB.list) hit = HUB.list.filter(function(l){ return l.status !== 'closed' && mlNorm(l.name) === n; })[0]
+      || HUB.list.filter(function(l){ var m = mlNorm(l.name); return l.status !== 'closed' && m.length > 5 && (m.indexOf(n) === 0 || n.indexOf(m) === 0); })[0];
+    return hit ? { k: 'place', id: hit.id, name: hit.name } : { k: 'pick', id: 'pick-' + n.replace(/ /g, '-').slice(0, 60), name: String(name).trim() };
+  }
+  function mlWirePicks(){
+    document.querySelectorAll('#picks .picks').forEach(function(box){
+      var items = [];
+      box.querySelectorAll('.pick').forEach(function(pk){
+        var b = pk.querySelector('b'); if (!b || b.querySelector('.ph')) return;
+        var it = mlPickItem(b.textContent); items.push(it);
+        var old = pk.querySelector('.ml-btn'); if (old) old.remove();
+        pk.insertAdjacentHTML('beforeend', mlBtn(it, true));
+      });
+      var all = box.parentNode.querySelector('.tp-saveday.picks-all'); if (all) all.remove();
+      if (items.length > 1) box.insertAdjacentHTML('afterend', '<button type="button" class="tp-saveday picks-all" data-ml-day="' + _hesc(JSON.stringify(items)) + '">☆ Save all our picks to My list</button>');
+    });
+  }
 
   /* ---------- EXPLORE DEEP CREEK: native directory (ROADMAP ME1, 2026-12-15) ----------
      The hub's listings (already loaded for Picks and the planner) shown inside the guide: four categories,
@@ -1014,6 +1072,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var h = '<div class="dir-detail">';
     if (l.description) h += '<p>' + _hesc(l.description.length > 320 ? l.description.slice(0, 318).replace(/\s+\S*$/, '') + '…' : l.description) + '</p>';
     if (l.address) h += '<p class="dir-addr">' + _hesc(l.address) + '</p>';
+    if (l.seasonalDates) h += '<p class="dir-addr">🗓 Season: ' + _hesc(l.seasonalDates) + '</p>';
     if (l.hours) {
       var H = window.DCLHours, today = H ? H.todayText(H.parse(l.hours), H.now()) : '';
       h += '<details class="dir-hours"><summary>Hours' + (today ? ': today ' + _hesc(today) : '') + '</summary><p>' + l.hours.split('|').map(function(x){ return _hesc(x.trim()); }).join('<br>') + '</p></details>';
@@ -1593,7 +1652,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var h = decodeURIComponent(location.hash.slice(1) || ''), parts = h.split('/'), key = parts[0] || 'home';
     if (key === 'welcome') key = 'home';
     mlRollStay(); if (!gsRoute._counted) { gsRoute._counted = true; gsCountVisit(); }
-    if (key === 'my-list') { gsShow(gsArea('explore'), null); GS.area = 'my-list'; document.body.setAttribute('data-gs-view', 'area'); mlRender(); window.scrollTo(0, 0); gsTrack('list_open', { k: 'list', id: String(ML.length) }); return; }
+    GS.myList = key === 'my-list';
+    if (key === 'my-list') { gsShow(gsArea('explore'), null); gsSideNav(); document.body.setAttribute('data-gs-view', 'area'); mlRender(); window.scrollTo(0, 0); gsTrack('list_open', { k: 'list', id: String(ML.length) }); return; }
     var a = gsSec(key) ? null : gsArea(key);           // a section id wins (#help is the Help topic; #get-help is the Help tab)
     if (a) return gsShow(a, null);
     if (key === 'concierge') { var tc = $('tcCard'); var sec = tc && tc.closest('main > section'); if (sec && !tc.hidden) { gsShow(gsAreaOf(sec.id), sec.id); setTimeout(function(){ tc.scrollIntoView({ block:'start' }); }, 30); return; } return gsShow(GS_AREAS[2], null); }
@@ -1695,8 +1755,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var nav = document.querySelector('.gs-snav'); if (!nav) return;
     nav.innerHTML = GS_AREAS.map(function(a){
       var on = a.id === GS.area, subs = on && a.id !== 'home' ? gsTopicsOf(a) : [];
-      return '<a class="gs-nav' + (on ? ' on' : '') + '" href="#' + a.route + '" data-gs-link data-gs-area="' + a.id + '"' + (on ? ' aria-current="page"' : '') + '>' + gi(a.icon, 20) + a.label + '</a>'
-        + (subs.length ? '<div class="gs-sub">' + subs.map(function(id){ return '<a href="#' + id + '" data-gs-link' + (id === GS.topic ? ' class="on" aria-current="page"' : '') + '>' + gsEsc(gsTitle(id)) + '</a>'; }).join('') + '</div>' : '');
+      var ml = a.id === 'explore' ? '<a href="#my-list" data-gs-link class="gs-sub-ml' + (GS.myList ? ' on" aria-current="page' : '') + '">★ My list' + (ML.length ? ' (' + ML.length + ')' : '') + '</a>' : '';
+      return '<a class="gs-nav' + (on && !GS.myList ? ' on' : '') + '" href="#' + a.route + '" data-gs-link data-gs-area="' + a.id + '"' + (on && !GS.myList ? ' aria-current="page"' : '') + '>' + gi(a.icon, 20) + a.label + '</a>'
+        + (subs.length || ml ? '<div class="gs-sub">' + ml + subs.map(function(id){ return '<a href="#' + id + '" data-gs-link' + (id === GS.topic ? ' class="on" aria-current="page"' : '') + '>' + gsEsc(gsTitle(id)) + '</a>'; }).join('') + '</div>' : '');
     }).join('');
     var f = document.querySelector('.gs-sfoot');
     f.innerHTML = '<small>Questions about the house? Message your hosts in the app you booked with.</small>';
@@ -1819,6 +1880,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       else if (today < stay.from) { var d = Math.round((isoDate(stay.from) - isoDate(today)) / 864e5); html += gsNow('calendar-days', 'See you in ' + d + ' day' + (d === 1 ? '' : 's'), 'Plan ahead: this week\'s events and trip plans', gsAvail('thisweek') ? '#thisweek' : '#explore'); }
     }
     if (ML_PAST.length && !ML.length) html += gsNow('star', 'Welcome back!', 'Your favorite places from last visit are in My list', '#my-list');
+    else if (ML.length) html += gsNow('star', 'My list', ML.length + ' saved: ' + mlSorted().slice(0, 2).map(function(i){ return i.name; }).join(', ') + (ML.length > 2 ? '…' : ''), '#my-list');
     var facts = [];
     document.querySelectorAll('.quick .qc').forEach(function(q){
       var l = q.querySelector('.lbl'), v = q.querySelector('.val'), c = q.querySelector('[data-copy]'); if (!l || !v) return;

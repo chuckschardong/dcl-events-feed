@@ -7,7 +7,8 @@
  *     links to Safe Waters for the live schedule.
  *
  *   DCLLake.load()                → Promise<{ lake, ww }>   (each part null if it couldn't be loaded)
- *   DCLLake.card(lake, ww, opts)  → compact card HTML (guides, Weather page)
+ *   DCLLake.card(lake, ww, opts)  → compact card HTML (guides, Weather page); opts.cams adds the lake webcams
+ *   DCLLake.camsHTML()            → the two lake webcams (still + live player), ROADMAP A59
  *   DCLLake.releasesHTML(ww)      → the season list with "add to calendar" (Weather page)
  *   DCLLake.upcoming(ww, now, n)  → next n releases (one running now counts)
  * Styles are added by this file, so it looks right on the site and in guides.
@@ -77,6 +78,40 @@
   }
 
   // ── HTML ──
+  // ── Lake webcams (ROADMAP A59, 2026-12-16) ── ResortCams, courtesy of Railey Realty (docs/WEBCAMS.md).
+  // A still picture that refreshes every 5 minutes; tap for the live player.
+  var CAMS = [
+    { id: 'lake', name: 'Deep Creek Lake', sub: 'Cherry Creek Cove · Glendale Rd bridge · State park', img: 'https://ftp.resortcams.com/deep-creek-lake/image.jpg', live: 'https://www.resortcams.com/webcams/deep-creek-lake/iframe/?autoplay=1', page: 'https://www.resortcams.com/webcams/deep-creek-lake' },
+    { id: 'mchenry', name: 'McHenry Cove & Wisp', sub: 'McHenry Cove with Wisp behind', img: 'https://ftp.resortcams.com/deep-creek-lake-wisp-resort/image.jpg', live: 'https://www.resortcams.com/webcams/deep-creek-lake-wisp-resort/iframe/?autoplay=1', page: 'https://www.resortcams.com/webcams/deep-creek-lake-wisp-resort' }
+  ];
+  var stamp = function () { return Math.floor(Date.now() / 3e5); };
+  function camsHTML() {
+    addStyles();
+    return '<div class="lk-cams">' + CAMS.map(function (c) {
+      return '<button type="button" class="lk-cam" data-lk-cam="' + c.id + '" aria-label="Watch the ' + esc(c.name) + ' cam live">'
+        + '<img src="' + esc(c.img) + '?t=' + stamp() + '" alt="' + esc(c.name) + ' webcam: ' + esc(c.sub) + '" loading="lazy" width="320" height="180" onerror="this.closest(\'.lk-cam\').hidden=true">'
+        + '<span>📹 ' + esc(c.name) + ' · <b>Live</b></span></button>';
+    }).join('') + '</div><p class="lk-src">Lake cams by ResortCams, courtesy of Railey Realty. Pictures update every few minutes; tap for live video.</p>';
+  }
+  function openCam(id, from) {
+    var c = CAMS.filter(function (x) { return x.id === id; })[0]; if (!c) return;
+    var d = document.createElement('div'); d.className = 'lk-live';
+    d.innerHTML = '<div class="lk-live-box" role="dialog" aria-modal="true" aria-label="' + esc(c.name) + ' live cam">'
+      + '<div class="lk-live-bar"><span>📹 ' + esc(c.name) + ' — live</span><button type="button" aria-label="Close">✕</button></div>'
+      + '<iframe src="' + esc(c.live) + '" title="' + esc(c.name) + ' live webcam" allow="autoplay; fullscreen" allowfullscreen></iframe>'
+      + '<div class="lk-live-bar" style="font-size:.75rem;opacity:.8"><span>Camera by ResortCams, courtesy of Railey Realty</span><a href="' + esc(c.page) + '" target="_blank" rel="noopener">ResortCams ↗</a></div></div>';
+    var close = function () { d.remove(); document.removeEventListener('keydown', key, true); if (from && from.focus) from.focus(); };
+    var key = function (e) { if (e.key === 'Escape') { e.stopPropagation(); close(); } };
+    d.addEventListener('click', function (e) { if (e.target === d || e.target.closest('button[aria-label="Close"]')) close(); });
+    document.addEventListener('keydown', key, true);
+    document.body.appendChild(d); d.querySelector('button').focus();
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.lk-cam[data-lk-cam]');
+    if (b) { e.preventDefault(); e.stopPropagation(); openCam(b.getAttribute('data-lk-cam'), b); }
+  }, true);
+  setInterval(function () { document.querySelectorAll('.lk-cam img').forEach(function (i) { i.src = i.src.replace(/\?t=\d+$/, '') + '?t=' + stamp(); }); }, 3e5);
+
   function card(lake, ww, opts) {
     opts = opts || {};
     addStyles();
@@ -88,11 +123,12 @@
     }
     if (lake && lake.tempF != null) rows.push('<div class="lk-stat"><span>Water</span><b>' + lake.tempF + '°F</b><small>' + (lake.tempF < 60 ? 'too cold to swim comfortably' : lake.tempF < 70 ? 'brisk' : 'good for swimming') + '</small></div>');
     var rel = releaseLine(ww, opts.now);
-    if (!rows.length && !rel) return '';
+    if (!rows.length && !rel && !opts.cams) return '';
     return '<div class="lk-card">'
       + (opts.title === false ? '' : '<div class="lk-h">🌊 Lake &amp; river</div>')
       + (rows.length ? '<div class="lk-stats">' + rows.join('') + '</div>' : '')
       + (rel ? '<p class="lk-rel">' + rel + '</p>' : '')
+      + (opts.cams ? camsHTML() : '')
       + '<p class="lk-src">Lake: USGS gauge' + (ww ? ' · Releases: Brookfield (dam owner); all releases depend on lake levels and can change. <a href="' + SAFE_WATERS + '" target="_blank" rel="noopener">Live schedule ↗</a>' : '') + '</p>'
       + '</div>';
   }
@@ -150,6 +186,18 @@
     var st = document.createElement('style');
     st.textContent = '.lk-card{border:1px solid #cfe3ea;border-radius:12px;padding:.75rem .9rem;background:#f5fafb;color:inherit;margin-top:.6rem}'
       + '.lk-h{font-weight:700;margin-bottom:.4rem}'
+      + '.lk-cams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin-top:.65rem}'
+      + '.lk-cam{position:relative;display:block;padding:0;border:0;border-radius:10px;overflow:hidden;cursor:pointer;background:#cfe0ee;aspect-ratio:16/9;font:inherit}'
+      + '.lk-cam img{display:block;width:100%;height:100%;object-fit:cover}'
+      + '.lk-cam span{position:absolute;left:0;right:0;bottom:0;padding:.25rem .5rem;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font-size:.78rem;text-align:left}'
+      + '.lk-cam:focus-visible{outline:3px solid #2a7f8f;outline-offset:2px}'
+      + '.lk-live{position:fixed;inset:0;z-index:5000;background:rgba(8,20,32,.82);display:flex;align-items:center;justify-content:center;padding:12px}'
+      + '.lk-live-box{width:min(960px,100%);background:#0b1620;border-radius:14px;overflow:hidden;color:#fff}'
+      + '.lk-live-bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.45rem .5rem .45rem .9rem;font-size:.9rem}'
+      + '.lk-live-bar a{color:#9fd6e0}'
+      + '.lk-live-bar button{min-width:44px;min-height:44px;border:0;background:none;color:#fff;font-size:1.2rem;cursor:pointer}'
+      + '.lk-live iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}'
+      + '@media (max-width:420px){.lk-cams{grid-template-columns:1fr}}'
       + '.lk-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.5rem}'
       + '.lk-stat span{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;opacity:.7}'
       + '.lk-stat b{display:block;font-size:1.25rem}'
@@ -168,5 +216,5 @@
     document.head.appendChild(st);
   }
 
-  w.DCLLake = { load: load, card: card, releasesHTML: releasesHTML, upcoming: upcoming, releaseLine: releaseLine, ics: ics, FULL_POOL: FULL_POOL, SAFE_WATERS: SAFE_WATERS };
+  w.DCLLake = { load: load, card: card, camsHTML: camsHTML, openCam: openCam, CAMS: CAMS, releasesHTML: releasesHTML, upcoming: upcoming, releaseLine: releaseLine, ics: ics, FULL_POOL: FULL_POOL, SAFE_WATERS: SAFE_WATERS };
 })(window);

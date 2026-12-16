@@ -39,6 +39,10 @@
   function parse(h) {
     if (!h) return null;
     const out = [[], [], [], [], [], [], []];
+    // "Always open" / "Open 24 hours" and "Daily 8am–9pm" / "Every day …" (E7, 2026-12-16)
+    if (/^\s*(always open|open 24 hours(,? (daily|7 days))?)\s*$/i.test(h)) return out.map(() => [[0, 1440]]);
+    const daily = String(h).match(/^\s*(?:daily|every ?day|7 days(?: a week)?)\s*:?\s*(.+)$/i);
+    if (daily) { const x = range(daily[1]); return x ? out.map(() => [x]) : null; }
     if (h.includes('|') || /^[A-Z][a-z]+day:/.test(h)) {
       h.split('|').forEach(seg => {
         const i = seg.indexOf(':'); if (i < 0) return;

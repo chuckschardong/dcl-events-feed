@@ -1684,7 +1684,7 @@
         "googleCount": 43
       },
       "status": "open",
-      "hours": null,
+      "hours": "Mon–Sat dinner from 5:30pm, closed Sun (call ahead)",
       "seasonalDates": null,
       "image": null,
       "lastVerified": null,
@@ -3988,7 +3988,7 @@
       },
       "ratings": null,
       "status": "open",
-      "hours": null,
+      "hours": "Daily 8am–sunset (trails sunrise–sunset)",
       "seasonalDates": null,
       "image": null,
       "lastVerified": "2026-11-06",
@@ -4776,7 +4776,8 @@
       },
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "seasonalDates": "Apr–Oct"
     },
     {
       "id": "din-oak30",
