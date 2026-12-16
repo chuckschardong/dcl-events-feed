@@ -7749,8 +7749,8 @@
         "tier": "free"
       },
       "phone": "301-334-3302",
-      "website": null,
-      "hours": null,
+      "website": "https://www.mcdonalds.com/us/en-us/location/MD/OAKLAND/19-N-3RD-ST/10758.html?cid=RF:YXT:GMB::Clicks",
+      "hours": "Monday: 5:00 AM – 11:00 PM | Tuesday: 5:00 AM – 11:00 PM | Wednesday: 5:00 AM – 11:00 PM | Thursday: 5:00 AM – 11:00 PM | Friday: 5:00 AM – 12:00 AM | Saturday: 5:00 AM – 12:00 AM | Sunday: 5:00 AM – 11:00 PM",
       "cuisines": [
         "Fast Food",
         "Breakfast",
@@ -7783,7 +7783,12 @@
       "lastVerified": null,
       "specialFeatures": null,
       "businessType": "chain",
-      "indoor": true
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=8074062267793950505",
+      "ratings": {
+        "google": 3.7,
+        "googleCount": 752
+      }
     },
     {
       "id": "din-oak208",
