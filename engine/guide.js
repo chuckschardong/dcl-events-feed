@@ -680,6 +680,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
                 + day.stops.map(function(st){ return tpStopL(st.listingId, st.time, st.note, dd && dd.iso); }).join('')
                 + (function(){ var its = day.stops.map(function(st){ var l = hubById(st.listingId); return l && l.status !== 'closed' ? tpItem(l, st.time, dd && dd.iso) : null; }).filter(Boolean);
                     return its.length > 1 ? '<button type="button" class="tp-saveday" data-ml-day="' + _hesc(JSON.stringify(its)) + '">☆ Save this day to My list</button>' : ''; })()
+                + (function(){ var ids = day.stops.map(function(st){ var l = hubById(st.listingId); return l && l.status !== 'closed' && l.lat != null ? l.id : null; }).filter(Boolean);
+                    return ids.length ? '<button type="button" class="tp-saveday tp-mapbtn" data-tp-map="' + _hesc(JSON.stringify(ids)) + '" aria-pressed="false">🗺 Map this day</button>' : ''; })()
                 + '</div>';
             }).join('');
         })()
@@ -971,6 +973,12 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + (dest ? '<a class="ml-go" href="https://www.google.com/maps/dir/?api=1&amp;destination=' + encodeURIComponent(dest) + '" target="_blank" rel="noopener" data-gs-track="directions" data-ml-lid="' + _hesc(l.id) + '" aria-label="Directions to ' + _hesc(it.name) + '">' + gi('map-pinned', 16) + '</a>' : '')
       + mlBtn(it, true) + '</div>';
   }
+  function mlMapPts(){
+    var seen = {}, pts = [];
+    mlSorted().forEach(function(it){ var l = it.k === 'place' ? mlPlace(it.id) : mlPlace(it.listingId); if (!l || l.lat == null || seen[l.id]) return; seen[l.id] = 1;
+      var m = driveMin(l); pts.push({ lat: l.lat, lng: l.lng, id: l.id, name: l.name, sub: [it.k === 'place' ? dirKind(l) : it.name, m != null ? '~' + m + ' min drive' : ''].filter(Boolean).join(' · '), on: dirOpen(l) === true }); });
+    return pts;
+  }
   function mlRender(){
     var box = $('gsArea'); if (!box) return;
     var today = window.EventUtils ? EventUtils.localISO() : '', items = mlSorted(), stay = gsStay();
@@ -980,7 +988,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     else {
       var dated = items.filter(function(i){ return i.iso; }), places = items.filter(function(i){ return !i.iso; }), up = dated.filter(function(i){ return i.iso >= today; }), past = dated.filter(function(i){ return i.iso < today; });
       html += '<div class="ml-tools">' + (up.length ? '<button type="button" class="gs-btn" data-ml-ics>' + gi('calendar-days', 16) + 'Add ' + up.length + ' dated item' + (up.length === 1 ? '' : 's') + ' to my calendar</button>' : '')
-        + '<button type="button" class="gs-btn alt" data-ml-share>Share my list</button></div>';
+        + '<button type="button" class="gs-btn alt" data-ml-share>Share my list</button>'
+        + '<button type="button" class="gs-btn alt" data-ml-map aria-pressed="' + (GSM.mlOpen ? 'true' : 'false') + '">🗺 ' + (GSM.mlOpen ? 'Hide map' : 'Map') + '</button></div>'
+        + (GSM.mlOpen ? '<div class="gsm-box" id="mlMap" aria-label="Map of my saved places"></div>' : '');
       var day = null;
       up.forEach(function(it){ if (it.iso !== day) { if (day) html += '</div>'; day = it.iso; html += '<h3 class="ml-day">' + _hesc(dayLabel(it.iso)) + '</h3><div class="gs-card ml-list">'; } html += mlRow(it); });
       if (day) html += '</div>';
@@ -996,9 +1006,22 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     html += '<p class="ml-privacy">' + (stay ? 'Your list is kept for this stay; next visit it moves to "From your last visit".' : 'Your list is kept until you haven\'t opened the guide for two weeks; then it moves to "From your last visit".') + ' It stays on this phone. To learn what guests enjoy, we count saves and taps anonymously: never your name, email or stay details. <a href="' + SITE_URL + '/privacy.html" target="_blank" rel="noopener">Privacy</a></p>';
     box.innerHTML = html;
+    if (GSM.mlOpen && $('mlMap')) gsMapDraw('ml', $('mlMap'), mlMapPts(), { open: true });   // GD18
   }
   document.addEventListener('click', function(e){
-    var sd = e.target.closest && e.target.closest('.tp-saveday'); if (sd) { tpSaveDay(sd); return; }
+    var sd = e.target.closest && e.target.closest('.tp-saveday:not([data-tp-map])'); if (sd) { tpSaveDay(sd); return; }
+    if (e.target.closest && e.target.closest('[data-ml-map]')) { GSM.mlOpen = !GSM.mlOpen; mlRender(); return; }
+    var tm = e.target.closest && e.target.closest('[data-tp-map]');
+    if (tm) {   // GD18: a plan day's stops on the map, numbered in order
+      var card = tm.closest('.tp-day'), el = card && card.querySelector('.gsm-box');
+      if (el) { el.remove(); tm.textContent = '🗺 Map this day'; tm.setAttribute('aria-pressed', 'false'); return; }
+      tm.insertAdjacentHTML('afterend', '<div class="gsm-box" aria-label="Map of this day\'s stops"></div>'); el = tm.nextElementSibling;
+      tm.textContent = '🗺 Hide map'; tm.setAttribute('aria-pressed', 'true');
+      var ids = JSON.parse(tm.getAttribute('data-tp-map') || '[]'), pts = [];
+      ids.forEach(function(id, i){ var l = hubById(id); if (l && l.lat != null) pts.push({ lat: l.lat, lng: l.lng, id: l.id, name: l.name, n: i + 1, sub: dirKind(l) }); });
+      gsMapDraw('tp-' + (card.getAttribute('data-day') || Math.random()), el, pts, { open: true });
+      return;
+    }
     var b = e.target.closest && e.target.closest('.ml-btn'); if (b) { e.preventDefault(); e.stopPropagation(); mlToggle(mlFromBtn(b)); return; }
     if (e.target.closest && e.target.closest('[data-ml-ics]')) { var t = window.EventUtils ? EventUtils.localISO() : ''; mlDownload(ML.filter(function(i){ return i.iso && i.iso >= t; })); mlToast('Calendar file downloaded'); return; }
     if (e.target.closest && e.target.closest('[data-ml-share]')) {
@@ -1037,6 +1060,65 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + (l.menuUrl ? '<a href="' + _hesc(l.menuUrl) + '" target="_blank" rel="noopener"' + tk('menu') + '>Menu</a>' : '')
       + (cat ? '<a href="#local" data-gs-explore="' + _hesc(l.id) + '" data-gs-cat="' + cat + '">More</a>' : '') + '</span></div>';
   }
+  /* ---------- GD18 (Dec 16): maps inside the guide ----------
+     One small helper used by Explore (List / Split / Map), My list and each Plan your days day. Same map library and street
+     tiles as the website (loaded only when a guest opens a map). The house is shown as an approximate area (the guide only
+     knows its rounded point), so guests see where places are in relation to where they're staying. */
+  var GSM = { wait: null, maps: {} };
+  function gsLeaflet(cb){
+    if (window.L && L.map) return cb(true);
+    if (GSM.wait) { GSM.wait.push(cb); return; }
+    GSM.wait = [cb];
+    var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css'; document.head.appendChild(css);
+    var sc = document.createElement('script'); sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
+    var done = function(ok){ var w = GSM.wait || []; GSM.wait = null; w.forEach(function(f){ try { f(ok); } catch (x) {} }); };
+    sc.onload = function(){ done(!!(window.L && L.map)); }; sc.onerror = function(){ done(false); };
+    document.head.appendChild(sc);
+  }
+  // pts: [{ lat, lng, id, name, sub, n (optional number on the pin), on (open now) }]
+  function gsMapDraw(key, el, pts, opts){
+    if (!el) return;
+    gsLeaflet(function(ok){
+      if (!ok) { el.innerHTML = '<p class="gsm-off">The map couldn\'t load. The list still has directions for every place.</p>'; return; }
+      var M = GSM.maps[key];
+      if (!M || M.el !== el || !document.body.contains(M.map.getContainer())) {
+        el.innerHTML = ''; var map = L.map(el, { zoomControl: true, scrollWheelZoom: false, attributionControl: true });
+        L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', { maxZoom: 18, attribution: 'Tiles &copy; Esri' }).addTo(map);
+        M = GSM.maps[key] = { el: el, map: map, layer: L.layerGroup().addTo(map), byId: {} };
+      }
+      M.layer.clearLayers(); M.byId = {};
+      var b = [], rr = GUIDE_CONFIG.rental;
+      if (rr && rr.lat != null) {
+        L.circle([rr.lat, rr.lng], { radius: 700, color: '#1a3a5c', weight: 1.5, fillColor: '#1a3a5c', fillOpacity: 0.12 }).addTo(M.layer)
+          .bindTooltip('Your stay (approximate area)', { direction: 'top' });
+        L.marker([rr.lat, rr.lng], { icon: L.divIcon({ className: 'gsm-home', html: '🏠', iconSize: [30, 30], iconAnchor: [15, 15] }), keyboard: false, zIndexOffset: 1000 }).addTo(M.layer)
+          .bindTooltip('Your stay (approximate area)', { direction: 'top' });
+        b.push([rr.lat, rr.lng]);
+      }
+      (pts || []).forEach(function(p){
+        if (p.lat == null || p.lng == null) return;
+        var html = p.n ? '<span class="gsm-n">' + p.n + '</span>' : '<span class="gsm-dot' + (p.on ? ' on' : '') + '"></span>';
+        var mk = L.marker([p.lat, p.lng], { icon: L.divIcon({ className: 'gsm-pin', html: html, iconSize: p.n ? [26, 26] : [16, 16], iconAnchor: p.n ? [13, 13] : [8, 8] }), title: p.name });
+        mk.bindPopup('<b>' + _hesc(p.name) + '</b>' + (p.sub ? '<br><small>' + _hesc(p.sub) + '</small>' : '') + (p.html ? '<div class="gsm-evs">' + p.html + '</div>' : '')
+          + (opts && opts.open && p.id ? '<br><button type="button" class="gsm-open" data-gsm-open="' + _hesc(p.id) + '">Details</button>' : '')
+          + '<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=' + encodeURIComponent(p.lat + ',' + p.lng) + '" target="_blank" rel="noopener" data-gs-track="directions" data-ml-lid="' + _hesc(p.id || '') + '">Directions</a>');
+        mk.addTo(M.layer); if (p.id) M.byId[p.id] = mk; b.push([p.lat, p.lng]);
+      });
+      setTimeout(function(){
+        M.map.invalidateSize();
+        if (b.length > 1) M.map.fitBounds(b, { padding: [28, 28], maxZoom: 14 }); else if (b.length) M.map.setView(b[0], 13); else M.map.setView([39.52, -79.38], 11);
+      }, 30);
+    });
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('[data-gsm-open]'); if (!b) return;
+    var id = b.getAttribute('data-gsm-open'), l = mlPlace(id); if (!l) return;
+    var cat = { dining: 'dining', activities: 'activities', attractions: 'sights', services: 'services' }[l.category]; if (!cat) return;
+    if (DIR.view === 'map') DIR.view = 'split';
+    DIR.cat = cat; DIR.open = id; DIR.shown = Math.max(DIR.shown, 50); dirRender();
+    if (location.hash.indexOf('#local') !== 0) location.hash = '#local';
+    setTimeout(function(){ var el = document.querySelector('[data-dir-id="' + id + '"]'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 80);
+  });
   function mlWirePicks(){
     document.querySelectorAll('#picks .picks').forEach(function(box){
       var items = [];
@@ -1059,7 +1141,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      specials, crowd tip, venue fact). One link out at the bottom for the full site with the map.
      Lodging is deliberately not offered: a host's guide shouldn't send guests to other rentals.
      Falls back to the plain link tiles when the hub can't load. Deep links: #local/dining|activities|sights|services */
-  var DIR = { cat: 'dining', q: '', on: {}, shown: 20, open: null }, DIR_FACTS = null, EV_MORE = {};
+  var DIR = { cat: 'dining', q: '', on: {}, shown: 20, open: null, view: 'list' }, DIR_FACTS = null, EV_MORE = {};
+  try { var dv = localStorage.getItem('dclguide-dir-view'); if (/^(list|split|map)$/.test(dv)) DIR.view = dv; } catch (x) {}
   var DIR_CATS = {
     dining:     { f: function(l){ return l.category === 'dining'; }, page: 'restaurants.html', word: 'restaurant' },
     activities: { f: function(l){ return l.category === 'activities'; }, page: 'activities.html', word: 'thing to do', words: 'things to do' },
@@ -1152,13 +1235,33 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     $('dirList').innerHTML = n ? list.slice(0, DIR.shown).map(dirRow).join('')
       : '<p class="dir-none">Nothing matches. ' + (Object.keys(DIR.on).some(function(k){ return DIR.on[k]; }) || q ? '<button type="button" class="dir-clear" data-dir-clear>Clear the filters</button>' : '') + '</p>';
     var more = $('dirMore'); more.hidden = n <= DIR.shown; more.textContent = 'Show more (' + (n - DIR.shown) + ')';
+    dirMapView(list);
     if ($('dirSite')) { var ds = $('dirSite').closest('p') || $('dirSite'); ds.hidden = true; }   // stays in the guide (Dec 16)
+  }
+  // GD18: List / Split / Map, like the website. The map shows every place in the current filter, plus the house.
+  function dirMapView(list){
+    var box = $('dirBox'), cnt = $('dirCount'); if (!box || !cnt) return;
+    if (!$('dirViews')) {
+      cnt.insertAdjacentHTML('afterend', '<div class="dir-views" id="dirViews" role="group" aria-label="View">'
+        + '<button type="button" data-dir-view="list">☰ List</button><button type="button" data-dir-view="split">◧ Split</button><button type="button" data-dir-view="map">🗺 Map</button></div>');
+      var wrap = document.createElement('div'); wrap.className = 'dir-split'; wrap.id = 'dirSplit';
+      var col = document.createElement('div'); col.className = 'dir-col';
+      $('dirList').parentNode.insertBefore(wrap, $('dirList')); col.appendChild($('dirList')); col.appendChild($('dirMore'));
+      wrap.appendChild(col); wrap.insertAdjacentHTML('beforeend', '<div class="dir-map" id="dirMap" aria-label="Map of these places"></div>');
+    }
+    box.querySelectorAll('[data-dir-view]').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-dir-view') === DIR.view ? 'true' : 'false'); });
+    $('dirSplit').className = 'dir-split v-' + DIR.view;
+    if (DIR.view === 'list') return;
+    gsMapDraw('dir', $('dirMap'), list.slice(0, 300).map(function(l){
+      var m = driveMin(l); return { lat: l.lat, lng: l.lng, id: l.id, name: l.name, sub: [dirKind(l), m != null ? '~' + m + ' min drive' : ''].filter(Boolean).join(' · '), on: dirOpen(l) === true };
+    }), { open: true });
   }
   (function dirWire(){
     var box = $('dirBox'); if (!box) return;
     box.addEventListener('click', function(e){
       var t = e.target.closest('button'); if (!t) return;
       if (t.hasAttribute('data-dir-cat')) { DIR.cat = t.getAttribute('data-dir-cat'); DIR.on = {}; DIR.q = ''; $('dirQ').value = ''; DIR.shown = 20; DIR.open = null; dirRender(); try { history.replaceState(null, '', '#local/' + DIR.cat); } catch (x) {} }
+      else if (t.hasAttribute('data-dir-view')) { DIR.view = t.getAttribute('data-dir-view'); try { localStorage.setItem('dclguide-dir-view', DIR.view); } catch (x) {} dirRender(); }
       else if (t.hasAttribute('data-dir-chip')) { var k = t.getAttribute('data-dir-chip'); DIR.on[k] = !DIR.on[k]; DIR.shown = 20; dirRender(); }
       else if (t.hasAttribute('data-dir-clear')) { DIR.on = {}; DIR.q = ''; $('dirQ').value = ''; dirRender(); }
       else if (t.id === 'dirMore') { DIR.shown += 20; dirRender(); }
@@ -1255,7 +1358,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      Hosts can set GUIDE_CONFIG.eventPicks (which quick picks show) and GUIDE_CONFIG.hideEventTypes
      (categories or tags guests won't want; high-school sports are hidden by default). */
   var EV = { all: [], view: 'list', range: 'week', cat: '', pick: '', q: '', month: null, day: null, sel: null };
-  try { var savedView = localStorage.getItem('dclguide-ev-view'); if (/^(list|calendar|panes)$/.test(savedView)) EV.view = savedView; } catch (x) {}
+  try { var savedView = localStorage.getItem('dclguide-ev-view'); if (/^(list|calendar|panes|map)$/.test(savedView)) EV.view = savedView; } catch (x) {}
   var EV_HIDE = GUIDE_CONFIG.hideEventTypes || ['Local High School Event'];
   function evHas(e, catRe, textRe){ return catRe.test(e.category || '') || textRe.test(((e.tags || []).join(' ') + ' ' + e.name).toLowerCase()); }
   var EV_PICKS = {
@@ -1420,13 +1523,29 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }).join('') + (a.seasonal.length ? '<div class="tw-day"><h4>Going on all season</h4>' + a.seasonal.map(function(it){ return evRow(it, !panes); }).join('') + '</div>' : '');
     box.innerHTML = panes
       ? '<div class="tw-panes"><div class="tw-pdet" id="twPdet">' + evDetail(cur.o.e, cur.o.kind === 'season' ? null : cur.iso, cur.o.time) + '</div><div class="tw-plist">' + html + '</div></div>'
-      : html;
+      : (EV.view === 'map' ? '<div class="gsm-box tw-map" id="twMap" aria-label="Map of these events"></div>' : '') + html;
+    if (EV.view === 'map') evMapDraw(a);
+  }
+  // GD18: one pin per venue; its popup lists what's on there (tap one for the details)
+  function evMapDraw(a){
+    var by = {}, order = [];
+    a.groups.forEach(function(g){ g.items.forEach(function(it){
+      var e = it.o.e, l = evLoc(e); if (!l || l.lat == null) return;
+      var k = (+l.lat).toFixed(4) + ',' + (+l.lng).toFixed(4);
+      if (!by[k]) { by[k] = { lat: l.lat, lng: l.lng, name: venue(e) || l.name || e.location || 'Event', evs: [] }; order.push(k); }
+      if (by[k].evs.length < 6) by[k].evs.push('<div class="tw-ev tw-ev-pop" role="button" tabindex="0" data-ev="' + _hesc(e.id) + '" data-iso="' + it.iso + '" data-time="' + _hesc(it.o.time || '') + '"><small>' + _hesc(isoDate(it.iso).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) + (it.o.time ? ' · ' + shortTime(it.o.time) : '')) + '</small> ' + _hesc(e.name) + '</div>');
+    }); });
+    gsMapDraw('ev', $('twMap'), order.map(function(k){ var v = by[k], m = driveMin(v); return { lat: v.lat, lng: v.lng, name: v.name, sub: m != null ? '~' + m + ' min drive' : '', html: v.evs.join('') }; }), {});
   }
   function evDialog(e, iso, time){
     $('twDlgBody').innerHTML = evDetail(e, iso, time, false);
     var dl = $('twDlg'); if (dl.showModal) dl.showModal(); else dl.setAttribute('open', '');
   }
   function evCloseDialog(){ var dl = $('twDlg'); if (dl.close) dl.close(); else dl.removeAttribute('open'); }
+  function evMapBtn(){   // GD18 (Dec 16): a Map view for events, added here so every guide gets it
+    var v = document.querySelector('#thisweek .tw-views'); if (!v || v.querySelector('[data-tv="map"]')) return;
+    v.insertAdjacentHTML('beforeend', '<button type="button" class="tw-chip" data-tv="map" aria-pressed="false">🗺 Map</button>');
+  }
   function evLocalBox(){   // the checkbox is added here, so guides built before it existed get it too
     if ($('twLocal')) return;
     var row = document.querySelector('#thisweek .tw-row'); if (!row) return;
@@ -1442,7 +1561,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function startEvents(list){
     EV.all = list;
-    evLocalBox();
+    evLocalBox(); evMapBtn();
     var t = window.EventUtils.localISO(), cats = {};
     list.forEach(function(e){ if (!evHidden(e) && !/cancelled|removed|completed/.test(e.status || '') && (e.type !== 'dated' || (e.dates || []).some(function(d){ return d && d.date >= t; }))) cats[e.category || 'Other'] = 1; });
     if (EV.cat && !cats[EV.cat]) EV.cat = '';
@@ -1472,7 +1591,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       if ((b = t.closest('.tw-ev'))) {
         var e = evById(b.getAttribute('data-ev')), iso = b.getAttribute('data-iso'), tm = b.getAttribute('data-time') || null;
         if (!e) return;
-        if (EV.view === 'calendar') { evDialog(e, iso, tm); return; }
+        if (EV.view === 'calendar' || EV.view === 'map') { evDialog(e, iso, tm); return; }
         var key = e.id + '|' + iso;
         EV.sel = EV.view === 'list' && EV.sel === key ? null : key;
         evRender();

@@ -856,3 +856,28 @@ button.tw-link{background:none;border:0;padding:0;color:var(--primary);font:inhe
 .gs-ins .ins-l{list-style:none;padding:0;margin:0;font-size:14px}
 .gs-ins .ins-l li{padding:4px 0}
 .gs-ins .ins-l small{color:var(--muted,#5a6b72)}
+
+/* GD18 (Dec 16): maps in the guide (Explore List / Split / Map, My list, plan days) */
+.dir-views{display:inline-flex;gap:0;border:1px solid rgba(0,0,0,.15);border-radius:999px;overflow:hidden;margin:2px 0 10px}
+.dir-views button{border:0;background:transparent;padding:6px 12px;font:inherit;font-size:13px;font-weight:600;color:var(--primary);cursor:pointer}
+.dir-views button[aria-pressed="true"]{background:var(--primary);color:#fff}
+.dir-split{display:grid;gap:14px;align-items:start}
+.dir-split.v-list{grid-template-columns:minmax(0,1fr)}.dir-split.v-list .dir-map{display:none}
+.dir-split.v-split{grid-template-columns:minmax(0,1fr) 42%}
+.dir-split.v-split .dir-map{position:sticky;top:12px;height:min(70vh,560px)}
+.dir-split.v-map{grid-template-columns:minmax(0,1fr)}.dir-split.v-map .dir-col{display:none}
+.dir-split.v-map .dir-map{height:min(75vh,620px)}
+.dir-map,.gsm-box{border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,.12);background:#e8eef0}
+.gsm-box{height:300px;margin:10px 0}
+@media (max-width:760px){.dir-split.v-split{grid-template-columns:minmax(0,1fr)}.dir-split.v-split .dir-map{position:relative;top:0;height:280px;order:-1}}
+.gsm-home{font-size:24px;line-height:30px;text-align:center;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+.gsm-pin .gsm-dot{display:block;width:14px;height:14px;border-radius:50%;background:#e9a84c;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4)}
+.gsm-pin .gsm-dot.on{background:#2e7d32}
+.gsm-pin .gsm-n{display:block;width:24px;height:24px;border-radius:50%;background:var(--primary,#1a3a5c);color:#fff;font:700 13px/24px system-ui,sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4)}
+.gsm-open{margin-top:4px;border:0;background:var(--primary,#1a3a5c);color:#fff;border-radius:6px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer}
+.gsm-off{padding:16px;color:var(--muted,#5a6b72);font-size:14px}
+.tp-mapbtn{margin-left:6px}
+.tw-map{height:340px;margin:4px 0 14px}
+.gsm-evs{margin-top:6px;max-width:240px}
+.gsm-evs .tw-ev-pop{display:block;padding:4px 0;border-top:1px solid rgba(0,0,0,.08);cursor:pointer;color:var(--primary,#1a3a5c);font-weight:600;font-size:13px}
+.gsm-evs .tw-ev-pop small{display:block;color:var(--muted,#5a6b72);font-weight:400}
