@@ -48,6 +48,26 @@
    ========================================================= */
 // All 11 color themes are included. The Signature look (painted art, crest, weather motion) is a one-time add-on; Open includes it.
 var SG_PREVIEW_Q = '';
+/* ---------- PLATFORM-SAFE MODE (ROADMAP GD7, 2026-12-16) ----------
+   Where the guest booked comes from the host's stay link: ?src=airbnb | vrbo | direct (the For hosts link maker
+   asks). Airbnb (bookings from Nov 20, 2026) and Vrbo don't allow hosts to collect guest personal data, ask for
+   reviews or surveys elsewhere, or point guests to booking off the platform. So unless the link says "direct",
+   the guide runs in safe mode: no name fields, no guest book, no Trip Concierge email form, no direct-booking or
+   sign-up offers. Unknown (plain link, QR code on the fridge) counts as safe mode. Kept on this phone with the stay. */
+var GS_SRC = (function(){
+  var key = 'dclguide-src:' + location.pathname, p, v = null;
+  try { p = new URLSearchParams(location.search); } catch (x) { p = null; }
+  if (p) {
+    var raw = (p.get('src') || '').toLowerCase();
+    if (/^(airbnb|vrbo|direct)$/.test(raw)) v = raw;
+    else if (p.get('stay') || p.get('in') || p.get('checkin')) v = 'unknown';   // a stay link with no source: play safe
+  }
+  try { if (v) localStorage.setItem(key, v); else v = localStorage.getItem(key); } catch (x) {}
+  return /^(airbnb|vrbo|direct)$/.test(v || '') ? v : 'unknown';
+})();
+function gsPlatformSafe(){ return GS_SRC !== 'direct'; }
+document.documentElement.setAttribute('data-gs-src', GS_SRC);
+
 var PRICING = { base: 199, addonSection: 29, signature: 69, keptCurrent: 19, openSetup: 449, openMonthly: 29, insights: 9, concierge: 29 };
 
 var PLANS = [
@@ -198,7 +218,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     // Guests see the concierge card only when the host has it (or Open); the sample's Customize panel always shows it
     if ($('tcCard')) {
-      $('tcCard').hidden = !(p.conOn || showCfg); $('tcPerk').hidden = p.conOn;
+      $('tcCard').hidden = !(p.conOn || showCfg) || (gsPlatformSafe() && !showCfg); $('tcPerk').hidden = p.conOn;   // GD7: the request form asks for an email
       // It sits in the Trip planner; without the planner it moves to Explore Deep Creek (a core section)
       var tc = $('tcCard'), call = document.querySelector('#planner .callout.gold');
       if (has('planner') && call) { if (tc.nextElementSibling !== call) call.parentNode.insertBefore(tc, call); }
@@ -776,6 +796,12 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      (localStorage, per guide). gsTrack() is the one place guide actions are counted: today it sends anonymous
      events to Google Analytics tagged with this guide; it also posts to our own guide-stats database (GA2,
      Supabase). Add ?nostats to a guide link to test without counting. No names, emails or stay details are ever sent: only guide, action, item kind and item id. */
+  // Links into the DCL website say they came from a guide, so the site hides Lodging (GD7: never point
+  // guests toward other places to stay). The site also checks the referrer, this just makes it certain.
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href*="deepcreeklake-tourism.netlify.app"]'); if (!a || /\/guides\//.test(a.getAttribute('href'))) return;
+    try { var u = new URL(a.href); if (!u.searchParams.has('from')) { u.searchParams.set('from', 'guide'); a.href = u.toString(); } } catch (x) {}
+  }, true);
   var GS_GUIDE = (location.pathname.split('/').pop() || 'guide').replace(/\.html?$/i, '') || 'guide';
   // Our own guide stats (ROADMAP GA2): Supabase project "dcl-guide-stats", table guide_events. The publishable key
   // is meant to be public; the table only accepts new rows from guides (no reading, changing or deleting).
@@ -1481,18 +1507,13 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     document.querySelectorAll('.quick .qc').forEach(function(q){ var l = q.querySelector('.lbl'), v = q.querySelector('.val'); if (l && v && gsClean(l.textContent).toLowerCase() === label) out = gsClean(v.textContent); });
     return out;
   }
-  function gsHost(){
-    var a = document.querySelector('#help .contact-row a.btn'), b = document.querySelector('#help .contact-row b');
-    var href = a ? a.getAttribute('href') || '' : '';
-    return { label: b ? gsClean(b.textContent) : 'Your hosts', href: /^(sms|tel):/.test(href) ? href : '#get-help', verb: /^tel:/.test(href) ? 'Call' : 'Text' };
-  }
-
   /* ---------- build the layout once ---------- */
   function gsInit(){
     if (GS.ready) return; GS.ready = true;
     gsApplyLink();
     var main = document.querySelector('main'); if (!main) return;
     document.body.classList.add('gs-on');
+    document.querySelectorAll('#help .contact-row').forEach(function(r){ var c = r.closest('.card') || r; c.remove(); });   // old "Text us" card (removed Dec 16)
     var hero = document.querySelector('.hero'), q = document.querySelector('.quick');
     if (q && q.parentNode && q.parentNode !== document.body) q.parentNode.classList.add('gs-legacy');
     GS.name = gsClean(hero && hero.querySelector('h1') ? hero.querySelector('h1').textContent : document.title.replace(/\s*[–-]\s*Guest Guide.*$/i, ''));
@@ -1605,9 +1626,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsRow(id){
     return '<a class="gs-row" href="#' + id + '" data-gs-link><span class="gs-bub">' + gi(GS_ICON_OF[id] || 'info', 20) + '</span><span class="gs-rt"><b>' + gsEsc(gsTitle(id)) + '</b><small>' + gsEsc(gsSummary(id)) + '</small></span>' + gi('chevron-right', 18) + '</a>';
   }
+  // Host contact (Chuck, Dec 16): the guide no longer offers "Text us" / call-the-host buttons. Guests reach
+  // their hosts in the app they booked with, which also keeps Airbnb and Vrbo bookings on-platform.
+  // Whether to show management contact details is an open roadmap item (GD17).
   function gsHostCard(){
-    var h = gsHost();
-    return '<div class="gs-card gs-host"><span class="gs-bub gold">' + gi('message-circle', 20) + '</span><div><b>' + gsEsc(h.label) + '</b><small>Questions about the house? We\'re happy to help.</small></div><a class="gs-btn" href="' + gsEsc(h.href) + '"' + (h.href.charAt(0) === '#' ? ' data-gs-link' : '') + '>' + gi(h.verb === 'Call' ? 'phone' : 'message-circle', 16) + h.verb + '</a></div>';
+    return '<div class="gs-card gs-host"><span class="gs-bub gold">' + gi('message-circle', 20) + '</span><div><b>Questions about the house?</b><small>Message your hosts in the app you booked with (Airbnb, Vrbo), or the way you booked directly.</small></div></div>';
   }
   function gsRenderArea(area){
     if (area.id === 'hosts') return gsRenderHosts();
@@ -1675,8 +1698,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       return '<a class="gs-nav' + (on ? ' on' : '') + '" href="#' + a.route + '" data-gs-link data-gs-area="' + a.id + '"' + (on ? ' aria-current="page"' : '') + '>' + gi(a.icon, 20) + a.label + '</a>'
         + (subs.length ? '<div class="gs-sub">' + subs.map(function(id){ return '<a href="#' + id + '" data-gs-link' + (id === GS.topic ? ' class="on" aria-current="page"' : '') + '>' + gsEsc(gsTitle(id)) + '</a>'; }).join('') + '</div>' : '');
     }).join('');
-    var h = gsHost(), f = document.querySelector('.gs-sfoot');
-    f.innerHTML = '<small>Questions about the house?</small><a class="gs-btn wide" href="' + gsEsc(h.href) + '"' + (h.href.charAt(0) === '#' ? ' data-gs-link' : '') + '>' + gi(h.verb === 'Call' ? 'phone' : 'message-circle', 16) + h.verb + ' your hosts</a>';
+    var f = document.querySelector('.gs-sfoot');
+    f.innerHTML = '<small>Questions about the house? Message your hosts in the app you booked with.</small>';
   }
   function gsToc(topic){
     var toc = document.querySelector('.gs-toc'); if (!toc) return;
@@ -1694,19 +1717,21 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + '<span class="gs-tbub">' + gi('key-round', 24) + '</span><h1 class="gs-h1">Guest link with stay dates</h1>'
       + '<p class="gs-hp">Optional. Send this link in your booking messages and the guide opens with the guest\'s dates already filled in: a countdown before they arrive, check-in steps on arrival day, the stay forecast, and the check-out list on their last morning.</p>'
       + '<div class="gs-card gs-hl"><label>Arriving<input type="date" id="gsHFrom" min="' + t + '"></label><label>Leaving<input type="date" id="gsHTo" min="' + t + '"></label>'
+      + '<label>Where did they book?<select id="gsHSrc"><option value="airbnb">Airbnb</option><option value="vrbo">Vrbo</option><option value="direct">Directly with you</option></select></label>'
+      + '<p class="gs-hsrc">For Airbnb and Vrbo guests the guide follows their rules: no guest book or name fields, no Trip Concierge email form, nothing that points to booking elsewhere. Pick "Directly with you" only for your own bookings.</p>'
       + '<label class="gs-hout">Guest link<input type="text" id="gsHLink" readonly value="' + gsEsc(base) + '"></label>'
       + '<div class="gs-dlgacts"><a class="gs-btn2" id="gsHTry" href="' + gsEsc(base) + '" target="_blank" rel="noopener">Preview</a><button type="button" class="gs-btn" id="gsHCopy" data-gs-copy="' + gsEsc(base) + '">' + gi('copy', 16) + 'Copy link</button></div></div>'
       + '<div class="gs-card gs-about"><p><b>No dates? No problem.</b> The plain guide link works exactly the same. Guests can tap <i>Set my stay dates</i> themselves, or skip it and Home shows today\'s events and weather.</p>'
       + '<p>Dates are saved only on the guest\'s phone, never sent anywhere, and clear themselves after check-out. A new link for the next booking replaces the old dates.</p>'
-      + '<p class="gs-hfmt">Typing a link by hand works too: <code>' + gsEsc(base) + '?stay=2026-12-12..2026-12-15</code> (12/12/2026 style dates are fine).</p></div>';
+      + '<p class="gs-hfmt">Typing a link by hand works too: <code>' + gsEsc(base) + '?stay=2026-12-12..2026-12-15&amp;src=airbnb</code> (12/12/2026 style dates are fine).</p></div>';
     var upd = function(){
       var f = $('gsHFrom').value, to = $('gsHTo').value;
       if (f && to && to < f) { var x = f; f = to; to = x; }
       if (f) $('gsHTo').min = f;
-      var u = f ? base + '?stay=' + f + (to ? '..' + to : '') : base;
+      var sv = $('gsHSrc').value, u = (f ? base + '?stay=' + f + (to ? '..' + to : '') : base) + (f ? '&' : '?') + 'src=' + sv;
       $('gsHLink').value = u; $('gsHCopy').setAttribute('data-gs-copy', u); $('gsHTry').href = u;
     };
-    $('gsHFrom').addEventListener('change', upd); $('gsHTo').addEventListener('change', upd);
+    $('gsHFrom').addEventListener('change', upd); $('gsHTo').addEventListener('change', upd); $('gsHSrc').addEventListener('change', upd); upd();
     $('gsHLink').addEventListener('focus', function(){ this.select(); });
   }
 
@@ -1745,7 +1770,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsStripLink(){
     try {
       var u = new URL(location.href), had = false;
-      ['stay','in','out','checkin','checkout'].forEach(function(k){ if (u.searchParams.has(k)) { u.searchParams.delete(k); had = true; } });
+      ['stay','in','out','checkin','checkout','src'].forEach(function(k){ if (u.searchParams.has(k)) { u.searchParams.delete(k); had = true; } });
       if (had && history.replaceState) history.replaceState(history.state, '', u.pathname + (u.searchParams.toString() ? '?' + u.searchParams.toString() : '') + u.hash);
     } catch (x) {}
   }
@@ -1835,7 +1860,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var wel = gsAvail('welcome') ? gsSec('welcome') : null; if (!wel) return '';
     var out = '', card = wel.querySelector('.card'), cb = wel.querySelector('.callout');
     if (card) out += '<div class="gs-hd"><h2>About the house</h2></div><div class="gs-card gs-about">' + card.innerHTML + '</div>';
-    if (cb) out += '<div class="callout gold">' + cb.innerHTML + '<div class="gs-fb-act"><button type="button" class="gs-btn" data-gs-feedback aria-expanded="false">' + gi('message-circle', 16) + ' Leave feedback</button></div></div>';
+    if (cb) out += '<div class="callout gold">' + cb.innerHTML + '<div class="gs-fb-act"><button type="button" class="gs-btn" data-gs-feedback aria-expanded="false">' + gi('message-circle', 16) + (gsPlatformSafe() ? ' Report a problem' : ' Leave feedback') + '</button></div></div>';
     out += gsFeedbackForm();
     return out;
   }
@@ -1845,12 +1870,14 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return '<form class="gs-card gs-fb" name="guest-feedback" hidden novalidate>'
       + '<input type="hidden" name="form-name" value="guest-feedback"><p hidden><label>Leave empty <input name="bot-field"></label></p>'
       + '<input type="hidden" name="guide"><input type="hidden" name="guide_url">'
-      + '<fieldset class="gs-fb-kind"><legend>What would you like to do?</legend>'
-      + '<label><input type="radio" name="kind" value="Guest book" checked> Sign the guest book</label>'
-      + '<label><input type="radio" name="kind" value="Needs attention"> Tell us something needs attention</label></fieldset>'
-      + '<label class="gs-fb-f">Your name <small>(optional)</small><input name="name" autocomplete="name" maxlength="80"></label>'
-      + '<label class="gs-fb-f">Your note<textarea name="message" rows="4" maxlength="2000" required></textarea></label>'
-      + '<p class="gs-fb-urgent">Something urgent, like no heat or a leak? Use <a href="#get-help" data-gs-link>Need Assistance?</a> to reach your hosts right away.</p>'
+      // GD7: no name or contact fields for anyone; the guest book is offered only to guests who booked direct
+      + (gsPlatformSafe()
+        ? '<input type="hidden" name="kind" value="Needs attention"><p class="gs-fb-lead">Something broken, missing or not working? Tell the hosts here. No name needed.</p>'
+        : '<fieldset class="gs-fb-kind"><legend>What would you like to do?</legend>'
+          + '<label><input type="radio" name="kind" value="Guest book" checked> Sign the guest book</label>'
+          + '<label><input type="radio" name="kind" value="Needs attention"> Tell us something needs attention</label></fieldset>')
+      + '<label class="gs-fb-f">' + (gsPlatformSafe() ? 'What needs attention?' : 'Your note') + '<textarea name="message" rows="4" maxlength="2000" required></textarea></label>'
+      + '<p class="gs-fb-urgent">Something urgent, like no heat or a leak? Message your hosts right away in the app you booked with. For emergencies, call 911.</p>'
       + '<button type="submit" class="gs-btn wide">Send</button><p class="gs-fb-msg" role="status"></p></form>';
   }
   document.addEventListener('click', function(e){

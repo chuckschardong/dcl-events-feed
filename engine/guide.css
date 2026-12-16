@@ -799,3 +799,8 @@ body.sg-on::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:
 .tw-spc li .ml-btn.sm{float:right;margin:0 0 4px 8px}
 .dir-box li .ml-btn.sm{margin-left:4px}
 @media print{.ml-btn,.ml-toast,.ml-tools{display:none!important}}
+
+/* GD7 platform-safe mode */
+.gs-fb-lead{margin:0 0 8px;font-size:14.5px}
+.gs-hl select{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--card);color:inherit}
+.gs-hsrc{grid-column:1/-1;font-size:13px;color:var(--muted);margin:2px 0 0}
