@@ -2345,10 +2345,10 @@ window.HUB_DATA={
       "seasons": [],
       "ratings": {
         "google": 4.5,
-        "googleCount": 99
+        "googleCount": 105
       },
       "status": "open",
-      "hours": null,
+      "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 11:00 AM – 8:00 PM | Thursday: 11:00 AM – 8:00 PM | Friday: 11:00 AM – 8:00 PM | Saturday: 11:00 AM – 8:00 PM | Sunday: 11:00 AM – 7:00 PM",
       "seasonalDates": null,
       "image": null,
       "lastVerified": null,
