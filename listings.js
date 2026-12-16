@@ -3904,7 +3904,9 @@ window.HUB_DATA={
       "facebook": null,
       "email": null,
       "menuUrl": null,
-      "indoor": true
+      "indoor": true,
+      "businessType": "local",
+      "specialFeatures": null
     },
     {
       "id": "svc-002",
@@ -3950,7 +3952,9 @@ window.HUB_DATA={
       },
       "email": null,
       "menuUrl": null,
-      "indoor": false
+      "indoor": false,
+      "businessType": "local",
+      "specialFeatures": null
     },
     {
       "id": "att-001",
@@ -5116,7 +5120,9 @@ window.HUB_DATA={
       "facebook": "https://www.facebook.com/HighMountainSports",
       "email": "info@highmountainsports.com",
       "menuUrl": null,
-      "indoor": true
+      "indoor": true,
+      "businessType": "local",
+      "specialFeatures": null
     },
     {
       "id": "act-013",
@@ -5567,7 +5573,6 @@ window.HUB_DATA={
       "name": "Shop N Save — Deep Creek Lake",
       "type": "Grocery",
       "town": "McHenry",
-      "multipleLocations": false,
       "address": "24586 Garrett Highway, McHenry, MD 21541",
       "phone": "301-387-4075",
       "website": "https://shopdeepcreek.com",
@@ -5584,7 +5589,6 @@ window.HUB_DATA={
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "features": {},
       "ratings": {
         "google": 4.2,
         "googleCount": 671
@@ -5597,14 +5601,18 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "outsideArea": false,
       "googleBusiness": "https://maps.google.com/?cid=1011283506506716005",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "indoor": true
+      "indoor": true,
+      "facebook": null,
+      "email": null,
+      "businessType": "chain",
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "svc-004",
@@ -5661,7 +5669,9 @@ window.HUB_DATA={
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "indoor": true
+      "indoor": true,
+      "businessType": "local",
+      "specialFeatures": null
     },
     {
       "id": "svc-005",
@@ -5750,7 +5760,9 @@ window.HUB_DATA={
       "facebook": null,
       "email": null,
       "menuUrl": null,
-      "indoor": true
+      "indoor": true,
+      "businessType": "chain",
+      "specialFeatures": null
     },
     {
       "id": "svc-007",
@@ -5803,7 +5815,6 @@ window.HUB_DATA={
       "name": "Deep Creek Pharmacy",
       "type": "Pharmacy",
       "town": "McHenry",
-      "multipleLocations": false,
       "address": "24465 Garrett Highway, McHenry, MD 21541",
       "phone": "301-387-5300",
       "website": "http://www.deepcreekpharmacy.com/",
@@ -5820,7 +5831,6 @@ window.HUB_DATA={
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "features": {},
       "ratings": {
         "google": 3.8,
         "googleCount": 15
@@ -5833,12 +5843,16 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "outsideArea": false,
       "googleBusiness": "https://maps.google.com/?cid=14256690884298850834",
       "accessibility": {
         "wheelchairParking": true
       },
-      "indoor": true
+      "indoor": true,
+      "facebook": null,
+      "email": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "svc-009",
@@ -5847,7 +5861,6 @@ window.HUB_DATA={
       "name": "UPMC Western Maryland — Garrett Regional",
       "type": "Medical",
       "town": "Oakland",
-      "multipleLocations": false,
       "address": "251 N 4th St, Oakland, MD 21550",
       "phone": "301-533-4000",
       "website": "https://www.upmcgarrettregional.com",
@@ -5865,7 +5878,6 @@ window.HUB_DATA={
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "features": {},
       "ratings": {
         "google": 2.7,
         "googleCount": 135
@@ -5878,14 +5890,17 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "outsideArea": false,
       "googleBusiness": "https://maps.google.com/?cid=8081949649863646533",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
       "facebook": "https://www.facebook.com/upmcwesternmaryland",
-      "indoor": true
+      "indoor": true,
+      "email": null,
+      "businessType": "chain",
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "svc-010",
@@ -5943,7 +5958,6 @@ window.HUB_DATA={
       "name": "Outdoor Elements at Wisp",
       "type": "Outdoor Gear & Rental",
       "town": "McHenry",
-      "multipleLocations": false,
       "address": "296 Marsh Hill Rd, McHenry, MD 21541",
       "phone": "301-859-3159",
       "website": "https://wispresort.com",
@@ -5966,7 +5980,6 @@ window.HUB_DATA={
         "Summer",
         "Fall"
       ],
-      "features": {},
       "ratings": {
         "google": 4.2,
         "googleCount": 2955
@@ -5979,14 +5992,18 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "outsideArea": false,
       "googleBusiness": "https://maps.google.com/?cid=12066770088184480182",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "indoor": true
+      "indoor": true,
+      "facebook": null,
+      "email": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "svc-012",
@@ -6032,7 +6049,9 @@ window.HUB_DATA={
       "facebook": null,
       "email": null,
       "menuUrl": null,
-      "indoor": true
+      "indoor": true,
+      "businessType": "local",
+      "specialFeatures": null
     },
     {
       "id": "svc-013",
@@ -6751,7 +6770,6 @@ window.HUB_DATA={
       "name": "Pineview Veterinary Hospital",
       "type": "Veterinary",
       "town": "Oakland",
-      "multipleLocations": false,
       "address": "11085 Garrett Hwy, Oakland, MD 21550",
       "phone": "301-334-8862",
       "website": "https://pineviewveterinaryhospital.com/",
@@ -6770,7 +6788,6 @@ window.HUB_DATA={
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "features": {},
       "ratings": {
         "google": 4.7,
         "googleCount": 622
@@ -6783,14 +6800,18 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "outsideArea": false,
       "googleBusiness": "https://maps.google.com/?cid=17991582033103583443",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "indoor": true
+      "indoor": true,
+      "facebook": null,
+      "email": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "svc-016",
@@ -6799,9 +6820,8 @@ window.HUB_DATA={
       "name": "Hart for Animals",
       "type": "Veterinary",
       "town": "Accident",
-      "multipleLocations": false,
       "address": "Accident, MD 21520",
-      "phone": "(301) 387-7729",
+      "phone": "301-387-7729",
       "website": "http://www.hartforanimals.org/",
       "description": "Veterinary practice in Accident, approximately 15 minutes from Deep Creek Lake. Verify current phone and hours before including in guest guides.",
       "lat": 39.5738067,
@@ -6817,7 +6837,6 @@ window.HUB_DATA={
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "features": {},
       "ratings": {
         "google": 4.7,
         "googleCount": 579
@@ -6830,13 +6849,17 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "outsideArea": false,
       "googleBusiness": "https://maps.google.com/?cid=3964595126836920220",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "indoor": true
+      "indoor": true,
+      "facebook": null,
+      "email": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "svc-017",
@@ -6845,7 +6868,6 @@ window.HUB_DATA={
       "name": "Cheat Lake Animal Hospital",
       "type": "Veterinary",
       "town": "Multiple",
-      "multipleLocations": false,
       "address": "Morgantown, WV 26508",
       "phone": "304-594-2287",
       "website": "http://www.cheatlakevets.com/",
@@ -6864,7 +6886,6 @@ window.HUB_DATA={
       "vibes": [],
       "amenities": [],
       "seasons": [],
-      "features": {},
       "ratings": {
         "google": 4.4,
         "googleCount": 1401
@@ -6884,7 +6905,12 @@ window.HUB_DATA={
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "indoor": true
+      "indoor": true,
+      "facebook": null,
+      "email": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null
     },
     {
       "id": "din-oak31",
@@ -7305,7 +7331,9 @@ window.HUB_DATA={
         "tier": "free"
       },
       "lastVerified": null,
-      "indoor": false
+      "indoor": false,
+      "businessType": "local",
+      "specialFeatures": null
     },
     {
       "id": "svc-mch04",
@@ -7340,7 +7368,9 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "indoor": false
+      "indoor": false,
+      "businessType": "local",
+      "specialFeatures": null
     },
     {
       "id": "svc-mch05",
@@ -7376,7 +7406,8 @@ window.HUB_DATA={
       },
       "lastVerified": null,
       "specialFeatures": null,
-      "indoor": false
+      "indoor": false,
+      "businessType": "local"
     },
     {
       "id": "din-mchaces",
@@ -7631,7 +7662,7 @@ window.HUB_DATA={
       "status": "open",
       "town": "Oakland",
       "address": "301 Weber Rd, Oakland, MD 21550, USA",
-      "phone": "(301) 334-4411",
+      "phone": "301-334-4411",
       "website": "https://www.shopnsavefood.com/StoreLocator/Store?L=1082&M=&From=&S=",
       "hours": "Monday: 7:00 AM – 9:00 PM | Tuesday: 7:00 AM – 9:00 PM | Wednesday: 7:00 AM – 9:00 PM | Thursday: 7:00 AM – 9:00 PM | Friday: 7:00 AM – 9:00 PM | Saturday: 7:00 AM – 9:00 PM | Sunday: 7:00 AM – 9:00 PM",
       "lat": 39.400085,
@@ -7645,12 +7676,21 @@ window.HUB_DATA={
         "tier": "free"
       },
       "accessibility": {
-        "wheelchairRestroom": true,
+        "wheelchairEntrance": true,
         "wheelchairParking": true,
-        "wheelchairEntrance": true
+        "wheelchairRestroom": true
       },
       "type": "Grocery",
-      "indoor": true
+      "indoor": true,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "businessType": "chain",
+      "menuUrl": null,
+      "description": null,
+      "specialFeatures": null,
+      "tags": [],
+      "lastVerified": null
     },
     {
       "id": "svc-swall01",
@@ -7660,7 +7700,7 @@ window.HUB_DATA={
       "status": "open",
       "town": "Swanton",
       "address": "2205 Glendale Rd, Swanton, MD 21561, USA",
-      "phone": "(301) 501-2329",
+      "phone": "301-501-2329",
       "website": "https://www.lakeandlurecs.com/",
       "hours": "Monday: 7:00 AM – 8:00 PM | Tuesday: 7:00 AM – 8:00 PM | Wednesday: 7:00 AM – 8:00 PM | Thursday: 7:00 AM – 8:00 PM | Friday: 7:00 AM – 8:00 PM | Saturday: 7:00 AM – 8:00 PM | Sunday: 9:00 AM – 6:00 PM",
       "lat": 39.5094014,
@@ -7680,7 +7720,14 @@ window.HUB_DATA={
       "type": "General Store",
       "facebook": "https://www.facebook.com/lakeandlurecountrystore",
       "description": "We have everything you need for days outside! Proudly serving Garrett County and Deep Creek Lake.",
-      "indoor": true
+      "indoor": true,
+      "email": null,
+      "price": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "lastVerified": null
     },
     {
       "id": "din-mch22",
@@ -8057,7 +8104,9 @@ window.HUB_DATA={
         "tier": "free"
       },
       "lastVerified": null,
-      "indoor": true
+      "indoor": true,
+      "businessType": "local",
+      "specialFeatures": null
     },
     {
       "id": "din-mch24",
@@ -9409,7 +9458,8 @@ window.HUB_DATA={
         "google": 4.3,
         "googleCount": 53
       },
-      "indoor": true
+      "indoor": true,
+      "businessType": "local"
     },
     {
       "id": "att-mch03",
@@ -9444,7 +9494,8 @@ window.HUB_DATA={
         "google": 5,
         "googleCount": 9
       },
-      "indoor": true
+      "indoor": true,
+      "businessType": "local"
     },
     {
       "id": "att-oak04",
@@ -9481,7 +9532,8 @@ window.HUB_DATA={
         "google": 5,
         "googleCount": 14
       },
-      "indoor": true
+      "indoor": true,
+      "businessType": "local"
     },
     {
       "id": "att-mch05",
@@ -9551,7 +9603,8 @@ window.HUB_DATA={
         "google": 5,
         "googleCount": 22
       },
-      "indoor": true
+      "indoor": true,
+      "businessType": "local"
     },
     {
       "id": "att-oak06",
@@ -9622,7 +9675,8 @@ window.HUB_DATA={
         "tier": "free"
       },
       "lastVerified": null,
-      "indoor": false
+      "indoor": false,
+      "businessType": "local"
     },
     {
       "id": "att-grn01",
@@ -9634,7 +9688,7 @@ window.HUB_DATA={
       "subcategory": "Fitness",
       "type": null,
       "address": "117 Durst Ct, Grantsville, MD 21536, USA",
-      "phone": "(301) 992-0552",
+      "phone": "301-992-0552",
       "facebook": null,
       "email": null,
       "googleBusiness": "https://maps.google.com/?cid=1051181860732401523",
@@ -9659,7 +9713,8 @@ window.HUB_DATA={
         "google": 5,
         "googleCount": 4
       },
-      "indoor": true
+      "indoor": true,
+      "businessType": "local"
     },
     {
       "id": "svc-swa02",
@@ -9681,7 +9736,22 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "indoor": true
+      "indoor": true,
+      "subcategory": null,
+      "type": null,
+      "website": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "description": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-acc01",
@@ -9732,7 +9802,26 @@ window.HUB_DATA={
       "town": "McHenry",
       "address": "McHenry, MD",
       "website": "https://deepcreekshuttle.us",
-      "indoor": false
+      "indoor": false,
+      "subcategory": null,
+      "type": null,
+      "phone": null,
+      "facebook": null,
+      "email": null,
+      "googleBusiness": null,
+      "hours": null,
+      "price": null,
+      "lat": null,
+      "lng": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "description": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-mch08",
@@ -9751,7 +9840,21 @@ window.HUB_DATA={
         "google": 5,
         "googleCount": 6
       },
-      "indoor": true
+      "indoor": true,
+      "subcategory": null,
+      "type": null,
+      "website": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-mch09",
@@ -9774,7 +9877,21 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "indoor": true
+      "indoor": true,
+      "subcategory": null,
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "description": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-oak02",
@@ -9797,7 +9914,20 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairParking": true
       },
-      "indoor": true
+      "indoor": true,
+      "subcategory": null,
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-mch10",
@@ -9820,7 +9950,21 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "indoor": true
+      "indoor": true,
+      "subcategory": null,
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "description": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-oak03",
@@ -9842,7 +9986,21 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairParking": true
       },
-      "indoor": true
+      "indoor": true,
+      "subcategory": null,
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "description": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-mch11",
@@ -9865,7 +10023,21 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "indoor": true
+      "indoor": true,
+      "subcategory": null,
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "businessType": "local",
+      "menuUrl": null,
+      "description": null,
+      "specialFeatures": null,
+      "tags": [],
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "din-oak216",
@@ -10987,7 +11159,8 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null
+      "lastVerified": null,
+      "businessType": "local"
     },
     {
       "id": "act-grn02",
@@ -11187,7 +11360,8 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null
+      "lastVerified": null,
+      "businessType": "local"
     },
     {
       "id": "svc-acc02",
@@ -11297,7 +11471,8 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null
+      "lastVerified": null,
+      "businessType": "local"
     },
     {
       "id": "att-oak08",
