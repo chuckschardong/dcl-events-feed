@@ -1,0 +1,34 @@
+{
+ "demo": true,
+ "note": "Demo numbers for the sales sample: what a host sees after a season. Not real guest data.",
+ "guide": "demo",
+ "updated": "2026-12-16",
+ "minPhones": 5,
+ "all": { "phones": 86, "opens": 412, "saves": 238, "calendar": 57, "shares": 19, "returning": 11 },
+ "detail": true,
+ "places": [
+  { "name": "Swallow Falls State Park", "saved": 31, "called": 0, "directions": 44, "web": 9, "opened": 62 },
+  { "name": "Traders Coffee House", "saved": 22, "called": 6, "directions": 38, "web": 4, "opened": 41 },
+  { "name": "Wisp Resort", "saved": 19, "called": 11, "directions": 27, "web": 21, "opened": 48 },
+  { "name": "Mountain State Brewing Co.", "saved": 17, "called": 14, "directions": 23, "web": 12, "opened": 35 },
+  { "name": "Lakeside Creamery", "saved": 16, "called": 2, "directions": 25, "web": 3, "opened": 30 },
+  { "name": "Brenda's Pizzeria", "saved": 12, "called": 18, "directions": 9, "web": 7, "opened": 26 },
+  { "name": "Muddy Creek Falls", "saved": 14, "called": 0, "directions": 19, "web": 2, "opened": 24 },
+  { "name": "Dutch's at Silver Tree", "saved": 9, "called": 12, "directions": 8, "web": 10, "opened": 21 }
+ ],
+ "events": [
+  { "name": "Autumn Glory Festival", "saved": 21, "calendar": 14 },
+  { "name": "WinterFest at Wisp", "saved": 15, "calendar": 9 },
+  { "name": "Mountain Maryland Craft Beer Festival", "saved": 11, "calendar": 8 },
+  { "name": "Deep Creek Artisan & Craft Festival", "saved": 7, "calendar": 5 }
+ ],
+ "specials": [
+  { "name": "Mountain State Brewing Co.", "saved": 9, "called": 4, "directions": 6, "web": 1, "opened": 12 },
+  { "name": "Brenda's Pizzeria", "saved": 6, "called": 7, "directions": 2, "web": 0, "opened": 9 }
+ ],
+ "seasons": [
+  { "season": "Fall 2026", "phones": 38, "opens": 181, "saves": 104, "calendar": 31, "shares": 8, "returning": 4, "top": ["Swallow Falls State Park", "Traders Coffee House", "Muddy Creek Falls", "Lakeside Creamery", "Mountain State Brewing Co."] },
+  { "season": "Summer 2026", "phones": 48, "opens": 231, "saves": 134, "calendar": 26, "shares": 11, "returning": 7, "top": ["Deep Creek Lake State Park", "Lakeside Creamery", "Swallow Falls State Park", "Traders Coffee House", "Brenda's Pizzeria"] }
+ ],
+ "months": []
+}

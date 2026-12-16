@@ -1,0 +1,100 @@
+{
+ "guide": "runnin-down-a-dream",
+ "updated": "2026-12-16",
+ "minPhones": 5,
+ "all": {
+  "phones": 7,
+  "opens": 6,
+  "saves": 9,
+  "calendar": 0,
+  "shares": 1,
+  "returning": 1
+ },
+ "detail": true,
+ "places": [
+  {
+   "name": "MoonShadow Cafe",
+   "saved": 2,
+   "called": 0,
+   "directions": 0,
+   "web": 0,
+   "opened": 0
+  },
+  {
+   "name": "FireFly Market Deep Creek",
+   "saved": 2,
+   "called": 0,
+   "directions": 0,
+   "web": 0,
+   "opened": 0
+  },
+  {
+   "name": "Hen House",
+   "saved": 2,
+   "called": 0,
+   "directions": 0,
+   "web": 0,
+   "opened": 0
+  },
+  {
+   "name": "Firewater Kitchen & Bar",
+   "saved": 2,
+   "called": 0,
+   "directions": 0,
+   "web": 0,
+   "opened": 0
+  },
+  {
+   "name": "Casselman Bakery & Cafe",
+   "saved": 1,
+   "called": 0,
+   "directions": 0,
+   "web": 0,
+   "opened": 1
+  }
+ ],
+ "events": [
+  {
+   "name": "Poetry at MoonShadow",
+   "saved": 1,
+   "calendar": 0
+  },
+  {
+   "name": "Santa Brunch at the Hen House Restaurant",
+   "saved": 1,
+   "calendar": 0
+  },
+  {
+   "name": "December Wine & Cheese Pairing — FireFly Market",
+   "saved": 1,
+   "calendar": 0
+  }
+ ],
+ "specials": [],
+ "seasons": [
+  {
+   "season": "Winter 2026–27",
+   "phones": 7,
+   "opens": 6,
+   "saves": 9,
+   "calendar": 0,
+   "shares": 1,
+   "returning": 1,
+   "top": [
+    "MoonShadow Cafe",
+    "FireFly Market Deep Creek",
+    "Hen House",
+    "Firewater Kitchen & Bar",
+    "Casselman Bakery & Cafe"
+   ]
+  }
+ ],
+ "months": [
+  {
+   "month": "December 2026",
+   "phones": 7,
+   "opens": 6,
+   "saves": 9
+  }
+ ]
+}
