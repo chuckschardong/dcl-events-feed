@@ -152,6 +152,60 @@
       "lastVerified": "2026-12-16"
     },
     {
+      "id": "spc-d96b9e7527",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Chicken Sandwich — Wed Dec 16",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-16",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "Chicken Sandwich — $9.09",
+          "time": null,
+          "price": null,
+          "notes": "Chicken sandwich $9.09. Further details not stated in forward; none invented."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": null,
+      "sourceLabel": null,
+      "status": "active",
+      "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-db0ed08492",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Crispy Chicken Sandwich & Fries — Wed Dec 16",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-16",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "Crispy Chicken Sandwich & Fries — $9.09",
+          "time": "10:30 AM–8:00 PM",
+          "price": null,
+          "notes": "Crispy chicken sandwich and fries for $9.09, today 10:30 AM-8:00 PM. Varieties: Original, Buffalo, Bacon Chipotle, or Bacon Ranch."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": null,
+      "sourceLabel": null,
+      "status": "active",
+      "lastVerified": "2026-12-16"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -255,6 +309,33 @@
       "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ao1QgcKEMRZeRw9XcfWPGCUPdh6XQQ9VWk5FkUnwBEW2iw7tisGKYKuiCsQHbcjVl&id=61555500653419",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-c89b3225a9",
+      "listingId": "din-oak23",
+      "venue": "Brewery and the Beast Social House",
+      "title": "Smoked Brisket Vegetable Soup — Wed Dec 16",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-16",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "Smoked Brisket Vegetable Soup",
+          "time": null,
+          "price": null,
+          "notes": "Smoked Brisket Vegetable Soup today. No price stated in post; none invented. Posted Wed Dec 16, 2026 on venue Page."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/profile.php?id=61590770894481",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-16"
@@ -395,6 +476,60 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-113d134e2a",
+      "listingId": "din-fri04",
+      "venue": "Friendsville Public House",
+      "title": "Skirt Burger — Dec 16",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-16",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "Skirt Burger — $13",
+          "time": null,
+          "price": null,
+          "notes": "Wednesday special Dec 16, $13. Further details not stated in forward; none invented."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": null,
+      "sourceLabel": null,
+      "status": "active",
+      "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-4a14a8f06c",
+      "listingId": "din-fri04",
+      "venue": "Friendsville Public House",
+      "title": "The Skirt Burger — $13, Wed Dec 16",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-16",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "The Skirt Burger — $13",
+          "time": null,
+          "price": null,
+          "notes": "Wednesday Burger Special Dec 16: beef, garlic mayo, crispy shredded cheese skirt. Posted 9:44 AM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100050324899660/posts/pfbid0hXoyjzYm5cu7uHTiEGoDeKcteUwFYShefDGnxzUQudXKsHqLdjGHqHi6REbgZ3Xl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-16"
+    },
+    {
       "id": "spc-f4abbbbb49",
       "listingId": "din-mch24",
       "venue": "Last Chair Bar + Bistro",
@@ -504,10 +639,10 @@
         {
           "day": "wed",
           "date": "2026-12-16",
-          "title": "Bacon Bleu Burger with fries/onion rings",
+          "title": "Bacon Bleu Burger with fries/onion rings — $12.99",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": "Wednesday lunch Dec 16: Bacon Bleu Burger with fries or onion rings, $12.99. Soup of the day also offered, variety not named. Posted 9:00 AM."
         },
         {
           "day": "thu",
@@ -529,7 +664,7 @@
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://www.facebook.com/mttopconvenience/posts/pfbid02W6XWr1h8iAdYMuvChDB4FNXFv7fKSzRoNVtkyG4bM7Kasy7YF1iie25fV29fVwe5l",
+      "sourceUrl": "https://facebook.com/100053636087926/posts/pfbid0ZPRrdg4r8c2E8KpPBvq77mp3NXnkzYCuxmy9KLzoVs7dhSYmzu2qWgd8gYcSCTCKl/",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-16"
@@ -737,6 +872,33 @@
       "lastVerified": "2026-12-16"
     },
     {
+      "id": "spc-08fd7cd392",
+      "listingId": "din-mch07",
+      "venue": "The Black Bear Tavern & Restaurant",
+      "title": "Taco Wednesday — Wed Dec 16",
+      "kind": "happy-hour",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-16",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "Taco Wednesday — $1 tacos, $5 margaritas",
+          "time": "4–6 PM",
+          "price": null,
+          "notes": "$1 tacos, $5 margaritas, Happy Hour 4-6 PM. Three Tuna Tacos with chips $17.99. Posted Wed Dec 16, 2026 in Garrett County What's Happening group. Same $1 tacos/$5 margaritas appeared in the Dec 9 weekly specials; logged as dated Dec 16 only, standing status not stated in post."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/groups/GCHappenings/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-16"
+    },
+    {
       "id": "spc-6ebfb135eb",
       "listingId": "din-grn05",
       "venue": "The Casselman Inn and Restaurant",
@@ -861,36 +1023,28 @@
       "id": "spc-e4d5353ed9",
       "listingId": "din-grn02",
       "venue": "The Mountain Grape Tavern",
-      "title": "Locals Night",
-      "kind": "locals",
+      "title": "That's Amore Ravioli Night — Wednesdays",
+      "kind": "weekly",
       "standing": true,
       "validFrom": null,
       "validTo": null,
       "items": [
         {
-          "day": "thu",
+          "day": "wed",
           "date": null,
-          "title": "Locals Night — dedicated Thursday menu",
+          "title": "That's Amore Ravioli Night — build-your-own fresh ravioli",
           "time": null,
           "price": null,
-          "notes": "Fall menu: Cran BERRY Thankful Bruschetta; Fall Fave Panini (oven-roasted turkey, apple slices, brie, apple butter on cinnamon raisin bread); Harvest Pork Chop $35; Chef Martin's Dessert du Jour; $3 Screech Owl IPA, $3 Mich Ultra drafts, Fall Mimosa Flight $15 (four-mimosa sampling, Thursdays only)"
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-10",
-          "title": "Locals Night — Asian menu",
-          "time": null,
-          "price": null,
-          "notes": "Chinese Pork Fried Rice $24 (Jasmine rice stir-fried with Chinese pork, green peas, green onions and broccoli); Indian Butter Chicken $24 (tender chicken in rich, creamy aromatic sauce over fragrant jasmine rice); Shrimp Pad-Thai $22 (rice noodle stir-fry with sautéed shrimp, bean sprouts, crushed peanuts); Chef Martin's Dessert du Jour (no price stated); $3 Screech Owl IPA, $3 Mich Ultra Drafts, $3 Bouchard Aîné & Fils Rosé. Last week's Asian menu sold out — same menu, double prep this week."
+          "notes": "Choice of fresh ravioli (mushroom, lobster, four cheese, hearty meat) with housemade sauce (creamy pesto, creamy vodka, tavern marinara, classic alfredo), served with house salad; optional protein add-ons and kids cheese ravioli. No current price stated in latest venue posts; none invented."
         }
       ],
       "priceList": null,
-      "audience": "locals",
+      "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://www.facebook.com/mountaingrapetavern/posts/pfbid02BBBY7uCNwE2Qm6vkaUuTX9MAEWhwkJedmjSDYvPZU8xRdbCG2sVcyGGbQo1haELxl",
+      "sourceUrl": "https://www.facebook.com/groups/GCHappenings/permalink/28813131281628875/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "spc-9fbc561ea9",
@@ -918,6 +1072,60 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-bd51a45a23",
+      "listingId": "din-fri02",
+      "venue": "The Root Cafe",
+      "title": "Soup of the Week — Week of Dec 16",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-16",
+      "items": [
+        {
+          "day": "any",
+          "date": "2026-12-16",
+          "title": "Soup of the week",
+          "time": null,
+          "price": null,
+          "notes": "Weekly soup special, week of Dec 16. Variety, price, and end date not stated in forward; none invented."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": null,
+      "sourceLabel": null,
+      "status": "active",
+      "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-f9c6b98de2",
+      "listingId": "din-fri02",
+      "venue": "The Root Cafe",
+      "title": "Lemon Chicken Basmati Rice Soup — Soup of the Week, week of Dec 16",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-16",
+      "items": [
+        {
+          "day": "any",
+          "date": "2026-12-16",
+          "title": "Lemon Chicken Basmati Rice Soup — soup of the week",
+          "time": null,
+          "price": null,
+          "notes": "Soup of the week, week of Dec 16. No price stated; end date not stated, none invented. Posted Wed Dec 16, 8:44 AM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/groups/GCHappenings/permalink/29449208194687844/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "spc-18d4e4d484",
@@ -1036,6 +1244,76 @@
       "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://facebook.com/100063508003950/posts/pfbid02KFv3APznNkLsgU3ZkDLW6wJxib52UH8pXSqYMh8VNpfvXYbazd5gCJcjBdP54Zwkl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-3c994c7897",
+      "listingId": "din-mchtrou",
+      "venue": "Trout's House Seafood",
+      "title": "Lobster $14.99 + Gift Cards 10% Off",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-16",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "Lobster — $14.99",
+          "time": null,
+          "price": null,
+          "notes": "Lobster $14.99; unit/details not carried in handoff, none invented."
+        },
+        {
+          "day": "any",
+          "date": null,
+          "title": "Gift cards 10% off all December",
+          "time": null,
+          "price": null,
+          "notes": "Gift cards 10% off all December (previously verified Dec 8; eGift code GCHOLIDAY10)."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": null,
+      "sourceLabel": null,
+      "status": "active",
+      "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-92d512c4e1",
+      "listingId": "din-mchtrou",
+      "venue": "Trout's House Seafood",
+      "title": "Whole Live Lobsters $14.99/lb + Gift Cards 10% Off",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-16",
+      "items": [
+        {
+          "day": "any",
+          "date": "2026-12-16",
+          "title": "Whole live lobsters 1.25 lb — $14.99/lb",
+          "time": null,
+          "price": null,
+          "notes": "Whole live lobsters 1.25 lb, $14.99/lb. Call 240-488-4920 this weekend to order; pickup Tue-Thu Dec 22-24."
+        },
+        {
+          "day": "any",
+          "date": null,
+          "title": "Gift cards 10% off all December",
+          "time": null,
+          "price": null,
+          "notes": "Gift cards 10% off all December, code GCHoliday10, eGift https://order.toasttab.com/egiftcards/trouts-house-2437-deep-creek-dr"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100049149322399/posts/pfbid0VqEtToVFXbPYFjwYjnH4Tjsb2F2PHREmS9WG24cLF8nT7V8cnHEYFZ9NqNfMtDrKl/",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-16"
