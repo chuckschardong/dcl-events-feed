@@ -4753,15 +4753,15 @@
       "type": "Restaurant",
       "facebook": "https://www.facebook.com/profile.php?id=100049262391805",
       "email": "lakesidecreamerymedia@gmail.com",
-      "hours": null,
-      "price": null,
+      "hours": "Friday-Sunday 10:00am-5:00pm",
+      "price": 2,
       "menuUrl": null,
       "description": "Deep Creek Lake's favorite homemade ice cream for 30 years!",
       "tags": [],
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null,
+      "lastVerified": "2026-12-16",
       "dietary": {
         "glutenFree": "available"
       },
@@ -4775,7 +4775,7 @@
         "wheelchairRestroom": true
       },
       "businessType": "local",
-      "specialFeatures": null,
+      "specialFeatures": "Deep Creek Lake's favorite homemade ice cream for 30 years!",
       "indoor": true,
       "seasonalDates": "Apr–Oct"
     },
