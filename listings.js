@@ -4767,7 +4767,7 @@ window.HUB_DATA={
       },
       "ratings": {
         "google": 4.6,
-        "googleCount": 1060
+        "googleCount": 1059
       },
       "accessibility": {
         "wheelchairEntrance": true,
