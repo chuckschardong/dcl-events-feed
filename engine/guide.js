@@ -793,9 +793,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   /* ---------- MY LIST + GUIDE TRACKING (ROADMAP GA1 step 1, 2026-12-15) ----------
      Guests save events, specials and places (☆ Save) into "My list" (#my-list): grouped by day, with one
      button to put every dated item in their calendar and one to share the list. The list stays on this phone
-     (localStorage, per guide). gsTrack() is the one place guide actions are counted: today it sends anonymous
-     events to Google Analytics tagged with this guide; it also posts to our own guide-stats database (GA2,
-     Supabase). Add ?nostats to a guide link to test without counting. No names, emails or stay details are ever sent: only guide, action, item kind and item id. */
+     (localStorage, per guide). gsTrack() is the one place guide actions are counted: it posts to our own
+     guide-stats database (GA2, Supabase). Guides no longer load Google Analytics (Dec 16); the gtag call below
+     only fires if a page still has it. Add ?nostats to a guide link to test without counting. No names, emails or stay details are ever sent: only guide, action, item kind and item id. */
   // Links into the DCL website say they came from a guide, so the site hides Lodging (GD7: never point
   // guests toward other places to stay). The site also checks the referrer, this just makes it certain.
   document.addEventListener('click', function(e){
