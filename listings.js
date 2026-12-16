@@ -3445,7 +3445,7 @@ window.HUB_DATA={
       "email": null,
       "menuUrl": null,
       "businessType": "local",
-      "specialFeatures": null,
+      "specialFeatures": " Check-in time: 3:00 PM Check-out time: 11:00 AM",
       "indoor": true
     },
     {
@@ -9805,9 +9805,9 @@ window.HUB_DATA={
       "indoor": false,
       "subcategory": null,
       "type": null,
-      "phone": null,
+      "phone": "301-703-0234",
       "facebook": null,
-      "email": null,
+      "email": "info@deepcreekshuttle.us",
       "googleBusiness": null,
       "hours": null,
       "price": null,
