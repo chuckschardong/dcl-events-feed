@@ -77,6 +77,81 @@
       "lastVerified": "2026-12-15"
     },
     {
+      "id": "spc-97d494b48f",
+      "listingId": "din-oak18",
+      "venue": "3rd Street Diner",
+      "title": "Dinner Specials Dec 14-20",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-14",
+          "title": "Roast beef, mashed potatoes, gravy, green beans — $12.99",
+          "time": null,
+          "price": null,
+          "notes": "Dinner special flyer Dec 14 confirms roast beef dinner; weekly flyer price $12.99."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-15",
+          "title": "Ham loaf, scalloped potatoes, baked beans, roll — $12.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "Beef tips & noodles OR stuffed green peppers",
+          "time": null,
+          "price": null,
+          "notes": "15% discount for public servants noted on flyer; no dish price shown."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-17",
+          "title": "Homemade meatloaf, mashed potatoes, gravy, corn — $12.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-18",
+          "title": "Lemon parmesan crusted cod, fries, coleslaw — $13.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Chef's choice",
+          "time": null,
+          "price": null,
+          "notes": "No dish/price shown."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Sunday brunch",
+          "time": null,
+          "price": null,
+          "notes": "No time/price shown on this flyer."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/3rdstreetdiner/posts/pfbid0pij5wXbSAYVhX4m3PdACzz4VS82Y26fSqGFdz8kSwQwqBQxgpsVm8iC6UW4sGjVDl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-16"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -158,6 +233,33 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-dac7e2e2fa",
+      "listingId": "din-acc04",
+      "venue": "Brewery and the Beast",
+      "title": "$.99 Wings — Wed Dec 16",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-16",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "$.99 wings",
+          "time": "6:00–8:00 PM",
+          "price": null,
+          "notes": "Posted with Open Mic (Nick Savage) Wed Dec 16, 6:00-8:00 PM. Accident brewpub, not Oakland Social House."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ao1QgcKEMRZeRw9XcfWPGCUPdh6XQQ9VWk5FkUnwBEW2iw7tisGKYKuiCsQHbcjVl&id=61555500653419",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-16"
+    },
+    {
       "id": "spc-da2d857c26",
       "listingId": "att-fri02",
       "venue": "Deep Creek Pottery",
@@ -237,6 +339,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-d42e57de26",
+      "listingId": "din-oak04",
+      "venue": "Dutch's at Silver Tree",
+      "title": "Sunday $7 Appetizers",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "sun",
+          "date": null,
+          "title": "$7 appetizers all day",
+          "time": null,
+          "price": null,
+          "notes": "All day Sundays. Hot & spicy shrimp, blackened shrimp quesadilla, spinach dip, BBQ meatballs, fried zucchini, fried chicken bites, fried cheese bites."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0GvAhohm5qo922fKG9MTz24YJHYPNnsyCodvA2sTzQnKPVEsnbbH3c5xUQ6qtQWrHl&id=100063836040464",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "spc-cc990c95ec",
@@ -359,18 +488,18 @@
         {
           "day": "mon",
           "date": "2026-12-14",
-          "title": "Pork BBQ sandwich with coleslaw & chips",
+          "title": "Pork BBQ sandwich, coleslaw, chips — $11.99",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": "Monday lunch. Ask about soup of the day (soup not named). Price confirmed Dec 14 post."
         },
         {
           "day": "tue",
           "date": "2026-12-15",
-          "title": "General Tso chicken, fried rice & egg roll",
+          "title": "General Tso chicken, fried rice & egg roll — $12.99",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": "Tuesday lunch. Price $12.99 confirmed Dec 15."
         },
         {
           "day": "wed",
@@ -403,7 +532,58 @@
       "sourceUrl": "https://www.facebook.com/mttopconvenience/posts/pfbid02W6XWr1h8iAdYMuvChDB4FNXFv7fKSzRoNVtkyG4bM7Kasy7YF1iie25fV29fVwe5l",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-76d8777a39",
+      "listingId": "svc-mlpsns",
+      "venue": "Oakland Shop N Save",
+      "title": "Weekly Lunch Menu Dec 15-18",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-15",
+      "validTo": "2026-12-18",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-15",
+          "title": "Honey Chicken Tenders, Macaroni & Cheese and Green Beans",
+          "time": null,
+          "price": null,
+          "notes": "Weekly lunch menu; no price stated."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "Turkey & Gravy, Mashed Potatoes and Green Beans",
+          "time": null,
+          "price": null,
+          "notes": "Weekly lunch menu; no price stated."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-17",
+          "title": "Lasagna, Garlic Bread and Apple Cobbler",
+          "time": null,
+          "price": null,
+          "notes": "Weekly lunch menu; no price stated."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-18",
+          "title": "Fish Sandwich, Macaroni & Cheese, Fried Mushrooms, Fried Cauliflower, Onion Rings, and Hush Puppies",
+          "time": null,
+          "price": null,
+          "notes": "Weekly lunch menu; no price stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100048941032204/posts/pfbid02otZg6AVmANj6mnFmwhPhAgU9BmmK7qFMRzM57TssQ5ECJNTKAyff8SmWJbi7ibx3l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "spc-9460a07950",
@@ -520,6 +700,41 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-857553cb18",
+      "listingId": "din-dwv01",
+      "venue": "Stumptown Ales",
+      "title": "Wednesday Pizza Night (standing); no tacos Tue Dec 15",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "wed",
+          "date": null,
+          "title": "Pizza Wednesday / Wednesday Pizza Night",
+          "time": null,
+          "price": null,
+          "notes": "No price or times stated. Post Dec 15, 2026 12:23 PM ET said no tacos Tue Dec 15, pizza Wednesday Dec 16; pinned What's Happening post lists Wednesday Pizza Night."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-15",
+          "title": "No tacos tonight (change notice)",
+          "time": null,
+          "price": null,
+          "notes": "One-day cancellation notice Dec 15, 2026."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid036BfhSpLHRxLukHLuR3sve95DSW512dknWg8hoyLqHAWUMctHivZiA9MUQGKkcSY8l&id=100063577391498",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "spc-6ebfb135eb",
@@ -765,6 +980,65 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-f7161d2c74",
+      "listingId": "din-oak11",
+      "venue": "Tomanetti's Pizzeria and Italian Eatery",
+      "title": "Weekly Specials Dec 15-19",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-15",
+      "validTo": "2026-12-19",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-15",
+          "title": "Cheese Tortellini with choice of sauce",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-16",
+          "title": "Seafood Stuffed Shells",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-17",
+          "title": "Calabrian Chili Shrimp Pasta",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-18",
+          "title": "Lasagna",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Pepperoni Pesto Pizza",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063508003950/posts/pfbid02KFv3APznNkLsgU3ZkDLW6wJxib52UH8pXSqYMh8VNpfvXYbazd5gCJcjBdP54Zwkl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "spc-a64471dd12",
