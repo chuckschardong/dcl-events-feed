@@ -17267,6 +17267,590 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Art with Eddie Spaghetti",
+      "description": "Come join Big Sandy Brews on December 17 for an evening of making art with the one and only Eddie Spaghetti!!",
+      "category": "Community",
+      "location": "Big Sandy Brews",
+      "address": "Big Sandy Brews, Morgantown Street, Bruceton Mills, WV, 26525, United States",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/art-with-eddie-spaghetti/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "time": "6:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Dining",
+        "Dining Specials"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-521",
+      "sourceUrl": "https://deepcreektimes.com/event/art-with-eddie-spaghetti/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Girls Basketball – Home vs. Allegany",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/girls-basketball-home-vs-allegany/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-522",
+      "sourceUrl": "https://deepcreektimes.com/event/girls-basketball-home-vs-allegany/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-523",
+      "type": "dated",
+      "name": "Glow Skate — Star-Lite",
+      "description": "Glow Skate at Star-Lite in LaVale.",
+      "category": "Other",
+      "location": "Star-Lite, LaVale, MD",
+      "address": null,
+      "town": "LaVale",
+      "website": "https://www.facebook.com/events/2618742978615544/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "time": "6:00 PM – 8:30 PM",
+          "notes": "$8 / $2"
+        }
+      ],
+      "tags": [
+        "skating",
+        "glow skate"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-524",
+      "type": "dated",
+      "name": "Retro TV Trivia Night — Tall Pines Distillery",
+      "description": "Retro TV trivia on classic cartoons and animated hits at Tall Pines Distillery, with craft cocktails; teams welcome.",
+      "category": "Community",
+      "location": "Tall Pines Distillery, 9224 Mason Dixon Hwy, Salisbury, PA",
+      "address": null,
+      "town": "Salisbury",
+      "website": "https://www.facebook.com/events/1173804248674485/",
+      "phone": null,
+      "lat": 39.7601587,
+      "lng": -79.0772798,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "trivia",
+        "tv trivia"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mul03"
+    },
+    {
+      "id": "evt-525",
+      "type": "dated",
+      "name": "Free Public Skate — JTF Ice Rink",
+      "description": "Free public skate at JTF Ice Rink, sponsored by Grantsville American Legion Post 214 — admission and skate rentals are covered. Community listing shared by Deep Creek Lake Tourism. This event is hosted by JTF Ice Rink / Grantsville American Legion Post 214 — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Sports & Fitness",
+      "location": "JTF Ice Rink, 85 Hershberger Ln, Grantsville, MD 21536",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/910494945460683/",
+      "phone": null,
+      "lat": 39.699517400000005,
+      "lng": -79.1564925,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "notes": "Until 6:00 PM. Free; admission and rentals covered, sponsored by Grantsville American Legion Post 214.",
+          "time": "4:00 PM"
+        }
+      ],
+      "tags": [
+        "skating",
+        "free",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-grn02"
+    },
+    {
+      "id": "evt-526",
+      "type": "dated",
+      "name": "Veritas Classical School Presents a Christmas Concert & Nativity Play",
+      "description": "Veritas Classical School Christmas concert and nativity play at Crossroads Youth Sanctuary.",
+      "category": "Music",
+      "location": "Crossroads Youth Sanctuary, 17781 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1120079034412445/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "time": "All day",
+          "notes": "Start time not listed; added as all-day per Chuck Dec 15."
+        }
+      ],
+      "tags": [
+        "christmas",
+        "concert",
+        "nativity"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-527",
+      "type": "dated",
+      "name": "Boo Troxell — The Last Roundup of 2026",
+      "description": "Boo Troxell, The Last Roundup of 2026, at The Black Bear Tavern & Restaurant. Last performance of 2026, headed out west after.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/2050196755640155",
+      "phone": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": "Last performance of 2026, headed out west after."
+        }
+      ],
+      "tags": [
+        "live music",
+        "Black Bear Tavern",
+        "Boo Troxell"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
+    },
+    {
+      "id": "evt-528",
+      "type": "dated",
+      "name": "Live Music Garry Antol + Team Trivia — Green Room",
+      "description": "Live music Garry Antol 4-6 PM, Team Trivia 7 PM.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/groups/dclevents/permalink/2638116296616087/",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-529",
+      "type": "dated",
+      "name": "Wispmas — Wisp Resort",
+      "description": "Wispmas Dec 19-20, cocoa bars, elf workshops, contests. No times stated.",
+      "category": "Other",
+      "location": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/groups/dclevents/permalink/2638118149949235/",
+      "phone": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": null,
+          "notes": null
+        },
+        {
+          "date": "2026-12-20",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "festivals & holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
+    },
+    {
+      "id": "evt-530",
+      "type": "dated",
+      "name": "Open Mic Jam — Green Room Lounge",
+      "description": "Open Mic Jam / Open Mic Night. Also Dec 27 listing (time verify).",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/groups/dclevents/permalink/2638119466615770/",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-531",
+      "type": "dated",
+      "name": "Team Trivia Thomas Vose — Green Room",
+      "description": "Team Trivia with Thomas Vose, every-other-Friday; also Sat Dec 26 listing time unstated (may duplicate).",
+      "category": "Community",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/groups/dclevents/permalink/2638120809948969/",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-25",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-532",
+      "type": "dated",
+      "name": "Off the Mountain Music Series — Last Chair",
+      "description": "Off the Mountain Music Series 4:30-7:30 PM Dec 18,19,26,27,28,29,30. Lineup TBA.",
+      "category": "Music",
+      "location": "Last Chair, Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/groups/dclevents/permalink/2638122893282094/",
+      "phone": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "time": "4:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-19",
+          "time": "4:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-26",
+          "time": "4:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-27",
+          "time": "4:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-28",
+          "time": "4:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-29",
+          "time": "4:30 PM – 7:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2026-12-30",
+          "time": "4:30 PM – 7:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
+    },
+    {
+      "id": "evt-533",
+      "type": "dated",
+      "name": "New Year's Eve Pickin' Empty Pockets — Green Room",
+      "description": "NYE live music with Pickin' Empty Pockets.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/groups/dclevents/permalink/2638124696615247/",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-534",
+      "type": "dated",
+      "name": "Open Mic at Brewery and the Beast Accident",
+      "description": "Last open mic of the year at Brewery and the Beast in Accident, hosted by Nick Savage. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Brewery and the Beast - they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "Brewery and the Beast, 418 S Main St, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/1829635381421517/",
+      "phone": null,
+      "lat": 39.62075721026209,
+      "lng": -79.32543735373412,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-16",
+          "time": "6:00 PM – 8:00 PM",
+          "notes": "Hosted by Nick Savage; last open mic of the year."
+        }
+      ],
+      "tags": [
+        "open mic",
+        "live music",
+        "Nick Savage"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc04"
+    },
+    {
+      "id": "evt-535",
+      "type": "dated",
+      "name": "Nick Savage at Pamela's Pints",
+      "description": "Nick Savage acoustic music at Pamela's Pints & Provisions in Confluence. No cover. Community listing shared by Deep Creek Lake Tourism; confirm details with the venue.",
+      "category": "Music",
+      "location": "Pamela's Pints & Provisions, 475 Latrobe Avenue, Confluence, PA",
+      "address": null,
+      "town": "Confluence",
+      "website": "https://www.facebook.com/events/1494677789301410/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "time": "6:30 PM",
+          "notes": "No cover"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 }
