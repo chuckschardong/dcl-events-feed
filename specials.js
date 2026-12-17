@@ -486,6 +486,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-e869e7af0b",
+      "listingId": "svc-swall01",
+      "venue": "Lake&Lure Country Store",
+      "title": "BOGO Sale Extended — through Dec 24",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-15",
+      "validTo": "2026-12-24",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Buy one, get one free — sale extended until December 24",
+          "time": null,
+          "price": null,
+          "notes": "Posted Tue Dec 15, 2026 12:47 PM ET. No item exclusions, prices, or locals-only flag stated in post."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/lakeandlurecountrystore/posts/pfbid0yBJKocnMvMoFiGYj1G2jFWjpTu2HAmV629gqG5SUs1hHNW2nE7CDRZ5BCx9oesHol",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-17"
+    },
+    {
       "id": "spc-f4abbbbb49",
       "listingId": "din-mch24",
       "venue": "Last Chair Bar + Bistro",
@@ -626,6 +653,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-16"
     },
     {
+      "id": "spc-a8bc19263e",
+      "listingId": "din-mul04",
+      "venue": "Mt Top Convenience",
+      "title": "Christmas Pepperoni Rolls — order by Dec 20 noon",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-15",
+      "validTo": "2026-12-20",
+      "items": [
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Christmas pepperoni rolls — orders shipped Monday, December 21",
+          "time": null,
+          "price": null,
+          "notes": "Place orders by Sunday, December 20, 2026 at noon; all orders shipped Monday, December 21. No price stated in post; none invented."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/mttopconvenience/posts/pfbid02gfXRhmDcqzMiSXjiKQQNDx5VqRSeQtiBano5F1Gffng2bpxjNHS7haeVZuJ7eo2kl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-17"
+    },
+    {
       "id": "spc-76d8777a39",
       "listingId": "svc-mlpsns",
       "venue": "Oakland Shop N Save",
@@ -756,6 +810,33 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-b0f3af6e57",
+      "listingId": "din-mch04",
+      "venue": "Pine Lodge Steakhouse",
+      "title": "Gift Card Promotion — ends Dec 20",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-20",
+      "items": [
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "$120 gift card for $100; $60 gift card for $50",
+          "time": null,
+          "price": null,
+          "notes": "Promotion ends December 20, 2026. Posted Dec 16, 2026 on venue Page; no locals-only flag stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1/posts/pfbid0wpLi367Ji5wJvpYVVBvn69zduiT9WpjH9HULBiceF4auGT1VTf8uqq5nqXdHRUNsl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-17"
     },
     {
       "id": "spc-37bd5a2cf5",
