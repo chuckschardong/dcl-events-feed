@@ -909,6 +909,41 @@
       "lastVerified": "2026-12-16"
     },
     {
+      "id": "spc-1562484189",
+      "listingId": "din-mch07",
+      "venue": "The Black Bear Tavern & Restaurant",
+      "title": "Thursday Specials — Dec 17",
+      "kind": "happy-hour",
+      "standing": false,
+      "validFrom": "2026-12-17",
+      "validTo": "2026-12-17",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-17",
+          "title": "Lasagna Egg Rolls — $12.99",
+          "time": null,
+          "price": null,
+          "notes": "Today's special per venue flyer posted Dec 17, 1:04 PM ET."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-17",
+          "title": "$8 Build Your Own Burger — starts 4 PM",
+          "time": "4–7 PM",
+          "price": null,
+          "notes": "Per venue flyer Dec 17. Happy Hour 4-7 PM; Karaoke with Music Express begins 7 PM (karaoke already in DCL Events)."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/BlackBearDCL/posts/1813327053085679",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-17"
+    },
+    {
       "id": "spc-6ebfb135eb",
       "listingId": "din-grn05",
       "venue": "The Casselman Inn and Restaurant",
@@ -1203,6 +1238,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-6ca9683460",
+      "listingId": "din-oak21",
+      "venue": "Traders Coffee House",
+      "title": "$1 Iced Coffees — Dec 17",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-17",
+      "validTo": "2026-12-17",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-17",
+          "title": "Iced coffees — $1 today",
+          "time": null,
+          "price": null,
+          "notes": "Reel-only deal, on-screen caption Dec 17; #dollaricedcoffee."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/reel/1511969857472589",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-17"
     },
     {
       "id": "spc-a64471dd12",
