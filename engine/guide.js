@@ -2081,6 +2081,58 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + (url ? '<a class="gs-btn" href="' + gsEsc(url) + '" target="_blank" rel="noopener" data-gs-track="book_again">' + gi('calendar-days', 16) + 'Book your next stay ' + where + '</a>'
              : '<p class="cb-note">To plan your next stay, message your hosts in the app you booked with.</p>') + '</div>';
   }
+  /* ---------- Today at the lake (Dec 16): the daily reel from the dcl-reels feed ----------
+     Quick Skinny Dip (9:00 AM) and Deep Dive (4:30 PM). The guide plays the GUIDE cut (no end card, no website or
+     social mention), only when the reel is marked guideSafe, and only until it expires (the next reel in that series
+     is due), so guests never see yesterday's specials. Nothing plays until the guest taps. Places the reel mentions
+     link to their card in Explore, with ☆ Save. Free (jsDelivr), no deploy per reel. */
+  var REEL_FEED = window.GS_REELS || 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-reels@main/reels/';
+  var REEL = { list: null, busy: false };
+  var REEL_SLOT = { 'skinny-dip': 'Quick Skinny Dip', 'deep-dive': 'Deep Dive' };
+  function reelNow(){
+    var t = Date.now();
+    return (REEL.list || []).filter(function(r){ return r && r.guideSafe === true && r.guideFile && Date.parse(r.publishedAt) <= t && t < Date.parse(r.expiresAt); })
+      .sort(function(a, b){ return Date.parse(b.publishedAt) - Date.parse(a.publishedAt); })[0] || null;
+  }
+  function reelLoad(){
+    if (REEL.list || REEL.busy || !window.fetch) return; REEL.busy = true;
+    fetch(REEL_FEED + 'latest.json?v=' + Math.floor(Date.now() / 6e5), { cache: 'no-cache' })
+      .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(j){ REEL.list = j.reels || []; reelFill(); })
+      .catch(function(){ REEL.list = []; });
+  }
+  function reelFill(){
+    var el = $('gsReel'); if (!el || el.querySelector('video')) return;
+    var r = reelNow(); el.hidden = !r; el.innerHTML = r ? reelHTML(r) : '';
+  }
+  function reelHTML(r){
+    var at = new Date(r.publishedAt), tm = isNaN(at) ? '' : at.toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' });
+    var mins = r.durationSec ? Math.max(1, Math.round(r.durationSec / 60)) : 0;
+    var CAT = { dining: 'dining', activities: 'activities', attractions: 'sights', services: 'services' };
+    var chips = (r.mentions || []).slice(0, 12).map(function(n){
+      var it = mlPickItem(n), l = it.k === 'place' && HUB.list ? HUB.list.filter(function(x){ return x.id === it.id; })[0] : null, cat = l && CAT[l.category];
+      return '<span class="rl-chip">' + (cat ? '<a href="#local" data-gs-explore="' + gsEsc(l.id) + '" data-gs-cat="' + cat + '">' + gsEsc(l.name) + '</a>' : gsEsc(it.name)) + mlBtn(it, true) + '</span>';
+    });
+    return '<div class="gs-hd"><h2>Today at the lake</h2></div><div class="gs-card gs-reel">'
+      + '<button type="button" class="rl-play" data-reel-play aria-label="Play ' + gsEsc(REEL_SLOT[r.slot] || 'today\'s reel') + '">'
+      + (r.poster ? '<img src="' + gsEsc(REEL_FEED + r.poster) + '" alt="" loading="lazy">' : '') + '<span class="rl-btn" aria-hidden="true">▶</span>'
+      + (mins ? '<span class="rl-dur">' + mins + ' min</span>' : '') + '</button>'
+      + '<div class="rl-meta"><b>' + gsEsc(REEL_SLOT[r.slot] || 'Today\'s reel') + '</b><small>' + gsEsc([r.summary, tm ? 'Posted ' + tm : ''].filter(Boolean).join(' · ')) + '</small>'
+      + (chips.length ? '<div class="rl-in">In this reel</div><div class="rl-chips">' + chips.join('') + '</div>' : '') + '</div></div>';
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('[data-reel-play]'); if (!b) return;
+    var r = reelNow(); if (!r) return;
+    var v = document.createElement('video');
+    v.controls = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.crossOrigin = 'anonymous'; v.preload = 'auto'; v.className = 'rl-video';
+    if (r.poster) v.poster = REEL_FEED + r.poster;
+    v.src = REEL_FEED + r.guideFile;
+    if (r.captions) { var t = document.createElement('track'); t.kind = 'captions'; t.srclang = 'en'; t.label = 'English'; t.src = REEL_FEED + r.captions; t.default = true; v.appendChild(t); }
+    var card = b.closest('.gs-reel'); if (card) card.classList.add('playing');
+    b.parentNode.replaceChild(v, b);
+    try { var p = v.play(); if (p && p.catch) p.catch(function(){}); } catch (x) {}
+    gsTrack('reel_play', { k: 'reel', id: r.id });
+  });
   function gsRenderHome(){
     var box = $('gsHome'); if (!box || !GS.ready) return;
     var stay = gsStay(), U = window.EventUtils, today = U ? U.localISO() : null, wel = gsAvail('welcome') ? gsSec('welcome') : null;
@@ -2107,7 +2159,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         + (c ? '<button type="button" class="gs-copy" data-gs-copy="' + gsEsc(c.getAttribute('data-copy')) + '">' + gi('copy', 13) + 'Copy password</button>' : '') + '</div></div>');
     });
     if (facts.length) html += '<div class="gs-facts n' + facts.length + '">' + facts.join('') + '</div>';
-    var left = '', right = '';
+    var rr = reelNow(); reelLoad();
+    var left = '<div id="gsReel"' + (rr ? '' : ' hidden') + '>' + (rr ? reelHTML(rr) : '') + '</div>', right = '';
     var up = gsUpcoming(2).slice(0, 4);
     if (gsAvail('thisweek') && up.length) {
       left += '<div class="gs-hd"><h2>' + (up[0].when === 'Today' ? 'Happening today' : 'Coming up') + '</h2><a href="#thisweek" data-gs-link>This week ›</a></div><div class="gs-card gs-list">'
@@ -2134,7 +2187,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     right += '<div class="gs-hostwrap">' + gsHostCard() + '</div>';
     right += gsSitePromo();
     html += '<div class="gs-cols"><div>' + left + '</div><div>' + right + '</div></div>';
+    var keep = $('gsReel'); keep = keep && keep.querySelector('video') ? keep : null;   // don't stop a reel that's playing
     box.innerHTML = html;
+    if (keep) { var nw = $('gsReel'); if (nw) nw.parentNode.replaceChild(keep, nw); }
   }
   // "About the house": the host's welcome card + feedback note, shown at the top of Your Stay (moved from the Hub, ME3)
   function gsAboutHouse(){
