@@ -839,6 +839,89 @@
       "lastVerified": "2026-12-17"
     },
     {
+      "id": "spc-2de7d43e8e",
+      "listingId": "din-mul01",
+      "venue": "Screech Owl Brewing",
+      "title": "Weekend Specials Dec 18-19",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-18",
+      "validTo": "2026-12-19",
+      "items": [
+        {
+          "day": "fri",
+          "date": "2026-12-18",
+          "title": "Lasagna Pizza",
+          "time": "2–8 PM",
+          "price": null,
+          "notes": "Weekend special per venue post Dec 17, 2026. No price stated. Fri open 2-8 PM, kitchen to 7; Sat 12-8 PM, kitchen to 7. Sunday not stated in post."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-18",
+          "title": "Lasagna Pizza",
+          "time": "2–8 PM",
+          "price": null,
+          "notes": "Weekend special per venue post Dec 17, 2026. No price stated. Fri open 2-8 PM, kitchen to 7; Sat 12-8 PM, kitchen to 7. Sunday not stated in post."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-18",
+          "title": "Chicken Parmesan Pasta Bake",
+          "time": null,
+          "price": null,
+          "notes": "Weekend special per venue post Dec 17, 2026. No price stated."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-18",
+          "title": "Chicken Parmesan Pasta Bake",
+          "time": null,
+          "price": null,
+          "notes": "Weekend special per venue post Dec 17, 2026. No price stated."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-18",
+          "title": "Hot Honey Pepperoni Flatbread",
+          "time": null,
+          "price": null,
+          "notes": "Weekend special per venue post Dec 17, 2026. No price stated."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-18",
+          "title": "Hot Honey Pepperoni Flatbread",
+          "time": null,
+          "price": null,
+          "notes": "Weekend special per venue post Dec 17, 2026. No price stated."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-18",
+          "title": "Kids 12 and under eat free with purchase of 1 adult entree",
+          "time": null,
+          "price": null,
+          "notes": "This weekend per venue post Dec 17, 2026."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-18",
+          "title": "Kids 12 and under eat free with purchase of 1 adult entree",
+          "time": null,
+          "price": null,
+          "notes": "This weekend per venue post Dec 17, 2026."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02fm73Piau4v4LQhyu4stKPrMRJeZum12Q4Ks7xmosMnyZxcYU1JJdm1rHzBf122YVl&id=100063519254996",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-18"
+    },
+    {
       "id": "spc-37bd5a2cf5",
       "listingId": "din-oak30",
       "venue": "Sprinkles & Sourdough",
