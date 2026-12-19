@@ -486,6 +486,68 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-889bd15702",
+      "listingId": "din-fri04",
+      "venue": "Friendsville Public House",
+      "title": "Weekend Features — Dec 19-20",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-19",
+      "validTo": "2026-12-20",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Saturday Night Dinner Features: fresh-cut steaks, jumbo shrimp scampi, crab-stuffed salmon",
+          "time": null,
+          "price": null,
+          "notes": "No prices stated. Per venue 'Rest of This Week' post Wed Dec 16, 2026 9:03 PM."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Sunday Night Prime Rib Night",
+          "time": null,
+          "price": null,
+          "notes": "No price stated. Per venue 'Rest of This Week' post Wed Dec 16, 2026 9:03 PM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse/posts/pfbid0bWHsA9RWDzpUtj8b1KS59yQdgCYLZsQaURttbeood2PW9zANVNJNx3aiAzhKvTZsl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
+    },
+    {
+      "id": "spc-d6a2f7079c",
+      "listingId": "din-fri04",
+      "venue": "Friendsville Public House",
+      "title": "Wing Thursday",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "thu",
+          "date": null,
+          "title": "Wing Thursday: $9 lunch special 6 wings & fries; Wing Night wings, fries & drafts; $5 Yuengling & Sam Adams pints; $7 double smash burgers & fries",
+          "time": null,
+          "price": null,
+          "notes": "Recurring-named Thursday deal per venue post Thu Dec 17, 2026. No per-wing price stated beyond $9 lunch."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
+    },
+    {
       "id": "spc-e869e7af0b",
       "listingId": "svc-swall01",
       "venue": "Lake&Lure Country Store",
@@ -594,65 +656,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-a8df72aa17",
-      "listingId": "din-mul04",
-      "venue": "Mt Top Convenience",
-      "title": "Lunch Specials — week of Dec 14",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-18",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-14",
-          "title": "Pork BBQ sandwich, coleslaw, chips — $11.99",
-          "time": null,
-          "price": null,
-          "notes": "Monday lunch. Ask about soup of the day (soup not named). Price confirmed Dec 14 post."
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-15",
-          "title": "General Tso chicken, fried rice & egg roll — $12.99",
-          "time": null,
-          "price": null,
-          "notes": "Tuesday lunch. Price $12.99 confirmed Dec 15."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-16",
-          "title": "Bacon Bleu Burger with fries/onion rings — $12.99",
-          "time": null,
-          "price": null,
-          "notes": "Wednesday lunch Dec 16: Bacon Bleu Burger with fries or onion rings, $12.99. Soup of the day also offered, variety not named. Posted 9:00 AM."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-17",
-          "title": "Meatball sub or grilled cheese & soup",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-18",
-          "title": "Fish tacos with house chips",
-          "time": null,
-          "price": null,
-          "notes": "Daily homemade soups also on flyer; no prices stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100053636087926/posts/pfbid0ZPRrdg4r8c2E8KpPBvq77mp3NXnkzYCuxmy9KLzoVs7dhSYmzu2qWgd8gYcSCTCKl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-16"
-    },
-    {
       "id": "spc-a8bc19263e",
       "listingId": "din-mul04",
       "venue": "Mt Top Convenience",
@@ -678,57 +681,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "spc-76d8777a39",
-      "listingId": "svc-mlpsns",
-      "venue": "Oakland Shop N Save",
-      "title": "Weekly Lunch Menu Dec 15-18",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-15",
-      "validTo": "2026-12-18",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-15",
-          "title": "Honey Chicken Tenders, Macaroni & Cheese and Green Beans",
-          "time": null,
-          "price": null,
-          "notes": "Weekly lunch menu; no price stated."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-16",
-          "title": "Turkey & Gravy, Mashed Potatoes and Green Beans",
-          "time": null,
-          "price": null,
-          "notes": "Weekly lunch menu; no price stated."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-17",
-          "title": "Lasagna, Garlic Bread and Apple Cobbler",
-          "time": null,
-          "price": null,
-          "notes": "Weekly lunch menu; no price stated."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-18",
-          "title": "Fish Sandwich, Macaroni & Cheese, Fried Mushrooms, Fried Cauliflower, Onion Rings, and Hush Puppies",
-          "time": null,
-          "price": null,
-          "notes": "Weekly lunch menu; no price stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100048941032204/posts/pfbid02otZg6AVmANj6mnFmwhPhAgU9BmmK7qFMRzM57TssQ5ECJNTKAyff8SmWJbi7ibx3l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-16"
     },
     {
       "id": "spc-9460a07950",
@@ -990,73 +942,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-16"
-    },
-    {
-      "id": "spc-6ebfb135eb",
-      "listingId": "din-grn05",
-      "venue": "The Casselman Inn and Restaurant",
-      "title": "The Casselman Inn and Restaurant",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-18",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-14",
-          "title": "Ultimate Grilled Cheese + Soup — $9.99",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-15",
-          "title": "Apple Butter BBQ Meatballs, mashed potatoes, corn, homemade bread — $10.99",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-16",
-          "title": "AYCE soup + salad bar with grilled cheese + rolls — $11.99",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-17",
-          "title": "Chicken Tenders, mashed potatoes/gravy, green beans — $9.99",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-18",
-          "title": "Lunch: soup + salad bar, grilled cheese, rolls — $11.99",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-18",
-          "title": "Dinner buffet 4-8 PM — $16.99 (ham, turkey, fried cod, chicken tenders, mashed potatoes, gravy, more)",
-          "time": "4–8 PM",
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063505242517/posts/pfbid02WMvgh4PZHkCjphApneSdV8zZBGbd1p3cNpQbeSE7UtaXggpxiouamEtSdMjzK3zdl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-15"
     },
     {
       "id": "spc-3cf7738b88",
