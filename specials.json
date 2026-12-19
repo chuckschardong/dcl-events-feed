@@ -268,6 +268,33 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-b1647cc02d",
+      "listingId": "din-acc04",
+      "venue": "Brewery and the Beast",
+      "title": "Krampus Sunday German Specials — Dec 20",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-20",
+      "validTo": "2026-12-20",
+      "items": [
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Stuffed Veal Breast, Sauerbraten, Pork Schnitzel, Sauteed German Sausage",
+          "time": "11 AM–7 PM",
+          "price": null,
+          "notes": "Extended hours open 11 AM-7 PM Sun Dec 20; Krampus sighting 4-7 PM. Prices not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/profile.php?id=61555500653419",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
+    },
+    {
       "id": "spc-0c1543233e",
       "listingId": "din-oak14",
       "venue": "Caddyshack Bar & Grill",
@@ -909,6 +936,33 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-71ed72b8c9",
+      "listingId": "din-oak30",
+      "venue": "Sprinkles & Sourdough",
+      "title": "Saturday Board — Dec 19",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-19",
+      "validTo": "2026-12-19",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Bread flights back today; Rustic Plain $10, Italian Herb + Cheese $15, Maryland Girl $15, Cranberry Walnut $15, assorted minis",
+          "time": "9 AM–3 PM",
+          "price": null,
+          "notes": "Cookies: Sea Salt Brown Butter, Sourdough Chocolate Chip, Santa's Cookie Crush, Sprinkley Sugar. Cookie/flight prices not stated. Open Sat 9 AM-3 PM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/SprinklesSourdough",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
+    },
+    {
       "id": "spc-857553cb18",
       "listingId": "din-dwv01",
       "venue": "Stumptown Ales",
@@ -1171,6 +1225,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-b949395ebc",
+      "listingId": "din-mchtrou",
+      "venue": "Trout's House Seafood",
+      "title": "Christmas Cash — redeem by Dec 31",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2026-12-17",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "any",
+          "date": "2026-12-17",
+          "title": "Christmas Cash: spend $100 earn $10, $200 earn $25, $300 earn $50",
+          "time": null,
+          "price": null,
+          "notes": "Redeem by Dec 31, 2026."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/TroutsHouseSeafood",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
     },
     {
       "id": "spc-a64471dd12",

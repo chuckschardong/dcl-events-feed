@@ -18251,6 +18251,43 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "svc-mch14"
+    },
+    {
+      "id": "evt-547",
+      "type": "dated",
+      "name": "Holiday Gift Exchange — High Ground Brewing",
+      "description": "Holiday Gift Exchange at High Ground Brewing — bring a wrapped gift, $10 or less. Taproom open 12-9 PM Saturday.",
+      "category": "Community",
+      "location": "High Ground Brewing, 102 Railroad Ave",
+      "address": null,
+      "town": "Terra Alta, WV",
+      "website": "https://www.facebook.com/events/2431381174268850/",
+      "phone": null,
+      "lat": 39.4441646,
+      "lng": -79.54678729999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "6:30-9:00 PM",
+          "notes": "Bring a wrapped gift, $10 or less; end = venue close"
+        }
+      ],
+      "tags": [
+        "gift exchange",
+        "High Ground Brewing"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mul02"
     }
   ]
 };
