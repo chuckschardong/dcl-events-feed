@@ -18032,6 +18032,225 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-541",
+      "type": "dated",
+      "name": "Unscripted improv comedy — Tall Pines Distillery",
+      "description": "Unscripted improv comedy at Tall Pines Distillery Fri Jan 29, 2027 7:00-9:00 PM, $15/person, family friendly. Call 814-483-3040 to reserve. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Tall Pines Distillery — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "Tall Pines Distillery, 9220 Mason Dixon Hwy, Salisbury, PA 15558",
+      "address": null,
+      "town": "Salisbury",
+      "website": "https://www.facebook.com/events/1734320911451793/",
+      "phone": null,
+      "lat": 39.7601587,
+      "lng": -79.0772798,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-29",
+          "notes": "7:00-9:00 PM, $15/person",
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "community",
+        "comedy",
+        "improv"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mul03"
+    },
+    {
+      "id": "evt-542",
+      "type": "dated",
+      "name": "Off the Mountain Music Series — Last Chair",
+      "description": "Relax off the mountain after a long day on the slopes with live music, delicious apres eats, and cool drinks in Last Chair Bar + Bistro. 4:30-7:30 PM. Lineup TBA. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "Last Chair, Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.wispresort.com/event/off-the-mountain-music-series/",
+      "phone": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "time": "4:30 PM"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
+    },
+    {
+      "id": "evt-543",
+      "type": "dated",
+      "name": "Team Trivia with Thomas Vose — The Green Room Lounge",
+      "description": "Team Trivia with Thomas Vose, every other Friday at 7:00 PM. Community listing shared by Deep Creek Lake Tourism. This event is hosted by The Green Room Lounge — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.garrettheritage.com/events/details/team-trivia-with-thomas-vose-at-the-green-room-01-08-2027-47582",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "community",
+        "trivia"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-544",
+      "type": "dated",
+      "name": "Team Trivia with Thomas Vose — The Green Room Lounge",
+      "description": "Team Trivia with Thomas Vose, every other Friday at 7:00 PM. Community listing shared by Deep Creek Lake Tourism. This event is hosted by The Green Room Lounge — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.garrettheritage.com/events/details/team-trivia-with-thomas-vose-at-the-green-room-01-08-2027-47582",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-22",
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "community",
+        "trivia"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-545",
+      "type": "dated",
+      "name": "Free Gentle Yoga — The Green Room Lounge",
+      "description": "Free gentle yoga with instructor Jen Virts, all ages/abilities. Donations accepted for Its In the Bag. Community listing shared by Deep Creek Lake Tourism. This event is hosted by The Green Room Lounge — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "The Green Room Lounge, 119 S. 2nd Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.garrettheritage.com/events/details/free-gentle-yoga-at-the-green-room-lounge-01-09-2027-47578",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "11:30 AM"
+        }
+      ],
+      "tags": [
+        "community",
+        "yoga"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-546",
+      "type": "dated",
+      "name": "Sunny Portugal Trip Preview — Garrett County Chamber of Commerce",
+      "description": "Trip Preview for the Garrett County Chamber of Commerce Sunny Portugal trip (Sep 30-Oct 9, 2027) at the Visitors Center in McHenry. Register at visitdeepcreek.com.",
+      "category": "Community",
+      "location": "Visitors Center, 15 Visitors Center Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1445521765322253/",
+      "phone": null,
+      "lat": 39.5617155,
+      "lng": -79.3584004,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-09",
+          "time": "3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "chamber of commerce",
+        "trip preview"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-mch14"
     }
   ]
 }
