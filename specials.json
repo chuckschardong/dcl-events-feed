@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "dcl_specials": [
     {
+      "id": "spc-0229e4f89b",
+      "listingId": "din-oak206",
+      "venue": "206 Alder Bistro and Bar",
+      "title": "Snow Day Soups & Quiche — Dec 19",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-19",
+      "validTo": "2026-12-19",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Chicken corn chowder and cream of mushroom soup; bacon-cheddar quiche",
+          "time": "10 AM–5 PM",
+          "price": null,
+          "notes": "Venue reel/post Sat Dec 19, 2026 ~12 PM ET; open 10 AM-5 PM today. No prices stated, none invented. Michelle Anne Fincham performance today already logged as an event."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/reel/1950888169606518",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
+    },
+    {
       "id": "spc-c53a0cb510",
       "listingId": "din-oak18",
       "venue": "3rd Street Diner",
@@ -187,6 +214,33 @@
       "lastVerified": "2026-12-17"
     },
     {
+      "id": "spc-ea72f57b0e",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Chef's Choice — Sun Dec 20",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-20",
+      "validTo": "2026-12-20",
+      "items": [
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Chef's Choice — main dish and two sides — $11.29, 10:30 AM-8:00 PM",
+          "time": "10:30 AM–8:00 PM",
+          "price": null,
+          "notes": "Venue post Sat Dec 19, 2026 ~10 AM ET: 'Skip the kitchen tomorrow'; main dish not named in caption."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/arrowheadmarket/posts/pfbid02zzoARssnp9GjW46df367L3WVunKotshqo6ZFB164t4N9wxJsZSqm2CkpWDoHN4ogl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -295,6 +349,60 @@
       "lastVerified": "2026-12-19"
     },
     {
+      "id": "spc-fa4b6ad493",
+      "listingId": "din-acc04",
+      "venue": "Brewery and the Beast",
+      "title": "Brisket Saturday — Dec 19 (Accident)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-19",
+      "validTo": "2026-12-19",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Brisket Saturday — Pastrami Smoked Salmon, Jalapeño Bacon Mac & Cheese, Baked Beans",
+          "time": null,
+          "price": null,
+          "notes": "Venue post Sat Dec 19, 2026 ~12 PM ET (Accident brewpub, separate from Oakland Social House Brisket Saturday already logged). Caption truncated in feed view; no prices or hours stated, none invented."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02bBqNs9FdabNdyGJS1w8cK8chp6ux7XgLxtFVrmdbvwhXLdD6KXaDs77ZxWSsHeL8l&id=61555500653419",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
+    },
+    {
+      "id": "spc-4025bc7bfa",
+      "listingId": "din-oak23",
+      "venue": "Brewery and the Beast Social House",
+      "title": "Brisket Saturday — Dec 19",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-19",
+      "validTo": "2026-12-19",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Brisket Saturday; Shrimp Po' Boy on the menu",
+          "time": null,
+          "price": null,
+          "notes": "Venue post Sat Dec 19, 2026 ~11:31 AM ET. No prices or hours stated; none invented."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/profile.php?id=61590770894481",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
+    },
+    {
       "id": "spc-0c1543233e",
       "listingId": "din-oak14",
       "venue": "Caddyshack Bar & Grill",
@@ -376,6 +484,41 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "spc-653e556b41",
+      "listingId": "din-oak14",
+      "venue": "Caddyshack Bar & Grill",
+      "title": "Saturday Menu — Dec 19 (prices; closing 4 PM)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-19",
+      "validTo": "2026-12-19",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Potato soup and grilled cheese $9.00; Crispy Buffalo Chicken Wrap & Chips $13",
+          "time": null,
+          "price": null,
+          "notes": "Venue post Sat Dec 19, 2026 ~9 AM ET. Wrap already in Weekend Happenings Dec 17-20 log; this adds soup price and appetizer prices."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Appetizers: Mozzarella Sticks $8, Fried Pickles $7, Onion Rings $6, Jalapeño Poppers $7, Pretzel Bites $8",
+          "time": null,
+          "price": null,
+          "notes": "Closing at 4 PM today for a private party (stated time for already-logged closed Sat evening)."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UuHvXrr67Ugm3Pmdb2xt3cFuEsPFrp4exmMdCLmJNscydgAjeKALYe5RUreaXXEvl&id=100089754998935",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
     },
     {
       "id": "spc-da2d857c26",
@@ -486,6 +629,33 @@
       "lastVerified": "2026-12-16"
     },
     {
+      "id": "spc-da18daa531",
+      "listingId": "din-oak04",
+      "venue": "Dutch's at Silver Tree",
+      "title": "Holiday Family Meal Bake & Serve — order by Dec 20, pickup Dec 24",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-03",
+      "validTo": "2026-12-20",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Holiday Family Meal Bake & Serve, serves 6 — $600 (prime rib, sides and dessert as pictured); order by Dec 20, pickup Dec 24 12-4 PM",
+          "time": "12–4 PM",
+          "price": null,
+          "notes": "Venue flyer originally posted Dec 3, 2026, re-shared Dec 18 ~5 PM ET; exact menu wording from flyer image. Holiday hours on companion flyer: Dec 24 12-8 PM, Dec 25 closed."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/photo/?fbid=1732823512188834&set=pcb.1732823585522160",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
+    },
+    {
       "id": "spc-cc990c95ec",
       "listingId": "din-oak05",
       "venue": "El Canelo Mexican Restaurant",
@@ -570,6 +740,41 @@
       "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
+    },
+    {
+      "id": "spc-b7ebf4a338",
+      "listingId": "din-fri04",
+      "venue": "Friendsville Public House",
+      "title": "Saturday Lunch & Dinner Specials — Dec 19",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-19",
+      "validTo": "2026-12-19",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Lunch: Pub Mac Wrap with chips — $13",
+          "time": null,
+          "price": null,
+          "notes": "Venue post Sat Dec 19, 2026 ~10:30 AM ET; lunch time not stated."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Dinner: Chicken Fried Rice — $16",
+          "time": null,
+          "price": null,
+          "notes": "Venue post Sat Dec 19, 2026 ~3:08 PM ET; dinner time not stated. Separate from Weekend Features Dec 19-20 entry (steaks/shrimp/salmon)."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse/posts/pfbid02nzoPpGx6JzsFY8TxqHYYAHhT1gDhNpHkQTLLa5onADeZcPzpRKNzBnrXnkv1d21Nl",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-19"
@@ -1166,6 +1371,41 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-e95409dbcf",
+      "listingId": "din-oak10",
+      "venue": "The Rowdy Rooster Bar & Grille",
+      "title": "Saturday Happenings — Dec 19",
+      "kind": "happy-hour",
+      "standing": false,
+      "validFrom": "2026-12-19",
+      "validTo": "2026-12-19",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Dinner special from 4 PM: Chili Dusted Salmon, Cilantro Cream Sauce, Chorizo Stuffing & Black Bean Corn Salsa — $27.99",
+          "time": "6–9 PM",
+          "price": null,
+          "notes": "Venue flyer shared in Garrett County Business Hub Sat Dec 19, 2026 ~9 AM ET. Cramer & Ivy 6-9 PM already logged as event."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-19",
+          "title": "Happy Hour all day 11 AM-11 PM: $2 Miller Lite Draft, $2 off IPA Draft, $3 Domestic Beers, $3 One-Mixers & more",
+          "time": "11 AM–11 PM",
+          "price": null,
+          "notes": "Game day watch parties on flyer: Seahawks vs Eagles 5 PM, Bears vs Bills 8:20 PM (as printed)."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/photo/?fbid=122205970196802791&set=a.122109913856802791",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-19"
     },
     {
       "id": "spc-f7161d2c74",

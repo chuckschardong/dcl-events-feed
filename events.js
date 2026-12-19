@@ -18288,6 +18288,108 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-mul02"
+    },
+    {
+      "id": "evt-548",
+      "type": "dated",
+      "name": "Bluegrass Jam — 1812 Brewery",
+      "description": "Bluegrass Jam at 1812 Brewery — acoustic only, bring your instruments and join the local jam; last one of the year (3rd Sunday of every month). Community listing shared by Deep Creek Lake Tourism. This event is hosted by 1812 Brewery — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "1812 Brewery, 13006 Mason Road NE, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland, MD",
+      "website": "https://www.facebook.com/events/1181460337628595/",
+      "phone": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "notes": "Dec 19, 2026 3 PM light sweep (Vacation Mode): venue post Sat Dec 19 ~2:31 PM ET, Sun Dec 20 2-5 PM, price not stated; no formal event on venue Events tab, not in DCL Events; created group event teal cover + host disclaimer, nobody invited, read back verified (FB also tags Ellerslie, MD).",
+          "time": "2:00-5:00 PM"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
+    },
+    {
+      "id": "evt-549",
+      "type": "dated",
+      "name": "Letters to Santa & Christmas Coloring — Canaan Valley Resort",
+      "description": "Letters to Santa and Christmas coloring in the Hemlock Room at Canaan Valley Resort. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Holiday",
+      "location": "Canaan Valley Resort, 230 Main Lodge Rd, Davis, WV 26260-8088",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/4652654051717853/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "notes": "Dec 19, 2026 3 PM light sweep (Vacation Mode): venue post Fri Dec 18 ~6 PM ET, Sun Dec 20 1-3 PM Hemlock Room, price not stated; no formal event, not in DCL Events; created group event teal cover + host disclaimer, nobody invited, read back verified.",
+          "time": "1:00-3:00 PM"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-550",
+      "type": "dated",
+      "name": "Family Bingo Night — Canaan Valley Resort",
+      "description": "Family Bingo Night in the Pine Room at Canaan Valley Resort. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "Canaan Valley Resort, 230 Main Lodge Rd, Davis, WV 26260-8088",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/1857186749741036/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "notes": "Dec 19, 2026 3 PM light sweep (Vacation Mode): same venue post as Letters to Santa, Sun Dec 20 6-8 PM Pine Room, price not stated; no formal event, not in DCL Events; created group event teal cover + host disclaimer, nobody invited, read back verified.",
+          "time": "6:00-8:00 PM"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
     }
   ]
 };
