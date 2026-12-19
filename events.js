@@ -17851,6 +17851,187 @@ window.HUB_EVENTS = {
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-536",
+      "type": "dated",
+      "name": "Off the Mountain Music Series — Last Chair",
+      "description": "Relax off the mountain after a long day on the slopes with live music, delicious apres eats, and cool drinks in Last Chair Bar + Bistro. 4:30-7:30 PM. Lineup TBA. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "Last Chair, Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.wispresort.com/event/off-the-mountain-music-series/",
+      "phone": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "4:30 PM"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
+    },
+    {
+      "id": "evt-537",
+      "type": "dated",
+      "name": "Off the Mountain Music Series — Last Chair",
+      "description": "Relax off the mountain after a long day on the slopes with live music, delicious apres eats, and cool drinks in Last Chair Bar + Bistro. 4:30-7:30 PM. Lineup TBA. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "Last Chair, Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.wispresort.com/event/off-the-mountain-music-series/",
+      "phone": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "4:30 PM"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
+    },
+    {
+      "id": "evt-538",
+      "type": "dated",
+      "name": "Christmas Wrapping Party at Caddyshack Bar & Grill",
+      "description": "Come hangout with Jo on Christmas Eve at Caddyshack Bar & Grill! Christmas Wrapping Party, Christmas Eve, 11AM-4PM. Drink specials available. Wrapping paper & gift bags available. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Caddyshack Bar & Grill — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Holiday",
+      "location": "Caddyshack Bar & Grill, 433 N Bradley Ln, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1795987148755709/",
+      "phone": null,
+      "lat": 39.420204999999996,
+      "lng": -79.4086955,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "time": "11:00 AM",
+          "notes": "11:00 AM-4:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "christmas eve"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak14"
+    },
+    {
+      "id": "evt-539",
+      "type": "dated",
+      "name": "Cramer & Ivy at The Rowdy Rooster",
+      "description": "Live music Saturday 12/19, 6pm-9pm: Cramer & Ivy. Never a cover charge. Community listing shared by Deep Creek Lake Tourism. This event is hosted by The Rowdy Rooster Bar & Grille — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "The Rowdy Rooster Bar & Grille, 17869 Garrett Hwy, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1507042584914923/",
+      "phone": null,
+      "lat": 39.4847999,
+      "lng": -79.3501714,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "music",
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak10"
+    },
+    {
+      "id": "evt-540",
+      "type": "dated",
+      "name": "Snow Tubing Park Opening Day — Canaan Valley Resort",
+      "description": "Snow Tubing Park opens for the season Saturday, December 19. Open weekends and holidays 9 AM-4 PM. Save 10% when you purchase tickets online in advance; no ticket price stated in venue post. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Sports & Fitness",
+      "location": "Canaan Valley Resort, Davis, WV",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/28996622656683509/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "time": "9:00 AM"
+        }
+      ],
+      "tags": [
+        "outdoors",
+        "snow tubing"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
     }
   ]
 };
