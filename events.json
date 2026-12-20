@@ -18503,6 +18503,43 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "att-010"
+    },
+    {
+      "id": "evt-554",
+      "type": "dated",
+      "name": "Complimentary Wine Tasting with Lisa — FireFly Market Deep Creek",
+      "description": "Complimentary wine tasting with Lisa at FireFly Market Deep Creek, Wednesday, December 23, 12:00-3:00 PM. FireFly is open Wednesday through Sunday, 10 AM-4 PM, and closed Christmas Day.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by FireFly Market Deep Creek — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Food & Drink",
+      "location": "FireFly Market Deep Creek, 309 S Main St",
+      "address": null,
+      "town": "Accident, MD",
+      "website": "https://www.facebook.com/reel/1850137039570210",
+      "phone": null,
+      "lat": 39.6237488,
+      "lng": -79.3220132,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "12:00 PM-3:00 PM",
+          "notes": "Complimentary wine tasting with Lisa; free."
+        }
+      ],
+      "tags": [
+        "wine tasting",
+        "free"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc05"
     }
   ]
 }

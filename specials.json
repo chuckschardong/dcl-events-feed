@@ -214,6 +214,33 @@
       "lastVerified": "2026-12-19"
     },
     {
+      "id": "spc-c7e326f99c",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Sunday Special Turkey Dinner — Dec 20 (dish correction)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-20",
+      "validTo": "2026-12-20",
+      "items": [
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Turkey Dinner with two sides — $11.29",
+          "time": "10:30 AM–8:00 PM",
+          "price": null,
+          "notes": "Dish-name correction to Dec 19 Chef's Choice entry (main dish unnamed then, $11.29, 10:30 AM-8:00 PM); venue post Sun Dec 20 10:00 AM ET names Turkey Dinner served with two sides, $11.29. Serving hours not restated in Dec 20 post."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/arrowheadmarket/posts/pfbid02WYddgoUGz8nx4xrUtbLniTQcnhdhbYxw38fLPHRDsxm8KCEGvz8PQouoJtNTCM22l",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-20"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -293,6 +320,73 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-19"
+    },
+    {
+      "id": "spc-df40fd87e7",
+      "listingId": "din-acc04",
+      "venue": "Brewery and the Beast",
+      "title": "Krampus Knock Sunday Specials — Dec 20 (priced menu)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-20",
+      "validTo": "2026-12-20",
+      "items": [
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Stuffed Veal Breast — $20",
+          "time": "11 AM–7 PM",
+          "price": null,
+          "notes": "Pork & date stuffed veal breast served w/ mashed potatoes and green beans. Extended hours open 11 AM-7 PM Sun Dec 20."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Beef Rib Sauerbraten — price not stated",
+          "time": null,
+          "price": null,
+          "notes": "Kartoffelklösse w/ sauteed cabbage."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Pork Schnitzel — $19",
+          "time": null,
+          "price": null,
+          "notes": "Served w/ spaetzle, mustard white wine sauce."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Sauteed German Sausage — $18",
+          "time": null,
+          "price": null,
+          "notes": "Knackwurst served with apple sauerkraut, German potato salad."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Non-German Special: Pork Chop Ribeye — $20",
+          "time": null,
+          "price": null,
+          "notes": "W/ mashed potatoes, blistered green beans, apple chutney."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Cocktail Special: Krampus Punch — price not stated",
+          "time": null,
+          "price": null,
+          "notes": "Coconut rum, spiced rum, pineapple juice, blackberry syrup."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0mzNgvJhvuVgeXQivsxHhBUwLSTm3P5wHBddhLEk6Xxo3NXrEk9vdEa5hnALHhX2Nl&id=61555500653419",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-20"
     },
     {
       "id": "spc-0c1543233e",
@@ -1083,6 +1177,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-367e26ff90",
+      "listingId": "din-oak10",
+      "venue": "The Rowdy Rooster Bar & Grille",
+      "title": "Game Day Specials — Dec 20",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-20",
+      "validTo": "2026-12-20",
+      "items": [
+        {
+          "day": "sun",
+          "date": "2026-12-20",
+          "title": "Game Day food & drink specials all day: $2 Miller Lite Draft, $2 off Blue Moon Draft, $2 Domestic Beers, $3 One-Mixers, $5 Bloody Mary's & Mimosas",
+          "time": null,
+          "price": null,
+          "notes": "Wing buckets available in 18 or 24 count, price not stated. 12+ TVs, volume up for Ravens vs Steelers. Explicit calendar date/times not stated on flyer; posted Sun Dec 20 late morning."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid023ZykFBPCEe8MVb16pgVYjLpSAFbR3PAxCYmXydQTNs4RWyxUM2EcMKg97xzyCoVEl&id=61574083756889",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-20"
     },
     {
       "id": "spc-b949395ebc",
