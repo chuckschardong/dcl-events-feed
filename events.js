@@ -18466,6 +18466,43 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "att-010"
+    },
+    {
+      "id": "evt-553",
+      "type": "dated",
+      "name": "Winter Solstice Celebration at New Germany State Park",
+      "description": "Celebrate the return of the sun at the Lake House with a cozy indoor fire, folklore tales and traditions, crafts, and a short winter walk.",
+      "category": "Festival",
+      "location": "New Germany State Park, 403 McAndrews Hill Rd, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1940325020456964/",
+      "phone": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "time": "4:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "winter solstice",
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-010"
     }
   ]
 };
