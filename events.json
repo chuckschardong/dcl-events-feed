@@ -18390,6 +18390,82 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-551",
+      "type": "dated",
+      "name": "First Day Fossil Hike — Swallow Falls State Park",
+      "description": "Guided 1.5-mile First Day Fossil Hike at Swallow Falls State Park, meeting at Canyon Trailhead.",
+      "category": "Outdoors & Nature",
+      "location": "Swallow Falls State Park, 2470 Maple Glade Rd, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1561569622695684/",
+      "phone": null,
+      "lat": 39.49937346354951,
+      "lng": -79.41823845691286,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "11:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "first day hike",
+        "hiking",
+        "state park"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-002"
+    },
+    {
+      "id": "evt-552",
+      "type": "dated",
+      "name": "First Day Hike — New Germany State Park (2 PM)",
+      "description": "Separate 2 PM First Day Hike at New Germany State Park, 4.5 miles, meeting at the Lake House.",
+      "category": "Outdoors & Nature",
+      "location": "New Germany State Park, 403 McAndrews Hill Rd, Grantsville, MD 21536",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1706671777524171/",
+      "phone": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "first day hike",
+        "hiking",
+        "state park"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-010"
     }
   ]
 }
