@@ -25,24 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:spc-0229e4f89b-0-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;TZID=America/New_York:20261219T100000
-DTEND;TZID=America/New_York:20261219T170000
-SUMMARY:206 Alder Bistro and Bar: Chicken corn chowder and cream of mushroo
- m soup\; bacon-cheddar quiche
-LOCATION:206 Alder Bistro and Bar\, 206 E Alder St\, Oakland\, MD 21550\, U
- SA
-DESCRIPTION:Venue reel/post Sat Dec 19\, 2026 ~12 PM ET\; open 10 AM-5 PM t
- oday. No prices stated\, none invented. Michelle Anne Fincham performance 
- today already logged as an event.\n\nTime: 10 AM–5 PM\nDetails: https://
- deepcreeklake-tourism.netlify.app/restaurants.html#din-oak206
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak206
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
 UID:spc-c53a0cb510-0-20261214@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:3rd Street Diner: Grilled ham & Swiss with homemade bread
@@ -54,7 +38,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-c53a0cb510-1-20261215@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:3rd Street Diner: Chicken wrap
@@ -66,7 +50,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-c53a0cb510-2-20261216@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:3rd Street Diner: Meatloaf with mashed potatoes and gravy
@@ -78,7 +62,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-c53a0cb510-3-20261217@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:3rd Street Diner: Lunch: crispy chicken Parmesan sandwich with frie
@@ -91,7 +75,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-c53a0cb510-4-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:3rd Street Diner: Lunch: fried shrimp basket with baked potato\, co
@@ -104,7 +88,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-c53a0cb510-5-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:3rd Street Diner: Chicken salad with chips\; scalloped potatoes
@@ -116,7 +100,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-c53a0cb510-6-20261220@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;TZID=America/New_York:20261220T080000
 DTEND;TZID=America/New_York:20261220T140000
 SUMMARY:3rd Street Diner: Turkey dinner 8 AM-2 PM with stuffing\, mashed po
@@ -129,7 +113,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-97d494b48f-0-20261214@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:3rd Street Diner: Roast beef\, mashed potatoes\, gravy\, green bean
@@ -143,7 +127,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-97d494b48f-1-20261215@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:3rd Street Diner: Ham loaf\, scalloped potatoes\, baked beans\, rol
@@ -156,7 +140,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-97d494b48f-2-20261216@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:3rd Street Diner: Beef tips & noodles OR stuffed green peppers
@@ -169,7 +153,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-97d494b48f-3-20261216@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;TZID=America/New_York:20261216T150000
 DTEND;TZID=America/New_York:20261216T200000
 SUMMARY:3rd Street Diner: Homemade Meatloaf dinner\, 3:00-8:00 PM
@@ -183,7 +167,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-97d494b48f-4-20261217@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:3rd Street Diner: Homemade meatloaf\, mashed potatoes\, gravy\, cor
@@ -196,7 +180,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-97d494b48f-5-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:3rd Street Diner: Lemon parmesan crusted cod\, fries\, coleslaw —
@@ -209,7 +193,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-97d494b48f-6-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:3rd Street Diner: Chef's choice
@@ -221,7 +205,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-97d494b48f-7-20261220@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:3rd Street Diner: Sunday brunch
@@ -233,7 +217,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-ab84920414-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;TZID=America/New_York:20261216T160000
 DTEND;TZID=America/New_York:20261216T203000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270319T235959Z
@@ -250,7 +234,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-ea72f57b0e-0-20261220@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;TZID=America/New_York:20261220T103000
 DTEND;TZID=America/New_York:20261220T200000
 SUMMARY:Arrowhead Market: Chef's Choice — main dish and two sides — $11
@@ -264,7 +248,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7db7fd07fe-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270319T235959Z
@@ -279,7 +263,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-9851312e4e-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270319T235959Z
@@ -291,27 +275,8 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
-UID:spc-b54e702865-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;TZID=America/New_York:20261224T120000
-DTEND;TZID=America/New_York:20261224T160000
-SUMMARY:Brewery and the Beast: Christmas Eve Dinner (feeds 8) — ham 250 /
-  prime rib 550\, order by Dec 19\, pickup Dec 24 12-4 PM
-LOCATION:Brewery and the Beast\, 418 South Main St. Accident\, MD 21520
-DESCRIPTION:Christmas Eve dinner\, good for 8. Oven roasted ham w/ pineappl
- e glaze 250 OR prime rib w/ au jus & creamy horseradish 550 (prices as sho
- wn on flyer). Twice baked potatoes\; green beans w/ bacon cranberry\, shal
- lots & goat cheese\; coconut sweet potato pecan casserole\; quinoa\, kale 
- & apple salad with feta\; glazed carrots\; dinner rolls\; flourless chocol
- ate tart. Last day to order 12/19/26 — call 301 691-2739 or message on F
- acebook. Pick up 12/24/26 12-4 PM.\n\nTime: 12–4 PM\nDetails: https://de
- epcreeklake-tourism.netlify.app/restaurants.html#din-acc04
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
 UID:spc-b1647cc02d-0-20261220@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;TZID=America/New_York:20261220T110000
 DTEND;TZID=America/New_York:20261220T190000
 SUMMARY:Brewery and the Beast: Stuffed Veal Breast\, Sauerbraten\, Pork Sch
@@ -324,38 +289,8 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
-UID:spc-fa4b6ad493-0-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Brewery and the Beast: Brisket Saturday — Pastrami Smoked Salmon\
- , Jalapeño Bacon Mac & Cheese\, Baked Beans
-LOCATION:Brewery and the Beast\, 418 South Main St. Accident\, MD 21520
-DESCRIPTION:Venue post Sat Dec 19\, 2026 ~12 PM ET (Accident brewpub\, sepa
- rate from Oakland Social House Brisket Saturday already logged). Caption t
- runcated in feed view\; no prices or hours stated\, none invented.\n\nDeta
- ils: https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-4025bc7bfa-0-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Brewery and the Beast Social House: Brisket Saturday\; Shrimp Po' B
- oy on the menu
-LOCATION:Brewery and the Beast Social House\, 215C E Alder St\, Oakland\, M
- D 21550
-DESCRIPTION:Venue post Sat Dec 19\, 2026 ~11:31 AM ET. No prices or hours s
- tated\; none invented.\n\nDetails: https://deepcreeklake-tourism.netlify.a
- pp/restaurants.html#din-oak23
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak23
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
 UID:spc-0c1543233e-0-20261217@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Caddyshack Bar & Grill: Specialty Burger Menu all day + Chicken Alf
@@ -369,7 +304,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-0c1543233e-1-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Caddyshack Bar & Grill: Lunch wings/fries $12 or crab cake sandwich
@@ -383,7 +318,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-0c1543233e-2-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Caddyshack Bar & Grill: Buffalo Chicken Wrap $13 afternoon\; Surf &
@@ -397,7 +332,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-0c1543233e-3-20261220@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Caddyshack Bar & Grill: Wing specials all day + Pool Tab Tickets
@@ -410,7 +345,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-0c1543233e-4@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270319T235959Z
@@ -423,7 +358,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-0c1543233e-5@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270319T235959Z
@@ -436,7 +371,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-0c1543233e-6@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270319T235959Z
@@ -449,7 +384,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-0c1543233e-7@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270319T235959Z
@@ -461,37 +396,8 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak14
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
-UID:spc-653e556b41-0-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Caddyshack Bar & Grill: Potato soup and grilled cheese $9.00\; Cris
- py Buffalo Chicken Wrap & Chips $13
-LOCATION:Caddyshack Bar & Grill\, 433 N Bradley Ln\, Oakland
-DESCRIPTION:Venue post Sat Dec 19\, 2026 ~9 AM ET. Wrap already in Weekend 
- Happenings Dec 17-20 log\; this adds soup price and appetizer prices.\n\nD
- etails: https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak
- 14
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak14
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-653e556b41-1-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Caddyshack Bar & Grill: Appetizers: Mozzarella Sticks $8\, Fried Pi
- ckles $7\, Onion Rings $6\, Jalapeño Poppers $7\, Pretzel Bites $8
-LOCATION:Caddyshack Bar & Grill\, 433 N Bradley Ln\, Oakland
-DESCRIPTION:Closing at 4 PM today for a private party (stated time for alre
- ady-logged closed Sat evening).\n\nDetails: https://deepcreeklake-tourism.
- netlify.app/restaurants.html#din-oak14
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak14
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
 UID:spc-7df89afee3-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270319T235959Z
@@ -507,7 +413,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-d42e57de26-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270319T235959Z
@@ -522,7 +428,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-da18daa531-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;TZID=America/New_York:20261224T120000
 DTEND;TZID=America/New_York:20261224T160000
 SUMMARY:Dutch's at Silver Tree: Holiday Family Meal Bake & Serve\, serves 6
@@ -538,7 +444,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-cc990c95ec-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270319T235959Z
@@ -552,7 +458,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-889bd15702-0-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Friendsville Public House: Saturday Night Dinner Features: fresh-cu
@@ -566,7 +472,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-889bd15702-1-20261220@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Friendsville Public House: Sunday Night Prime Rib Night
@@ -579,7 +485,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-d6a2f7079c-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270319T235959Z
@@ -594,35 +500,8 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri04
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
-UID:spc-b7ebf4a338-0-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Friendsville Public House: Lunch: Pub Mac Wrap with chips — $13
-LOCATION:Friendsville Public House\, 246 Maple St\, Friendsville\, MD 21531
-DESCRIPTION:Venue post Sat Dec 19\, 2026 ~10:30 AM ET\; lunch time not stat
- ed.\n\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.html
- #din-fri04
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri04
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-b7ebf4a338-1-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Friendsville Public House: Dinner: Chicken Fried Rice — $16
-LOCATION:Friendsville Public House\, 246 Maple St\, Friendsville\, MD 21531
-DESCRIPTION:Venue post Sat Dec 19\, 2026 ~3:08 PM ET\; dinner time not stat
- ed. Separate from Weekend Features Dec 19-20 entry (steaks/shrimp/salmon).
- \n\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.html#di
- n-fri04
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri04
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
 UID:spc-e869e7af0b-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Lake&Lure Country Store: Buy one\, get one free — sale extended u
@@ -637,7 +516,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-f4abbbbb49-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;TZID=America/New_York:20261215T120000
 DTEND;TZID=America/New_York:20261215T200000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270319T235959Z
@@ -651,7 +530,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-fbf2d82394-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;TZID=America/New_York:20261213T100000
 DTEND;TZID=America/New_York:20261213T140000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270319T235959Z
@@ -665,7 +544,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-a8bc19263e-0-20261220@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Mt Top Convenience: Christmas pepperoni rolls — orders shipped Mo
@@ -680,7 +559,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-4e3be546b4-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T210000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270319T235959Z
@@ -694,7 +573,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-0d42ba422d-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270319T235959Z
@@ -708,7 +587,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-b0f3af6e57-0-20261220@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Pine Lodge Steakhouse: $120 gift card for $100\; $60 gift card for 
@@ -721,122 +600,8 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mch04
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
-UID:spc-2de7d43e8e-0-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;TZID=America/New_York:20261218T140000
-DTEND;TZID=America/New_York:20261218T200000
-SUMMARY:Screech Owl Brewing: Lasagna Pizza
-LOCATION:Screech Owl Brewing\, 2323 Ralph Livengood Rd\, Bruceton Mills\, W
- V 26525
-DESCRIPTION:Weekend special per venue post Dec 17\, 2026. No price stated. 
- Fri open 2-8 PM\, kitchen to 7\; Sat 12-8 PM\, kitchen to 7. Sunday not st
- ated in post.\n\nTime: 2–8 PM\nDetails: https://deepcreeklake-tourism.ne
- tlify.app/restaurants.html#din-mul01
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul01
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-2de7d43e8e-1-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;TZID=America/New_York:20261218T140000
-DTEND;TZID=America/New_York:20261218T200000
-SUMMARY:Screech Owl Brewing: Lasagna Pizza
-LOCATION:Screech Owl Brewing\, 2323 Ralph Livengood Rd\, Bruceton Mills\, W
- V 26525
-DESCRIPTION:Weekend special per venue post Dec 17\, 2026. No price stated. 
- Fri open 2-8 PM\, kitchen to 7\; Sat 12-8 PM\, kitchen to 7. Sunday not st
- ated in post.\n\nTime: 2–8 PM\nDetails: https://deepcreeklake-tourism.ne
- tlify.app/restaurants.html#din-mul01
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul01
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-2de7d43e8e-2-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Screech Owl Brewing: Chicken Parmesan Pasta Bake
-LOCATION:Screech Owl Brewing\, 2323 Ralph Livengood Rd\, Bruceton Mills\, W
- V 26525
-DESCRIPTION:Weekend special per venue post Dec 17\, 2026. No price stated.\
- n\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.html#din
- -mul01
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul01
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-2de7d43e8e-3-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Screech Owl Brewing: Chicken Parmesan Pasta Bake
-LOCATION:Screech Owl Brewing\, 2323 Ralph Livengood Rd\, Bruceton Mills\, W
- V 26525
-DESCRIPTION:Weekend special per venue post Dec 17\, 2026. No price stated.\
- n\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.html#din
- -mul01
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul01
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-2de7d43e8e-4-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Screech Owl Brewing: Hot Honey Pepperoni Flatbread
-LOCATION:Screech Owl Brewing\, 2323 Ralph Livengood Rd\, Bruceton Mills\, W
- V 26525
-DESCRIPTION:Weekend special per venue post Dec 17\, 2026. No price stated.\
- n\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.html#din
- -mul01
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul01
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-2de7d43e8e-5-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Screech Owl Brewing: Hot Honey Pepperoni Flatbread
-LOCATION:Screech Owl Brewing\, 2323 Ralph Livengood Rd\, Bruceton Mills\, W
- V 26525
-DESCRIPTION:Weekend special per venue post Dec 17\, 2026. No price stated.\
- n\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.html#din
- -mul01
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul01
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-2de7d43e8e-6-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Screech Owl Brewing: Kids 12 and under eat free with purchase of 1 
- adult entree
-LOCATION:Screech Owl Brewing\, 2323 Ralph Livengood Rd\, Bruceton Mills\, W
- V 26525
-DESCRIPTION:This weekend per venue post Dec 17\, 2026.\n\nDetails: https://
- deepcreeklake-tourism.netlify.app/restaurants.html#din-mul01
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul01
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-2de7d43e8e-7-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Screech Owl Brewing: Kids 12 and under eat free with purchase of 1 
- adult entree
-LOCATION:Screech Owl Brewing\, 2323 Ralph Livengood Rd\, Bruceton Mills\, W
- V 26525
-DESCRIPTION:This weekend per venue post Dec 17\, 2026.\n\nDetails: https://
- deepcreeklake-tourism.netlify.app/restaurants.html#din-mul01
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul01
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
 UID:spc-37bd5a2cf5-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270319T235959Z
@@ -851,7 +616,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-37bd5a2cf5-1@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270319T235959Z
@@ -867,25 +632,8 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak30
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
-UID:spc-71ed72b8c9-0-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;TZID=America/New_York:20261219T090000
-DTEND;TZID=America/New_York:20261219T150000
-SUMMARY:Sprinkles & Sourdough: Bread flights back today\; Rustic Plain $10\
- , Italian Herb + Cheese $15\, Maryland Girl $15\, Cranberry Walnut $15\, a
- ssorted minis
-LOCATION:Sprinkles & Sourdough\, 204 E Alder Street \, Oakland\, MD\, Unite
- d States\, 21550
-DESCRIPTION:Cookies: Sea Salt Brown Butter\, Sourdough Chocolate Chip\, San
- ta's Cookie Crush\, Sprinkley Sugar. Cookie/flight prices not stated. Open
-  Sat 9 AM-3 PM.\n\nTime: 9 AM–3 PM\nDetails: https://deepcreeklake-touri
- sm.netlify.app/restaurants.html#din-oak30
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak30
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
 UID:spc-857553cb18-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270319T235959Z
@@ -900,7 +648,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-857553cb18-1-20261215@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Stumptown Ales: No tacos tonight (change notice)
@@ -912,7 +660,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-3437ce9c45-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270319T235959Z
@@ -926,7 +674,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-e4d5353ed9-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270319T235959Z
@@ -944,7 +692,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-9fbc561ea9-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270319T235959Z
@@ -960,7 +708,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-829291eb36-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270319T235959Z
@@ -976,7 +724,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-829291eb36-1@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270319T235959Z
@@ -989,101 +737,8 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
-UID:spc-e95409dbcf-0-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;TZID=America/New_York:20261219T180000
-DTEND;TZID=America/New_York:20261219T210000
-SUMMARY:The Rowdy Rooster Bar & Grille: Dinner special from 4 PM: Chili Dus
- ted Salmon\, Cilantro Cream Sauce\, Chorizo Stuffing & Black Bean Corn Sal
- sa — $27.99
-LOCATION:The Rowdy Rooster Bar & Grille\, 17869 Garrett Hwy\, Oakland
-DESCRIPTION:Venue flyer shared in Garrett County Business Hub Sat Dec 19\, 
- 2026 ~9 AM ET. Cramer & Ivy 6-9 PM already logged as event.\n\nTime: 6–9
-  PM\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.html#d
- in-oak10
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-e95409dbcf-1-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;TZID=America/New_York:20261219T110000
-DTEND;TZID=America/New_York:20261219T230000
-SUMMARY:The Rowdy Rooster Bar & Grille: Happy Hour all day 11 AM-11 PM: $2 
- Miller Lite Draft\, $2 off IPA Draft\, $3 Domestic Beers\, $3 One-Mixers &
-  more
-LOCATION:The Rowdy Rooster Bar & Grille\, 17869 Garrett Hwy\, Oakland
-DESCRIPTION:Game day watch parties on flyer: Seahawks vs Eagles 5 PM\, Bear
- s vs Bills 8:20 PM (as printed).\n\nTime: 11 AM–11 PM\nDetails: https://
- deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-f7161d2c74-0-20261215@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Tomanetti's Pizzeria and Italian Eatery: Cheese Tortellini with cho
- ice of sauce
-LOCATION:Tomanetti's Pizzeria and Italian Eatery\, 308 S 2nd St\, Oakland
-DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/restaurants.
- html#din-oak11
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak11
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-f7161d2c74-1-20261216@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Tomanetti's Pizzeria and Italian Eatery: Seafood Stuffed Shells
-LOCATION:Tomanetti's Pizzeria and Italian Eatery\, 308 S 2nd St\, Oakland
-DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/restaurants.
- html#din-oak11
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak11
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-f7161d2c74-2-20261217@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Tomanetti's Pizzeria and Italian Eatery: Calabrian Chili Shrimp Pas
- ta
-LOCATION:Tomanetti's Pizzeria and Italian Eatery\, 308 S 2nd St\, Oakland
-DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/restaurants.
- html#din-oak11
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak11
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-f7161d2c74-3-20261218@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Tomanetti's Pizzeria and Italian Eatery: Lasagna
-LOCATION:Tomanetti's Pizzeria and Italian Eatery\, 308 S 2nd St\, Oakland
-DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/restaurants.
- html#din-oak11
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak11
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-f7161d2c74-4-20261219@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Tomanetti's Pizzeria and Italian Eatery: Pepperoni Pesto Pizza
-LOCATION:Tomanetti's Pizzeria and Italian Eatery\, 308 S 2nd St\, Oakland
-DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/restaurants.
- html#din-oak11
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak11
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
 UID:spc-b949395ebc-0-20261217@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Trout's House Seafood: Christmas Cash: spend $100 earn $10\, $200 e
@@ -1097,7 +752,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-a64471dd12-0@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270319T235959Z
@@ -1110,7 +765,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-a64471dd12-1@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270319T235959Z
@@ -1123,7 +778,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-a64471dd12-2@deepcreeklake-tourism
-DTSTAMP:20261220T015758Z
+DTSTAMP:20261220T022343Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270319T235959Z
