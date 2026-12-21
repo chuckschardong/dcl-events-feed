@@ -17681,12 +17681,12 @@
       "id": "evt-532",
       "type": "dated",
       "name": "Off the Mountain Music Series — Last Chair",
-      "description": "Off the Mountain Music Series 4:30-7:30 PM Dec 18,19,26,27,28,29,30. Lineup TBA.",
+      "description": "Relax off the mountain after a long day on the slopes with live music, delicious apres eats, and cool drinks in Last Chair Bar + Bistro. 4:30-7:30 PM. Lineup TBA. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
       "category": "Music",
       "location": "Last Chair, Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
       "address": null,
       "town": "McHenry",
-      "website": "https://www.facebook.com/groups/dclevents/permalink/2638122893282094/",
+      "website": "https://www.wispresort.com/event/off-the-mountain-music-series/",
       "phone": null,
       "lat": 39.55703727284126,
       "lng": -79.36340368466048,
@@ -17726,10 +17726,23 @@
           "date": "2026-12-30",
           "time": "4:30 PM – 7:30 PM",
           "notes": null
+        },
+        {
+          "date": "2027-01-01",
+          "time": "4:30 PM"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "4:30 PM"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "4:30 PM"
         }
       ],
       "tags": [
-        "music"
+        "music",
+        "live music"
       ],
       "seasons": [
         "Winter"
@@ -17851,78 +17864,6 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
-    },
-    {
-      "id": "evt-536",
-      "type": "dated",
-      "name": "Off the Mountain Music Series — Last Chair",
-      "description": "Relax off the mountain after a long day on the slopes with live music, delicious apres eats, and cool drinks in Last Chair Bar + Bistro. 4:30-7:30 PM. Lineup TBA. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
-      "category": "Music",
-      "location": "Last Chair, Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
-      "address": null,
-      "town": "McHenry",
-      "website": "https://www.wispresort.com/event/off-the-mountain-music-series/",
-      "phone": null,
-      "lat": 39.55703727284126,
-      "lng": -79.36340368466048,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-01",
-          "time": "4:30 PM"
-        }
-      ],
-      "tags": [
-        "live music",
-        "music"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "lod-spc02"
-    },
-    {
-      "id": "evt-537",
-      "type": "dated",
-      "name": "Off the Mountain Music Series — Last Chair",
-      "description": "Relax off the mountain after a long day on the slopes with live music, delicious apres eats, and cool drinks in Last Chair Bar + Bistro. 4:30-7:30 PM. Lineup TBA. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
-      "category": "Music",
-      "location": "Last Chair, Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
-      "address": null,
-      "town": "McHenry",
-      "website": "https://www.wispresort.com/event/off-the-mountain-music-series/",
-      "phone": null,
-      "lat": 39.55703727284126,
-      "lng": -79.36340368466048,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-02",
-          "time": "4:30 PM"
-        }
-      ],
-      "tags": [
-        "live music",
-        "music"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "lod-spc02"
     },
     {
       "id": "evt-538",
@@ -18072,42 +18013,6 @@
       "venueId": "din-mul03"
     },
     {
-      "id": "evt-542",
-      "type": "dated",
-      "name": "Off the Mountain Music Series — Last Chair",
-      "description": "Relax off the mountain after a long day on the slopes with live music, delicious apres eats, and cool drinks in Last Chair Bar + Bistro. 4:30-7:30 PM. Lineup TBA. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
-      "category": "Music",
-      "location": "Last Chair, Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
-      "address": null,
-      "town": "McHenry",
-      "website": "https://www.wispresort.com/event/off-the-mountain-music-series/",
-      "phone": null,
-      "lat": 39.55703727284126,
-      "lng": -79.36340368466048,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-08",
-          "time": "4:30 PM"
-        }
-      ],
-      "tags": [
-        "live music",
-        "music"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "lod-spc02"
-    },
-    {
       "id": "evt-543",
       "type": "dated",
       "name": "Team Trivia with Thomas Vose — The Green Room Lounge",
@@ -18125,39 +18030,7 @@
         {
           "date": "2027-01-08",
           "time": "7:00 PM"
-        }
-      ],
-      "tags": [
-        "community",
-        "trivia"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "din-oak16"
-    },
-    {
-      "id": "evt-544",
-      "type": "dated",
-      "name": "Team Trivia with Thomas Vose — The Green Room Lounge",
-      "description": "Team Trivia with Thomas Vose, every other Friday at 7:00 PM. Community listing shared by Deep Creek Lake Tourism. This event is hosted by The Green Room Lounge — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
-      "category": "Community",
-      "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
-      "address": null,
-      "town": "Oakland",
-      "website": "https://www.garrettheritage.com/events/details/team-trivia-with-thomas-vose-at-the-green-room-01-08-2027-47582",
-      "phone": null,
-      "lat": 39.4086053,
-      "lng": -79.40830360000001,
-      "schedule": null,
-      "dates": [
+        },
         {
           "date": "2027-01-22",
           "time": "7:00 PM"
@@ -18269,7 +18142,7 @@
       "dates": [
         {
           "date": "2026-12-19",
-          "time": "6:30-9:00 PM",
+          "time": "6:30 PM – 9:00 PM",
           "notes": "Bring a wrapped gift, $10 or less; end = venue close"
         }
       ],
@@ -18307,7 +18180,7 @@
         {
           "date": "2026-12-20",
           "notes": "Dec 19, 2026 3 PM light sweep (Vacation Mode): venue post Sat Dec 19 ~2:31 PM ET, Sun Dec 20 2-5 PM, price not stated; no formal event on venue Events tab, not in DCL Events; created group event teal cover + host disclaimer, nobody invited, read back verified (FB also tags Ellerslie, MD).",
-          "time": "2:00-5:00 PM"
+          "time": "2:00 PM – 5:00 PM"
         }
       ],
       "tags": [],
@@ -18341,7 +18214,7 @@
         {
           "date": "2026-12-20",
           "notes": "Dec 19, 2026 3 PM light sweep (Vacation Mode): venue post Fri Dec 18 ~6 PM ET, Sun Dec 20 1-3 PM Hemlock Room, price not stated; no formal event, not in DCL Events; created group event teal cover + host disclaimer, nobody invited, read back verified.",
-          "time": "1:00-3:00 PM"
+          "time": "1:00 PM – 3:00 PM"
         }
       ],
       "tags": [],
@@ -18375,7 +18248,7 @@
         {
           "date": "2026-12-20",
           "notes": "Dec 19, 2026 3 PM light sweep (Vacation Mode): same venue post as Letters to Santa, Sun Dec 20 6-8 PM Pine Room, price not stated; no formal event, not in DCL Events; created group event teal cover + host disclaimer, nobody invited, read back verified.",
-          "time": "6:00-8:00 PM"
+          "time": "6:00 PM – 8:00 PM"
         }
       ],
       "tags": [],
@@ -18521,7 +18394,7 @@
       "dates": [
         {
           "date": "2026-12-23",
-          "time": "12:00 PM-3:00 PM",
+          "time": "12:00 PM – 3:00 PM",
           "notes": "Complimentary wine tasting with Lisa; free."
         }
       ],
@@ -18540,6 +18413,80 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-acc05"
+    },
+    {
+      "id": "evt-555",
+      "type": "dated",
+      "name": "Friends of the Library — Oakland",
+      "description": "Friends of the Library, every second Wednesday. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Ruth Enlow Library — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, Oakland, 6 N Second St, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.garrettheritage.com/events/details/friends-of-the-library-01-13-2027-25063",
+      "phone": null,
+      "lat": 39.411226899999996,
+      "lng": -79.40709799999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-13",
+          "time": "5:30 PM"
+        }
+      ],
+      "tags": [
+        "community",
+        "library"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak05"
+    },
+    {
+      "id": "evt-556",
+      "type": "dated",
+      "name": "Herrington Manor First Day Hike",
+      "description": "First Day Hike at Herrington Manor State Park, about 3 miles around the lake, meeting at the Lake House.",
+      "category": "Outdoors & Nature",
+      "location": "Herrington Manor State Park, 222 Herrington Manor Lane, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/996204899984480/",
+      "phone": null,
+      "lat": 39.4537994,
+      "lng": -79.4481708,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "1:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "first day hike",
+        "hiking",
+        "state park"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-oak08"
     }
   ]
 }
