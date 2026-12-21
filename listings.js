@@ -8110,7 +8110,7 @@ window.HUB_DATA={
       "id": "din-mch24",
       "category": "dining",
       "name": "Last Chair Bar + Bistro",
-      "status": "open",
+      "status": "seasonal",
       "town": "McHenry",
       "address": "296 Marsh Hill Rd",
       "phone": "800-462-9477",
@@ -11894,6 +11894,28 @@ window.HUB_DATA={
         "tier": "free"
       },
       "lastVerified": null
+    },
+    {
+      "id": "din-mch29",
+      "category": "dining",
+      "subcategory": "Restaurant",
+      "name": "Hearth & Hops Tavern",
+      "status": "open",
+      "town": "McHenry",
+      "address": "296 Marsh Hill Rd, McHenry, MD 21541",
+      "phone": "800-462-9477",
+      "website": "https://www.wispresort.com",
+      "description": "Hearth & Hops Tavern combines handcrafted burgers, hearty apps, specialty entrees, and full bar in a relaxed inviting setting anchored by a striking two-sided stone fireplace. Located on the upper level of the McHenry Lodge.",
+      "hours": "Mon-Sun 12pm to 8pm",
+      "businessType": "chain",
+      "menuUrl": "https://www.wispresort.com/wp-content/uploads/2026/12/26WTR-HearthHops-Menu-FINAL.pdf",
+      "dietary": {
+        "glutenFree": "available",
+        "vegetarianVegan": "available"
+      },
+      "sponsor": {
+        "tier": "free"
+      }
     }
   ]
 };
