@@ -18661,40 +18661,6 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-564",
-      "type": "dated",
-      "name": "Off the Mountain Music Series (Dec 28)",
-      "description": "Live music performance in the Off the Mountain Music Series in McHenry.",
-      "category": "Music",
-      "location": "McHenry, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": null,
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-28",
-          "time": "4:30 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "music",
-        "live music",
-        "McHenry"
-      ],
-      "seasons": [],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-565",
       "type": "dated",
       "name": "Mah-Jongg (Dec 29)",
