@@ -11915,6 +11915,32 @@ window.HUB_DATA={
       },
       "sponsor": {
         "tier": "free"
+      },
+      "cuisines": [
+        "Bar"
+      ],
+      "features": {
+        "servesBeer": true,
+        "servesWine": true,
+        "servesCocktails": true,
+        "diningOptions": [
+          "dine-in",
+          "takeout"
+        ]
+      },
+      "priceLevel": "$",
+      "googleBusiness": "https://maps.google.com/?cid=16615482976288883963",
+      "lat": 39.556834699999996,
+      "lng": -79.3629404,
+      "ratings": {
+        "google": 3.6,
+        "googleCount": 41
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true,
+        "wheelchairSeating": true
       }
     }
   ]
