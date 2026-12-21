@@ -908,3 +908,20 @@ button.tw-link{background:none;border:0;padding:0;color:var(--primary);font:inhe
 .cfg-demo-opts button{border:1px solid #d6d3cd;background:#fff;border-radius:999px;padding:5px 11px;font:600 12.5px Inter,system-ui,sans-serif;cursor:pointer;color:#1f2933}
 .cfg-demo-opts button[aria-pressed="true"]{background:#14304a;border-color:#14304a;color:#fff}
 .cfg-demo-row small{display:block;margin-top:4px;font-size:11.5px;color:#6b7280;line-height:1.35}
+
+/* GD11 platform pack on the For hosts screen (Dec 21) */
+.gs-pack .pk-tabs{display:flex;gap:6px;margin:12px 0 4px}
+.gs-pack .pk-tabs button{border:1px solid var(--line,#d6d3cd);background:#fff;border-radius:999px;padding:6px 14px;font:600 14px inherit;cursor:pointer}
+.gs-pack .pk-tabs button[aria-selected="true"]{background:var(--ink,#14304a);border-color:var(--ink,#14304a);color:#fff}
+.gs-pack h3{margin:16px 0 6px;font-size:15px}
+.gs-pack .pk-item{margin:0 0 12px}
+.gs-pack .pk-h{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin-bottom:4px}
+.gs-pack .pk-h small{opacity:.7}
+.gs-pack textarea{width:100%;box-sizing:border-box;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;padding:8px 10px;border:1px solid var(--line,#d6d3cd);border-radius:10px;background:#fafaf8;resize:vertical}
+.gs-pack .pk-item .gs-btn2{margin-top:4px}
+.gs-pack .pk-note{background:#fff7e6;border:1px solid #f3d9a4;border-radius:10px;padding:8px 10px;font-size:13px}
+
+/* Customize panel hover tips (Dec 21) */
+.cfg-tip{position:fixed;z-index:10000;background:#14304a;color:#fff;font:500 12.5px/1.4 Inter,system-ui,sans-serif;padding:8px 10px;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.18);pointer-events:none}
+.cfg-tip[hidden]{display:none}
+@media (hover:none){.cfg-tip{display:none}}

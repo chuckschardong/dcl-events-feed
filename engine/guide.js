@@ -84,6 +84,8 @@ var GS_SRC = (function(){
   return /^(airbnb|vrbo|direct)$/.test(v || '') ? v : 'unknown';
 })();
 function gsPlatformSafe(){ return GS_SRC !== 'direct'; }
+// Where this engine was loaded from (the free feed or the site), for files it loads only when needed (GD11)
+var GS_ENGINE_BASE = (function(){ var s = document.currentScript && document.currentScript.src || ''; return s ? s.replace(/guide\.js(\?.*)?$/, '') : 'https://deepcreeklake-tourism.netlify.app/guides/engine/'; })();
 document.documentElement.setAttribute('data-gs-src', GS_SRC);
 
 var PRICING = { base: 199, addonSection: 29, signature: 69, keptCurrent: 19, openSetup: 449, openMonthly: 29, insights: 9, concierge: 29 };
@@ -124,6 +126,8 @@ var SECTIONS = [
   { id:'picks',     name:"Host's personal picks",    tier:'add',  desc:'Your curated favorites, in your voice' },
   { id:'planner',   name:'Trip planner',             tier:'add',  desc:'Day-by-day plans by trip style, with call and website links', price: 49 }
 ];
+// Hover tips in the Customize panel (Chuck, Dec 21): what each section does for guests
+var SECTION_TIPS = {"welcome": "The first thing guests read: your story, where the house is and what makes it special.", "arrival": "Check-in steps, Wi-Fi with a copy-password button, parking and trash day. Can sit behind the house PIN so only guests see it.", "rules": "Quiet hours, smoking, trash and parking rules in one short list guests can scan.", "house": "Room-by-room notes: beds, heat and A/C, fireplace, TV and streaming, kitchen and laundry.", "checkout": "A tap-to-complete check-out list guests tick off on the last morning.", "local": "The live Deep Creek directory: restaurants, things to do and services sorted by drive time from the house, with open-now hours, specials and a map.", "help": "How to reach you through the booking app, plus the nearest hospital and pharmacies.", "outdoors": "Hot tub, deck, grills and fire pit: how they work and what's seasonal.", "community": "HOA or neighborhood rules and the community contact, so guests are good neighbors.", "lake": "How to reach the lake or dock, with beach and dock rules. Gate details can sit behind the PIN.", "winter": "Snow driving for your road, where to park if guests can't make the hill, and a road-conditions link.", "pets": "Dog rules, where the bowls and blankets are, and local vets from the directory.", "picks": "Your own favorites in your words. Each pick links to the live listing with today's hours.", "planner": "Ready-made day-by-day trip plans by trip style, matched to the season, with call, map and save buttons."};
 
 /* Defaults. A guide's own GUIDE_CONFIG (set before this file loads) overrides any of these. */
 var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnProperty(k)) def[k] = own[k]; return def; })({
@@ -187,11 +191,41 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
 
   /* DM2 demo controls (Dec 21). Each change is saved, then the page reloads with the panel open, so every part of
      the guide (stay countdown, safe mode, plans, Come back card) redraws exactly as a guest would see it. */
+  /* Hover tips for every Customize option (Chuck, Dec 21): one floating box that follows the option under the mouse
+     (or keyboard focus), kept on screen. Touch screens skip it; the options' own text still explains them. */
+  function cfgTips(){
+    var panel = $('cfgPanel'); if (!panel || panel._tips) return; panel._tips = 1;
+    var tip = document.createElement('div'); tip.className = 'cfg-tip'; tip.setAttribute('role', 'tooltip'); tip.hidden = true; document.body.appendChild(tip);
+    var cur = null;
+    var show = function(el){
+      var t = el && el.getAttribute('data-tip'); if (!t) return hide();
+      cur = el; tip.textContent = t; tip.hidden = false;
+      var r = el.getBoundingClientRect(), w = Math.min(280, window.innerWidth - 16); tip.style.maxWidth = w + 'px';
+      var tw = tip.offsetWidth, th = tip.offsetHeight, x = Math.max(8, Math.min(r.left + r.width / 2 - tw / 2, window.innerWidth - tw - 8)), y = r.top - th - 8;
+      if (y < 8) y = r.bottom + 8;
+      tip.style.left = x + 'px'; tip.style.top = y + 'px';
+    };
+    var hide = function(){ cur = null; tip.hidden = true; };
+    panel.addEventListener('mouseover', function(e){ var el = e.target.closest && e.target.closest('[data-tip]'); if (el !== cur) { if (el) show(el); else hide(); } });
+    panel.addEventListener('mouseleave', hide);
+    panel.addEventListener('focusin', function(e){ var el = e.target.closest && e.target.closest('[data-tip]'); if (el) show(el); });
+    panel.addEventListener('focusout', hide);
+    panel.addEventListener('scroll', hide, true);
+  }
   function demoISO(n){ var d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + n); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   var DEMO_STAGES = [
-    ['none', 'No stay'], ['before', 'Before arrival'], ['checkin', 'Check-in day'], ['mid', 'Mid-stay'], ['last', 'Last day']
+    ['none', 'No stay', 'No dates set: Home shows today\'s events and weather, like a plain link or QR code.'],
+    ['before', 'Before arrival', 'The stay starts in 5 days: Home counts down and shows the forecast and events for the trip.'],
+    ['checkin', 'Check-in day', 'Arrival day: Home leads with the check-in steps and Wi-Fi.'],
+    ['mid', 'Mid-stay', 'The middle of a stay: today\'s plan, what\'s on tonight and the forecast.'],
+    ['last', 'Last day', 'Check-out day: the check-out list, plus the Come back card with book-again links.']
   ];
-  var DEMO_SRC = [['airbnb', 'Airbnb'], ['vrbo', 'Vrbo'], ['direct', 'Direct'], ['unknown', 'Not known']];
+  var DEMO_SRC = [
+    ['airbnb', 'Airbnb', 'Platform-safe mode: no guest book or name fields, no Trip Concierge form, nothing that points to booking elsewhere.'],
+    ['vrbo', 'Vrbo', 'Platform-safe mode, the same as Airbnb.'],
+    ['direct', 'Direct', 'Booked with you: the guest book and the Trip Concierge request form appear.'],
+    ['unknown', 'Not known', 'A plain link or QR code: the guide plays safe and runs platform-safe mode.']
+  ];
   function demoStage(){
     var s = null; try { s = JSON.parse(localStorage.getItem('dclguide-stay:' + location.pathname) || 'null'); } catch (x) {}
     if (!s || !s.from) return 'none';
@@ -215,14 +249,14 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (!GS_DEMO.on || $('cfgDemo')) return;
     var row = function(kind, label, opts, cur, note){
       return '<div class="cfg-demo-row"><span class="lbl">' + label + '</span><div class="cfg-demo-opts">' + opts.map(function(o){
-        return '<button type="button" data-demo="' + kind + '" data-v="' + o[0] + '" aria-pressed="' + (o[0] === cur) + '">' + o[1] + '</button>';
+        return '<button type="button" data-demo="' + kind + '" data-v="' + o[0] + '" aria-pressed="' + (o[0] === cur) + '"' + (o[2] ? ' data-tip="' + o[2] + '"' : '') + '>' + o[1] + '</button>';
       }).join('') + '</div>' + (note ? '<small>' + note + '</small>' : '') + '</div>';
     };
     var d = document.createElement('div'); d.className = 'cfg-demo'; d.id = 'cfgDemo';
     d.innerHTML = '<h3>Demo controls</h3><p class="cfg-demo-why">Show any guest moment. Only on this sample, and only in this browser.</p>'
       + row('stage', 'Stay', DEMO_STAGES, demoStage(), 'Uses dates around today, so events and weather stay real.')
       + row('src', 'Booked on', DEMO_SRC, GS_SRC, 'Airbnb, Vrbo and Not known run platform-safe mode. Direct shows the guest book and Trip Concierge form.')
-      + row('season', 'Season', [['', 'Now']].concat(['winter','spring','summer','fall'].map(function(x){ return [x, x.charAt(0).toUpperCase() + x.slice(1)]; })), GS_DEMO.season,
+      + row('season', 'Season', [['', 'Now', 'Use today\'s real season.']].concat(['winter','spring','summer','fall'].map(function(x){ return [x, x.charAt(0).toUpperCase() + x.slice(1), 'Show the guide as it looks in ' + x + ': in-season plans, closed-for-the-season tags and the art.']; })), GS_DEMO.season,
             'Changes plans, closed-for-the-season tags, Explore order and the art. Events, weather and hours stay live.');
     var b = $('cfgBuild'); b.insertBefore(d, b.firstChild);
     d.addEventListener('click', function(e){ var x = e.target.closest('[data-demo]'); if (x && x.getAttribute('aria-pressed') !== 'true') demoSet(x.dataset.demo, x.dataset.v); });
@@ -298,6 +332,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var th = $('cfgThemes');
     THEMES.forEach(function(t){
       var b = document.createElement('button'); b.type='button'; b.className='cfg-theme'; b.dataset.id=t.id;
+      b.setAttribute('data-tip', t.name + ': changes the colors and type across the whole guide. Everything else stays the same.');
       b.innerHTML = '<div class="sw">'+t.sw.map(function(c){return '<i style="background:'+c+'"></i>';}).join('')+'</div>'+
         '<div class="nm">'+t.name+'</div>';
       b.addEventListener('click', function(){ state.theme=t.id; apply(); });
@@ -305,10 +340,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     });
     var sg = document.createElement('label'); sg.className = 'cfg-sec cfg-plan cfg-sig';
     sg.innerHTML = '<input type="checkbox" id="cfgSigBox"><div class="t"><b>Signature look <span class="badge add" id="sigBadge"></span></b><small>Painted artwork for your theme, a crest with your property\'s name, and gentle motion that follows the real weather: snowfall on snowy days, rain, fireflies on summer nights. The art changes with the seasons on Kept Current and Open.</small></div>';
+    sg.setAttribute('data-tip', 'Adds painted scenery and a crest to the top of the guide, with motion that follows the real weather.');
     th.parentNode.insertBefore(sg, th.nextSibling);
     $('cfgSigBox').addEventListener('change', function(e){ state.signature = e.target.checked; apply(); });
     var pv = document.createElement('div'); pv.className = 'cfg-season'; pv.id = 'cfgSeason';
-    pv.innerHTML = '<span>Preview the art in</span>' + ['winter','spring','summer','fall'].map(function(x){ return '<button type="button" data-season="' + x + '">' + x.charAt(0).toUpperCase() + x.slice(1) + '</button>'; }).join('');
+    pv.innerHTML = '<span>Preview the art in</span>' + ['winter','spring','summer','fall'].map(function(x){ return '<button type="button" data-season="' + x + '" data-tip="Show the whole guide as it looks in ' + x + ': the art, in-season plans and closed-for-the-season tags.">' + x.charAt(0).toUpperCase() + x.slice(1) + '</button>'; }).join('');
     sg.parentNode.insertBefore(pv, sg.nextSibling);
     pv.addEventListener('click', function(e){ var b = e.target.closest('[data-season]'); if (!b) return; if (!state.signature && state.plan !== 'open') state.signature = true; demoSet('season', SG.preview === b.dataset.season ? '' : b.dataset.season); });
     demoPanel();
@@ -316,12 +352,15 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     PLANS.forEach(function(x){
       var pr = x.id==='open' ? money(PRICING.openSetup)+' + '+money(PRICING.openMonthly)+'/mo'
              : x.id==='kept' ? 'Setup + '+money(PRICING.keptCurrent)+'/mo' : 'Setup only';
-      var l = document.createElement('label'); l.className = 'cfg-planopt';
+      var l = document.createElement('label'); l.className = 'cfg-planopt'; l.setAttribute('data-tip', ({ guide: 'Built once. The guide stays exactly as set up; later changes are paid one at a time.', kept: 'We update the guide every month and it adds This Week at the Lake: live events and the forecast for each guest\'s stay.', open: 'Everything: every section, theme and extra, kept current every month.' })[x.id] || x.desc);
       l.innerHTML = '<input type="radio" name="cfgplan" value="'+x.id+'"><div class="t"><b>'+x.name+'</b><small>'+x.desc+'</small></div><div class="pr">'+pr+'</div>';
       l.querySelector('input').addEventListener('change', function(){ state.plan = x.id; apply(); });
       pl.appendChild(l);
     });
     $('cfgInsBox').addEventListener('change', function(e){ state.insights = e.target.checked; apply(); });
+    $('cfgConLbl').setAttribute('data-tip', 'Lets guests ask for a custom day-by-day plan, which we email to them. Shown only to guests who booked directly; on Airbnb and Vrbo it stays hidden to follow their rules.');
+    $('cfgInsLbl').setAttribute('data-tip', 'A monthly report for you on what guests opened, saved and called. Counts only, never names or contact details.');
+    cfgTips();
     $('cfgConBox').addEventListener('change', function(e){ state.concierge = e.target.checked; apply(); });
     var sc = $('cfgSections');
     [['base','Base package'],['add','Add-ons']].forEach(function(g){
@@ -329,7 +368,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       h.innerHTML = g[1] + (g[0]==='base' ? ' <span class="badge base">Included</span>' : ' <span class="badge add">+'+money(PRICING.addonSection)+' each unless marked</span>');
       sc.appendChild(h);
       SECTIONS.filter(function(s){return s.tier===g[0];}).forEach(function(s){
-        var l = document.createElement('label'); l.className='cfg-sec';
+        var l = document.createElement('label'); l.className='cfg-sec'; if (SECTION_TIPS[s.id]) l.setAttribute('data-tip', SECTION_TIPS[s.id]);
         l.innerHTML = '<input type="checkbox" '+(has(s.id)?'checked':'')+'><div class="t"><b>'+s.name+(s.price ? ' <span class="badge add">+'+money(s.price)+'</span>' : '')+'</b><small>'+s.desc+'</small></div>';
         l.querySelector('input').addEventListener('change', function(e){
           if (e.target.checked){ if(!has(s.id)) state.sections.push(s.id); }
@@ -2025,7 +2064,50 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     };
     $('gsHFrom').addEventListener('change', upd); $('gsHTo').addEventListener('change', upd); $('gsHSrc').addEventListener('change', upd); upd();
     $('gsHLink').addEventListener('focus', function(){ this.select(); });
+    gsPack();
     gsInsights();
+  }
+  /* GD11 (Dec 21): Platform pack. Copy-ready text for Airbnb and Vrbo from this guide's own answers, so the guide and
+     both listings say the same thing. Built from the readable saved answers; check-in steps and Wi-Fi are added only
+     after the host unlocks the guide with the PIN on this device. Never includes codes. */
+  function gsPackPrivate(){
+    var o = {}; if (!document.documentElement.hasAttribute('data-unlocked')) return o;
+    [].forEach.call(document.querySelectorAll('h3'), function(h){
+      var t = h.textContent, card = h.parentNode;
+      if (/check-?in steps/i.test(t)) { var li = card.querySelectorAll('li'); if (li.length) o.checkin = [].map.call(li, function(x){ return '• ' + x.textContent.replace(/\s+/g, ' ').trim(); }).join('\n'); }
+      if (/wi-?fi/i.test(t) && !o.wifi) { var p = card.querySelector('p'); if (p) o.wifi = p.textContent.replace(/\s*·\s*/g, '\n').replace(/\s+\n/g, '\n').trim(); }
+    });
+    return o;
+  }
+  function gsPack(){
+    var box = $('gsArea'); if (!box || $('gsPack')) return;
+    box.insertAdjacentHTML('beforeend', '<div class="gs-card gs-pack" id="gsPack"><h2 class="gs-h2">' + gi('list-checks', 20) + ' Airbnb and Vrbo text</h2>'
+      + '<p class="gs-hp">Copy-ready text for your listings and booking messages, made from this guide. Paste each part where it says, and make it again after you change the guide so everything matches. No codes are included: use each platform\'s own fields for lock-box and door codes.</p>'
+      + '<button type="button" class="gs-btn" id="gsPackGo">' + gi('sparkles', 16) + 'Make the text</button><div id="gsPackOut"></div></div>');
+    $('gsPackGo').addEventListener('click', function(){
+      var b = this; b.disabled = true;
+      var go = function(){
+        var src = document.getElementById('guide-source'), d = null;
+        try { d = JSON.parse(src.textContent); } catch (x) {}
+        if (!d || !window.PlatformPack) { $('gsPackOut').innerHTML = '<p class="gs-hp">This guide has no saved answers to work from. Ask us for the text.</p>'; b.disabled = false; return; }
+        var P = gsPackPrivate(), packs = PlatformPack.build(d, { url: location.origin + location.pathname, private: P });
+        var blk = function(x){ return '<div class="pk-item"><div class="pk-h"><b>' + gsEsc(x.title) + '</b><small>' + gsEsc(x.where) + '</small></div><textarea readonly rows="' + Math.min(12, x.text.split('\n').length + 1) + '">' + gsEsc(x.text) + '</textarea><button type="button" class="gs-btn2" data-gs-copy="' + gsEsc(x.text) + '">' + gi('copy', 14) + 'Copy</button></div>'; };
+        $('gsPackOut').innerHTML = (document.documentElement.hasAttribute('data-unlocked') ? '' : '<p class="pk-note">' + gi('key-round', 14) + ' Check-in steps and Wi-Fi are behind this guide\'s PIN. Unlock the guide on this device first and they\'ll be filled in.</p>')
+          + '<div class="pk-tabs" role="tablist">' + packs.map(function(p, i){ return '<button type="button" role="tab" data-pk="' + p.id + '" aria-selected="' + (i === 0) + '">' + gsEsc(p.name) + '</button>'; }).join('') + '</div>'
+          + packs.map(function(p, i){ return '<div class="pk-pane" data-pk-pane="' + p.id + '"' + (i ? ' hidden' : '') + '><p class="gs-hp">Guide link for ' + gsEsc(p.name) + ' guests: <code>' + gsEsc(p.link) + '</code></p><h3>Listing</h3>' + p.items.map(blk).join('') + '<h3>Booking messages</h3>' + p.messages.map(blk).join('') + '</div>'; }).join('')
+          + '<p class="gs-hp"><small>Where-to-paste names follow each platform\'s host menus and can change a little. The text never asks guests for contact details, reviews elsewhere, or booking off the platform.</small></p>';
+        b.innerHTML = gi('sparkles', 16) + 'Make it again'; b.disabled = false;
+        try { if (window.gtag) gtag('event', 'guide_platform_pack', { unlocked: !!document.documentElement.hasAttribute('data-unlocked') }); } catch (x) {}
+      };
+      if (window.PlatformPack) return go();
+      var s = document.createElement('script'); s.src = GS_ENGINE_BASE + 'platform-pack.js'; s.onload = go; s.onerror = function(){ $('gsPackOut').innerHTML = '<p class="gs-hp">Couldn\'t load the text maker. Check your connection and try again.</p>'; b.disabled = false; };
+      document.head.appendChild(s);
+    });
+    box.addEventListener('click', function(e){
+      var t = e.target.closest && e.target.closest('[data-pk]'); if (!t) return;
+      box.querySelectorAll('[data-pk]').forEach(function(x){ x.setAttribute('aria-selected', String(x === t)); });
+      box.querySelectorAll('[data-pk-pane]').forEach(function(x){ x.hidden = x.getAttribute('data-pk-pane') !== t.getAttribute('data-pk'); });
+    });
   }
   // GA3 (Dec 16): Guest insights for the host, from the weekly summary in the data feed (insights/<guide>.json).
   // Place-by-place detail only once 5+ guest phones are counted. The sales sample shows labelled demo numbers.
