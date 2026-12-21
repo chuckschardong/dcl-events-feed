@@ -18415,6 +18415,423 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "svc-oak05"
+    },
+    {
+      "id": "evt-556",
+      "type": "dated",
+      "name": "Christmas Blessing 2026: Meal Pick Ups",
+      "description": "Holiday meal pick-up event in Oakland, Garrett County, for the Christmas Blessing 2026 community meal program.",
+      "category": "Holiday",
+      "location": "Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-21",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "holiday",
+        "food",
+        "community",
+        "meal pick up",
+        "Oakland"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-557",
+      "type": "dated",
+      "name": "Mah-Jongg at Friendsville Library",
+      "description": "Mah-Jongg game session at the Friendsville Library.",
+      "category": "Community",
+      "location": "Friendsville Library, Friendsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-22",
+          "time": "1:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "mah-jongg",
+        "games",
+        "library",
+        "Friendsville"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-558",
+      "type": "dated",
+      "name": "Yarn Tales at George's Creek Library",
+      "description": "Yarn Tales craft and storytelling gathering at George's Creek Library in Lonaconing.",
+      "category": "Arts & Theater",
+      "location": "George's Creek Library, Lonaconing, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-22",
+          "time": "5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "yarn",
+        "crafts",
+        "library",
+        "Lonaconing"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-559",
+      "type": "dated",
+      "name": "GGBA Meeting at Penn Alps",
+      "description": "Meeting of the GGBA held at Penn Alps in Grantsville.",
+      "category": "Community",
+      "location": "Penn Alps, Grantsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "8:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "meeting",
+        "community",
+        "Grantsville"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-560",
+      "type": "dated",
+      "name": "Off the Mountain Music Series (Dec 26)",
+      "description": "Live music performance in the Off the Mountain Music Series in McHenry.",
+      "category": "Music",
+      "location": "McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "time": "4:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "music",
+        "live music",
+        "McHenry"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-561",
+      "type": "dated",
+      "name": "Team Bingo at Mountain State Brewing Co (Dec 27)",
+      "description": "Team bingo night at Mountain State Brewing Co in McHenry.",
+      "category": "Food & Drink",
+      "location": "Mountain State Brewing Co, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "time": "1:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "bingo",
+        "brewery",
+        "McHenry"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-562",
+      "type": "dated",
+      "name": "Celebrate Kwanzaa with GCNAACP and Friends",
+      "description": "Kwanzaa celebration hosted by GCNAACP and friends in Oakland.",
+      "category": "Holiday",
+      "location": "Oakland, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "time": "6:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "kwanzaa",
+        "holiday",
+        "community",
+        "Oakland"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-563",
+      "type": "dated",
+      "name": "PVH Preventive Medicine - Diabetes Support Group",
+      "description": "Diabetes support group session offered by PVH Preventive Medicine in Keyser.",
+      "category": "Community",
+      "location": "Keyser, WV",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "time": "4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "health",
+        "support group",
+        "diabetes",
+        "Keyser"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-564",
+      "type": "dated",
+      "name": "Off the Mountain Music Series (Dec 28)",
+      "description": "Live music performance in the Off the Mountain Music Series in McHenry.",
+      "category": "Music",
+      "location": "McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "time": "4:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "music",
+        "live music",
+        "McHenry"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-565",
+      "type": "dated",
+      "name": "Mah-Jongg (Dec 29)",
+      "description": "Mah-Jongg game session at the Friendsville Library.",
+      "category": "Community",
+      "location": "Friendsville Library, Friendsville, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "time": "1:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "mah-jongg",
+        "games",
+        "library",
+        "Friendsville"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-566",
+      "type": "dated",
+      "name": "Team Bingo at Mountain State Brewing Co (Dec 31)",
+      "description": "Team bingo night at Mountain State Brewing Co in McHenry on New Year's Eve.",
+      "category": "Food & Drink",
+      "location": "Mountain State Brewing Co, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "6:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "bingo",
+        "brewery",
+        "McHenry",
+        "New Year's Eve"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-567",
+      "type": "dated",
+      "name": "Children's Story Time (Kitzmiller)",
+      "description": "Children's story time at the Kitzmiller library branch.",
+      "category": "Family & Kids",
+      "location": "Kitzmiller, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-19",
+          "time": "10:30 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "story time",
+        "kids",
+        "library",
+        "Kitzmiller"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
     }
   ]
 }
