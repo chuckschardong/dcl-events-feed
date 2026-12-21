@@ -5374,12 +5374,12 @@
       "id": "act-018",
       "category": "activities",
       "subcategory": "Family Fun",
-      "name": "Deep Creek Fun Zone",
+      "name": "Deep Creek Funzone",
       "type": "Family Entertainment",
       "town": "McHenry",
       "address": "72 Fort Dr, McHenry, MD 21541",
       "phone": "301-387-0059",
-      "website": "https://deepcreekfunzone.com",
+      "website": "https://dcladventures.com/deep-creek-fun-zone/",
       "description": "Year-round family entertainment with laser tag, arcade games, and a restaurant. Seasonal outdoor fun includes go-karts, mini golf, and bumper boats. One of the best rainy-day options for families at the lake.",
       "lat": 39.5492858,
       "lng": -79.3510208,
@@ -5418,25 +5418,24 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "facebook": null,
-      "email": null,
+      "facebook": "https://www.facebook.com/deepcreekfunzone1/",
+      "email": "info@dcladventures.com",
       "menuUrl": null,
       "activity": {
         "cost": "$$",
         "time": "1–3 hrs",
         "setting": "both",
         "ages": "All ages",
-        "reservation": false,
-        "bookingUrl": null,
         "moods": [
-          "rainy",
-          "kids"
+          "kids",
+          "rainy"
         ],
         "emoji": "🎯",
         "guess": true
       },
       "imageCredit": null,
-      "indoor": true
+      "indoor": true,
+      "specialFeatures": null
     },
     {
       "id": "act-019",
