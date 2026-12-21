@@ -48,6 +48,24 @@
    ========================================================= */
 // All 11 color themes are included. The Signature look (painted art, crest, weather motion) is a one-time add-on; Open includes it.
 var SG_PREVIEW_Q = '';
+/* ---------- DEMO CONTROLS (ROADMAP DM2, Dec 21): sales sample only ----------
+   In the Customize panel: stay stage (no stay / before arrival / check-in day / mid-stay / last day), booked on
+   (Airbnb / Vrbo / direct / unknown) and season. Season moves what the guide treats as "in season" (plans, closed-
+   for-the-season tags, Explore order, local facts, the Signature art) to a sample date in that season; events,
+   weather, hours and specials stay live. Kept for this browser tab only. Client guides ignore all of it. */
+var GS_DEMO = (function(){
+  var on = !!(window.GUIDE_CONFIG && (window.GUIDE_CONFIG.sample || window.GUIDE_CONFIG.showConfigurator)), season = '';
+  if (on) try { season = sessionStorage.getItem('dclguide-demo-season') || ''; } catch (x) {}
+  if (!/^(winter|spring|summer|fall)$/.test(season)) season = '';
+  return { on: on, season: season };
+})();
+if (GS_DEMO.season) SG_PREVIEW_Q = GS_DEMO.season;
+// The date the guide uses for "what's in season" ('' = today). Demo season only.
+function gsSeasonISO(){
+  if (!GS_DEMO.season) return '';
+  var y = new Date().getFullYear(), md = { winter: '-01-20', spring: '-04-25', summer: '-07-15', fall: '-10-12' }[GS_DEMO.season];
+  return y + md;
+}
 /* ---------- PLATFORM-SAFE MODE (ROADMAP GD7, 2026-12-16) ----------
    Where the guest booked comes from the host's stay link: ?src=airbnb | vrbo | direct (the For hosts link maker
    asks). Airbnb (bookings from Nov 20, 2026) and Vrbo don't allow hosts to collect guest personal data, ask for
@@ -167,6 +185,49 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
              total: open ? PRICING.openSetup : PRICING.base + addCost + sigCost };
   }
 
+  /* DM2 demo controls (Dec 21). Each change is saved, then the page reloads with the panel open, so every part of
+     the guide (stay countdown, safe mode, plans, Come back card) redraws exactly as a guest would see it. */
+  function demoISO(n){ var d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + n); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  var DEMO_STAGES = [
+    ['none', 'No stay'], ['before', 'Before arrival'], ['checkin', 'Check-in day'], ['mid', 'Mid-stay'], ['last', 'Last day']
+  ];
+  var DEMO_SRC = [['airbnb', 'Airbnb'], ['vrbo', 'Vrbo'], ['direct', 'Direct'], ['unknown', 'Not known']];
+  function demoStage(){
+    var s = null; try { s = JSON.parse(localStorage.getItem('dclguide-stay:' + location.pathname) || 'null'); } catch (x) {}
+    if (!s || !s.from) return 'none';
+    var t = demoISO(0), to = s.to || s.from;
+    if (to < t) return 'none';
+    return t < s.from ? 'before' : t === s.from ? 'checkin' : t === to ? 'last' : 'mid';
+  }
+  function demoSet(kind, v){
+    try {
+      if (kind === 'stage') {
+        var R = { before: [5, 8], checkin: [0, 3], mid: [-1, 2], last: [-3, 0] }[v], k = 'dclguide-stay:' + location.pathname;
+        if (R) localStorage.setItem(k, JSON.stringify({ from: demoISO(R[0]), to: demoISO(R[1]), src: 'demo' })); else localStorage.removeItem(k);
+      } else if (kind === 'src') localStorage.setItem('dclguide-src:' + location.pathname, v);
+      else if (kind === 'season') { if (v) sessionStorage.setItem('dclguide-demo-season', v); else sessionStorage.removeItem('dclguide-demo-season'); }
+      sessionStorage.setItem('dclguide-demo-open', '1');
+    } catch (x) {}
+    var u = new URL(location.href); u.searchParams.delete('season');   // the panel's choice wins over an old ?season= link
+    location.replace(u.pathname + (u.searchParams.toString() ? '?' + u.searchParams.toString() : '') + u.hash);
+  }
+  function demoPanel(){
+    if (!GS_DEMO.on || $('cfgDemo')) return;
+    var row = function(kind, label, opts, cur, note){
+      return '<div class="cfg-demo-row"><span class="lbl">' + label + '</span><div class="cfg-demo-opts">' + opts.map(function(o){
+        return '<button type="button" data-demo="' + kind + '" data-v="' + o[0] + '" aria-pressed="' + (o[0] === cur) + '">' + o[1] + '</button>';
+      }).join('') + '</div>' + (note ? '<small>' + note + '</small>' : '') + '</div>';
+    };
+    var d = document.createElement('div'); d.className = 'cfg-demo'; d.id = 'cfgDemo';
+    d.innerHTML = '<h3>Demo controls</h3><p class="cfg-demo-why">Show any guest moment. Only on this sample, and only in this browser.</p>'
+      + row('stage', 'Stay', DEMO_STAGES, demoStage(), 'Uses dates around today, so events and weather stay real.')
+      + row('src', 'Booked on', DEMO_SRC, GS_SRC, 'Airbnb, Vrbo and Not known run platform-safe mode. Direct shows the guest book and Trip Concierge form.')
+      + row('season', 'Season', [['', 'Now']].concat(['winter','spring','summer','fall'].map(function(x){ return [x, x.charAt(0).toUpperCase() + x.slice(1)]; })), GS_DEMO.season,
+            'Changes plans, closed-for-the-season tags, Explore order and the art. Events, weather and hours stay live.');
+    var b = $('cfgBuild'); b.insertBefore(d, b.firstChild);
+    d.addEventListener('click', function(e){ var x = e.target.closest('[data-demo]'); if (x && x.getAttribute('aria-pressed') !== 'true') demoSet(x.dataset.demo, x.dataset.v); });
+  }
+
   function apply(){
     document.body.setAttribute('data-theme', state.theme);
     var nav = $('navchips'); nav.innerHTML = '';
@@ -249,7 +310,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var pv = document.createElement('div'); pv.className = 'cfg-season'; pv.id = 'cfgSeason';
     pv.innerHTML = '<span>Preview the art in</span>' + ['winter','spring','summer','fall'].map(function(x){ return '<button type="button" data-season="' + x + '">' + x.charAt(0).toUpperCase() + x.slice(1) + '</button>'; }).join('');
     sg.parentNode.insertBefore(pv, sg.nextSibling);
-    pv.addEventListener('click', function(e){ var b = e.target.closest('[data-season]'); if (!b) return; SG.preview = SG.preview === b.dataset.season ? '' : b.dataset.season; if (!state.signature && state.plan !== 'open') state.signature = true; apply(); });
+    pv.addEventListener('click', function(e){ var b = e.target.closest('[data-season]'); if (!b) return; if (!state.signature && state.plan !== 'open') state.signature = true; demoSet('season', SG.preview === b.dataset.season ? '' : b.dataset.season); });
+    demoPanel();
     var pl = $('cfgPlans');
     PLANS.forEach(function(x){
       var pr = x.id==='open' ? money(PRICING.openSetup)+' + '+money(PRICING.openMonthly)+'/mo'
@@ -293,6 +355,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var open = function(){ document.body.classList.add('cfg-open'); };
     var close = function(){ document.body.classList.remove('cfg-open'); };
     $('cfgOpen').addEventListener('click', open);
+    try { if (sessionStorage.getItem('dclguide-demo-open')) { sessionStorage.removeItem('dclguide-demo-open'); open(); var dp = $('cfgDemo'); if (dp && dp.scrollIntoView) dp.scrollIntoView({ block: 'start' }); } } catch (x) {}
     $('cfgClose').addEventListener('click', close);
     $('cfgScrim').addEventListener('click', close);
     document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
@@ -366,11 +429,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function tpStay(){ try { return (typeof GS !== 'undefined' && GS && typeof gsStay === 'function') ? gsStay() : null; } catch (x) { return null; } }
   function tpStayDays(){ var s = tpStay(); if (!s || !s.to) return 0; return Math.max(1, Math.min(TP_MAX, Math.round((isoDate(s.to) - isoDate(s.from)) / 864e5) + 1)); }
   // Season follows the stay when there is one (a June booking opened in May gets summer plans)
-  function tpMonth(){ var s = tpStay(); return s ? isoDate(s.from).getMonth() : new Date().getMonth(); }
+  function tpMonth(){ if (gsSeasonISO()) return isoDate(gsSeasonISO()).getMonth(); var s = tpStay(); return s ? isoDate(s.from).getMonth() : new Date().getMonth(); }
   // Out of season on a date? Returns the season text ("Memorial Day–Labor Day", "Summer") or '' (Dec 16)
   function gsSeasonOff(l, iso){
     if (!l) return '';
-    iso = iso || (window.EventUtils ? EventUtils.localISO() : new Date().toISOString().slice(0, 10));
+    iso = gsSeasonISO() || iso || (window.EventUtils ? EventUtils.localISO() : new Date().toISOString().slice(0, 10));
     var H = window.DCLHours;
     if (l.seasonalDates && H) { var r = H.inSeason(l.seasonalDates, iso); if (r === false) return l.seasonalDates; if (r === true) return ''; }
     var ss = l.seasons || [];
@@ -1282,7 +1345,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   var GFACTS = null;
   function loadFacts(){
     feedFetchJSON(SITE + '/data/facts.json').then(function(j){
-      var m = new Date().getMonth(), season = ['Winter','Winter','Spring','Spring','Spring','Summer','Summer','Summer','Fall','Fall','Fall','Winter'][m];
+      var m = gsSeasonISO() ? isoDate(gsSeasonISO()).getMonth() : new Date().getMonth(), season = ['Winter','Winter','Spring','Spring','Spring','Summer','Summer','Summer','Fall','Fall','Fall','Winter'][m];
       var town = GUIDE_CONFIG.rental && GUIDE_CONFIG.rental.town;
       DIR_FACTS = ((j && j.dcl_facts) || []).filter(function(f){ return f.status === 'active' && f.verified && f.listingId; });   // venue facts for the directory (ME1)
       var all = ((j && j.dcl_facts) || []).filter(function(f){ return f.status === 'active' && f.verified && (!(f.seasons || []).length || f.seasons.indexOf(season) !== -1); });
