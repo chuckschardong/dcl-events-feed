@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:spc-ab84920414-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;TZID=America/New_York:20261216T160000
 DTEND;TZID=America/New_York:20261216T203000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270321T235959Z
@@ -43,7 +43,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7db7fd07fe-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270321T235959Z
@@ -57,8 +57,35 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak12
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-53eb99051d-0-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Brenda's Pizzeria: Pizza Monday today\, then holiday break
+LOCATION:Brenda's Pizzeria\, 21311 Garrett Hwy #2\, Oakland\, MD 21550
+DESCRIPTION:Reel Dec 21: get your pizza fix today before Pizza Monday takes
+  a holiday break\; back January 4 for the first Pizza Monday of 2027. Stan
+ ding Pizza Monday prices in earlier log entry\; no price in this reel.\n\n
+ Details: https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oa
+ k12
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak12
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-53eb99051d-1-20270104@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Brenda's Pizzeria: Pizza Monday returns
+LOCATION:Brenda's Pizzeria\, 21311 Garrett Hwy #2\, Oakland\, MD 21550
+DESCRIPTION:First Pizza Monday of 2027 per venue reel.\n\nDetails: https://
+ deepcreeklake-tourism.netlify.app/restaurants.html#din-oak12
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak12
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-9851312e4e-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270321T235959Z
@@ -70,8 +97,48 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-5c0959d5d8-0-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Brewery and the Beast: Brisket Chili — $7
+LOCATION:Brewery and the Beast\, 418 South Main St. Accident\, MD 21520
+DESCRIPTION:Soup of the day\; Pozole Rojo also $7\; add a grilled cheese $5
+ .\n\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.html#d
+ in-acc04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-5c0959d5d8-1-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Brewery and the Beast: Pork Chop Ribeye — $20
+LOCATION:Brewery and the Beast\, 418 South Main St. Accident\, MD 21520
+DESCRIPTION:With mashed potatoes\, blistered green beans\, apple chutney\; 
+ back today after Sunday.\n\nDetails: https://deepcreeklake-tourism.netlify
+ .app/restaurants.html#din-acc04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-5c0959d5d8-2@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270321T235959Z
+SUMMARY:Brewery and the Beast: Mondays 20% off dine-in only for 55+
+LOCATION:Brewery and the Beast\, 418 South Main St. Accident\, MD 21520
+DESCRIPTION:Standing Monday deal shown on menu flyer (already logged Dec 14
+ \; repeated for context).\n\nDetails: https://deepcreeklake-tourism.netlif
+ y.app/restaurants.html#din-acc04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-ff23966612-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270321T235959Z
@@ -86,7 +153,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7df89afee3-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270321T235959Z
@@ -102,7 +169,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-d42e57de26-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270321T235959Z
@@ -117,7 +184,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-cc990c95ec-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270321T235959Z
@@ -130,8 +197,96 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak05
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-85e7b969c0-0-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:El Canelo Mexican Restaurant: Loaded Guacamole — $4.95
+LOCATION:El Canelo Mexican Restaurant\, 12680 Garrett Hwy\, Oakland
+DESCRIPTION:Dec 21-26\; closed Christmas Day.\n\nDetails: https://deepcreek
+ lake-tourism.netlify.app/restaurants.html#din-oak05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-85e7b969c0-1-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:El Canelo Mexican Restaurant: Loaded Taco Bowl — $14.25
+LOCATION:El Canelo Mexican Restaurant\, 12680 Garrett Hwy\, Oakland
+DESCRIPTION:Grilled chicken\, rice\, refried beans\, lettuce\, pico\, guac\
+ , cheese sauce\, crispy bowl. Dec 21-26\; closed Christmas Day.\n\nDetails
+ : https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-85e7b969c0-2-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:El Canelo Mexican Restaurant: Plato Navideño — $13.95
+LOCATION:El Canelo Mexican Restaurant\, 12680 Garrett Hwy\, Oakland
+DESCRIPTION:Chile relleno\, ground beef\, cheese\, red/green sauce\, bean b
+ urrito\, cheese sauce\, rice\, side salad. Dec 21-26\; closed Christmas Da
+ y.\n\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.html#
+ din-oak05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-85e7b969c0-3-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:El Canelo Mexican Restaurant: Wildberry Frozen Margarita — $4.95
+LOCATION:El Canelo Mexican Restaurant\, 12680 Garrett Hwy\, Oakland
+DESCRIPTION:Dec 21-26\; closed Christmas Day.\n\nDetails: https://deepcreek
+ lake-tourism.netlify.app/restaurants.html#din-oak05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-85e7b969c0-4-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:El Canelo Mexican Restaurant: Margarita Monday: Lime Rocks/Frozen M
+ argarita — $2.95
+LOCATION:El Canelo Mexican Restaurant\, 12680 Garrett Hwy\, Oakland
+DESCRIPTION:Mon Dec 21 only.\n\nDetails: https://deepcreeklake-tourism.netl
+ ify.app/restaurants.html#din-oak05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-85e7b969c0-5-20261224@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;TZID=America/New_York:20261224T110000
+DTEND;TZID=America/New_York:20261224T170000
+SUMMARY:El Canelo Mexican Restaurant: Christmas Eve open 11 AM-5 PM
+LOCATION:El Canelo Mexican Restaurant\, 12680 Garrett Hwy\, Oakland
+DESCRIPTION:Time: 11 AM–5 PM\nDetails: https://deepcreeklake-tourism.netl
+ ify.app/restaurants.html#din-oak05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-85e7b969c0-6-20261225@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:El Canelo Mexican Restaurant: CLOSED — Christmas Day
+LOCATION:El Canelo Mexican Restaurant\, 12680 Garrett Hwy\, Oakland
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/restaurants.
+ html#din-oak05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-d6a2f7079c-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270321T235959Z
@@ -146,8 +301,98 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri04
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-26d541f3c4-0-20261222@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;TZID=America/New_York:20261222T160000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:Harvest House: Christmas-week dinner hours
+LOCATION:Harvest House\, 2132 Friendsville Rd
+DESCRIPTION:Dinner 4-9 PM.\n\nTime: 4–9 PM\nDetails: https://deepcreeklak
+ e-tourism.netlify.app/restaurants.html#din-fri01
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-26d541f3c4-1-20261223@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T220000
+SUMMARY:Harvest House: Christmas Eve Eve Party 6-10 PM
+LOCATION:Harvest House\, 2132 Friendsville Rd
+DESCRIPTION:Dinner 4-10 PM\; Christmas Eve Eve Party 6-10 PM in the Pop-Up 
+ Bar — festive cocktails\, Flipside Sounds / Terah Crawford holiday recor
+ ds\, costumes.\n\nTime: 6–10 PM\nDetails: https://deepcreeklake-tourism.
+ netlify.app/restaurants.html#din-fri01
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-26d541f3c4-2-20261224@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Harvest House: CLOSED Christmas Eve
+LOCATION:Harvest House\, 2132 Friendsville Rd
+DESCRIPTION:Closed Christmas Eve.\n\nDetails: https://deepcreeklake-tourism
+ .netlify.app/restaurants.html#din-fri01
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-26d541f3c4-3-20261225@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Harvest House: CLOSED Christmas Day
+LOCATION:Harvest House\, 2132 Friendsville Rd
+DESCRIPTION:Closed Christmas Day.\n\nDetails: https://deepcreeklake-tourism
+ .netlify.app/restaurants.html#din-fri01
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-26d541f3c4-4-20261226@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;TZID=America/New_York:20261226T100000
+DTEND;TZID=America/New_York:20261226T150000
+SUMMARY:Harvest House: Pajama Brunch — 10% off in pajamas
+LOCATION:Harvest House\, 2132 Friendsville Rd
+DESCRIPTION:Pajama Brunch 10 AM-3 PM\; 10% off for guests in pajamas\, brun
+ ch only.\n\nTime: 10 AM–3 PM\nDetails: https://deepcreeklake-tourism.net
+ lify.app/restaurants.html#din-fri01
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-26d541f3c4-5-20261227@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T150000
+SUMMARY:Harvest House: Sunday brunch
+LOCATION:Harvest House\, 2132 Friendsville Rd
+DESCRIPTION:Brunch 10 AM-3 PM.\n\nTime: 10 AM–3 PM\nDetails: https://deep
+ creeklake-tourism.netlify.app/restaurants.html#din-fri01
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-d8de0107ce-0-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:High Mountain Sports: Polarmax baselayers: buy one pair\, get anoth
+ er pair free
+LOCATION:High Mountain Sports\, 21327 Garrett Highway\, Oakland\, MD 21550
+DESCRIPTION:Daily Deals leading up to Christmas. Reel posted Dec 18\, 2026 
+ states no explicit end date\; logged for Dec 21 only\, do not claim throug
+ h Dec 24.\n\nDetails: https://deepcreeklake-tourism.netlify.app/activities
+ .html#act-012
+URL:https://deepcreeklake-tourism.netlify.app/activities.html#act-012
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-e869e7af0b-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Lake&Lure Country Store: Buy one\, get one free — sale extended u
@@ -162,7 +407,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-f4abbbbb49-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;TZID=America/New_York:20261215T120000
 DTEND;TZID=America/New_York:20261215T200000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270321T235959Z
@@ -176,7 +421,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-fbf2d82394-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T140000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270321T235959Z
@@ -189,8 +434,83 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc01
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-4572ce8a5c-0-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Mt Top Convenience: BLT on focaccia with chips
+LOCATION:Mt Top Convenience\, 16105 Appalachian Hwy\, Thomas\, WV 26292
+DESCRIPTION:Monday lunch special. No price stated.\n\nDetails: https://deep
+ creeklake-tourism.netlify.app/restaurants.html#din-mul04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-4572ce8a5c-1-20261222@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Mt Top Convenience: Mexican Chicken Cornbread Bake with chips and s
+ alsa
+LOCATION:Mt Top Convenience\, 16105 Appalachian Hwy\, Thomas\, WV 26292
+DESCRIPTION:Tuesday lunch special. No price stated.\n\nDetails: https://dee
+ pcreeklake-tourism.netlify.app/restaurants.html#din-mul04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-4572ce8a5c-2-20261223@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mt Top Convenience: Pork Rib Sandwich\, mac & cheese and slaw
+LOCATION:Mt Top Convenience\, 16105 Appalachian Hwy\, Thomas\, WV 26292
+DESCRIPTION:Wednesday lunch special. No price stated.\n\nDetails: https://d
+ eepcreeklake-tourism.netlify.app/restaurants.html#din-mul04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-4572ce8a5c-3-20261224@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Mt Top Convenience: Meatball Sub or Grilled Cheese and Soup
+LOCATION:Mt Top Convenience\, 16105 Appalachian Hwy\, Thomas\, WV 26292
+DESCRIPTION:Thursday lunch special. No price stated.\n\nDetails: https://de
+ epcreeklake-tourism.netlify.app/restaurants.html#din-mul04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-4572ce8a5c-4-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Mt Top Convenience: Mountain Morning Roll
+LOCATION:Mt Top Convenience\, 16105 Appalachian Hwy\, Thomas\, WV 26292
+DESCRIPTION:Eggs\, hashbrowns\, sausage gravy and cheese. No price stated.\
+ n\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.html#din
+ -mul04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-0f8c0dff4b-0-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Penn Alps Restaurant & Craft Shop: Lasagna with garlic bread — $1
+ 1.99
+LOCATION:Penn Alps Restaurant & Craft Shop\, 125 Casselman Rd\, Grantsville
+DESCRIPTION:Details: https://deepcreeklake-tourism.netlify.app/restaurants.
+ html#din-grn04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-grn04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-4e3be546b4-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T210000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270321T235959Z
@@ -204,7 +524,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-0d42ba422d-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270321T235959Z
@@ -217,8 +537,64 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mch04
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-e77f76f988-0-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Schoolhouse Earth: 80% OFF all clearance
+LOCATION:Schoolhouse Earth\, 1224 Friendsville Rd\, Friendsville\, MD\, 215
+ 31
+DESCRIPTION:Look for red dots. Sale runs Dec 18–24\, 2026\; logged for re
+ maining Dec 21–24.\n\nDetails: https://deepcreeklake-tourism.netlify.app
+ /services.html#svc-fri01
+URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-fri01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-e77f76f988-1-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Schoolhouse Earth: 80% OFF all clearance
+LOCATION:Schoolhouse Earth\, 1224 Friendsville Rd\, Friendsville\, MD\, 215
+ 31
+DESCRIPTION:Look for red dots. Sale runs Dec 18–24\, 2026\; logged for re
+ maining Dec 21–24.\n\nDetails: https://deepcreeklake-tourism.netlify.app
+ /services.html#svc-fri01
+URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-fri01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-e77f76f988-2-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Schoolhouse Earth: 80% OFF all clearance
+LOCATION:Schoolhouse Earth\, 1224 Friendsville Rd\, Friendsville\, MD\, 215
+ 31
+DESCRIPTION:Look for red dots. Sale runs Dec 18–24\, 2026\; logged for re
+ maining Dec 21–24.\n\nDetails: https://deepcreeklake-tourism.netlify.app
+ /services.html#svc-fri01
+URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-fri01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-e77f76f988-3-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Schoolhouse Earth: 80% OFF all clearance
+LOCATION:Schoolhouse Earth\, 1224 Friendsville Rd\, Friendsville\, MD\, 215
+ 31
+DESCRIPTION:Look for red dots. Sale runs Dec 18–24\, 2026\; logged for re
+ maining Dec 21–24.\n\nDetails: https://deepcreeklake-tourism.netlify.app
+ /services.html#svc-fri01
+URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-fri01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-37bd5a2cf5-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270321T235959Z
@@ -233,7 +609,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-37bd5a2cf5-1@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270321T235959Z
@@ -250,7 +626,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-857553cb18-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270321T235959Z
@@ -265,7 +641,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-857553cb18-1-20261215@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Stumptown Ales: No tacos tonight (change notice)
@@ -276,8 +652,73 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-dwv01
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-cf8d1fc8db-0-20261221@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:The Casselman Inn and Restaurant: Apple Butter BBQ Mac-n-Cheese Bow
+ l — $9.99
+LOCATION:The Casselman Inn and Restaurant\, 113 E Main St\, Grantsville
+DESCRIPTION:Served with soft homemade bread.\n\nDetails: https://deepcreekl
+ ake-tourism.netlify.app/restaurants.html#din-grn05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-grn05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-cf8d1fc8db-1-20261222@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:The Casselman Inn and Restaurant: Honey Mustard Chicken Wrap — $9
+ .99
+LOCATION:The Casselman Inn and Restaurant\, 113 E Main St\, Grantsville
+DESCRIPTION:Served with Fresh Cut Fries.\n\nDetails: https://deepcreeklake-
+ tourism.netlify.app/restaurants.html#din-grn05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-grn05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-cf8d1fc8db-2-20261223@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:The Casselman Inn and Restaurant: AYCE hot soup and salad bar — $
+ 11.99
+LOCATION:The Casselman Inn and Restaurant\, 113 E Main St\, Grantsville
+DESCRIPTION:Soups: tomato\, chicken noodle\, vegetable. Served with grilled
+  cheese and homemade rolls.\n\nDetails: https://deepcreeklake-tourism.netl
+ ify.app/restaurants.html#din-grn05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-grn05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-cf8d1fc8db-3-20261224@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:The Casselman Inn and Restaurant: Brown Sugar Glazed Ham — $13.99
+LOCATION:The Casselman Inn and Restaurant\, 113 E Main St\, Grantsville
+DESCRIPTION:Served with Roasted Potatoes\, Green Beans and soft homemade br
+ ead.\n\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.htm
+ l#din-grn05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-grn05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-cf8d1fc8db-4-20261225@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:The Casselman Inn and Restaurant: CLOSED — Christmas
+LOCATION:The Casselman Inn and Restaurant\, 113 E Main St\, Grantsville
+DESCRIPTION:Closed for Christmas.\n\nDetails: https://deepcreeklake-tourism
+ .netlify.app/restaurants.html#din-grn05
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-grn05
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-3437ce9c45-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270321T235959Z
@@ -291,7 +732,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-e4d5353ed9-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270321T235959Z
@@ -309,7 +750,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-9fbc561ea9-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270321T235959Z
@@ -325,7 +766,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-829291eb36-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270321T235959Z
@@ -341,7 +782,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-829291eb36-1@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270321T235959Z
@@ -355,7 +796,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-b949395ebc-0-20261217@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Trout's House Seafood: Christmas Cash: spend $100 earn $10\, $200 e
@@ -368,8 +809,91 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mchtrou
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-bd737a4e7b-0-20261222@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;TZID=America/New_York:20261222T100000
+DTEND;TZID=America/New_York:20261222T170000
+SUMMARY:Trout's House Seafood: Holiday orders open Tue-Thu Dec 22-24 — cr
+ ab cakes\, shrimp\, snow crab\, oysters\, fresh fish\, scallops
+LOCATION:Trout's House Seafood\, 2437 Deep Creek Dr\, McHenry\, MD 21541\, 
+ USA
+DESCRIPTION:Open Tue-Thu Dec 22-24 for holiday orders: crab cakes\, Gulf sh
+ rimp\, snow crab legs\, oyster pints\, Chilean sea bass\, Scottish salmon\
+ , tuna\, grouper\, halibut\, large dry scallops. Call 240-488-4920. Regula
+ r hours Wed-Sat 10 AM-5 PM\, Sun 11 AM-4 PM. Prices subject to change dail
+ y\; see price_list.\n\nTime: 10 AM–5 PM\nDetails: https://deepcreeklake-
+ tourism.netlify.app/restaurants.html#din-mchtrou
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mchtrou
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-bd737a4e7b-1-20261222@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;TZID=America/New_York:20261222T100000
+DTEND;TZID=America/New_York:20261222T170000
+SUMMARY:Trout's House Seafood: Holiday orders open Tue-Thu Dec 22-24 — cr
+ ab cakes\, shrimp\, snow crab\, oysters\, fresh fish\, scallops
+LOCATION:Trout's House Seafood\, 2437 Deep Creek Dr\, McHenry\, MD 21541\, 
+ USA
+DESCRIPTION:Open Tue-Thu Dec 22-24 for holiday orders: crab cakes\, Gulf sh
+ rimp\, snow crab legs\, oyster pints\, Chilean sea bass\, Scottish salmon\
+ , tuna\, grouper\, halibut\, large dry scallops. Call 240-488-4920. Regula
+ r hours Wed-Sat 10 AM-5 PM\, Sun 11 AM-4 PM. Prices subject to change dail
+ y\; see price_list.\n\nTime: 10 AM–5 PM\nDetails: https://deepcreeklake-
+ tourism.netlify.app/restaurants.html#din-mchtrou
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mchtrou
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-bd737a4e7b-2-20261222@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;TZID=America/New_York:20261222T100000
+DTEND;TZID=America/New_York:20261222T170000
+SUMMARY:Trout's House Seafood: Holiday orders open Tue-Thu Dec 22-24 — cr
+ ab cakes\, shrimp\, snow crab\, oysters\, fresh fish\, scallops
+LOCATION:Trout's House Seafood\, 2437 Deep Creek Dr\, McHenry\, MD 21541\, 
+ USA
+DESCRIPTION:Open Tue-Thu Dec 22-24 for holiday orders: crab cakes\, Gulf sh
+ rimp\, snow crab legs\, oyster pints\, Chilean sea bass\, Scottish salmon\
+ , tuna\, grouper\, halibut\, large dry scallops. Call 240-488-4920. Regula
+ r hours Wed-Sat 10 AM-5 PM\, Sun 11 AM-4 PM. Prices subject to change dail
+ y\; see price_list.\n\nTime: 10 AM–5 PM\nDetails: https://deepcreeklake-
+ tourism.netlify.app/restaurants.html#din-mchtrou
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mchtrou
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-bd737a4e7b-3-20261216@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Trout's House Seafood: Whole live lobsters 1.25 lb — $14.99/lb
+LOCATION:Trout's House Seafood\, 2437 Deep Creek Dr\, McHenry\, MD 21541\, 
+ USA
+DESCRIPTION:Whole live lobsters 1.25 lb\, $14.99/lb. Call 240-488-4920 this
+  weekend to order\; pickup Tue-Thu Dec 22-24.\n\nDetails: https://deepcree
+ klake-tourism.netlify.app/restaurants.html#din-mchtrou
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mchtrou
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-bd737a4e7b-4@deepcreeklake-tourism
+DTSTAMP:20261221T202757Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270321T235959Z
+SUMMARY:Trout's House Seafood: Gift cards 10% off all December
+LOCATION:Trout's House Seafood\, 2437 Deep Creek Dr\, McHenry\, MD 21541\, 
+ USA
+DESCRIPTION:Gift cards 10% off all December\, code GCHoliday10\, eGift http
+ s://order.toasttab.com/egiftcards/trouts-house-2437-deep-creek-dr\n\nDetai
+ ls: https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mchtrou
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mchtrou
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-a64471dd12-0@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270321T235959Z
@@ -382,7 +906,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-a64471dd12-1@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270321T235959Z
@@ -395,7 +919,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-a64471dd12-2@deepcreeklake-tourism
-DTSTAMP:20261221T201722Z
+DTSTAMP:20261221T202757Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270321T235959Z

@@ -2,6 +2,113 @@
   "schemaVersion": 1,
   "dcl_specials": [
     {
+      "id": "spc-1f0d2fda7b",
+      "listingId": "din-oak18",
+      "venue": "3rd Street Diner",
+      "title": "Weekly specials Dec 21-27",
+      "kind": "locals",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Lunch: Spinach, mushroom Swiss melt",
+          "time": null,
+          "price": null,
+          "notes": "Homemade (flyer wording). No price stated."
+        },
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Dinner: Sausage-stuffed bell pepper with rice, tomato and garlic bread",
+          "time": null,
+          "price": null,
+          "notes": "No price stated."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Lunch: Chicken tender basket with tater tots and honey mustard",
+          "time": null,
+          "price": null,
+          "notes": "No price stated."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Dinner: Cranberry-orange glazed chicken",
+          "time": null,
+          "price": null,
+          "notes": "15% off Local Night. Sides/price not legible/stated."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Lunch: Grilled meatloaf melt with fries",
+          "time": null,
+          "price": null,
+          "notes": "No price stated."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Dinner: Homemade meatloaf with mashed potatoes, gravy and corn",
+          "time": null,
+          "price": null,
+          "notes": "No price stated."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve: Brown sugar-glazed ham with green beans and baked sweet potato",
+          "time": "8 AM–4 PM",
+          "price": null,
+          "notes": "Open 8 AM-4 PM; 15% off Senior Night. Flyer lunch/dinner split for ham not fully legible; baked sweet [potato] per OCR. No price stated."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "CLOSED — Christmas",
+          "time": null,
+          "price": null,
+          "notes": "Merry Christmas on flyer."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open-faced ham sandwich with mashed potatoes and gravy",
+          "time": null,
+          "price": null,
+          "notes": "No price stated."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Grilled sirloin",
+          "time": null,
+          "price": null,
+          "notes": "Sides/price not legible/stated."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Roast turkey dinner with stuffing, mashed potatoes, gravy and cranberry sauce",
+          "time": "8 AM–2 PM",
+          "price": null,
+          "notes": "8 AM-2 PM. No price stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "locals",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid02a9fHowg1j1BAwXB42LLMQMrGVwrRxiTYDTnXxJp5H3V1omeAvcg52ZEeYiFevQbRl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
+    },
+    {
       "id": "spc-ab84920414",
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
@@ -56,6 +163,41 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-53eb99051d",
+      "listingId": "din-oak12",
+      "venue": "Brenda's Pizzeria",
+      "title": "Pizza Monday holiday break — back Jan 4, 2027",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2027-01-04",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Pizza Monday today, then holiday break",
+          "time": null,
+          "price": null,
+          "notes": "Reel Dec 21: get your pizza fix today before Pizza Monday takes a holiday break; back January 4 for the first Pizza Monday of 2027. Standing Pizza Monday prices in earlier log entry; no price in this reel."
+        },
+        {
+          "day": "mon",
+          "date": "2027-01-04",
+          "title": "Pizza Monday returns",
+          "time": null,
+          "price": null,
+          "notes": "First Pizza Monday of 2027 per venue reel."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/reel/1506351945024821/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
+    },
+    {
       "id": "spc-9851312e4e",
       "listingId": "din-acc04",
       "venue": "Brewery and the Beast",
@@ -81,6 +223,49 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-5c0959d5d8",
+      "listingId": "din-acc04",
+      "venue": "Brewery and the Beast",
+      "title": "Monday specials — Dec 21",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-21",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Brisket Chili — $7",
+          "time": null,
+          "price": null,
+          "notes": "Soup of the day; Pozole Rojo also $7; add a grilled cheese $5."
+        },
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Pork Chop Ribeye — $20",
+          "time": null,
+          "price": null,
+          "notes": "With mashed potatoes, blistered green beans, apple chutney; back today after Sunday."
+        },
+        {
+          "day": "mon",
+          "date": null,
+          "title": "Mondays 20% off dine-in only for 55+",
+          "time": null,
+          "price": null,
+          "notes": "Standing Monday deal shown on menu flyer (already logged Dec 14; repeated for context)."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid023GcfFRfEJYekq2t3aWmSBgFRRcDBoMLMQLyZYEbM1Jrcc8e6hGPQskjYFRCqaa23l&id=61555500653419",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
     },
     {
       "id": "spc-ff23966612",
@@ -245,6 +430,81 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-85e7b969c0",
+      "listingId": "din-oak05",
+      "venue": "El Canelo Mexican Restaurant",
+      "title": "Weekly Specials Dec 21-26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "any",
+          "date": "2026-12-21",
+          "title": "Loaded Guacamole — $4.95",
+          "time": null,
+          "price": null,
+          "notes": "Dec 21-26; closed Christmas Day."
+        },
+        {
+          "day": "any",
+          "date": "2026-12-21",
+          "title": "Loaded Taco Bowl — $14.25",
+          "time": null,
+          "price": null,
+          "notes": "Grilled chicken, rice, refried beans, lettuce, pico, guac, cheese sauce, crispy bowl. Dec 21-26; closed Christmas Day."
+        },
+        {
+          "day": "any",
+          "date": "2026-12-21",
+          "title": "Plato Navideño — $13.95",
+          "time": null,
+          "price": null,
+          "notes": "Chile relleno, ground beef, cheese, red/green sauce, bean burrito, cheese sauce, rice, side salad. Dec 21-26; closed Christmas Day."
+        },
+        {
+          "day": "any",
+          "date": "2026-12-21",
+          "title": "Wildberry Frozen Margarita — $4.95",
+          "time": null,
+          "price": null,
+          "notes": "Dec 21-26; closed Christmas Day."
+        },
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Margarita Monday: Lime Rocks/Frozen Margarita — $2.95",
+          "time": null,
+          "price": null,
+          "notes": "Mon Dec 21 only."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve open 11 AM-5 PM",
+          "time": "11 AM–5 PM",
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "CLOSED — Christmas Day",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063506295461/posts/pfbid02bnTN5rnPYtPC6nBQn7yA6t89fLVU4WeY3nFeSY9LG767hFfacQxjtahhsoPwJtfMl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
+    },
+    {
       "id": "spc-d6a2f7079c",
       "listingId": "din-fri04",
       "venue": "Friendsville Public House",
@@ -270,6 +530,100 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-19"
+    },
+    {
+      "id": "spc-26d541f3c4",
+      "listingId": "din-fri01",
+      "venue": "Harvest House",
+      "title": "Christmas Week Hours & Pajama Brunch — Dec 22-27",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Christmas-week dinner hours",
+          "time": "4–9 PM",
+          "price": null,
+          "notes": "Dinner 4-9 PM."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Christmas Eve Eve Party 6-10 PM",
+          "time": "6–10 PM",
+          "price": null,
+          "notes": "Dinner 4-10 PM; Christmas Eve Eve Party 6-10 PM in the Pop-Up Bar — festive cocktails, Flipside Sounds / Terah Crawford holiday records, costumes."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "CLOSED Christmas Eve",
+          "time": null,
+          "price": null,
+          "notes": "Closed Christmas Eve."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "CLOSED Christmas Day",
+          "time": null,
+          "price": null,
+          "notes": "Closed Christmas Day."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Pajama Brunch — 10% off in pajamas",
+          "time": "10 AM–3 PM",
+          "price": null,
+          "notes": "Pajama Brunch 10 AM-3 PM; 10% off for guests in pajamas, brunch only."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Sunday brunch",
+          "time": "10 AM–3 PM",
+          "price": null,
+          "notes": "Brunch 10 AM-3 PM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100078914986649/posts/pfbid02Sq3yTyGGE1mERyv33dswmXrKb5TeG4XWH6newtmHqR6fTcb9adtraHjnHY3HpApBl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "spc-d8de0107ce",
+      "listingId": "act-012",
+      "venue": "High Mountain Sports",
+      "title": "Polarmax Baselayer Sale — Buy One Pair, Get Another Free",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-21",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Polarmax baselayers: buy one pair, get another pair free",
+          "time": null,
+          "price": null,
+          "notes": "Daily Deals leading up to Christmas. Reel posted Dec 18, 2026 states no explicit end date; logged for Dec 21 only, do not claim through Dec 24."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/reel/2166487713978545/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
     },
     {
       "id": "spc-e869e7af0b",
@@ -380,6 +734,65 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-4572ce8a5c",
+      "listingId": "din-mul04",
+      "venue": "Mt Top Convenience",
+      "title": "Daily Lunch Specials Dec 21-25",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-25",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "BLT on focaccia with chips",
+          "time": null,
+          "price": null,
+          "notes": "Monday lunch special. No price stated."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Mexican Chicken Cornbread Bake with chips and salsa",
+          "time": null,
+          "price": null,
+          "notes": "Tuesday lunch special. No price stated."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Pork Rib Sandwich, mac & cheese and slaw",
+          "time": null,
+          "price": null,
+          "notes": "Wednesday lunch special. No price stated."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Meatball Sub or Grilled Cheese and Soup",
+          "time": null,
+          "price": null,
+          "notes": "Thursday lunch special. No price stated."
+        },
+        {
+          "day": "any",
+          "date": "2026-12-21",
+          "title": "Mountain Morning Roll",
+          "time": null,
+          "price": null,
+          "notes": "Eggs, hashbrowns, sausage gravy and cheese. No price stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100053636087926/posts/pfbid0EX39bPM1pHX7YnCyugBJMrHQX9i1z5EG1CYyw3abvF8BwbmpAi4nwitrmpzvXMMJl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
+    },
+    {
       "id": "spc-9460a07950",
       "listingId": "din-oak08",
       "venue": "Pawn Run Bar + Kitchen",
@@ -405,6 +818,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-0f8c0dff4b",
+      "listingId": "din-grn04",
+      "venue": "Penn Alps Restaurant & Craft Shop",
+      "title": "Daily special Dec 21",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-21",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Lasagna with garlic bread — $11.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063508933491/posts/pfbid03Em1my687duh3VoEZs7AnuriSW6bdvuNWECb85mHeMpXdR1UgyrcbLS88qgDdRNhl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
     },
     {
       "id": "spc-4e3be546b4",
@@ -459,6 +899,57 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-e77f76f988",
+      "listingId": "svc-fri01",
+      "venue": "Schoolhouse Earth",
+      "title": "Christmas Clearance Sale — Dec 21–24",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-24",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "80% OFF all clearance",
+          "time": null,
+          "price": null,
+          "notes": "Look for red dots. Sale runs Dec 18–24, 2026; logged for remaining Dec 21–24."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-21",
+          "title": "80% OFF all clearance",
+          "time": null,
+          "price": null,
+          "notes": "Look for red dots. Sale runs Dec 18–24, 2026; logged for remaining Dec 21–24."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-21",
+          "title": "80% OFF all clearance",
+          "time": null,
+          "price": null,
+          "notes": "Look for red dots. Sale runs Dec 18–24, 2026; logged for remaining Dec 21–24."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-21",
+          "title": "80% OFF all clearance",
+          "time": null,
+          "price": null,
+          "notes": "Look for red dots. Sale runs Dec 18–24, 2026; logged for remaining Dec 21–24."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100064094075221/posts/pfbid0jNaCFqGJK2Ng1geBBGAv4x6WFzxkT6Zdpuc4YXK4ZRe1EL73Zr1VtbHufVkqsaFAl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
     },
     {
       "id": "spc-37bd5a2cf5",
@@ -529,6 +1020,65 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-cf8d1fc8db",
+      "listingId": "din-grn05",
+      "venue": "The Casselman Inn and Restaurant",
+      "title": "Weekly specials Dec 21-25",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-25",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Apple Butter BBQ Mac-n-Cheese Bowl — $9.99",
+          "time": null,
+          "price": null,
+          "notes": "Served with soft homemade bread."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Honey Mustard Chicken Wrap — $9.99",
+          "time": null,
+          "price": null,
+          "notes": "Served with Fresh Cut Fries."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "AYCE hot soup and salad bar — $11.99",
+          "time": null,
+          "price": null,
+          "notes": "Soups: tomato, chicken noodle, vegetable. Served with grilled cheese and homemade rolls."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Brown Sugar Glazed Ham — $13.99",
+          "time": null,
+          "price": null,
+          "notes": "Served with Roasted Potatoes, Green Beans and soft homemade bread."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "CLOSED — Christmas",
+          "time": null,
+          "price": null,
+          "notes": "Closed for Christmas."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063505242517/posts/pfbid0WRY29KbHkmoPGESLsQ8bqXoY3xUvXDA9gvjFbPPrEFnyGtbsWojwgwJKvJ8TrUhRl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
     },
     {
       "id": "spc-3cf7738b88",
@@ -726,6 +1276,146 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-19"
+    },
+    {
+      "id": "spc-bd737a4e7b",
+      "listingId": "din-mchtrou",
+      "venue": "Trout's House Seafood",
+      "title": "Holiday Orders Dec 22-24 + Whole Live Lobsters $14.99/lb + Gift Cards 10% Off",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-24",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Holiday orders open Tue-Thu Dec 22-24 — crab cakes, shrimp, snow crab, oysters, fresh fish, scallops",
+          "time": "10 AM–5 PM",
+          "price": null,
+          "notes": "Open Tue-Thu Dec 22-24 for holiday orders: crab cakes, Gulf shrimp, snow crab legs, oyster pints, Chilean sea bass, Scottish salmon, tuna, grouper, halibut, large dry scallops. Call 240-488-4920. Regular hours Wed-Sat 10 AM-5 PM, Sun 11 AM-4 PM. Prices subject to change daily; see price_list."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-22",
+          "title": "Holiday orders open Tue-Thu Dec 22-24 — crab cakes, shrimp, snow crab, oysters, fresh fish, scallops",
+          "time": "10 AM–5 PM",
+          "price": null,
+          "notes": "Open Tue-Thu Dec 22-24 for holiday orders: crab cakes, Gulf shrimp, snow crab legs, oyster pints, Chilean sea bass, Scottish salmon, tuna, grouper, halibut, large dry scallops. Call 240-488-4920. Regular hours Wed-Sat 10 AM-5 PM, Sun 11 AM-4 PM. Prices subject to change daily; see price_list."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-22",
+          "title": "Holiday orders open Tue-Thu Dec 22-24 — crab cakes, shrimp, snow crab, oysters, fresh fish, scallops",
+          "time": "10 AM–5 PM",
+          "price": null,
+          "notes": "Open Tue-Thu Dec 22-24 for holiday orders: crab cakes, Gulf shrimp, snow crab legs, oyster pints, Chilean sea bass, Scottish salmon, tuna, grouper, halibut, large dry scallops. Call 240-488-4920. Regular hours Wed-Sat 10 AM-5 PM, Sun 11 AM-4 PM. Prices subject to change daily; see price_list."
+        },
+        {
+          "day": "any",
+          "date": "2026-12-16",
+          "title": "Whole live lobsters 1.25 lb — $14.99/lb",
+          "time": null,
+          "price": null,
+          "notes": "Whole live lobsters 1.25 lb, $14.99/lb. Call 240-488-4920 this weekend to order; pickup Tue-Thu Dec 22-24."
+        },
+        {
+          "day": "any",
+          "date": null,
+          "title": "Gift cards 10% off all December",
+          "time": null,
+          "price": null,
+          "notes": "Gift cards 10% off all December, code GCHoliday10, eGift https://order.toasttab.com/egiftcards/trouts-house-2437-deep-creek-dr"
+        }
+      ],
+      "priceList": [
+        {
+          "item": "MD Bay oysters, bushel",
+          "price": "$109"
+        },
+        {
+          "item": "MD Bay oysters, 100ct",
+          "price": "$189"
+        },
+        {
+          "item": "MD Bay oysters, each",
+          "price": "$1.00"
+        },
+        {
+          "item": "P.E.I. oysters, each",
+          "price": "$1.99"
+        },
+        {
+          "item": "Oyster pints, farm",
+          "price": "$12.99"
+        },
+        {
+          "item": "Oyster pints, wild",
+          "price": "$17.99"
+        },
+        {
+          "item": "Oyster gallons, farm",
+          "price": "$89"
+        },
+        {
+          "item": "Oyster gallons, wild",
+          "price": "$130"
+        },
+        {
+          "item": "Gulf shrimp 26/30ct, per lb",
+          "price": "$15.99"
+        },
+        {
+          "item": "Gulf shrimp 16/20ct, per lb",
+          "price": "$17.99"
+        },
+        {
+          "item": "Crab cakes, each",
+          "price": "$17.99"
+        },
+        {
+          "item": "Large dry scallops, per lb",
+          "price": "$34.99"
+        },
+        {
+          "item": "Scottish salmon, per lb",
+          "price": "$23.99"
+        },
+        {
+          "item": "Chilean sea bass, per lb",
+          "price": "$39.99"
+        },
+        {
+          "item": "Grouper, per lb",
+          "price": "$32.99"
+        },
+        {
+          "item": "Halibut, per lb",
+          "price": "$36.99"
+        },
+        {
+          "item": "Tuna, per lb",
+          "price": "$26.99"
+        },
+        {
+          "item": "Snow crab legs 12 oz, per lb",
+          "price": "$24.99"
+        },
+        {
+          "item": "MD lump crab, per lb",
+          "price": "$40"
+        },
+        {
+          "item": "Jumbo lump crab, per lb",
+          "price": "$65"
+        }
+      ],
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100049149322399/posts/pfbid02Yp8223p2ak3XQnfNxCv1G2cFom8PjR9JeUtLShLbjztDgfMEFqcH1nBNdqiq5rKwl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
     },
     {
       "id": "spc-a64471dd12",
