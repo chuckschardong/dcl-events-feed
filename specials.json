@@ -83,6 +83,33 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-ff23966612",
+      "listingId": "act-018",
+      "venue": "Deep Creek Funzone",
+      "title": "Wisp Skiers & Crew — 10% off food through Mar 31, 2027",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": null,
+      "validTo": "2027-03-31",
+      "items": [
+        {
+          "day": "any",
+          "date": null,
+          "title": "10% off food with same-day Wisp lift ticket or current Wisp employee ID",
+          "time": null,
+          "price": null,
+          "notes": "Starts once Wisp opens for the season — this post is NOT a Wisp opening announcement. Per venue post/flyer Dec 17."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063615188318/posts/pfbid0ejazfinzNtJchvjvSB8vx4dDyiAdx23WNSp2QyyUM7fhUi9TQ4tDLyBqSK9PoozXl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
+    },
+    {
       "id": "spc-da2d857c26",
       "listingId": "att-fri02",
       "venue": "Deep Creek Pottery",
