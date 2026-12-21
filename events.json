@@ -2407,40 +2407,6 @@
       "sourceLabel": "Deep Creek Times"
     },
     {
-      "type": "recurring",
-      "name": "Free Gentle Yoga at The Green Room at 11:30AM",
-      "description": "Free, donations accepted",
-      "category": "Sports & Fitness",
-      "location": "The Green Room Lounge",
-      "address": "119 S. 2nd Street Oakland, MD. 21550",
-      "town": "Oakland",
-      "website": "https://business.visitdeepcreek.com/events/details/free-gentle-yoga-at-the-green-room-at-11-30am-11-14-2026-44020",
-      "phone": null,
-      "lat": 39.4086053,
-      "lng": -79.40830360000001,
-      "schedule": {
-        "frequency": "weekly",
-        "dayOfWeek": "Saturday",
-        "time": "11:30 AM",
-        "months": []
-      },
-      "dates": [],
-      "tags": [],
-      "seasons": [
-        "Fall"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "id": "evt-076",
-      "sourceUrl": "https://business.visitdeepcreek.com/events/details/free-gentle-yoga-at-the-green-room-at-11-30am-11-14-2026-44020",
-      "sourceLabel": "Visit Deep Creek",
-      "venueId": "din-oak16"
-    },
-    {
       "type": "dated",
       "name": "A Very Flipside Christmas List Party",
       "description": "Pop in to Flipside Sounds on November 15 to make your Christmas List! This is the perfect opportunity to browse our inventory, chat with the crew about special",
@@ -18449,44 +18415,6 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "svc-oak05"
-    },
-    {
-      "id": "evt-556",
-      "type": "dated",
-      "name": "Herrington Manor First Day Hike",
-      "description": "First Day Hike at Herrington Manor State Park, about 3 miles around the lake, meeting at the Lake House.",
-      "category": "Outdoors & Nature",
-      "location": "Herrington Manor State Park, 222 Herrington Manor Lane, Oakland, MD",
-      "address": null,
-      "town": "Oakland",
-      "website": "https://www.facebook.com/events/996204899984480/",
-      "phone": null,
-      "lat": 39.4537994,
-      "lng": -79.4481708,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-01",
-          "time": "1:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "first day hike",
-        "hiking",
-        "state park"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "att-oak08"
     }
   ]
 }
