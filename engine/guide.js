@@ -644,7 +644,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   /* Free data feed (ROADMAP A39): the site's public data files are also served by jsDelivr from the
      dcl-events-feed repo, updated ~10 min after a hub-admin save with no Netlify deploy. A guide that points at
      the site's /data/<file>.json reads the feed first and falls back to the site's own copy. */
-  var FEED_BASE = 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/';
+  var FEED_BASE = window.GS_FEED || 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/';   // lock.js points this at the newest published version (GD24)
   function feedFetchJSON(url){
     var m = /^https:\/\/deepcreeklake-tourism\.netlify\.app\/data\/(listings|plans|faq|sky|specials|facts|events)\.json$/.exec(url || '');
     function get(u){ return fetch(u, { cache:'no-cache' }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }); }

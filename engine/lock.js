@@ -18,11 +18,40 @@
   var KEY = 'gs-pin:' + location.pathname, el = document.getElementById('guide-locked');
   var box = null; try { box = el && JSON.parse(el.textContent); } catch (e) {}
   var C = window.crypto;
-  function start() {   // the engine from the free feed when the page set one up, the deployed copy if that fails
-    var s = document.createElement('script'), local = next;
-    s.src = window.GS_FEED && /^engine\//.test(next) ? window.GS_FEED + next + (window.GS_V || '') : next;
-    s.onerror = function () { if (s.src.indexOf(local) === 0) return; var t = document.createElement('script'); t.src = local; document.body.appendChild(t); };
-    document.body.appendChild(s);
+  function start() {   // the newest published engine, then the feed's main copy, then the copy deployed with the page
+    var engine = /^engine\//.test(next), tries = [];
+    if (engine && window.GS_FEED) { tries.push(window.GS_FEED + next + (window.GS_V || '')); if (window.GS_FEED !== FEED) tries.push(FEED + next + V0); }
+    tries.push(next);
+    (function load() {
+      var u = tries.shift(), s = document.createElement('script'); s.src = u;
+      s.onerror = function () { if (tries.length) load(); };
+      document.body.appendChild(s);
+    })();
+  }
+  // ── The newest published version (GD24, Dec 22) ──
+  // jsDelivr can take up to half an hour to move "@main" forward, and hands out old and new files side by side meanwhile.
+  // A copy named by its commit never changes, so it is right the first time. version.json (written by the publish job,
+  // refreshed within 5 minutes) says which commit is newest; the engine, styles and data then all come from that one.
+  // Waits up to 1 s, then uses the last version this phone saw, then plain @main as before.
+  var FEED = window.GS_FEED || '', V0 = window.GS_V || '', VER_KEY = 'gs-feed-ver';
+  function newest() {
+    var m = /^https:\/\/cdn\.jsdelivr\.net\/gh\/([\w-]+\/[\w-]+)@main\/$/.exec(FEED); if (!m || !window.fetch) return Promise.resolve();
+    var ok = function (v) { return /^[0-9a-f]{40}$/.test(v || '') ? v : null; };
+    return new Promise(function (done) {
+      var t = setTimeout(function () { done(ok(get(VER_KEY))); }, 1000);
+      fetch('https://raw.githubusercontent.com/' + m[1] + '/main/version.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (j) { var v = ok(j && j.sha); if (v) set(VER_KEY, v); clearTimeout(t); done(v || ok(get(VER_KEY))); })
+        .catch(function () { clearTimeout(t); done(ok(get(VER_KEY))); });
+    }).then(function (v) {
+      if (!v) return;
+      window.GS_FEED = FEED.replace('@main/', '@' + v + '/'); window.GS_V = '';
+      var old = document.getElementById('gsCss'); if (!old) return;
+      return new Promise(function (done) {   // the matching styles, swapped in once loaded so nothing flashes
+        var l = document.createElement('link'), t = setTimeout(done, 1500); l.rel = 'stylesheet'; l.href = window.GS_FEED + 'engine/guide.css';
+        l.onload = function () { old.remove(); l.id = 'gsCss'; clearTimeout(t); done(); }; l.onerror = function () { l.remove(); clearTimeout(t); done(); };
+        old.parentNode.insertBefore(l, old.nextSibling);
+      });
+    });
   }
   function unb64(s) { var t = atob(s), b = new Uint8Array(t.length); for (var i = 0; i < t.length; i++) b[i] = t.charCodeAt(i); return b; }
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -151,7 +180,7 @@
   }
 
   // ── start ──
-  var saved = get(KEY), liveP = getLive();
+  var saved = get(KEY), liveP = Promise.all([getLive(), newest()]).then(function (r) { return r[0]; });
   function go(secret) { liveP.then(function (lv) { return applyLive(lv, secret, saved); }).then(start, start); }
   if (!box || !saved) { go(null); return; }
   open(saved).then(function (data) {
