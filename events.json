@@ -48,48 +48,6 @@
       "venueId": "att-003"
     },
     {
-      "id": "evt-003",
-      "type": "recurring",
-      "name": "Sunday Brunch at the Lake",
-      "description": "Many lake area restaurants offer special Sunday brunch menus Memorial Day through Labor Day. Check individual restaurants for availability — a beloved Deep Creek tradition.",
-      "category": "Food & Drink",
-      "location": "Various restaurants",
-      "address": "Deep Creek Lake area",
-      "town": "McHenry",
-      "website": null,
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": {
-        "frequency": "weekly",
-        "dayOfWeek": "Sunday",
-        "time": "10:00 AM – 2:00 PM",
-        "months": [
-          "May",
-          "June",
-          "July",
-          "August",
-          "September"
-        ]
-      },
-      "dates": [],
-      "tags": [
-        "Dining",
-        "Brunch",
-        "Summer",
-        "Weekend"
-      ],
-      "seasons": [
-        "Summer"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-004",
       "type": "recurring",
       "name": "Yough Whitewater Festival",
