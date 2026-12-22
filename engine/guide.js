@@ -2118,7 +2118,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     GS.myList = key === 'my-list';
     if (key === 'my-list') { gsShow(gsArea('explore'), null); gsSideNav(); document.body.setAttribute('data-gs-view', 'area'); mlRender(); window.scrollTo(0, 0); gsTrack('list_open', { k: 'list', id: String(ML.length) }); return; }
     var a = gsSec(key) ? null : gsArea(key);           // a section id wins (#help is the Help topic; #get-help is the Help tab)
-    if (a) return gsShow(a, null);
+    if (a) return gsShow(a, null, a.id === 'home' ? parts[1] : '');
     if (key === 'concierge') { var tc = $('tcCard'); var sec = tc && tc.closest('main > section'); if (sec && !tc.hidden) { gsShow(gsAreaOf(sec.id), sec.id); setTimeout(function(){ tc.scrollIntoView({ block:'start' }); }, 30); return; } return gsShow(GS_AREAS[2], null); }
     if (gsSec(key)) return gsShow(gsAreaOf(key), key, parts[1]);
     var target = document.getElementById(key), host = target && target.closest && target.closest('main > section');
@@ -2142,7 +2142,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       if (!hit) gsSec(topic).querySelectorAll('.card, .rule').forEach(function(c){ var t = c.querySelector('h3, b'); if (!hit && t && gsSlug(t.textContent) === sub) hit = c; });
       if (!hit) gsSec(topic).querySelectorAll('h3').forEach(function(h){ if (!hit && gsSlug(h.textContent) === sub) hit = h; });
       if (hit) { if (hit.tagName === 'DETAILS') hit.open = true; hit.classList.add('gs-flash'); setTimeout(function(){ hit.scrollIntoView({ block: hit.tagName === 'H3' || hit.offsetHeight > innerHeight * .7 ? 'start' : 'center' }); }, 30); setTimeout(function(){ hit.classList.remove('gs-flash'); }, 2200); }
-    } else window.scrollTo(0, 0);
+    } else {
+      var hp = !topic && sub ? gsHomeParts().filter(function(x){ return x[0] === sub; })[0] : null;   // a Hub section from the left menu
+      if (hp) { setTimeout(function(){ hp[2].scrollIntoView({ block:'start' }); }, 30); hp[2].classList.add('gs-flash'); setTimeout(function(){ hp[2].classList.remove('gs-flash'); }, 2200); }
+      else window.scrollTo(0, 0);
+    }
     if (!GS.first) { var f = topic ? gsSec(topic).querySelector('h2') : document.querySelector(area.id === 'home' ? '#gsHome h1' : '#gsArea h1'); if (f) { f.setAttribute('tabindex', '-1'); f.focus({ preventScroll: !!sub }); } }
     GS.first = false;
     try { if (window.gtag) gtag('event', 'guide_view', { guide_area: area.id, guide_topic: topic || '' }); } catch (x) {}
@@ -2225,7 +2229,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var on = a.id === GS.area, all = a.id !== 'home' ? gsTopicsOf(a) : [], subs = on ? all : [];
       var caret = all.length || a.id === 'explore' ? '<span class="gs-caret" aria-hidden="true">' + gi('chevron-down', 16) + '</span>' : '';   // more inside (Dec 16)
       var ml = a.id === 'explore' ? '<a href="#my-list" data-gs-link class="gs-sub-ml' + (GS.myList ? ' on" aria-current="page' : '') + '">★ My list' + (ML.length ? ' (' + ML.length + ')' : '') + '</a>' : '';
+      var hs = a.id === 'home' && on ? gsHomeParts() : []; if (a.id === 'home') { caret = '<span class="gs-caret" aria-hidden="true">' + gi('chevron-down', 16) + '</span>'; gsSideNav.hub = hs.map(String).join(); }
       return '<a class="gs-nav' + (on && !GS.myList ? ' on' : '') + '" href="#' + a.route + '" data-gs-link data-gs-area="' + a.id + '"' + (on && !GS.myList ? ' aria-current="page"' : '') + (caret ? ' aria-expanded="' + on + '"' : '') + '>' + gi(a.icon, 20) + a.label + caret + '</a>'
+        + (hs.length ? '<div class="gs-sub">' + hs.map(function(x){ return '<a href="#home/' + x[0] + '" data-gs-link' + (location.hash === '#home/' + x[0] ? ' class="on"' : '') + '>' + gsEsc(x[1]) + '</a>'; }).join('') + '</div>' : '')
         + (subs.length || ml ? '<div class="gs-sub">' + ml + subs.map(function(id){ return '<a href="#' + id + '" data-gs-link' + (id === GS.topic ? ' class="on" aria-current="page"' : '') + '>' + gsEsc(gsTitle(id)) + '</a>'
           + (id === GS.topic ? (function(p){ return p.length ? '<div class="gs-parts">' + p.map(function(x){ return '<a href="#' + id + '/' + x[0] + '" data-gs-link' + (location.hash === '#' + id + '/' + x[0] ? ' class="at"' : '') + '>' + gsEsc(x[1]) + '</a>'; }).join('') + '</div>' : ''; })(gsParts(id)) : ''); }).join('') + '</div>' : '');
     }).join('');
@@ -2234,6 +2240,14 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   // The sections of the open page, listed under it in the left menu (Chuck, Dec 22). This replaces the "On this page"
   // panel on the right, which missed some pages and stopped at 10. Every page with two or more headed sections gets it.
+  // The Hub's own sections, listed under Hub (Chuck, Dec 22). Only what's on the page now: weather, for one, comes and goes.
+  function gsHomeParts(){
+    var out = [], box = $('gsHome'), add = function(k, t, el){ if (el && el.getClientRects().length) out.push([k, t, el]); }; if (!box) return out;
+    add('basics', 'House basics', box.querySelector('.gs-facts'));
+    var KEY = { 'today at the lake': 'video', 'happening today': 'events', 'coming up': 'events', 'tonight\'s sky': 'sky', 'plan your days': 'plans' };
+    box.querySelectorAll('.gs-cols .gs-hd h2').forEach(function(h){ var t = gsClean(h.textContent); add(KEY[t.toLowerCase()] || gsSlug(t), t, h.parentNode); });
+    return out;
+  }
   function gsParts(topic){
     var sec = gsSec(topic), seen = {}, out = []; if (!sec || sec.hidden) return out;
     sec.querySelectorAll('details > summary, h3').forEach(function(e){
@@ -2564,6 +2578,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var keep = $('gsReel'); keep = keep && keep.querySelector('video') ? keep : null;   // don't stop a reel that's playing
     box.innerHTML = html;
     if (keep) { var nw = $('gsReel'); if (nw) nw.parentNode.replaceChild(keep, nw); }
+    if (GS.area === 'home' && gsSideNav.hub !== undefined && gsSideNav.hub !== gsHomeParts().map(String).join()) gsSideNav();   // data arrived: list the new sections
   }
   // "About the house": the host's welcome card + feedback note, shown at the top of Your Stay (moved from the Hub, ME3)
   function gsAboutHouse(){

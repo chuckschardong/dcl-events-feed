@@ -1030,3 +1030,4 @@ main > section a.gs-pl,.hc-pv a{color:var(--accent);text-decoration:underline;te
 .cfg-cmp .p{white-space:normal}.cfg-left{color:#065f46}
 .cfg-nudge{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0;padding:9px 12px;border-radius:10px;background:#f3eefc;color:#3b1a78;font-size:13.5px;line-height:1.35}
 .cfg-nudge button{flex:none;min-height:36px;padding:6px 12px;border:1px solid #5b21b6;border-radius:9px;background:#fff;color:#5b21b6;font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
+#gsHome .gs-hd,#gsHome .gs-facts{scroll-margin-top:20px}   /* Hub sections, opened from the left menu */
