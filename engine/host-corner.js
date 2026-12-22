@@ -59,7 +59,7 @@ window.HostCorner = (function () {
     st = st || { edits: [], tickets: [
       { id: 2, kind: 'attention', subject: 'Phone number in your welcome message', status: 'host', at: ago(20), updated: ago(20), messages: [{ who: 'dcl', body: 'Your new welcome message includes a phone number. Airbnb asks hosts to keep contact inside the app. Could you take it out? The rest reads great.', at: ago(20) }] },
       { id: 1, kind: 'idea', subject: 'Show where to rent kayaks', status: 'done', at: ago(200), updated: ago(150), messages: [{ who: 'host', body: 'Guests keep asking about kayaks.', at: ago(200) }, { who: 'dcl', body: 'Good idea. Kayak rentals now show under Explore, closest first.', at: ago(150) }] }] };
-    return { demo: true, canEdit: X.live(), rev: live && live.rev || 0, edits: st.edits, tickets: st.tickets };
+    return { demo: true, canEdit: X.premier(), rev: live && live.rev || 0, edits: st.edits, tickets: st.tickets };
   }
   function demoKeep() { try { sessionStorage.setItem('gs-demo-host', JSON.stringify({ edits: S.edits, tickets: S.tickets })); } catch (e) {} }
   function demo(fn, a) {
@@ -178,7 +178,7 @@ window.HostCorner = (function () {
   }
   function drawEdit() {
     var L = window.GS_LIVE, el = pane('edit'), on = X.sections(), has = function (f) { return !f[1] || on.indexOf(f[1]) !== -1; };
-    if (!S.canEdit) { el.innerHTML = '<div class="gs-card hc-pad"><b>We make the changes for you</b><p class="gs-hp">Editing your guide yourself comes with Guide + Kept Current and Open. On the Guide plan, send us a change request and we\'ll do it.</p><button type="button" class="gs-btn" data-hc="ask">Request a change</button></div>'; return; }
+    if (!S.canEdit) { el.innerHTML = '<div class="gs-card hc-pad"><b>We make the changes for you</b><p class="gs-hp">Editing your guide yourself comes with Premier. On your plan, send us a change request and we\'ll do it: up to 2 a month with Live, $25 each with Essential.</p><button type="button" class="gs-btn" data-hc="ask">Request a change</button></div>'; return; }
     if (!L || !L.data) { el.innerHTML = '<div class="gs-card hc-pad"><p class="gs-hp">This guide has no saved answers to edit yet. Send us a message under Support and we\'ll set it up.</p></div>'; return; }
     var locked = !!document.getElementById('guide-locked'), stale = L.open && L.live && L.live.locked && L.live.locked.rev > (+L.data.hostRev || 0) && !L.priv;
     var priv = !locked ? '<p class="gs-hp">Your guide has no house PIN, so Wi-Fi and check-in details aren\'t edited here. Ask us to add a PIN.</p>'

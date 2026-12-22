@@ -339,7 +339,7 @@
     if (d.eventPicks && d.eventPicks.length) cfg.eventPicks = d.eventPicks;
     if (d.hideEventTypes) cfg.hideEventTypes = d.hideEventTypes;
     // Signature look (one-time add-on; included in Open). One-time guides keep the season they were first built in;
-    // Kept Current and Open guides change with the seasons on their own.
+    // Live and Premier guides change with the seasons on their own.
     if (d.signature || cfg.plan === 'open') {
       cfg.signature = !!d.signature;
       if (d.sample) delete d.sigSeason;   // the sales sample follows the seasons

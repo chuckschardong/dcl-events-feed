@@ -177,9 +177,10 @@
     j = demoFill(j || {}, ctx.today); var out = ctx.out, ms = months(j), nowK = ctx.today.slice(0, 7), lf = lastFull(j, ctx.today), acts = actions(j, out, ctx), h = '', sel = 'phones';
     var act = function (a) { return '<li><b>' + esc(a.t) + '</b><span>' + esc(a.why) + '</span><button type="button" class="gs-btn2" ' + (a.week ? 'data-gi-week="' + a.week + '"' : 'data-hc-tab="' + a.tab + '"') + '>' + esc(a.b) + '</button></li>'; };
     h += (j.demo ? '<p class="ins-demo">Demo guest numbers, not real guests. Dates and events below are real.</p>' : '');
-    h += '<section class="gs-card gi-c"><h2 class="gs-h2">What to do this month</h2>' + (acts.length ? '<ol class="gi-act">' + acts.map(act).join('') + '</ol>' : '<p class="gs-hp">Nothing stands out yet. Check back once more guests have used the guide.</p>') + '</section>';
+    if (ctx.full) h += '<section class="gs-card gi-c gi-prem"><h2 class="gs-h2">What to do this month</h2>' + (acts.length ? '<ol class="gi-act">' + acts.map(act).join('') + '</ol>' : '<p class="gs-hp">Nothing stands out yet. Check back once more guests have used the guide.</p>') + '</section>';
     // next 90 days
-    h += '<section class="gs-card gi-c" id="giAhead"><h2 class="gs-h2">Your next 90 days</h2>';
+    if (ctx.full) {
+    h += '<section class="gs-card gi-c gi-prem" id="giAhead"><h2 class="gs-h2">Your next 90 days</h2>';
     if (!out) h += '<p class="gs-hp">Couldn\'t load the events calendar. Reload the page to try again.</p>';
     else {
       h += '<p class="gs-hp">Good reasons to visit, week by week. Got open nights? Tap the week for text you can paste into a post, a message or your listing.</p><div class="gi-wks">'
@@ -192,6 +193,7 @@
         + '<p class="gs-hp"><small>From our events calendar, updated daily. Later weeks fill in as events are announced. Organizers can change dates, so check before you promise one.</small></p>';
     }
     h += '</section>';
+    }
     // trends
     h += '<section class="gs-card gi-c"><h2 class="gs-h2">Trends</h2>';
     if (!ms.length) h += '<p class="gs-hp">No guest numbers yet. They appear here after guests start using the guide (updated every Monday).</p>';
@@ -218,7 +220,8 @@
       }
       h += '<p class="gs-hp"><small>No names or contact details are ever collected. A family with several phones counts each phone. "Called" and "Directions" are taps on those buttons in the guide.</small></p></section>';
     }
-    if (out) { var em = email(j, out, ctx); h += '<section class="gs-card gi-c"><h2 class="gs-h2">Your monthly email</h2><p class="gs-hp">We send you a short version on the first of each month, so you don\'t have to remember to look here.</p><details class="gi-tbl"><summary>' + (j.demo ? 'See a sample' : 'See what it says today') + '</summary><p class="gi-sub"><b>Subject:</b> ' + esc(em.subject) + '</p><pre class="gi-mail">' + esc(em.text) + '</pre></details></section>'; }
+    if (!ctx.full) h += '<section class="gs-card gi-c"><h2 class="gs-h2">With Premier</h2><p class="gs-hp">You\'d also see what to do each month and your next 90 days, with text to post for open nights, plus a short email on the first of each month. Ask us under Support.</p></section>';
+    if (out && ctx.full) { var em = email(j, out, ctx); h += '<section class="gs-card gi-c gi-prem"><h2 class="gs-h2">Your monthly email</h2><p class="gs-hp">We send you a short version on the first of each month, so you don\'t have to remember to look here.</p><details class="gi-tbl"><summary>' + (j.demo ? 'See a sample' : 'See what it says today') + '</summary><p class="gi-sub"><b>Subject:</b> ' + esc(em.subject) + '</p><pre class="gi-mail">' + esc(em.text) + '</pre></details></section>'; }
     box.innerHTML = '<div class="gs-ins gi">' + h + '</div>';
     var root_ = box.firstChild, tip = root_.querySelector('.gi-tip');
     var show_ = function (e) { var r = e.target.closest && e.target.closest('.gi-hit'); if (!tip) return; if (!r) { tip.hidden = true; return; } tip.textContent = r.getAttribute('data-tip'); tip.hidden = false; var a = r.getBoundingClientRect(), b = tip.parentNode.getBoundingClientRect(); tip.style.left = Math.max(60, Math.min(b.width - 60, a.left - b.left + a.width / 2)) + 'px'; };

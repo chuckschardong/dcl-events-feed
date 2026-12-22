@@ -14,11 +14,11 @@
 /* ---------- 1. Shared sections, added to the guide's page before the engine runs ---------- */
 (function(){
   var SYS = {
-  "thisweek": "<!-- ============ PERK: This week at the lake (Kept Current and Open plans) ============ -->\n<section id=\"thisweek\" data-section=\"thisweek\" data-label=\"This week\" data-perk=\"kept\">\n  <div class=\"wrap\">\n    <h2>This week at the lake</h2>\n    <p class=\"lead\">The forecast for your stay and what's happening around Deep Creek, updated every day. Pick a view, a time, or one of our quick picks.</p>\n    <p class=\"tw-perk\" id=\"twPerk\" hidden>Included with the <b>Kept Current</b> and <b>Open</b> plans.</p>\n    <div class=\"card\">\n      <div class=\"tw-fc\" id=\"twFc\"><p class=\"tw-muted\">Loading the forecast…</p></div>\n      <div id=\"twRoad\"></div>\n    </div>\n    <div class=\"tw-sky\" id=\"twSky\" hidden></div>\n    <div class=\"card tw-evbox\">\n      <div class=\"tw-bar\">\n        <div class=\"tw-views\" role=\"group\" aria-label=\"Choose a view\">\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"list\" aria-pressed=\"true\">☰ List</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"calendar\" aria-pressed=\"false\">📅 Calendar</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"panes\" aria-pressed=\"false\">▤ Panes</button>\n        </div>\n        <div class=\"tw-ranges\" id=\"twRanges\" role=\"group\" aria-label=\"When\">\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"today\" aria-pressed=\"false\">Today</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"weekend\" aria-pressed=\"false\">This weekend</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"week\" aria-pressed=\"true\">Next 7 days</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"month\" aria-pressed=\"false\">Next 30 days</button>\n        </div>\n        <div class=\"tw-picks\" id=\"twPicks\" role=\"group\" aria-label=\"Quick picks\"></div>\n        <div class=\"tw-row\">\n          <select id=\"twCat\" aria-label=\"Category\"><option value=\"\">All categories</option></select>\n          <input type=\"search\" id=\"twQ\" placeholder=\"Search events…\" aria-label=\"Search events\">\n        </div>\n        <div class=\"tw-count\" id=\"twCount\"></div>\n      </div>\n      <div id=\"twEvents\" aria-live=\"polite\"><p class=\"tw-muted\">Loading this week's events…</p></div>\n    </div>\n    <dialog class=\"tw-dlg\" id=\"twDlg\" aria-label=\"Event details\"><button type=\"button\" class=\"tw-x\" data-close aria-label=\"Close\">×</button><div id=\"twDlgBody\"></div></dialog>\n    \n  </div>\n</section>\n",
+  "thisweek": "<!-- ============ PERK: This week at the lake (Live and Premier plans) ============ -->\n<section id=\"thisweek\" data-section=\"thisweek\" data-label=\"This week\" data-perk=\"kept\">\n  <div class=\"wrap\">\n    <h2>This week at the lake</h2>\n    <p class=\"lead\">The forecast for your stay and what's happening around Deep Creek, updated every day. Pick a view, a time, or one of our quick picks.</p>\n    <p class=\"tw-perk\" id=\"twPerk\" hidden>Included with the <b>Live</b> and <b>Premier</b> plans.</p>\n    <div class=\"card\">\n      <div class=\"tw-fc\" id=\"twFc\"><p class=\"tw-muted\">Loading the forecast…</p></div>\n      <div id=\"twRoad\"></div>\n    </div>\n    <div class=\"tw-sky\" id=\"twSky\" hidden></div>\n    <div class=\"card tw-evbox\">\n      <div class=\"tw-bar\">\n        <div class=\"tw-views\" role=\"group\" aria-label=\"Choose a view\">\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"list\" aria-pressed=\"true\">☰ List</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"calendar\" aria-pressed=\"false\">📅 Calendar</button>\n          <button type=\"button\" class=\"tw-chip\" data-tv=\"panes\" aria-pressed=\"false\">▤ Panes</button>\n        </div>\n        <div class=\"tw-ranges\" id=\"twRanges\" role=\"group\" aria-label=\"When\">\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"today\" aria-pressed=\"false\">Today</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"weekend\" aria-pressed=\"false\">This weekend</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"week\" aria-pressed=\"true\">Next 7 days</button>\n          <button type=\"button\" class=\"tw-chip\" data-tr=\"month\" aria-pressed=\"false\">Next 30 days</button>\n        </div>\n        <div class=\"tw-picks\" id=\"twPicks\" role=\"group\" aria-label=\"Quick picks\"></div>\n        <div class=\"tw-row\">\n          <select id=\"twCat\" aria-label=\"Category\"><option value=\"\">All categories</option></select>\n          <input type=\"search\" id=\"twQ\" placeholder=\"Search events…\" aria-label=\"Search events\">\n        </div>\n        <div class=\"tw-count\" id=\"twCount\"></div>\n      </div>\n      <div id=\"twEvents\" aria-live=\"polite\"><p class=\"tw-muted\">Loading this week's events…</p></div>\n    </div>\n    <dialog class=\"tw-dlg\" id=\"twDlg\" aria-label=\"Event details\"><button type=\"button\" class=\"tw-x\" data-close aria-label=\"Close\">×</button><div id=\"twDlgBody\"></div></dialog>\n    \n  </div>\n</section>\n",
   "planner": "<!-- ============ ADD-ON: Trip planner ============ -->\n<section id=\"planner\" data-section=\"planner\" data-label=\"Trip planner\">\n  <div class=\"wrap\">\n    <h2>Plan your days</h2>\n    <p class=\"lead\">Pick your kind of trip and how many days. Each plan uses real local businesses, with the drive time from the cabin and one tap to call, visit the website or get directions.</p>\n    <div class=\"card\">\n      <div class=\"tp-label\" id=\"tpTypeLbl\">Your trip</div>\n      <div class=\"tp-chips\" id=\"tpTypes\" role=\"group\" aria-labelledby=\"tpTypeLbl\"></div>\n      <div class=\"tp-label\" id=\"tpDaysLbl\">How many days?</div>\n      <div class=\"tp-chips\" id=\"tpDays\" role=\"group\" aria-labelledby=\"tpDaysLbl\"></div>\n    </div>\n    <!-- Trip Concierge: host add-on (PRICING.concierge per month, up to 4 custom plans a month; included in Open). Free for guests. -->\n    <div class=\"card tc\" id=\"tcCard\" hidden>\n      <p class=\"tw-perk\" id=\"tcPerk\" hidden>Trip Concierge add-on for hosts: <b>+$29/month</b>, up to 4 custom plans a month (included in <b>Open</b>). Free for your guests.</p>\n      <div class=\"tc-head\"><span class=\"e\" aria-hidden=\"true\">✨</span><div><b>Want a plan made just for you?</b><small>Free for guests of this home. Tell us about your trip and our local trip concierge will email you a day-by-day plan built from real Deep Creek places.</small></div></div>\n      <button type=\"button\" class=\"tc-open\" id=\"tcOpen\" aria-expanded=\"false\" aria-controls=\"tcForm\">Request my custom plan</button>\n      <form class=\"tc-form\" id=\"tcForm\" name=\"concierge-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\" hidden>\n        <input type=\"hidden\" name=\"form-name\" value=\"concierge-request\">\n        <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n        <input type=\"hidden\" name=\"guide\" id=\"tcGuide\">\n        <input type=\"hidden\" name=\"guide_url\" id=\"tcGuideUrl\">\n        <input type=\"hidden\" name=\"interests\" id=\"tcInterests\">\n        <div class=\"tc-grid\">\n          <label>Your name<input name=\"name\" id=\"tcName\" autocomplete=\"name\" required></label>\n          <label>Email<input name=\"email\" id=\"tcEmail\" type=\"email\" autocomplete=\"email\" required></label>\n          <label>Arriving<input name=\"arrival\" id=\"tcArrive\" type=\"date\"></label>\n          <label>Nights<select name=\"nights\"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option></select></label>\n        </div>\n        <label>Who's coming?<input name=\"group\" placeholder=\"e.g. 2 adults, kids 6 and 9, one dog\"></label>\n        <fieldset class=\"tc-int\"><legend>What sounds fun?</legend>\n          <label><input type=\"checkbox\" value=\"Outdoors &amp; hiking\"> 🌲 Outdoors &amp; hiking</label>\n          <label><input type=\"checkbox\" value=\"On the water\"> 🚤 On the water</label>\n          <label><input type=\"checkbox\" value=\"Skiing &amp; snow\"> ⛷️ Skiing &amp; snow</label>\n          <label><input type=\"checkbox\" value=\"Kids' activities\"> 👨‍👩‍👧 Kids' activities</label>\n          <label><input type=\"checkbox\" value=\"Food &amp; drink\"> 🍽️ Food &amp; drink</label>\n          <label><input type=\"checkbox\" value=\"Live music &amp; nightlife\"> 🎵 Live music &amp; nightlife</label>\n          <label><input type=\"checkbox\" value=\"Shopping &amp; local makers\"> 🛍️ Shopping &amp; makers</label>\n          <label><input type=\"checkbox\" value=\"Rainy-day ideas\"> 🌧️ Rainy-day ideas</label>\n        </fieldset>\n        <label>Anything else we should know?<textarea name=\"notes\" rows=\"3\" placeholder=\"Celebrating something? Mobility needs? Must-dos or don't-want-tos?\"></textarea></label>\n        <p class=\"tc-note\">Please ask at least 3 days before you arrive. We'll email your plan, usually within 1–2 days. We only use your details for this plan.</p>\n        <button type=\"submit\" class=\"tc-send\" id=\"tcSend\">Send my request</button>\n        <div id=\"tcMsg\" role=\"status\" aria-live=\"polite\"></div>\n      </form>\n    </div>\n\n    <div class=\"callout gold\"><b>Please call ahead.</b> Hours, menus and seasonal openings change, sometimes without notice. Use the phone number or website on each stop to confirm before you go.</div>\n    <div class=\"tw-hint\" id=\"tpHint\" hidden></div>\n    <div id=\"tpOut\" aria-live=\"polite\"></div>\n  </div>\n</section>\n",
   "local": "<!-- ============ BASE: Explore Deep Creek (native directory, ROADMAP ME1 2026-12-15) ============ -->\n<section id=\"local\" data-section=\"local\" data-label=\"Local guide\">\n  <div class=\"wrap\">\n    <h2>Explore Deep Creek</h2>\n    <p class=\"lead\">Restaurants, things to do and services around the lake, closest to the house first. Updated every day.</p>\n    <div id=\"dirBox\" hidden>\n      <div class=\"dir-cats\" role=\"group\" aria-label=\"Category\">\n        <button type=\"button\" data-dir-cat=\"dining\" aria-pressed=\"true\"><span class=\"e\">🍽️</span>Restaurants</button>\n        <button type=\"button\" data-dir-cat=\"activities\" aria-pressed=\"false\"><span class=\"e\">🛶</span>Things to do</button>\n        <button type=\"button\" data-dir-cat=\"sights\" aria-pressed=\"false\"><span class=\"e\">🌲</span>Parks &amp; sights</button>\n        <button type=\"button\" data-dir-cat=\"services\" aria-pressed=\"false\"><span class=\"e\">🛒</span>Services</button>\n      </div>\n      <div class=\"dir-tools\"><input type=\"search\" id=\"dirQ\" placeholder=\"Search by name or kind (pizza, kayak, grocery…)\" aria-label=\"Search this category\"><div class=\"dir-chips\" id=\"dirChips\" role=\"group\" aria-label=\"Filters\"></div></div>\n      <p class=\"dir-count\" id=\"dirCount\" aria-live=\"polite\"></p>\n      <div class=\"dir-list\" id=\"dirList\"></div>\n      <button type=\"button\" class=\"dir-more-btn\" id=\"dirMore\" hidden>Show more</button>\n    </div>\n    <div class=\"local\" id=\"dirFallback\">\n      <a href=\"https://deepcreeklake-tourism.netlify.app/restaurants.html\"><span class=\"e\">🍽️</span>Restaurants<small>With map</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html\"><span class=\"e\">🛶</span>Activities<small>By season</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html?list=sights\"><span class=\"e\">🌲</span>Parks &amp; sights<small>Swallow Falls &amp; more</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/services.html\"><span class=\"e\">🛒</span>Services<small>Groceries, gear, firewood</small></a>\n    </div>\n    <p class=\"dir-site\"><a id=\"dirSite\" href=\"https://deepcreeklake-tourism.netlify.app/restaurants.html\" target=\"_blank\" rel=\"noopener\">See everything, with the map, on DCL Tourism ↗</a></p>\n  </div>\n</section>\n",
   "footer": "<footer>\n  <div class=\"wrap\">\n    <button class=\"printbtn\" type=\"button\" onclick=\"window.print()\">Print this guide</button>\n    <p style=\"margin-top:18px;opacity:.7;max-width:520px;margin-left:auto;margin-right:auto\">Local business details change. Please confirm hours and availability before you go. For lock or gate codes, check your booking messages.</p>\n    <p style=\"opacity:.7\" data-sample-only hidden>Sample guide · Details shown for demonstration</p>\n  </div>\n</footer>\n",
-  "cfg": "<!-- ============ CONFIGURATOR ============ -->\n<button class=\"cfg-fab\" id=\"cfgOpen\" type=\"button\" hidden>🎨 Customize this guide <span class=\"tot\" id=\"fabTotal\"></span></button>\n<div class=\"cfg-scrim\" id=\"cfgScrim\"></div>\n<aside class=\"cfg-panel\" id=\"cfgPanel\" aria-label=\"Customize this guide\">\n  <div class=\"cfg-head\">\n    <div><h2>Build your guide</h2><p>Pick a look and the sections your rental needs.</p></div>\n    <button class=\"cfg-x\" id=\"cfgClose\" type=\"button\" aria-label=\"Close\">×</button>\n  </div>\n  <div class=\"cfg-body\">\n   <div id=\"cfgReq\">\n    <form class=\"rq\" id=\"rqForm\" name=\"guide-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\">\n      <input type=\"hidden\" name=\"form-name\" value=\"guide-request\">\n      <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n      <h3 style=\"margin-top:12px\">Request this guide</h3>\n      <p style=\"margin:0;color:#4b5563;font-size:14px\">Send your setup and we'll reply within 1–2 business days to confirm details and next steps. No payment yet.</p>\n      <label for=\"rqName\">Your name</label>\n      <input id=\"rqName\" name=\"name\" autocomplete=\"name\" required>\n      <label for=\"rqEmail\">Email</label>\n      <input id=\"rqEmail\" name=\"email\" type=\"email\" autocomplete=\"email\" required>\n      <label for=\"rqPhone\">Phone <small>(optional)</small></label>\n      <input id=\"rqPhone\" name=\"phone\" type=\"tel\" autocomplete=\"tel\">\n      <label for=\"rqRental\">Rental name or area</label>\n      <input id=\"rqRental\" name=\"rental\" placeholder=\"e.g. Lakeview Chalet, McHenry\">\n      <label for=\"rqCount\">How many rentals?</label>\n      <select id=\"rqCount\" name=\"rental_count\"><option>1</option><option>2–3</option><option>4–10</option><option>More than 10</option></select>\n      <label for=\"rqNotes\">Anything else? <small>(optional)</small></label>\n      <textarea id=\"rqNotes\" name=\"notes\" placeholder=\"Timing, questions, special features…\"></textarea>\n      <input type=\"hidden\" name=\"setup\" id=\"rqSetup\">\n      <input type=\"hidden\" name=\"theme\" id=\"rqTheme\">\n      <input type=\"hidden\" name=\"sections\" id=\"rqSections\">\n      <input type=\"hidden\" name=\"plan\" id=\"rqPlan\">\n      <input type=\"hidden\" name=\"guest_insights\" id=\"rqIns\">\n      <input type=\"hidden\" name=\"trip_concierge\" id=\"rqCon\">\n      <input type=\"hidden\" name=\"monthly\" id=\"rqMonthly\">\n      <input type=\"hidden\" name=\"estimate\" id=\"rqEstimate\">\n      <input type=\"hidden\" name=\"config_link\" id=\"rqLink\">\n      <div class=\"rq-sum\" id=\"rqSum\"></div>\n      <div class=\"cfg-actions\" style=\"margin-top:14px\"><button class=\"pri\" type=\"submit\" id=\"rqSend\">Send request</button></div>\n      <p class=\"cfg-note\">By sending, you agree to our <a href=\"/terms.html\">Terms</a> and <a href=\"/privacy.html\">Privacy Policy</a>.</p>\n      <div id=\"rqMsg\" role=\"status\" aria-live=\"polite\"></div>\n      <button type=\"button\" class=\"rq-back\" id=\"rqBack\">← Back to customizing</button>\n    </form>\n   </div>\n   <div id=\"cfgBuild\">\n    <div class=\"cfg-opennote\" id=\"cfgOpenNote\" hidden><b>Open plan:</b> every section, the Trip planner and every theme are included. Pick what you want guests to see.</div>\n    <h3>Theme</h3>\n    <div class=\"cfg-themes\" id=\"cfgThemes\"></div>\n    <h3>Sections</h3>\n    <div id=\"cfgSections\"></div>\n    <h3>Plan</h3>\n    <div id=\"cfgPlans\" role=\"radiogroup\" aria-label=\"Plan\"></div>\n    <h3>Extras</h3>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgConLbl\"><input type=\"checkbox\" id=\"cfgConBox\"><div class=\"t\"><b>Trip Concierge <span class=\"badge add\" id=\"conBadge\"></span></b><small>Your guests request a custom day-by-day plan from the guide; we build it from real local places and email it to them. Up to 4 plans a month. Free for guests.</small></div></label>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgInsLbl\"><input type=\"checkbox\" id=\"cfgInsBox\"><div class=\"t\"><b>Guest Insights <span class=\"badge add\" id=\"insBadge\"></span></b><small>See what your guests use in your private Host corner, updated every week: guide opens, the sections they read, trip styles they pick, and the places they save and call. Counts only, no personal data.</small></div></label>\n   </div>\n  </div>\n  <div class=\"cfg-foot\">\n    <div id=\"cfgLines\"></div>\n    <div class=\"cfg-total\"><span>One-time setup</span><span id=\"cfgTotal\"></span></div>\n    <div class=\"cfg-total cfg-mo\" id=\"cfgMonthly\" hidden><span id=\"cfgMoLbl\">Monthly</span><span id=\"cfgMoAmt\"></span></div>\n    <div class=\"cfg-actions\">\n      <button class=\"sec\" id=\"cfgShare\" type=\"button\">Copy link</button>\n      <button class=\"pri\" id=\"cfgSummary\" type=\"button\">Request this guide</button>\n    </div>\n    <div class=\"cfg-note\">Setup includes QR code fridge card &amp; print version.</div>\n  </div>\n</aside>\n",
+  "cfg": "<!-- ============ CONFIGURATOR ============ -->\n<button class=\"cfg-fab\" id=\"cfgOpen\" type=\"button\" hidden>🎨 Customize this guide <span class=\"tot\" id=\"fabTotal\"></span></button>\n<div class=\"cfg-scrim\" id=\"cfgScrim\"></div>\n<aside class=\"cfg-panel\" id=\"cfgPanel\" aria-label=\"Customize this guide\">\n  <div class=\"cfg-head\">\n    <div><h2>Build your guide</h2><p>Pick a look and the sections your rental needs.</p></div>\n    <button class=\"cfg-x\" id=\"cfgClose\" type=\"button\" aria-label=\"Close\">×</button>\n  </div>\n  <div class=\"cfg-body\">\n   <div id=\"cfgReq\">\n    <form class=\"rq\" id=\"rqForm\" name=\"guide-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\">\n      <input type=\"hidden\" name=\"form-name\" value=\"guide-request\">\n      <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n      <h3 style=\"margin-top:12px\">Request this guide</h3>\n      <p style=\"margin:0;color:#4b5563;font-size:14px\">Send your setup and we'll reply within 1–2 business days to confirm details and next steps. No payment yet.</p>\n      <label for=\"rqName\">Your name</label>\n      <input id=\"rqName\" name=\"name\" autocomplete=\"name\" required>\n      <label for=\"rqEmail\">Email</label>\n      <input id=\"rqEmail\" name=\"email\" type=\"email\" autocomplete=\"email\" required>\n      <label for=\"rqPhone\">Phone <small>(optional)</small></label>\n      <input id=\"rqPhone\" name=\"phone\" type=\"tel\" autocomplete=\"tel\">\n      <label for=\"rqRental\">Rental name or area</label>\n      <input id=\"rqRental\" name=\"rental\" placeholder=\"e.g. Lakeview Chalet, McHenry\">\n      <label for=\"rqCount\">How many rentals?</label>\n      <select id=\"rqCount\" name=\"rental_count\"><option>1</option><option>2–3</option><option>4–10</option><option>More than 10</option></select>\n      <label for=\"rqNotes\">Anything else? <small>(optional)</small></label>\n      <textarea id=\"rqNotes\" name=\"notes\" placeholder=\"Timing, questions, special features…\"></textarea>\n      <input type=\"hidden\" name=\"setup\" id=\"rqSetup\">\n      <input type=\"hidden\" name=\"theme\" id=\"rqTheme\">\n      <input type=\"hidden\" name=\"sections\" id=\"rqSections\">\n      <input type=\"hidden\" name=\"plan\" id=\"rqPlan\">\n      <input type=\"hidden\" name=\"guest_insights\" id=\"rqIns\">\n      <input type=\"hidden\" name=\"trip_concierge\" id=\"rqCon\">\n      <input type=\"hidden\" name=\"monthly\" id=\"rqMonthly\">\n      <input type=\"hidden\" name=\"estimate\" id=\"rqEstimate\">\n      <input type=\"hidden\" name=\"config_link\" id=\"rqLink\">\n      <div class=\"rq-sum\" id=\"rqSum\"></div>\n      <div class=\"cfg-actions\" style=\"margin-top:14px\"><button class=\"pri\" type=\"submit\" id=\"rqSend\">Send request</button></div>\n      <p class=\"cfg-note\">By sending, you agree to our <a href=\"/terms.html\">Terms</a> and <a href=\"/privacy.html\">Privacy Policy</a>.</p>\n      <div id=\"rqMsg\" role=\"status\" aria-live=\"polite\"></div>\n      <button type=\"button\" class=\"rq-back\" id=\"rqBack\">← Back to customizing</button>\n    </form>\n   </div>\n   <div id=\"cfgBuild\">\n    <div class=\"cfg-opennote\" id=\"cfgOpenNote\" hidden><b>Premier:</b> every section, the Trip planner and every theme are included. Pick what you want guests to see.</div>\n    <h3>Plan</h3>\n    <div id=\"cfgPlans\" role=\"radiogroup\" aria-label=\"Plan\"></div>\n    <h3>Theme</h3>\n    <div class=\"cfg-themes\" id=\"cfgThemes\"></div>\n    <h3>Sections</h3>\n    <div id=\"cfgSections\"></div>\n    <h3>Extras</h3>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgConLbl\"><input type=\"checkbox\" id=\"cfgConBox\"><div class=\"t\"><b>Trip Concierge <span class=\"badge add\" id=\"conBadge\"></span></b><small>Your guests request a custom day-by-day plan from the guide; we build it from real local places and email it to them. Up to 4 plans a month. Free for guests.</small></div></label>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgInsLbl\"><input type=\"checkbox\" id=\"cfgInsBox\"><div class=\"t\"><b>Guest Insights <span class=\"badge add\" id=\"insBadge\"></span></b><small>See what your guests use in your private Host corner, updated every week: guide opens, the sections they read, trip styles they pick, and the places they save and call. Counts only, no personal data.</small></div></label>\n   </div>\n  </div>\n  <div class=\"cfg-foot\">\n    <div id=\"cfgLines\"></div>\n    <div class=\"cfg-total\"><span>One-time setup</span><span id=\"cfgTotal\"></span></div>\n    <div class=\"cfg-total cfg-mo\" id=\"cfgMonthly\" hidden><span id=\"cfgMoLbl\">Monthly</span><span id=\"cfgMoAmt\"></span></div>\n    <div class=\"cfg-actions\">\n      <button class=\"sec\" id=\"cfgShare\" type=\"button\">Copy link</button>\n      <button class=\"pri\" id=\"cfgSummary\" type=\"button\">Request this guide</button>\n    </div>\n    <div class=\"cfg-note\">Setup includes QR code fridge card &amp; print version.</div>\n  </div>\n</aside>\n",
   "nav": "<nav class=\"chips\" aria-label=\"Guide sections\"><div class=\"wrap\" id=\"navchips\"></div></nav>"
 };
   function frag(html){ var t = document.createElement('template'); t.innerHTML = html.trim(); return t.content; }
@@ -88,12 +88,14 @@ function gsPlatformSafe(){ return GS_SRC !== 'direct'; }
 var GS_ENGINE_BASE = (function(){ var s = document.currentScript && document.currentScript.src || ''; return s ? s.replace(/guide\.js(\?.*)?$/, '') : 'https://deepcreeklake-tourism.netlify.app/guides/engine/'; })();
 document.documentElement.setAttribute('data-gs-src', GS_SRC);
 
-var PRICING = { base: 199, addonSection: 29, signature: 69, keptCurrent: 19, openSetup: 449, openMonthly: 29, insights: 9, concierge: 29 };
+// Plan ids stay guide / kept / open in every saved guide, link and report. Hosts see Essential, Live and Premier (Chuck, Dec 22).
+// Live's setup includes any liveAddons add-on sections (the dearest ones picked).
+var PRICING = { base: 199, liveSetup: 299, liveAddons: 2, addonSection: 29, signature: 69, keptCurrent: 19, openSetup: 449, openMonthly: 29, insights: 9 };
 
 var PLANS = [
-  { id:'guide', name:'Guide',                desc:'We build it; later changes are $25 each.' },
-  { id:'kept',  name:'Guide + Kept Current', desc:'We keep it current: seasonal info, closures, new businesses, up to 2 changes a month. Makes the guide live every day: This Week at the Lake (events and the forecast for the guest\'s stay), today\'s specials, the daily Today at the lake reel, and Tonight\'s Sky: an interactive planetarium named after your house, with a guided tour and stargazing forecast.' },
-  { id:'open',  name:'Open',                 desc:'Everything included and fully customized. Unlimited changes: request any change and we apply it, usually within 1 business day. This Week at the Lake, Tonight\'s Sky planetarium, Trip Concierge and Guest Insights included.' }
+  { id:'guide', name:'Essential', trail:'Basecamp',  desc:'Everything about your house, built once, with the local directory beside it. Later changes are $25 each.' },
+  { id:'kept',  name:'Live',      trail:'Trailhead', desc:'A guide that\'s new every morning: this week\'s events, the forecast for your guest\'s stay, today\'s specials and the daily lake reel. We keep your house info current too, up to 2 changes a month. Setup includes any 2 add-on sections.' },
+  { id:'open',  name:'Premier',   trail:'Summit',    desc:'Everything, plus help filling open nights. Every section, the Signature look, a planetarium named after your house and Trip Concierge for your guests. For you: your next 90 days, Guest Insights, a monthly email and listing text. Edit it yourself any time, or ask us: unlimited changes, usually within 1 business day.' }
 ];
 
 var THEMES = [
@@ -134,7 +136,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   theme: 'lakeside',
   plan: 'guide',          // 'guide' | 'kept' | 'open'
   insights: false,
-  concierge: false,       // Trip Concierge add-on (host pays monthly; included in Open)
+  concierge: false,       // no longer sold on its own: Trip Concierge comes with Premier only (Chuck, Dec 22)
   signature: false,       // Signature look add-on (one-time; included in Open). sigSeason: one-time guides keep this season's art
   // crest: { est: '2016', place: 'Deep Creek Lake' }   (optional words around the Signature crest)
   hub: 'https://deepcreeklake-tourism.netlify.app/data/listings.json',  // public hub feed (null = local content only)
@@ -163,7 +165,6 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (qp === '1') qp = 'kept';
     if (qp && PLANS.some(function(x){return x.id===qp;})) state.plan = qp;
     if (q.get('ins') === '1') state.insights = true;
-    if (q.get('con') === '1') state.concierge = true;
     if (q.get('season')) SG_PREVIEW_Q = q.get('season');
     if (q.get('sig') === '1') state.signature = true; else if (q.get('sig') === '0') state.signature = false;
     if (q.get('demo') === '0') showCfg = false;
@@ -182,11 +183,13 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var insOn = open || state.insights;
     var planMo = open ? PRICING.openMonthly : (state.plan === 'kept' ? PRICING.keptCurrent : 0);
     var insMo = (!open && state.insights) ? PRICING.insights : 0;
-    var conOn = open || state.concierge, conMo = (!open && state.concierge) ? PRICING.concierge : 0;
-    var plan = PLANS.filter(function(x){return x.id===state.plan;})[0];
-    return { theme:t, adds:adds, sigCost:sigCost, sigOn:sigOn, addCost:addCost, open:open, plan:plan, insOn:insOn,
+    var conOn = open, conMo = 0;   // Trip Concierge: Premier only
+    var plan = PLANS.filter(function(x){return x.id===state.plan;})[0], live = state.plan === 'kept';
+    var free = live ? adds.map(function(x){ return x.price || PRICING.addonSection; }).sort(function(a, b){ return b - a; }).slice(0, PRICING.liveAddons) : [];
+    var base = live ? PRICING.liveSetup : PRICING.base; addCost -= free.reduce(function(t, x){ return t + x; }, 0);
+    return { base:base, live:live, free:free.length, theme:t, adds:adds, sigCost:sigCost, sigOn:sigOn, addCost:addCost, open:open, plan:plan, insOn:insOn,
              planMo:planMo, insMo:insMo, conOn:conOn, conMo:conMo, monthly: planMo + insMo + conMo,
-             total: open ? PRICING.openSetup : PRICING.base + addCost + sigCost };
+             total: open ? PRICING.openSetup : base + addCost + sigCost };
   }
 
   /* DM2 demo controls (Dec 21). Each change is saved, then the page reloads with the panel open, so every part of
@@ -262,10 +265,18 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     d.addEventListener('click', function(e){ var x = e.target.closest('[data-demo]'); if (x && x.getAttribute('aria-pressed') !== 'true') demoSet(x.dataset.demo, x.dataset.v); });
   }
 
-  /* Option 1 (Chuck, Dec 21): "live today" is what Kept Current and Open pay for. On the basic Guide plan there is no
+  /* Option 1 (Chuck, Dec 21): "live today" is what Live and Premier pay for. On Essential there is no
      This Week at the Lake (events, stay forecast, night sky, planetarium, slopes), no live parts on Home, no daily reel and no
      today's specials. The directory with hours, open-now and drive times stays on every plan. */
   function gsLive(){ return state.plan !== 'guide'; }
+  // Premier only (Chuck, Dec 22): the planetarium, editing it yourself, listing text, the next 90 days and the monthly email
+  function gsPremier(){ return state.plan === 'open'; }
+  // One honest line under the price: what Premier would cost instead, over the first year
+  function planNudge(p){
+    if (p.open) return '';
+    var d = PRICING.openSetup + 12 * PRICING.openMonthly - p.total - 12 * p.monthly; if (d > 300) return '';
+    return '<div class="cfg-nudge"><span>' + (d < 0 ? '<b>Premier costs ' + money(-d) + ' less in the first year</b> and includes everything.' : d === 0 ? '<b>Premier costs the same in the first year</b> and includes everything.' : '<b>For ' + money(d) + ' more in the first year,</b> Premier includes everything.') + '</span><button type="button" data-plan-go="open">See Premier</button></div>';
+  }
   function apply(){
     document.body.setAttribute('data-theme', state.theme);
     var nav = $('navchips'); nav.innerHTML = '';
@@ -281,19 +292,21 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var p = price();
     var lines;
     if (p.open) {
-      lines = '<div class="cfg-line"><span>Open plan setup (all sections, Signature look)</span><span>'+money(PRICING.openSetup)+'</span></div>';
+      lines = '<div class="cfg-line"><span>Premier setup (all sections, Signature look)</span><span>'+money(PRICING.openSetup)+'</span></div>';
     } else {
-      lines = '<div class="cfg-line"><span>Base package ('+SECTIONS.filter(function(x){return x.tier==='base';}).length+' core sections)</span><span>'+money(PRICING.base)+'</span></div>';
-      if (p.adds.length) lines += '<div class="cfg-line"><span>'+p.adds.length+' add-on section'+(p.adds.length>1?'s':'')+'</span><span>'+money(p.addCost)+'</span></div>';
+      lines = '<div class="cfg-line"><span>'+p.plan.name+' setup ('+SECTIONS.filter(function(x){return x.tier==='base';}).length+' core sections'+(p.live ? ' + '+PRICING.liveAddons+' add-ons' : '')+')</span><span>'+money(p.base)+'</span></div>';
+      if (p.live && p.free < PRICING.liveAddons) lines += '<div class="cfg-line cfg-left"><span>You can still pick '+(PRICING.liveAddons - p.free)+' add-on section'+(PRICING.liveAddons - p.free > 1 ? 's' : '')+'</span><span>Included</span></div>';
+      var xa = p.adds.length - p.free;
+      if (xa > 0) lines += '<div class="cfg-line"><span>'+xa+(p.live ? ' more' : '')+' add-on section'+(xa>1?'s':'')+'</span><span>'+money(p.addCost)+'</span></div>';
       if (p.sigCost) lines += '<div class="cfg-line"><span>Signature look: '+p.theme.name+'</span><span>'+money(p.sigCost)+'</span></div>';
     }
     if (p.planMo) lines += '<div class="cfg-line"><span>'+p.plan.name+' plan, monthly</span><span>'+money(p.planMo)+'/mo</span></div>';
     if (p.insMo) lines += '<div class="cfg-line"><span>Guest Insights, monthly</span><span>'+money(p.insMo)+'/mo</span></div>';
-    if (p.conMo) lines += '<div class="cfg-line"><span>Trip Concierge, monthly</span><span>'+money(p.conMo)+'/mo</span></div>';
     if (p.open) lines += '<div class="cfg-line"><span>Signature look</span><span>Included</span></div>';
     if (p.open) lines += '<div class="cfg-line"><span>Guest Insights</span><span>Included</span></div>';
     if (p.open) lines += '<div class="cfg-line"><span>Trip Concierge</span><span>Included</span></div>';
-    $('cfgLines').innerHTML = lines;
+    $('cfgLines').innerHTML = lines + planNudge(p);
+    if ($('cfgAddBadge')) $('cfgAddBadge').textContent = p.open ? 'Included' : (p.live ? 'Any ' + PRICING.liveAddons + ' included, then +' : '+') + money(PRICING.addonSection) + ' each' + (p.live ? '' : ' unless marked');
     $('cfgTotal').textContent = money(p.total);
     $('fabTotal').textContent = money(p.total) + (p.monthly ? ' + '+money(p.monthly)+'/mo' : '');
     $('cfgMonthly').hidden = !p.monthly;
@@ -313,11 +326,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       $('sigBadge').className = 'badge ' + (p.open ? 'base' : 'add');
     }
     if ($('cfgConBox')) {
-      $('cfgConBox').checked = p.conOn; $('cfgConBox').disabled = p.open;
-      $('conBadge').textContent = p.open ? 'Included' : '+'+money(PRICING.concierge)+'/mo';
+      $('cfgConBox').checked = p.conOn; $('cfgConBox').disabled = true;
+      $('conBadge').textContent = p.open ? 'Included' : 'Premier only';
       $('conBadge').className = 'badge ' + (p.open ? 'base' : 'add');
     }
-    // Guests see the concierge card only when the host has it (or Open); the sample's Customize panel always shows it
+    // Guests see the concierge card on Premier only
     if ($('tcCard')) {
       $('tcCard').hidden = !p.conOn; $('tcPerk').hidden = true;   // only when bought (or Open)
       tcSafeMode();
@@ -329,25 +342,25 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if ($('cfgOpenNote')) $('cfgOpenNote').hidden = !p.open;
     if ($('twPerk')) $('twPerk').hidden = state.plan !== 'guide';
     // keep URL shareable
-    if (showCfg) try { history.replaceState(null,'', '?theme='+state.theme+'&s='+state.sections.join(',')+'&plan='+state.plan+(state.insights?'&ins=1':'')+(state.concierge?'&con=1':'')+(state.signature?'&sig=1':'')+location.hash); } catch(e){}
+    if (showCfg) try { history.replaceState(null,'', '?theme='+state.theme+'&s='+state.sections.join(',')+'&plan='+state.plan+(state.insights?'&ins=1':'')+(state.signature?'&sig=1':'')+location.hash); } catch(e){}
     updChecklist();
     gsRefresh();
     // A plan change turns today's specials on or off in Explore and on the host's picks: redraw them
-    if (apply._plan !== undefined && apply._plan !== state.plan) { try { if (DIR.cat) dirRender(); mlWirePicks(); } catch (x) {} }
+    if (apply._plan !== undefined && apply._plan !== state.plan) { try { if (DIR.cat) dirRender(); mlWirePicks(); renderSky(); if (GS.area === 'hosts' && $('gsArea')) { $('gsArea').removeAttribute('data-hosts'); gsRenderHosts(); } } catch (x) {} }
     apply._plan = state.plan;
     sgRefresh();
   }
 
   /* ---------- PLAN LABELS (Chuck, Dec 22) ----------
      Sales sample only: colored labels on everything a host pays extra for, so it's clear in a demo what comes with what.
-       Gold  "Add-on"        one-time or monthly extra; all of them come with Open
-       Teal  "Kept Current"  live every day; comes with Kept Current and Open
+       Gold    "Add-on"   one-time or monthly extra; all of them come with Premier
+       Teal    "Live"     live every day; comes with Live and Premier
+       Purple  "Premier"  only with Premier
      Switched on and off in Demo controls; remembered in that browser. Client guides never show them. */
   var PT = { on: (function(){ if (!GS_DEMO.on) return false; try { return localStorage.getItem('dclguide-plan-labels') !== '0'; } catch (x) { return true; } })(), t: 0 };
   function ptTag(kind, price){
-    var live = kind === 'live';
-    var tx = live ? 'Comes with Kept Current and Open' : 'Add-on: ' + price + '. Included with Open';   // the words come from CSS, so they never end up in titles or search
-    return '<span class="pt-tag ' + (live ? 'live' : 'add') + '" role="img" aria-label="' + tx + '" title="' + tx + '" data-l="' + (live ? 'Kept Current' : 'Add-on') + '"></span>';
+    var k = { live: ['live', 'Live', 'Comes with Live and Premier'], prem: ['prem', 'Premier', 'Only with Premier'] }[kind] || ['add', 'Add-on', 'Add-on: ' + price + '. Included with Premier'];
+    return '<span class="pt-tag ' + k[0] + '" role="img" aria-label="' + k[2] + '" title="' + k[2] + '" data-l="' + k[1] + '"></span>';   // the words come from CSS, so they never end up in titles or search
   }
   function ptOf(id){
     if (id === 'thisweek') return ptTag('live');
@@ -357,7 +370,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function ptPut(el, html, where){ if (el && html && !el.querySelector('.pt-tag') && !(where === 'afterend' && el.nextElementSibling && el.nextElementSibling.classList.contains('pt-tag'))) el.insertAdjacentHTML(where || 'beforeend', html); }
   function ptPaint(){
     PT.t = 0; document.documentElement.classList.toggle('pt-on', PT.on); if (!PT.on) return;
-    var all = function(q, f){ document.querySelectorAll(q).forEach(f); }, live = ptTag('live'), add = function(p, mo){ return ptTag('add', money(p) + (mo ? '/mo' : '')); };
+    var all = function(q, f){ document.querySelectorAll(q).forEach(f); }, live = ptTag('live'), prem = ptTag('prem'), add = function(p, mo){ return ptTag('add', money(p) + (mo ? '/mo' : '')); };
     all('.gs-snav .gs-sub a, .gs-tile', function(a){ var h = ptOf((a.getAttribute('href') || '').slice(1)); ptPut(a.classList.contains('gs-tile') ? a.querySelector('.gs-rt b') : a, h); });
     all('main > section[data-section]', function(x){ ptPut(x.querySelector('h2'), ptOf(x.id)); });
     all('.gs-home .gs-hd, #gsHome .gs-hd', function(x){
@@ -366,12 +379,12 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     });
     all('#gsHome .gs-slopes', function(x){ ptPut(x, live); });
     all('[data-dir-chip="special"], .dir-chips [data-dir-chip*="special"]', function(x){ ptPut(x, live); });
-    all('#tcCard .tc-head b, .gs-tile[href="#concierge"] .gs-rt b', function(x){ ptPut(x, add(PRICING.concierge, 1)); });
+    all('#tcCard .tc-head b, .gs-tile[href="#concierge"] .gs-rt b', function(x){ ptPut(x, prem); });
     if (sgOn()) all('.sg-scenecard, #gsHome .sg-hero, .sg-band', function(x){ if (getComputedStyle(x).position === 'static') x.style.position = 'relative'; ptPut(x, add(PRICING.signature).replace('pt-tag ', 'pt-tag pt-over ').replace('data-l="Add-on"', 'data-l="Signature look: add-on"')); });
-    all('#hc-t-edit, #hc-t-text', function(x){ ptPut(x, live); }); all('#hc-t-stats', function(x){ ptPut(x, add(PRICING.insights, 1)); });
+    all('#hc-t-edit, #hc-t-text, .gs-skygo, .gi-prem > h2', function(x){ ptPut(x, prem); }); all('#hc-t-stats', function(x){ ptPut(x, add(PRICING.insights, 1)); });
   }
   function ptSoon(){ if (!GS_DEMO.on || PT.t) return; PT.t = setTimeout(ptPaint, 60); }
-  function ptKey(){ return '<span class="pt-key"><span class="pt-tag add" data-l="Add-on"></span> extra, or included with Open <span class="pt-tag live" data-l="Kept Current"></span> comes with Kept Current and Open. No label: in every guide.</span>'; }
+  function ptKey(){ return '<span class="pt-key"><span class="pt-tag live" data-l="Live"></span> comes with Live and Premier. <span class="pt-tag prem" data-l="Premier"></span> only with Premier. <span class="pt-tag add" data-l="Add-on"></span> extra, or included with Premier. No label: in every guide.</span>'; }
   function ptWire(){
     var d = $('cfgDemo'); if (!d || $('cfgLabels')) return;
     d.insertAdjacentHTML('beforeend', '<label class="cfg-sec cfg-plan" id="cfgLabels"><input type="checkbox"' + (PT.on ? ' checked' : '') + '><div class="t"><b>Show plan labels in the guide</b><small>' + ptKey() + '</small></div></label>');
@@ -386,15 +399,18 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function ptCompare(){
     var el = document.querySelector('#cfgCmp > div'); if (!el || el.innerHTML && ptCompare.plan === state.plan) return; ptCompare.plan = state.plan;
     var Y = '<i class="y" aria-label="Included">✓</i>', N = '<i class="n" aria-label="Not included">–</i>', P = function(p, mo){ return '<i class="p">+' + money(p) + (mo ? '/mo' : '') + '</i>'; };
-    var rows = [['Setup, one time', money(PRICING.base), money(PRICING.base), money(PRICING.openSetup)], ['Monthly', '$0', money(PRICING.keptCurrent), money(PRICING.openMonthly)],
-      [SECTIONS.filter(function(x){ return x.tier === 'base'; }).length + ' core sections, every theme, print and QR card', Y, Y, Y],
-      ['This Week at the Lake: events and forecast', N, Y, Y], ['Today\'s specials', N, Y, Y], ['Daily Today at the lake reel', N, Y, Y], ['Tonight\'s Sky planetarium', N, Y, Y],
-      ['Host corner: guest links and support', Y, Y, Y], ['Edit your guide yourself', N, Y, Y], ['Airbnb and Vrbo listing text', N, Y, Y], ['Changes we make for you', '$25 each', '2 a month', 'Unlimited']]
-      .concat(SECTIONS.filter(function(x){ return x.tier === 'add'; }).map(function(x){ var p = P(x.price || PRICING.addonSection); return [x.name, p, p, Y]; }))
-      .concat([['Signature look', P(PRICING.signature), P(PRICING.signature), Y], ['Guest Insights', P(PRICING.insights, 1), P(PRICING.insights, 1), Y], ['Trip Concierge', P(PRICING.concierge, 1), P(PRICING.concierge, 1), Y]]);
+    var ad = SECTIONS.filter(function(x){ return x.tier === 'add'; }), pl = ad.filter(function(x){ return x.price; })[0], C = function(t){ return '<i class="p">' + t + '</i>'; };
+    // A one-item row is a group heading
+    var rows = [['Setup, one time', money(PRICING.base), money(PRICING.liveSetup), money(PRICING.openSetup)], ['Monthly', '$0', money(PRICING.keptCurrent), money(PRICING.openMonthly)],
+      ['In every guide'], [SECTIONS.filter(function(x){ return x.tier === 'base'; }).length + ' core sections, every theme, print and QR card', Y, Y, Y], ['Guest links and support', Y, Y, Y],
+      ['New every day'], ['This Week at the Lake: events and forecast', N, Y, Y], ['Today\'s specials', N, Y, Y], ['Daily Today at the lake reel', N, Y, Y],
+      ['Fill more nights'], ['Your next 90 days, with text to post', N, N, Y], ['Monthly email: what to do next', N, N, Y], ['Airbnb and Vrbo listing text', N, N, Y], ['Guest Insights: what guests use', P(PRICING.insights, 1), P(PRICING.insights, 1), Y],
+      ['Wow your guests'], ['Tonight\'s Sky planetarium, named after your house', N, N, Y], ['Signature look', P(PRICING.signature), P(PRICING.signature), Y], ['Trip Concierge: custom plans for your guests', N, N, Y],
+      [ad.length + ' add-on sections', C('+' + money(PRICING.addonSection) + ' each' + (pl ? ', ' + pl.name.toLowerCase() + ' ' + money(pl.price) : '')), C('Any ' + PRICING.liveAddons + ' included, then +' + money(PRICING.addonSection)), 'All ' + ad.length],
+      ['Changes'], ['Edit your guide yourself', N, N, Y], ['Changes we make for you', '$25 each', '2 a month', 'Unlimited']];
     var at = ['guide', 'kept', 'open'].indexOf(state.plan) + 1;
-    el.innerHTML = '<table><thead><tr><th scope="col"><span class="sr-only">Feature</span></th>' + ['Guide', 'Kept Current', 'Open'].map(function(n, i){ return '<th scope="col"' + (i + 1 === at ? ' class="on"' : '') + '>' + n + '</th>'; }).join('') + '</tr></thead><tbody>'
-      + rows.map(function(r){ return '<tr><th scope="row">' + r[0] + '</th>' + r.slice(1).map(function(c, i){ return '<td' + (i + 1 === at ? ' class="on"' : '') + '>' + c + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table>';
+    el.innerHTML = '<table><thead><tr><th scope="col"><span class="sr-only">Feature</span></th>' + PLANS.map(function(x, i){ return '<th scope="col"' + (i + 1 === at ? ' class="on"' : '') + '>' + x.name + '<small>' + x.trail + '</small></th>'; }).join('') + '</tr></thead><tbody>'
+      + rows.map(function(r){ return r.length === 1 ? '<tr class="grp"><th scope="rowgroup" colspan="4">' + r[0] + '</th></tr>' : '<tr><th scope="row">' + r[0] + '</th>' + r.slice(1).map(function(c, i){ return '<td' + (i + 1 === at ? ' class="on"' : '') + '>' + c + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table>';
   }
 
   function buildPanel(){
@@ -408,7 +424,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       th.appendChild(b);
     });
     var sg = document.createElement('label'); sg.className = 'cfg-sec cfg-plan cfg-sig';
-    sg.innerHTML = '<input type="checkbox" id="cfgSigBox"><div class="t"><b>Signature look <span class="badge add" id="sigBadge"></span></b><small>Painted artwork for your theme, a crest with your property\'s name, and gentle motion that follows the real weather: snowfall on snowy days, rain, fireflies on summer nights. The art changes with the seasons on Kept Current and Open.</small></div>';
+    sg.innerHTML = '<input type="checkbox" id="cfgSigBox"><div class="t"><b>Signature look <span class="badge add" id="sigBadge"></span></b><small>Painted artwork for your theme, a crest with your property\'s name, and gentle motion that follows the real weather: snowfall on snowy days, rain, fireflies on summer nights. The art changes with the seasons on Live and Premier.</small></div>';
     sg.setAttribute('data-tip', 'Adds painted scenery and a crest to the top of the guide, with motion that follows the real weather.');
     th.parentNode.insertBefore(sg, th.nextSibling);
     $('cfgSigBox').addEventListener('change', function(e){ state.signature = e.target.checked; apply(); });
@@ -419,23 +435,23 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     demoPanel(); ptWire();
     var pl = $('cfgPlans');
     PLANS.forEach(function(x){
-      var pr = x.id==='open' ? money(PRICING.openSetup)+' + '+money(PRICING.openMonthly)+'/mo'
-             : x.id==='kept' ? 'Setup + '+money(PRICING.keptCurrent)+'/mo' : 'Setup only';
-      var l = document.createElement('label'); l.className = 'cfg-planopt'; l.setAttribute('data-tip', ({ guide: 'Built once: the house sections plus the Deep Creek directory with hours and drive times. No live events, forecast, daily reel, specials or planetarium; those come with Kept Current.', kept: 'Live every day: events and the forecast for each guest\'s stay, today\'s specials, the daily reel and a planetarium named after your house. We also keep your house info current every month.', open: 'Everything: every section, theme and extra, kept current every month.' })[x.id] || x.desc);
-      l.innerHTML = '<input type="radio" name="cfgplan" value="'+x.id+'"><div class="t"><b>'+x.name+'</b><small>'+x.desc+'</small></div><div class="pr">'+pr+'</div>';
+      var pr = x.id==='open' ? money(PRICING.openSetup)+'<small>+ '+money(PRICING.openMonthly)+'/mo</small>'
+             : x.id==='kept' ? money(PRICING.liveSetup)+'<small>+ '+money(PRICING.keptCurrent)+'/mo</small>' : money(PRICING.base)+'<small>once</small>';
+      var l = document.createElement('label'); l.className = 'cfg-planopt'; l.setAttribute('data-tip', ({ guide: 'Built once: the house sections plus the Deep Creek directory with hours and drive times. No live events, forecast, daily reel or specials; those come with Live.', kept: 'New every day: events and the forecast for each guest\'s stay, today\'s specials and the daily reel. We also keep your house info current every month.', open: 'Everything: every section, theme and extra, kept current every month.' })[x.id] || x.desc);
+      l.innerHTML = '<input type="radio" name="cfgplan" value="'+x.id+'"><div class="t"><b>'+x.name+' <span class="cfg-trail">'+x.trail+'</span></b><small>'+x.desc+'</small></div><div class="pr">'+pr+'</div>';
       l.querySelector('input').addEventListener('change', function(){ pickPlan(x.id); });
       pl.appendChild(l);
     });
+    $('cfgPanel').addEventListener('click', function(e){ var b = e.target.closest('[data-plan-go]'); if (!b) return; pickPlan(b.getAttribute('data-plan-go')); pl.scrollIntoView({ block: 'center' }); });
     pl.insertAdjacentHTML('afterend', '<details class="cfg-cmp" id="cfgCmp"><summary>Compare what comes with each plan</summary><div></div></details>');
     $('cfgInsBox').addEventListener('change', function(e){ state.insights = e.target.checked; apply(); });
     $('cfgConLbl').setAttribute('data-tip', 'Lets guests ask for a custom day-by-day plan. Direct guests get it by email. Airbnb and Vrbo guests send the request in their booking messages, so no contact details are collected.');
-    $('cfgInsLbl').setAttribute('data-tip', 'Shows you what guests read, saved and called, in your private Host corner. Updated weekly. Counts only, never names or contact details.');
+    $('cfgInsLbl').setAttribute('data-tip', 'Shows you what guests read, saved and called, in your private Host corner. Updated weekly. Counts only, never names or contact details. Premier adds your next 90 days and a monthly email.');
     cfgTips();
-    $('cfgConBox').addEventListener('change', function(e){ state.concierge = e.target.checked; apply(); });
     var sc = $('cfgSections');
     [['base','Base package'],['add','Add-ons']].forEach(function(g){
       var h = document.createElement('div'); h.style.cssText='font-weight:700;margin:12px 0 2px;font-size:14px';
-      h.innerHTML = g[1] + (g[0]==='base' ? ' <span class="badge base">Included</span>' : ' <span class="badge add">+'+money(PRICING.addonSection)+' each unless marked</span>');
+      h.innerHTML = g[1] + (g[0]==='base' ? ' <span class="badge base">Included</span>' : ' <span class="badge add" id="cfgAddBadge"></span>');
       h.className = 'cfg-grp'; h.insertAdjacentHTML('beforeend', '<span class="cfg-all"><button type="button" data-all="' + g[0] + '" data-on="1">Select all</button><button type="button" data-all="' + g[0] + '" data-on="">Clear</button></span>');
       sc.appendChild(h);
       SECTIONS.filter(function(s){return s.tier===g[0];}).forEach(function(s){
@@ -455,7 +471,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
 
   function setSections(ids){ state.sections = SECTIONS.map(function(x){ return x.id; }).filter(function(id){ return ids.indexOf(id) !== -1; }); }
   function tierIds(t){ return SECTIONS.filter(function(x){ return x.tier === t; }).map(function(x){ return x.id; }); }
-  // Dec 22: Open includes every section, so choosing it ticks them all. Going back to Guide or Kept Current brings back
+  // Dec 22: Premier includes every section, so choosing it ticks them all. Going back to Essential or Live brings back
   // the add-ons picked before, or none, so the price shown is that plan's own.
   function pickPlan(id){
     var was = state.plan; state.plan = id; if (was === id) return apply();
@@ -495,7 +511,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         sections: secs.join(', '),
         plan: p.plan.name,
         insights: p.open ? 'Included' : (state.insights ? 'Yes' : 'No'),
-        concierge: p.open ? 'Included' : (state.concierge ? 'Yes' : 'No'),
+        concierge: p.open ? 'Included' : 'No',
         monthly: p.monthly ? money(p.monthly) + '/mo' : 'None',
         estimate: money(p.total) + ' one-time' + (p.monthly ? ' + ' + money(p.monthly) + '/mo' : ''),
         link: location.href,
@@ -947,11 +963,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (window.NightSky) go(); else loadSiteJs('night-sky.js', function(ok){ if (ok && window.NightSky) go(); });
   }
   /* GD23 (Dec 22): Tonight's Sky, the interactive planetarium from the website (/sky/), opened full screen inside the
-     guide and named after the house. Part of This Week at the Lake, so Kept Current and Open only. Loaded only when tapped;
+     guide and named after the house. Premier only (Chuck, Dec 22). Loaded only when tapped;
      embed=1 removes its link out and keeps Google Analytics off. One item: ?event=ID or ?at=MS (from NightSky.eventsHTML). */
   var SKY_PAGE = '../sky/index.html';
   function skyOpen(query){
-    if (!gsAvail('thisweek') || !window.HTMLDialogElement || $('gsSkyDlg')) return false;
+    if (!gsAvail('thisweek') || !gsPremier() || !window.HTMLDialogElement || $('gsSkyDlg')) return false;
     var q = new URLSearchParams(query || ''), r = GUIDE_CONFIG.rental, d = document.createElement('dialog');
     q.set('embed', '1');
     if (r && r.lat && r.lng && GS.name) { q.set('house', GS.name.slice(0, 40)); q.set('lat', r.lat); q.set('lng', r.lng); }
@@ -977,8 +993,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var items = NightSky.passesAsEvents(SKY).filter(function(p){ return /^International/.test(p.title); }).slice(0, 3).concat(SKY.events)
       .sort(function(a, b){ return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).slice(0, 6);
     box.innerHTML = NightSky.tonightHTML(SKY) + NightSky.nightsHTML(SKY)
-      + '<button type="button" class="gs-btn gs-skygo" data-gs-sky>' + gi('sparkles', 18) + 'Open the planetarium</button>'
-      + (items.length ? '<h3 class="tw-skyh">Coming up in the sky</h3>' + NightSky.eventsHTML(items, 6, SKY_PAGE) : '')
+      + (gsPremier() ? '<button type="button" class="gs-btn gs-skygo" data-gs-sky>' + gi('sparkles', 18) + 'Open the planetarium</button>' : '')
+      + (items.length ? '<h3 class="tw-skyh">Coming up in the sky</h3>' + NightSky.eventsHTML(items, 6, gsPremier() ? SKY_PAGE : undefined) : '')
       + '<p class="tw-more">Tip: get away from house and dock lights, give your eyes 20 minutes to adjust, and use a red light.</p>';
     box.hidden = false;
     // Save a sky event to My list (Dec 16)
@@ -1030,7 +1046,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (window.DCLSpecials) go(); else loadSiteJs('specials.js', function(ok){ if (ok && window.DCLSpecials) go(); });
   }
   /* ---------- WISP SLOPES REPORT (ROADMAP A41) ----------
-     In "This week at the lake" (Kept Current / Open plans), right under the snow-road warning, and on the
+     In "This week at the lake" (Live / Premier plans), right under the snow-road warning, and on the
      Home screen next to the weather. Uses the site's js/slopes.js and the free data feed; ski season only;
      fails quietly. Built after the page, so guides made before this version get it too. */
   var SLOPES = null;
@@ -2243,7 +2259,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     box.setAttribute('data-hosts', '1'); box.innerHTML = '<p class="gs-hp">Opening your Host corner…</p>';
     var need = [['HostCorner', 'host-corner.js'], ['GuideBuilder', 'build-guide.js']].filter(function(n){ return !window[n[0]]; }), left = need.length;
     var go = function(){ if (GS.area !== 'hosts') { box.removeAttribute('data-hosts'); return; }
-      HostCorner.start({ box: box, key: key, guide: GS_GUIDE, live: gsLive, sections: function(){ return state.sections; }, link: gsHostLink, pack: gsPack, insights: gsInsights,
+      HostCorner.start({ box: box, key: key, guide: GS_GUIDE, live: gsLive, premier: gsPremier, sections: function(){ return state.sections; }, link: gsHostLink, pack: gsPack, insights: gsInsights,
         places: function(){ return (HUB.list || []).filter(plOpen).map(function(l){ return { id: l.id, name: l.name, town: l.town || '' }; }); }, links: plLinks }); };
     if (!left) return go();
     need.forEach(function(n){ var el = document.createElement('script'); el.src = GS_ENGINE_BASE + n[1] + (window.GS_V || ''); el.onload = function(){ if (!--left) go(); }; el.onerror = function(){ box.removeAttribute('data-hosts'); box.innerHTML = '<p class="gs-hp">Couldn\'t open the Host corner. Check your connection and reload.</p>'; }; document.head.appendChild(el); });
@@ -2293,7 +2309,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return o;
   }
   function gsPack(box){
-    if (!gsLive()) { box.innerHTML = '<div class="gs-card hc-pad"><b>Airbnb and Vrbo text</b><p class="gs-hp">Comes with Guide + Kept Current and Open: copy-ready text for both listings and your booking messages, made from this guide.</p></div>'; return; }
+    if (!gsPremier()) { box.innerHTML = '<div class="gs-card hc-pad"><b>Airbnb and Vrbo text</b><p class="gs-hp">Comes with Premier: copy-ready text for both listings and your booking messages, made from this guide.</p></div>'; return; }
     box.insertAdjacentHTML('beforeend', '<div class="gs-card gs-pack" id="gsPack"><h2 class="gs-h2">' + gi('list-checks', 20) + ' Airbnb and Vrbo text</h2>'
       + '<p class="gs-hp">Copy-ready text for your listings and booking messages, made from this guide. Paste each part where it says, and make it again after you change the guide so everything matches. No codes are included: use each platform\'s own fields for lock-box and door codes.</p>'
       + '<button type="button" class="gs-btn" id="gsPackGo">' + gi('sparkles', 16) + 'Make the text</button><div id="gsPackOut"></div></div>');
@@ -2328,7 +2344,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   // Dec 21: real numbers come only through the host's sign-in (no longer in the public data feed); the sample shows demo numbers.
   function gsInsights(box, j, demo){
     if (!demo && !j && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">Guest Insights isn\'t part of your plan. Ask us under Support to add it.</p></div>'; return; }
-    if (demo && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">An add-on: dates worth filling, what to do each month, and what your guests read, save and call. Included with Open.</p></div>'; return; }
+    if (demo && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">An add-on: see what your guests read, save and call. Included with Premier, which also shows your next 90 days and what to do each month.</p></div>'; return; }
     // GA8 (Dec 22): engine/insights.js draws the screen (actions, next 90 days, trends) and writes the monthly emails too
     box.innerHTML = '<div class="gs-card gs-ins"><p class="gs-hp">Loading…</p></div>';
     var fail = function(){ box.innerHTML = '<div class="gs-card gs-ins"><p class="gs-hp">Couldn\'t load your insights. Check your connection and reload the page.</p></div>'; };
@@ -2341,7 +2357,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     ]).then(function(r){
       if (!box.isConnected) return;
       var d = window.GS_LIVE && GS_LIVE.data || {}, today = gsToday(), ev = r[2] && (r[2].dcl_events || r[2].events);
-      GuideInsights.render(box, r[4] || {}, { today: today, house: d.name || GUIDE_CONFIG.name || 'Our home', picks: GuideInsights.pickNames(d.picks && d.picks.items), out: ev ? GuideInsights.outlook(ev, r[3], today, EventUtils) : null });
+      GuideInsights.render(box, r[4] || {}, { full: gsPremier(), today: today, house: d.name || GUIDE_CONFIG.name || 'Our home', picks: GuideInsights.pickNames(d.picks && d.picks.items), out: ev ? GuideInsights.outlook(ev, r[3], today, EventUtils) : null });
     }).catch(fail);
   }
 
@@ -2447,7 +2463,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   var REEL = { list: null, busy: false };
   var REEL_SLOT = { 'skinny-dip': 'Quick Skinny Dip', 'deep-dive': 'Deep Dive' };
   function reelNow(){
-    if (!gsLive()) return null;   // the daily reel is part of Kept Current and Open
+    if (!gsLive()) return null;   // the daily reel is part of Live and Premier
     var t = Date.now();
     return (REEL.list || []).filter(function(r){ return r && r.guideSafe === true && r.guideFile && Date.parse(r.publishedAt) <= t && t < Date.parse(r.expiresAt); })
       .sort(function(a, b){ return Date.parse(b.publishedAt) - Date.parse(a.publishedAt); })[0] || null;
@@ -2535,7 +2551,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var sk = SKY.nights[0], ps = (SKY.passes || []).filter(function(p){ return p.short === 'ISS' && NightSky.etISO(p.start) === sk.date && p.start > new Date(); })[0];
       var skEv = SKY.events.filter(function(x){ return x.date === sk.date; })[0];
       right += '<div class="gs-hd"><h2>Tonight\'s sky</h2><a href="#thisweek" data-gs-link>Night sky ›</a></div><a class="gs-card gs-now" href="#thisweek" data-gs-link><span class="gs-bub gold" style="font-weight:800">' + (sk.score == null ? '–' : sk.score) + '</span><span class="gs-rt"><b>' + gsEsc(sk.label + ' ' + sk.emoji) + '</b><small>'
-        + gsEsc(sk.text) + (ps ? ' 🛰 Space station overhead at ' + NightSky.etTime(ps.start) + '.' : '') + (skEv ? ' ' + gsEsc(skEv.title) + '.' : '') + (SKY.aurora ? ' 🟢 Northern lights possible.' : '') + '</small></span>' + gi('chevron-right', 18) + '</a><button type="button" class="gs-btn2 gs-skygo" data-gs-sky>' + gi('sparkles', 16) + 'Open the planetarium</button>';
+        + gsEsc(sk.text) + (ps ? ' 🛰 Space station overhead at ' + NightSky.etTime(ps.start) + '.' : '') + (skEv ? ' ' + gsEsc(skEv.title) + '.' : '') + (SKY.aurora ? ' 🟢 Northern lights possible.' : '') + '</small></span>' + gi('chevron-right', 18) + '</a>' + (gsPremier() ? '<button type="button" class="gs-btn2 gs-skygo" data-gs-sky>' + gi('sparkles', 16) + 'Open the planetarium</button>' : '');
     }
     if (gsAvail('planner') && TP.plans && TP.plans.length) {
       right += '<div class="gs-hd"><h2>Plan your days</h2><a href="#planner" data-gs-link>All plans ›</a></div><div class="gs-card gs-list">'
@@ -2689,7 +2705,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   /* =========================================================
      SIGNATURE LOOK (v1.4): painted scene per theme and season, property crest, section dividers,
      and motion tied to the real forecast (snow, rain) and season (fireflies, falling leaves).
-     Paid add-on (PRICING.signature, one-time; included in Open). Seasonal scenes: Kept Current and Open;
+     Paid add-on (PRICING.signature, one-time; included in Premier). Seasonal scenes: Live and Premier;
      one-time guides keep the season they were made in (GUIDE_CONFIG.sigSeason).
      All art is drawn here in code: no image files, original artwork, recolors with the theme.
      Scenes are drawn on a wide 800x260 canvas so phones show the middle and computers show it all.
