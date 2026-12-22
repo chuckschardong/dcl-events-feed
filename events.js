@@ -19240,6 +19240,293 @@ window.HUB_EVENTS = {
       "venueId": "att-mch09",
       "sourceUrl": null,
       "sourceLabel": null
+    },
+    {
+      "id": "evt-588",
+      "type": "dated",
+      "name": "Accident Fourth of July Homecoming",
+      "description": "Annual Fourth of July homecoming celebration in Accident, Garrett County, Maryland. No further details provided in the source text.",
+      "category": "Festival",
+      "location": "Accident, Garrett County, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-07-04",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Accident",
+        "Garrett County",
+        "Fourth of July",
+        "Homecoming"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-589",
+      "type": "dated",
+      "name": "LUNCH & LEARN: AI for a Tourist Town: Practical Uses for Garrett County Businesses",
+      "description": "Plain-language, zero-coding workshop presented by Tim McVicker showing how AI tools can help seasonal, visitor-driven Garrett County businesses with guest questions, listings, busy-season prep, and post-visit follow-ups. Attendees leave with one automation task to hand off to AI. Intended for local hospitality, retail, dining, recreation, and service business owners. Price/registration not stated.",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-07-13",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "AI",
+        "Business",
+        "Lunch & Learn",
+        "Workshop",
+        "Garrett County",
+        "Tourism"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-590",
+      "type": "dated",
+      "name": "St. Peter's Annual Faith & Food Fest",
+      "description": "Annual faith and food festival at Deep Creek Lake, Maryland featuring live Christian music, food trucks, and family and pet-friendly events.",
+      "category": "Festival",
+      "location": "Deep Creek Lake, Maryland",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-07-23",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Faith",
+        "Food Trucks",
+        "Live Music",
+        "Family Friendly",
+        "Pet Friendly",
+        "Deep Creek Lake"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-591",
+      "type": "dated",
+      "name": "LUNCH & LEARN: Picture Perfect: Smartphone Photography for Your Business",
+      "description": "Hands-on workshop led by Sarah Meyers on using smartphone cameras for better business marketing photos, covering settings, lighting, composition, and shot planning. Attendees receive a Smartphone Photography Shot List. Note: location changed to GIEC Building, Room 107A. Price/registration not stated.",
+      "category": "Community",
+      "location": "GIEC Building, Room 107A",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-08-10",
+          "time": null,
+          "notes": "Location changed to GIEC Building, Room 107A"
+        }
+      ],
+      "tags": [
+        "Photography",
+        "Smartphone",
+        "Marketing",
+        "Workshop",
+        "Lunch & Learn"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-592",
+      "type": "dated",
+      "name": "5th Annual Mountain Maryland Dragon Boat Festival",
+      "description": "The 5th annual Mountain Maryland Dragon Boat Festival. No further details provided in the source text.",
+      "category": "Festival",
+      "location": null,
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-08-21",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Dragon Boat",
+        "Festival",
+        "Water Sports"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-593",
+      "type": "dated",
+      "name": "LUNCH & LEARN: Smart Money: Cash Management and Protecting Your Money in the Age of AI",
+      "description": "Session presented by Matt South and Jordan Rohrbaugh of MVB Bank on modern fraud prevention, AI-driven scams, and cash management habits for businesses and individuals. Attendees leave with an action plan for responding to fraud. Price/registration not stated.",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-09-14",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Finance",
+        "Fraud Prevention",
+        "AI",
+        "Cash Management",
+        "Lunch & Learn",
+        "MVB Bank"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-594",
+      "type": "dated",
+      "name": "Bear Creek Traders Annual Autumn Glory Tent Sale",
+      "description": "Annual autumn tent sale hosted by Bear Creek Traders. No further details provided in the source text.",
+      "category": "Market",
+      "location": "Bear Creek Traders",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-10-12",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Sale",
+        "Tent Sale",
+        "Shopping",
+        "Autumn"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-595",
+      "type": "dated",
+      "name": "LUNCH & LEARN: Beyond the Burnout: Managing Stress & Finding Balance",
+      "description": "Restorative workshop by Joyful Journey's Wellness on recognizing burnout, managing everyday stress, setting boundaries, and building sustainable work habits. Attendees leave with a personal stress-management plan. Price/registration not stated.",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-10-12",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Wellness",
+        "Burnout",
+        "Stress Management",
+        "Lunch & Learn",
+        "Business"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
     }
   ]
 };
