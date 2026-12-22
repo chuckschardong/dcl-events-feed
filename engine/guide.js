@@ -691,12 +691,13 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var html = '<div style="margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--line)">';
     var nameStr = '<b>' + _hesc(l.name) + '</b>';
     var distStr = '';
-    var m = driveMin(l);
+    var m = l.outsideArea ? null : driveMin(l);
     if (m) distStr = ' <span style="color:var(--muted);font-size:.88em">(~' + m + ' min)</span>';
     html += '<div style="margin-bottom:4px">' + nameStr + distStr;
-    if (l.tags && l.tags.indexOf('24 Hours') !== -1) html += ' <span style="font-size:.8em;color:#2e7d32;font-weight:600">· 24 hrs</span>';
+    if (l.tags && l.tags.indexOf('24 Hours') !== -1 && !(l.hours && window.DCLHours)) html += ' <span style="font-size:.8em;color:#2e7d32;font-weight:600">· 24 hrs</span>';
     html += '</div>';
-    if (l.address) html += '<div style="font-size:.9em;color:var(--muted)">' + _hesc(l.address) + '</div>';
+    if (l.address) html += '<div style="font-size:.9em;color:var(--muted)">' + _hesc(l.address) + (l.town && l.address.indexOf(l.town) === -1 ? ', ' + _hesc(l.town) : '') + '</div>';
+    if (l.description && /^(Medical|Doctors|Physical Therapy|Dental|Pharmacy)/.test(l.subcategory || '')) html += '<div style="font-size:.9em;margin-top:2px">' + _hesc(l.description) + '</div>';
     var contacts = [];
     if (l.phone) contacts.push('<a href="tel:' + _hesc(l.phone.replace(/[^0-9+]/g,'')) + '" style="color:var(--gold)">' + _hesc(l.phone) + '</a>');
     if (l.website) contacts.push('<a href="' + _hesc(l.website) + '" target="_blank" rel="noopener" style="color:var(--gold)">Website ↗</a>');
@@ -704,7 +705,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (l.hours && window.DCLHours) {
       // Open now / opens later / closed for the season — same wording as the site (js/hours.js, ROADMAP A51)
       var H = window.DCLHours, hp = H.parse(l.hours), shut = hrsClosed(l), st = shut ? null : H.status(hp, H.now(), l.seasonalDates), tx = hrsText(l);
-      if (tx) html += '<div style="font-size:.85em;margin-top:3px;color:' + (st && st.open ? '#2e7d32' : 'var(--muted)') + ';font-weight:' + (st && st.open ? 600 : 400) + '">' + _hesc(tx) + (shut || st && st.open ? '' : ' · today ' + _hesc(H.todayText(hp))) + '</div>';
+      var all = !shut && hp && hp.every(function(d){ return d.length === 1 && d[0][0] === 0 && d[0][1] === 1440; });
+      if (all) html += '<div style="font-size:.85em;margin-top:3px;color:#2e7d32;font-weight:600">Open 24 hours</div>';
+      else if (tx) html += '<div style="font-size:.85em;margin-top:3px;color:' + (st && st.open ? '#2e7d32' : 'var(--muted)') + ';font-weight:' + (st && st.open ? 600 : 400) + '">' + _hesc(tx) + (shut || st && st.open ? '' : ' · today ' + _hesc(H.todayText(hp))) + '</div>';
     } else if (l.hours) {
       // Format pipe-separated hours into a compact display
       var today = new Date().toLocaleDateString('en-US',{weekday:'long'});
@@ -724,9 +727,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (!el) return;
     if (!listings.length) return; // keep fallback text
     var html = listings.map(hubContactCard).join('');
-    // Remove last border
-    html = html.replace(/<div style="margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var\(--line\)">([^]*?)<\/div>(?=\s*$)/, function(m){return m.replace('border-bottom:1px solid var(--line)','border-bottom:none;margin-bottom:0;padding-bottom:0');});
     el.innerHTML = html;
+    var last = el.lastElementChild; if (last) last.style.cssText = '';   // no line under the last one
   }
 
   function applyHub(listings){
@@ -746,10 +748,26 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     // Sort each group: outsideArea=false first, then by name
     function sortSvc(a, b) { return (a.outsideArea ? 1 : 0) - (b.outsideArea ? 1 : 0) || a.name.localeCompare(b.name); }
     hubFillSection('hub-vets-body',    vets.sort(sortSvc));
-    hubFillSection('hub-medical-body', medical.sort(sortSvc));
-    // Pharmacy and grocery share one panel — combine them
-    var pharmaGrocery = pharmacy.concat(grocery).sort(sortSvc);
-    hubFillSection('hub-grocery-body', pharmaGrocery);
+    // GD31: health listings run emergency rooms first, then nearest first; places outside the county go last
+    function isER(l) { return (l.tags || []).indexOf('Emergency') !== -1; }
+    function sortNear(a, b) { return (a.outsideArea ? 1 : 0) - (b.outsideArea ? 1 : 0) || (isER(b) ? 1 : 0) - (isER(a) ? 1 : 0) || (driveMin(a) || 999) - (driveMin(b) || 999) || a.name.localeCompare(b.name); }
+    function bySub(n) { return open.filter(function(l){ return l.subcategory === n; }).sort(sortNear); }
+    hubFillSection('hub-medical-body', medical.sort(sortNear));
+    // Pharmacy and grocery share one panel, pharmacies first
+    hubFillSection('hub-grocery-body', pharmacy.sort(sortNear).concat(grocery.sort(sortSvc)));
+    // These groups are added under the hospital list, and only when the hub has listings for them
+    var after = document.getElementById('hub-medical-body'); after = after && after.closest('details');
+    if (after) [['hub-doctors-body', 'Doctors & clinics', 'Doctors & Clinics'], ['hub-therapy-body', 'Physical therapy & rehab', 'Physical Therapy & Rehab'], ['hub-dental-body', 'Dentists & eye care', 'Dental & Eye Care']].forEach(function(g){
+      var ls = bySub(g[2]), body = document.getElementById(g[0]), box = body && body.closest('details');
+      if (!ls.length) { if (box) box.remove(); return; }
+      if (!box) {
+        box = document.createElement('details');
+        box.innerHTML = '<summary>' + _hesc(g[1]) + (typeof gi === 'function' && document.querySelector('.gs-chev') ? '<span class="gs-chev">' + gi('chevron-down', 18) + '</span>' : '') + '</summary><div class="body" id="' + g[0] + '"></div>';
+        after.parentNode.insertBefore(box, after.nextSibling);
+      }
+      after = box;
+      hubFillSection(g[0], ls);
+    });
   }
   function loadHub(){
     if (!GUIDE_CONFIG.hub) { document.body.setAttribute('data-hub-status','off'); return; }
@@ -962,17 +980,26 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     if (window.NightSky) go(); else loadSiteJs('night-sky.js', function(ok){ if (ok && window.NightSky) go(); });
   }
-  /* GD23 (Dec 22): Tonight's Sky, the interactive planetarium from the website (/sky/), opened full screen inside the
-     guide and named after the house. Premier only (Chuck, Dec 22). Loaded only when tapped;
-     embed=1 removes its link out and keeps Google Analytics off. One item: ?event=ID or ?at=MS (from NightSky.eventsHTML). */
+  /* GD23 (Dec 22): Tonight's Sky, the interactive planetarium from the website (/sky/), named after the house. Premier only.
+     Opens in its own tab (Chuck, Dec 22); the full-screen version inside the guide is only the fallback when the browser or
+     booking app blocks new tabs. embed=1 removes its link out and keeps Google Analytics off. One item: ?event=ID or ?at=MS. */
   var SKY_PAGE = '../sky/index.html';
   function skyOpen(query){
-    if (!gsAvail('thisweek') || !gsPremier() || !window.HTMLDialogElement || $('gsSkyDlg')) return false;
-    var q = new URLSearchParams(query || ''), r = GUIDE_CONFIG.rental, d = document.createElement('dialog');
+    if (!gsAvail('thisweek') || !gsPremier() || $('gsSkyDlg')) return false;
+    var q = new URLSearchParams(query || ''), r = GUIDE_CONFIG.rental, w = null;
     q.set('embed', '1');
     if (r && r.lat && r.lng && GS.name) { q.set('house', GS.name.slice(0, 40)); q.set('lat', r.lat); q.set('lng', r.lng); }
+    var url = new URL(SKY_PAGE + '?' + q, location.href).href;
+    try { w = window.open(url, '_blank'); if (w) w.opener = null; } catch (x) {}
+    if (!w && !skyInside(url)) return false;
+    gsTrack('sky_open', { k: 'sky', id: q.get('event') || (q.get('at') ? 'flyover' : 'tonight') });
+    return true;
+  }
+  function skyInside(url){
+    if (!window.HTMLDialogElement) return false;
+    var d = document.createElement('dialog');
     d.id = 'gsSkyDlg'; d.className = 'gs-sky'; d.setAttribute('aria-label', 'Tonight\'s Sky planetarium');
-    d.innerHTML = '<div class="gs-skybar"><b>Tonight\'s Sky</b><button type="button" data-gs-skyx>' + gi('x', 18) + 'Close</button></div><iframe title="Tonight\'s Sky planetarium" src="' + gsEsc(SKY_PAGE + '?' + q) + '"></iframe>';
+    d.innerHTML = '<div class="gs-skybar"><b>Tonight\'s Sky</b><button type="button" data-gs-skyx>' + gi('x', 18) + 'Close</button></div><iframe title="Tonight\'s Sky planetarium" src="' + gsEsc(url) + '"></iframe>';
     document.body.appendChild(d); d.showModal(); document.documentElement.classList.add('gs-skyon');
     // The phone's Back button closes it, instead of leaving the screen underneath
     var pushed = false, back = function(){ pushed = false; if (d.open) d.close(); };
@@ -980,7 +1007,6 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     window.addEventListener('popstate', back);
     d.addEventListener('close', function(){ window.removeEventListener('popstate', back); document.documentElement.classList.remove('gs-skyon'); d.remove(); if (pushed) history.back(); });
     d.querySelector('[data-gs-skyx]').addEventListener('click', function(){ d.close(); });
-    gsTrack('sky_open', { k: 'sky', id: q.get('event') || (q.get('at') ? 'flyover' : 'tonight') });
     return true;
   }
   document.addEventListener('click', function(e){
@@ -993,7 +1019,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var items = NightSky.passesAsEvents(SKY).filter(function(p){ return /^International/.test(p.title); }).slice(0, 3).concat(SKY.events)
       .sort(function(a, b){ return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).slice(0, 6);
     box.innerHTML = NightSky.tonightHTML(SKY) + NightSky.nightsHTML(SKY)
-      + (gsPremier() ? '<button type="button" class="gs-btn gs-skygo" data-gs-sky>' + gi('sparkles', 18) + 'Open the planetarium</button>' : '')
+      + (gsPremier() ? '<button type="button" class="gs-btn gs-skygo" data-gs-sky>' + gi('sparkles', 18) + 'Open the planetarium ↗</button>' : '')
       + (items.length ? '<h3 class="tw-skyh">Coming up in the sky</h3>' + NightSky.eventsHTML(items, 6, gsPremier() ? SKY_PAGE : undefined) : '')
       + '<p class="tw-more">Tip: get away from house and dock lights, give your eyes 20 minutes to adjust, and use a red light.</p>';
     box.hidden = false;
@@ -2574,7 +2600,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var sk = SKY.nights[0], ps = (SKY.passes || []).filter(function(p){ return p.short === 'ISS' && NightSky.etISO(p.start) === sk.date && p.start > new Date(); })[0];
       var skEv = SKY.events.filter(function(x){ return x.date === sk.date; })[0];
       right += '<div class="gs-hd"><h2>Tonight\'s sky</h2><a href="#thisweek" data-gs-link>Night sky ›</a></div><a class="gs-card gs-now" href="#thisweek" data-gs-link><span class="gs-bub gold" style="font-weight:800">' + (sk.score == null ? '–' : sk.score) + '</span><span class="gs-rt"><b>' + gsEsc(sk.label + ' ' + sk.emoji) + '</b><small>'
-        + gsEsc(sk.text) + (ps ? ' 🛰 Space station overhead at ' + NightSky.etTime(ps.start) + '.' : '') + (skEv ? ' ' + gsEsc(skEv.title) + '.' : '') + (SKY.aurora ? ' 🟢 Northern lights possible.' : '') + '</small></span>' + gi('chevron-right', 18) + '</a>' + (gsPremier() ? '<button type="button" class="gs-btn2 gs-skygo" data-gs-sky>' + gi('sparkles', 16) + 'Open the planetarium</button>' : '');
+        + gsEsc(sk.text) + (ps ? ' 🛰 Space station overhead at ' + NightSky.etTime(ps.start) + '.' : '') + (skEv ? ' ' + gsEsc(skEv.title) + '.' : '') + (SKY.aurora ? ' 🟢 Northern lights possible.' : '') + '</small></span>' + gi('chevron-right', 18) + '</a>' + (gsPremier() ? '<button type="button" class="gs-btn2 gs-skygo" data-gs-sky>' + gi('sparkles', 16) + 'Open the planetarium ↗</button>' : '');
     }
     if (gsAvail('planner') && TP.plans && TP.plans.length) {
       right += '<div class="gs-hd"><h2>Plan your days</h2><a href="#planner" data-gs-link>All plans ›</a></div><div class="gs-card gs-list">'
