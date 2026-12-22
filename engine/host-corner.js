@@ -139,8 +139,9 @@ window.HostCorner = (function () {
   window.addEventListener('beforeunload', function (e) { if (unsaved()) { e.preventDefault(); e.returnValue = ''; } });
   function show(id) {
     tab = id;
-    box.querySelectorAll('[data-hc-tab]').forEach(function (b) { b.setAttribute('aria-selected', String(b.getAttribute('data-hc-tab') === id)); });
+    box.querySelectorAll('.hc-tabs [data-hc-tab]').forEach(function (b) { b.setAttribute('aria-selected', String(b.getAttribute('data-hc-tab') === id)); });
     box.querySelectorAll('.hc-pane').forEach(function (p) { p.hidden = p.id !== 'hc-p-' + id; });
+    var bar = box.querySelector('.hc-tabs'); if (bar && bar.getBoundingClientRect().top < 0) bar.scrollIntoView({ block: 'start' });   // opened from a button further down
   }
   function badge() { var n = todo().length, b = document.getElementById('hc-t-todo'); if (b) b.innerHTML = 'Needs attention' + (n ? ' <i>' + n + '</i>' : ''); }
   function put(t) { S.tickets = [t].concat(S.tickets.filter(function (x) { return x.id !== t.id; })); if (S.demo) demoKeep(); drawTodo(); drawHelp(); badge(); }

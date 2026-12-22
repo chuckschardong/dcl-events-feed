@@ -1,36 +1,298 @@
 {
  "demo": true,
- "note": "Demo numbers for the sales sample: what a host sees after a season. Not real guest data.",
+ "note": "Demo numbers for the sales sample: what a host sees after a year or so. Not real guest data. byMonth is [phones, opens, saves] for January to December; insights.js turns it into the last 15 months.",
  "guide": "demo",
  "updated": "2026-12-16",
  "minPhones": 5,
- "all": { "phones": 86, "opens": 412, "saves": 238, "calendar": 57, "shares": 19, "returning": 11 },
+ "all": {
+  "calendar": 57,
+  "shares": 19,
+  "returning": 11,
+  "sky": 64
+ },
  "detail": true,
  "places": [
-  { "name": "Swallow Falls State Park", "saved": 31, "called": 0, "directions": 44, "web": 9, "opened": 62 },
-  { "name": "Traders Coffee House", "saved": 22, "called": 6, "directions": 38, "web": 4, "opened": 41 },
-  { "name": "Wisp Resort", "saved": 19, "called": 11, "directions": 27, "web": 21, "opened": 48 },
-  { "name": "Mountain State Brewing Co.", "saved": 17, "called": 14, "directions": 23, "web": 12, "opened": 35 },
-  { "name": "Lakeside Creamery", "saved": 16, "called": 2, "directions": 25, "web": 3, "opened": 30 },
-  { "name": "Brenda's Pizzeria", "saved": 12, "called": 18, "directions": 9, "web": 7, "opened": 26 },
-  { "name": "Muddy Creek Falls", "saved": 14, "called": 0, "directions": 19, "web": 2, "opened": 24 },
-  { "name": "Dutch's at Silver Tree", "saved": 9, "called": 12, "directions": 8, "web": 10, "opened": 21 }
+  {
+   "name": "Swallow Falls State Park",
+   "saved": 31,
+   "called": 0,
+   "directions": 44,
+   "web": 9,
+   "opened": 62
+  },
+  {
+   "name": "Traders Coffee House",
+   "saved": 22,
+   "called": 6,
+   "directions": 38,
+   "web": 4,
+   "opened": 41
+  },
+  {
+   "name": "Wisp Resort",
+   "saved": 19,
+   "called": 11,
+   "directions": 27,
+   "web": 21,
+   "opened": 48
+  },
+  {
+   "name": "Mountain State Brewing Co.",
+   "saved": 17,
+   "called": 14,
+   "directions": 23,
+   "web": 12,
+   "opened": 35
+  },
+  {
+   "name": "Lakeside Creamery",
+   "saved": 16,
+   "called": 2,
+   "directions": 25,
+   "web": 3,
+   "opened": 30
+  },
+  {
+   "name": "Brenda's Pizzeria",
+   "saved": 12,
+   "called": 18,
+   "directions": 9,
+   "web": 7,
+   "opened": 26
+  },
+  {
+   "name": "Muddy Creek Falls",
+   "saved": 14,
+   "called": 0,
+   "directions": 19,
+   "web": 2,
+   "opened": 24
+  },
+  {
+   "name": "Dutch's at Silver Tree",
+   "saved": 9,
+   "called": 12,
+   "directions": 8,
+   "web": 10,
+   "opened": 21
+  }
  ],
- "sections": [ { "name": "Explore Deep Creek", "count": 214 }, { "name": "Hot tub and outdoors", "count": 131 }, { "name": "Arrival and Wi-Fi", "count": 118 }, { "name": "Check-out", "count": 77 } ],
- "styles": [ { "name": "Family trip", "count": 48 }, { "name": "Rainy day", "count": 22 }, { "name": "Couples getaway", "count": 17 } ],
+ "sections": [
+  {
+   "name": "Explore Deep Creek",
+   "count": 214
+  },
+  {
+   "name": "Hot tub and outdoors",
+   "count": 131
+  },
+  {
+   "name": "Arrival and Wi-Fi",
+   "count": 118
+  },
+  {
+   "name": "Check-out",
+   "count": 77
+  }
+ ],
+ "styles": [
+  {
+   "name": "Family trip",
+   "count": 48
+  },
+  {
+   "name": "Rainy day",
+   "count": 22
+  },
+  {
+   "name": "Couples getaway",
+   "count": 17
+  }
+ ],
  "events": [
-  { "name": "Autumn Glory Festival", "saved": 21, "calendar": 14 },
-  { "name": "WinterFest at Wisp", "saved": 15, "calendar": 9 },
-  { "name": "Mountain Maryland Craft Beer Festival", "saved": 11, "calendar": 8 },
-  { "name": "Deep Creek Artisan & Craft Festival", "saved": 7, "calendar": 5 }
+  {
+   "name": "Autumn Glory Festival",
+   "saved": 21,
+   "calendar": 14
+  },
+  {
+   "name": "WinterFest at Wisp",
+   "saved": 15,
+   "calendar": 9
+  },
+  {
+   "name": "Mountain Maryland Craft Beer Festival",
+   "saved": 11,
+   "calendar": 8
+  },
+  {
+   "name": "Deep Creek Artisan & Craft Festival",
+   "saved": 7,
+   "calendar": 5
+  }
  ],
  "specials": [
-  { "name": "Mountain State Brewing Co.", "saved": 9, "called": 4, "directions": 6, "web": 1, "opened": 12 },
-  { "name": "Brenda's Pizzeria", "saved": 6, "called": 7, "directions": 2, "web": 0, "opened": 9 }
+  {
+   "name": "Mountain State Brewing Co.",
+   "saved": 9,
+   "called": 4,
+   "directions": 6,
+   "web": 1,
+   "opened": 12
+  },
+  {
+   "name": "Brenda's Pizzeria",
+   "saved": 6,
+   "called": 7,
+   "directions": 2,
+   "web": 0,
+   "opened": 9
+  }
  ],
- "seasons": [
-  { "season": "Fall 2026", "phones": 38, "opens": 181, "saves": 104, "calendar": 31, "shares": 8, "returning": 4, "top": ["Swallow Falls State Park", "Traders Coffee House", "Muddy Creek Falls", "Lakeside Creamery", "Mountain State Brewing Co."] },
-  { "season": "Summer 2026", "phones": 48, "opens": 231, "saves": 134, "calendar": 26, "shares": 11, "returning": 7, "top": ["Deep Creek Lake State Park", "Lakeside Creamery", "Swallow Falls State Park", "Traders Coffee House", "Brenda's Pizzeria"] }
+ "seasons": [],
+ "months": [],
+ "byMonth": [
+  [
+   9,
+   41,
+   24
+  ],
+  [
+   10,
+   49,
+   28
+  ],
+  [
+   5,
+   22,
+   11
+  ],
+  [
+   6,
+   24,
+   14
+  ],
+  [
+   8,
+   37,
+   20
+  ],
+  [
+   14,
+   69,
+   39
+  ],
+  [
+   19,
+   95,
+   56
+  ],
+  [
+   17,
+   83,
+   47
+  ],
+  [
+   9,
+   40,
+   23
+  ],
+  [
+   15,
+   74,
+   43
+  ],
+  [
+   6,
+   27,
+   14
+  ],
+  [
+   10,
+   48,
+   27
+  ]
  ],
- "months": []
+ "allPlaces": [
+  {
+   "name": "Swallow Falls State Park",
+   "saved": 31,
+   "called": 0,
+   "directions": 44,
+   "web": 9,
+   "opened": 62
+  },
+  {
+   "name": "Traders Coffee House",
+   "saved": 22,
+   "called": 6,
+   "directions": 38,
+   "web": 4,
+   "opened": 41
+  },
+  {
+   "name": "Wisp Resort",
+   "saved": 19,
+   "called": 11,
+   "directions": 27,
+   "web": 21,
+   "opened": 48
+  },
+  {
+   "name": "Mountain State Brewing Co.",
+   "saved": 17,
+   "called": 14,
+   "directions": 23,
+   "web": 12,
+   "opened": 35
+  },
+  {
+   "name": "Lakeside Creamery",
+   "saved": 16,
+   "called": 2,
+   "directions": 25,
+   "web": 3,
+   "opened": 30
+  },
+  {
+   "name": "Brenda's Pizzeria",
+   "saved": 12,
+   "called": 18,
+   "directions": 9,
+   "web": 7,
+   "opened": 26
+  },
+  {
+   "name": "Muddy Creek Falls",
+   "saved": 14,
+   "called": 0,
+   "directions": 19,
+   "web": 2,
+   "opened": 24
+  },
+  {
+   "name": "Dutch's at Silver Tree",
+   "saved": 9,
+   "called": 12,
+   "directions": 8,
+   "web": 10,
+   "opened": 21
+  },
+  {
+   "name": "Firewater Kitchen & Bar",
+   "saved": 11,
+   "called": 9,
+   "directions": 14,
+   "web": 6,
+   "opened": 23
+  },
+  {
+   "name": "Simon Pearce",
+   "saved": 6,
+   "called": 1,
+   "directions": 9,
+   "web": 3,
+   "opened": 14
+  }
+ ]
 }

@@ -2319,37 +2319,22 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   // Place-by-place detail only once 5+ guest phones are counted. The sales sample shows labelled demo numbers.
   // Dec 21: real numbers come only through the host's sign-in (no longer in the public data feed); the sample shows demo numbers.
   function gsInsights(box, j, demo){
-    if (!demo && !j) { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">' + (state.insights || state.plan === 'open' ? 'No guest numbers yet. They appear here after guests start using the guide (updated every Monday).' : 'Guest Insights isn\'t part of your plan. Ask us under Support to add it.') + '</p></div>'; return; }
-    if (demo && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">An add-on: see what your guests read, save and call. Included with Open.</p></div>'; return; }
-    box.innerHTML = '<div class="gs-card gs-ins" id="gsIns"><p class="gs-hp">Loading…</p></div>';
-    if (!demo) { $('gsIns').innerHTML = gsInsightsHTML(j); return; }
-    var feed = window.GS_FEED || 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/';
-    fetch(feed + 'insights/demo.json?v=' + Math.floor(Date.now() / 36e5), { cache: 'no-cache' }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function(x){ var el = $('gsIns'); if (el) el.innerHTML = gsInsightsHTML(x); })
-      .catch(function(){ var el = $('gsIns'); if (el) el.innerHTML = '<p class="gs-hp">Couldn\'t load the demo numbers.</p>'; });
-  }
-  // One or two things worth doing, straight from the numbers
-  function gsInsTips(j){
-    var picks = ''; try { picks = String(GS_LIVE.data.picks.items || '').toLowerCase(); } catch (x) {}
-    var miss = (j.places || []).filter(function(p){ return p.saved + p.called + p.directions > 1 && picks.indexOf(String(p.name).toLowerCase()) === -1; }).slice(0, 2).map(function(p){ return gsEsc(p.name); });
-    return miss.length ? '<p class="ins-tip"><b>Worth doing:</b> your guests like ' + miss.join(' and ') + ', but ' + (miss.length > 1 ? 'they aren\'t' : 'it isn\'t') + ' in your picks. Add ' + (miss.length > 1 ? 'them' : 'it') + ' under Edit my guide.</p>' : '';
-  }
-  function gsInsightsHTML(j){
-    var a = j.all || {}, n = function(v){ return v == null ? 0 : v; };
-    var stat = function(v, l){ return '<div class="ins-n"><b>' + n(v) + '</b><small>' + l + '</small></div>'; };
-    var h = '<h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2>'
-      + (j.demo ? '<p class="ins-demo">Demo numbers: what a host sees after a season with this guide. Not real guest data.</p>' : '')
-      + '<p class="gs-hp">What your guests opened, saved, called and planned. No names or contact details are ever collected. Updated ' + gsEsc(j.updated || '') + '.</p>'
-      + '<div class="ins-row">' + stat(a.phones, 'guest phones') + stat(a.opens, 'guide opens') + stat(a.saves, 'saves') + stat(a.calendar, 'calendar adds') + stat(a.returning, 'returning guests') + (a.sky ? stat(a.sky, 'planetarium opens') : '') + '</div>';
-    if (!j.detail) return h + '<p class="gs-hp">Place-by-place numbers appear once at least ' + n(j.minPhones || 5) + ' guest phones have used the guide (so far ' + n(a.phones) + '), so no single guest\'s choices can be picked out.</p>';
-    if ((j.places || []).length) h += '<h3>Places your guests were most interested in</h3><table class="ins-t"><thead><tr><th>Place</th><th>Saved</th><th>Called</th><th>Directions</th></tr></thead><tbody>'
-      + j.places.slice(0, 8).map(function(p){ return '<tr><td>' + gsEsc(p.name) + '</td><td>' + n(p.saved) + '</td><td>' + n(p.called) + '</td><td>' + n(p.directions) + '</td></tr>'; }).join('') + '</tbody></table>';
-    h += gsInsTips(j);
-    var bars = function(t, l, nm){ return (l || []).length ? '<h3>' + t + '</h3><ul class="ins-l">' + l.map(function(x){ return '<li>' + gsEsc(nm(x)) + ' <small>' + n(x.count) + (x.count === 1 ? ' visit' : ' visits') + '</small></li>'; }).join('') + '</ul>' : ''; };
-    h += bars('Sections they read', j.sections, function(x){ return x.name; }) + bars('Trip styles they picked', j.styles, function(x){ return x.name; });
-    if ((j.events || []).length) h += '<h3>Events they saved</h3><ul class="ins-l">' + j.events.map(function(e){ return '<li>' + gsEsc(e.name) + ' <small>' + n(e.saved) + ' saved · ' + n(e.calendar) + ' to calendar</small></li>'; }).join('') + '</ul>';
-    if ((j.seasons || []).length) h += '<h3>By season</h3><ul class="ins-l">' + j.seasons.map(function(s){ return '<li><b>' + gsEsc(s.season) + '</b> <small>' + n(s.phones) + ' guest phones · ' + n(s.saves) + ' saves</small>' + (s.top && s.top.length ? '<br><small>Top: ' + s.top.map(gsEsc).join(', ') + '</small>' : '') + '</li>'; }).join('') + '</ul>';
-    return h + '<p class="gs-hp"><small>A family with several phones counts each phone. "Called" and "Directions" are taps on those buttons in the guide.</small></p>';
+    if (!demo && !j && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">Guest Insights isn\'t part of your plan. Ask us under Support to add it.</p></div>'; return; }
+    if (demo && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">An add-on: dates worth filling, what to do each month, and what your guests read, save and call. Included with Open.</p></div>'; return; }
+    // GA8 (Dec 22): engine/insights.js draws the screen (actions, next 90 days, trends) and writes the monthly emails too
+    box.innerHTML = '<div class="gs-card gs-ins"><p class="gs-hp">Loading…</p></div>';
+    var fail = function(){ box.innerHTML = '<div class="gs-card gs-ins"><p class="gs-hp">Couldn\'t load your insights. Check your connection and reload the page.</p></div>'; };
+    var get = function(n){ return feedFetchJSON((SITE || 'https://deepcreeklake-tourism.netlify.app') + '/data/' + n + '.json').catch(function(){ return null; }); };
+    var js = function(have, load){ return have() ? Promise.resolve() : new Promise(function(ok, no){ load(function(r){ if (r !== false && have()) ok(); else no(new Error('load')); }); }); };
+    Promise.all([
+      js(function(){ return window.GuideInsights; }, function(cb){ var x = document.createElement('script'); x.src = GS_ENGINE_BASE + 'insights.js' + (window.GS_V || ''); x.onload = cb; x.onerror = function(){ cb(false); }; document.head.appendChild(x); }),
+      js(function(){ return window.EventUtils; }, function(cb){ loadSiteJs('event-utils.js', cb); }), get('events'), get('sky'),
+      demo ? fetch((window.GS_FEED || 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/') + 'insights/demo.json?v=' + Math.floor(Date.now() / 36e5), { cache: 'no-cache' }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }) : j
+    ]).then(function(r){
+      if (!box.isConnected) return;
+      var d = window.GS_LIVE && GS_LIVE.data || {}, today = gsToday(), ev = r[2] && (r[2].dcl_events || r[2].events);
+      GuideInsights.render(box, r[4] || {}, { today: today, house: d.name || GUIDE_CONFIG.name || 'Our home', picks: GuideInsights.pickNames(d.picks && d.picks.items), out: ev ? GuideInsights.outlook(ev, r[3], today, EventUtils) : null });
+    }).catch(fail);
   }
 
   /* ---------- Home ---------- */
