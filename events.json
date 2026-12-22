@@ -345,50 +345,6 @@
       "venueId": "lod-spc02"
     },
     {
-      "id": "evt-015",
-      "type": "dated",
-      "name": "Deep Creek Artisan & Craft Festival",
-      "description": "Annual juried arts and crafts show featuring regional artisans selling handmade pottery, jewelry, woodwork, paintings, and textiles. Set against the backdrop of the mountains in peak summer season.",
-      "category": "Festival",
-      "location": "McHenry area",
-      "address": "McHenry, MD 21541",
-      "town": "McHenry",
-      "website": null,
-      "phone": null,
-      "lat": 39.558,
-      "lng": -79.354,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-08-14",
-          "time": "10:00 AM – 5:00 PM",
-          "notes": "Approximate — verify each year"
-        },
-        {
-          "date": "2027-08-15",
-          "time": "10:00 AM – 4:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "Art",
-        "Crafts",
-        "Festival",
-        "Summer",
-        "Shopping",
-        "Local"
-      ],
-      "seasons": [
-        "Summer"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "type": "dated",
       "name": "Children's Story Time",
       "description": "Welcome to Story Time at the Kitzmiller Library! Come join us as we look, listen, sing, and play while learning through stories, crafts, and other fun activities. This program is intended for children ages 3-5.  Disclaimers: The library cannot guarantee that food served at this program has not come into contact with tree nuts, soy, or other allergens. Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission to use any photos they take of you. Please speak to a librarian at the event if you would p",
