@@ -2,11 +2,46 @@
   "schemaVersion": 1,
   "dcl_specials": [
     {
+      "id": "spc-5a8555ea3e",
+      "listingId": "din-oak206",
+      "venue": "206 Alder Bistro and Bar",
+      "title": "Locals Day Dec 24 & Dec 31 — 15% off for locals",
+      "kind": "locals",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Locals Day — 15% off for locals",
+          "time": "10 AM–3 PM",
+          "price": null,
+          "notes": "Locals Day; 15% off for locals. Christmas Eve open normal hours 10 AM-3 PM."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Locals Day — 15% off for locals",
+          "time": null,
+          "price": null,
+          "notes": "Locals Day; 15% off for locals."
+        }
+      ],
+      "priceList": null,
+      "audience": "locals",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid08ct7qC81PqKMfKu6sdJL9Tu74Za68kfEP7AkHu8Ehak4xXxcZwrNLSqHxLxrs73kl&id=100092632871585",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
       "id": "spc-1f0d2fda7b",
       "listingId": "din-oak18",
       "venue": "3rd Street Diner",
       "title": "Weekly specials Dec 21-27",
-      "kind": "locals",
+      "kind": "weekly",
       "standing": false,
       "validFrom": "2026-12-21",
       "validTo": "2026-12-27",
@@ -14,15 +49,7 @@
         {
           "day": "mon",
           "date": "2026-12-21",
-          "title": "Lunch: Spinach, mushroom Swiss melt",
-          "time": null,
-          "price": null,
-          "notes": "Homemade (flyer wording). No price stated."
-        },
-        {
-          "day": "mon",
-          "date": "2026-12-21",
-          "title": "Dinner: Sausage-stuffed bell pepper with rice, tomato and garlic bread",
+          "title": "Meatloaf",
           "time": null,
           "price": null,
           "notes": "No price stated."
@@ -30,23 +57,7 @@
         {
           "day": "tue",
           "date": "2026-12-22",
-          "title": "Lunch: Chicken tender basket with tater tots and honey mustard",
-          "time": null,
-          "price": null,
-          "notes": "No price stated."
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Dinner: Cranberry-orange glazed chicken",
-          "time": null,
-          "price": null,
-          "notes": "15% off Local Night. Sides/price not legible/stated."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Lunch: Grilled meatloaf melt with fries",
+          "title": "Pot pie",
           "time": null,
           "price": null,
           "notes": "No price stated."
@@ -54,7 +65,7 @@
         {
           "day": "wed",
           "date": "2026-12-23",
-          "title": "Dinner: Homemade meatloaf with mashed potatoes, gravy and corn",
+          "title": "Maple pork",
           "time": null,
           "price": null,
           "notes": "No price stated."
@@ -62,10 +73,10 @@
         {
           "day": "thu",
           "date": "2026-12-24",
-          "title": "Christmas Eve: Brown sugar-glazed ham with green beans and baked sweet potato",
-          "time": "8 AM–4 PM",
+          "title": "Roast beef",
+          "time": null,
           "price": null,
-          "notes": "Open 8 AM-4 PM; 15% off Senior Night. Flyer lunch/dinner split for ham not fully legible; baked sweet [potato] per OCR. No price stated."
+          "notes": "No price stated."
         },
         {
           "day": "fri",
@@ -73,40 +84,32 @@
           "title": "CLOSED — Christmas",
           "time": null,
           "price": null,
-          "notes": "Merry Christmas on flyer."
+          "notes": "Closed Christmas Day."
         },
         {
           "day": "sat",
           "date": "2026-12-26",
-          "title": "Open-faced ham sandwich with mashed potatoes and gravy",
+          "title": "Ham",
           "time": null,
           "price": null,
           "notes": "No price stated."
         },
         {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Grilled sirloin",
-          "time": null,
-          "price": null,
-          "notes": "Sides/price not legible/stated."
-        },
-        {
           "day": "sun",
           "date": "2026-12-27",
-          "title": "Roast turkey dinner with stuffing, mashed potatoes, gravy and cranberry sauce",
-          "time": "8 AM–2 PM",
+          "title": "Baked steak",
+          "time": null,
           "price": null,
-          "notes": "8 AM-2 PM. No price stated."
+          "notes": "No price stated."
         }
       ],
       "priceList": null,
-      "audience": "locals",
+      "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid02a9fHowg1j1BAwXB42LLMQMrGVwrRxiTYDTnXxJp5H3V1omeAvcg52ZEeYiFevQbRl/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-ab84920414",
@@ -223,49 +226,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-5c0959d5d8",
-      "listingId": "din-acc04",
-      "venue": "Brewery and the Beast",
-      "title": "Monday specials — Dec 21",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-21",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-21",
-          "title": "Brisket Chili — $7",
-          "time": null,
-          "price": null,
-          "notes": "Soup of the day; Pozole Rojo also $7; add a grilled cheese $5."
-        },
-        {
-          "day": "mon",
-          "date": "2026-12-21",
-          "title": "Pork Chop Ribeye — $20",
-          "time": null,
-          "price": null,
-          "notes": "With mashed potatoes, blistered green beans, apple chutney; back today after Sunday."
-        },
-        {
-          "day": "mon",
-          "date": null,
-          "title": "Mondays 20% off dine-in only for 55+",
-          "time": null,
-          "price": null,
-          "notes": "Standing Monday deal shown on menu flyer (already logged Dec 14; repeated for context)."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid023GcfFRfEJYekq2t3aWmSBgFRRcDBoMLMQLyZYEbM1Jrcc8e6hGPQskjYFRCqaa23l&id=61555500653419",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-21"
     },
     {
       "id": "spc-ff23966612",
@@ -599,33 +559,6 @@
       "lastVerified": "2026-12-21"
     },
     {
-      "id": "spc-d8de0107ce",
-      "listingId": "act-012",
-      "venue": "High Mountain Sports",
-      "title": "Polarmax Baselayer Sale — Buy One Pair, Get Another Free",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-21",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-21",
-          "title": "Polarmax baselayers: buy one pair, get another pair free",
-          "time": null,
-          "price": null,
-          "notes": "Daily Deals leading up to Christmas. Reel posted Dec 18, 2026 states no explicit end date; logged for Dec 21 only, do not claim through Dec 24."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/reel/2166487713978545/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-21"
-    },
-    {
       "id": "spc-e869e7af0b",
       "listingId": "svc-swall01",
       "venue": "Lake&Lure Country Store",
@@ -820,33 +753,6 @@
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-0f8c0dff4b",
-      "listingId": "din-grn04",
-      "venue": "Penn Alps Restaurant & Craft Shop",
-      "title": "Daily special Dec 21",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-21",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-21",
-          "title": "Lasagna with garlic bread — $11.99",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063508933491/posts/pfbid03Em1my687duh3VoEZs7AnuriSW6bdvuNWECb85mHeMpXdR1UgyrcbLS88qgDdRNhl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-21"
-    },
-    {
       "id": "spc-4e3be546b4",
       "listingId": "din-mch04",
       "venue": "Pine Lodge Steakhouse",
@@ -952,6 +858,41 @@
       "lastVerified": "2026-12-21"
     },
     {
+      "id": "spc-436ef0f060",
+      "listingId": "din-mul01",
+      "venue": "Screech Owl Brewing",
+      "title": "Saturday Specials Dec 26 — Smoked Ribs + Zuppa Toscana",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Jameson's famous Smoked Ribs with Fried Potatoes and green beans",
+          "time": null,
+          "price": null,
+          "notes": "Plus regular menu. No price stated."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Zuppa Toscana soup",
+          "time": null,
+          "price": null,
+          "notes": "Plus regular menu. No price stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063519254996/posts/pfbid0i1cbvYELwXnjQMya9cfhQbzyzTChpL6ZxTfzWaiMCEykP3YwZ2eBNvAyz6t3gZiYl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
       "id": "spc-37bd5a2cf5",
       "listingId": "din-oak30",
       "venue": "Sprinkles & Sourdough",
@@ -1020,6 +961,81 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-7b25116a5c",
+      "listingId": "din-mch07",
+      "venue": "The Black Bear Tavern & Restaurant",
+      "title": "This Week at the Bear — Dec 21-27",
+      "kind": "happy-hour",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Wings & Yuengs — $5 half dozen / $9 dozen wings",
+          "time": "4–6 PM",
+          "price": null,
+          "notes": "Happy Hour 4-6 PM. Wings $5 half dozen / $9 dozen."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "CLOSED",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "$1 Tacos & $5 Margaritas",
+          "time": "4–6 PM",
+          "price": null,
+          "notes": "$1 tacos all day; $5 margaritas; Happy Hour 4-6 PM."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve — $8 Build Your Own Burger from 4 PM + Music Express 5-9 PM",
+          "time": "5–9 PM",
+          "price": null,
+          "notes": "Christmas Eve: Build Your Own Burger $8 starting 4 PM; Music Express karaoke 5-9 PM per flyer (formal Christmas Eve Karaoke event in log starts 5:30 PM); Happy Hour 4-6 PM."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "CLOSED Christmas Day",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Denise Krystal-Baldwin 6-9 PM + DJ Thoro 10 PM-2 AM",
+          "time": "6–9 PM",
+          "price": null,
+          "notes": "Denise Krystal-Baldwin 6-9 PM; DJ Thoro 10 PM-2 AM. Formal events exist for both; shares into DCL Events parked (no fallback, not logged/inboxed as events until a share succeeds)."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Game Day food & drinks",
+          "time": null,
+          "price": null,
+          "notes": "Game Day drinks & food; no prices/times stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063543944324/posts/pfbid0dKF9D5vRavNKrQ5bYt4ogBYbCY4CUnmY3Q3Yy1t83ch12dY15r6zKX7CGNpFdyu8l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-cf8d1fc8db",
@@ -1459,6 +1475,49 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-efd10ceac1",
+      "listingId": "lod-spc02",
+      "venue": "Wisp Resort",
+      "title": "Holiday Movie Trivia Night Specials Dec 23 — Hearth & Hops",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-23",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "50% off wings",
+          "time": null,
+          "price": null,
+          "notes": "Holiday Movie Trivia night at Hearth & Hops, 6:00 PM. Winner takes home a $30 Hearth & Hops food gift card."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "$2.99 Yuengling beers and draft beers",
+          "time": null,
+          "price": null,
+          "notes": "Holiday Movie Trivia night at Hearth & Hops, 6:00 PM."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "$6.99 call-brand cocktails",
+          "time": null,
+          "price": null,
+          "notes": "Plus holiday-themed drinks (no price stated)."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/reel/2416668299079466/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
     }
   ]
 }
