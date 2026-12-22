@@ -183,7 +183,7 @@ window.HUB_EVENTS = {
       "schedule": null,
       "dates": [
         {
-          "date": "2027-09-06",
+          "date": "2027-09-05",
           "time": "Afternoon",
           "notes": "Labor Day Sunday — verify exact time each year"
         }
@@ -204,7 +204,9 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "sourceUrl": null,
+      "sourceLabel": null
     },
     {
       "id": "evt-011",
