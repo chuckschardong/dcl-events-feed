@@ -299,6 +299,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     $('cfgMonthly').hidden = !p.monthly;
     $('cfgMoAmt').textContent = money(p.monthly) + '/mo';
     document.querySelectorAll('#cfgPlans input').forEach(function(i){ i.checked = i.value === state.plan; });
+    document.querySelectorAll('#cfgSections [data-sec]').forEach(function(i){ i.checked = has(i.getAttribute('data-sec')); });
+    ptCompare(); ptSoon();
     if ($('cfgInsBox')) {
       $('cfgInsBox').checked = p.insOn; $('cfgInsBox').disabled = p.open;
       $('insBadge').textContent = p.open ? 'Included' : '+'+money(PRICING.insights)+'/mo';
@@ -336,6 +338,65 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     sgRefresh();
   }
 
+  /* ---------- PLAN LABELS (Chuck, Dec 22) ----------
+     Sales sample only: colored labels on everything a host pays extra for, so it's clear in a demo what comes with what.
+       Gold  "Add-on"        one-time or monthly extra; all of them come with Open
+       Teal  "Kept Current"  live every day; comes with Kept Current and Open
+     Switched on and off in Demo controls; remembered in that browser. Client guides never show them. */
+  var PT = { on: (function(){ if (!GS_DEMO.on) return false; try { return localStorage.getItem('dclguide-plan-labels') !== '0'; } catch (x) { return true; } })(), t: 0 };
+  function ptTag(kind, price){
+    var live = kind === 'live';
+    var tx = live ? 'Comes with Kept Current and Open' : 'Add-on: ' + price + '. Included with Open';   // the words come from CSS, so they never end up in titles or search
+    return '<span class="pt-tag ' + (live ? 'live' : 'add') + '" role="img" aria-label="' + tx + '" title="' + tx + '" data-l="' + (live ? 'Kept Current' : 'Add-on') + '"></span>';
+  }
+  function ptOf(id){
+    if (id === 'thisweek') return ptTag('live');
+    var s = SECTIONS.filter(function(x){ return x.id === id; })[0];
+    return s && s.tier === 'add' ? ptTag('add', money(s.price || PRICING.addonSection)) : '';
+  }
+  function ptPut(el, html, where){ if (el && html && !el.querySelector('.pt-tag') && !(where === 'afterend' && el.nextElementSibling && el.nextElementSibling.classList.contains('pt-tag'))) el.insertAdjacentHTML(where || 'beforeend', html); }
+  function ptPaint(){
+    PT.t = 0; document.documentElement.classList.toggle('pt-on', PT.on); if (!PT.on) return;
+    var all = function(q, f){ document.querySelectorAll(q).forEach(f); }, live = ptTag('live'), add = function(p, mo){ return ptTag('add', money(p) + (mo ? '/mo' : '')); };
+    all('.gs-snav .gs-sub a, .gs-tile', function(a){ var h = ptOf((a.getAttribute('href') || '').slice(1)); ptPut(a.classList.contains('gs-tile') ? a.querySelector('.gs-rt b') : a, h); });
+    all('main > section[data-section]', function(x){ ptPut(x.querySelector('h2'), ptOf(x.id)); });
+    all('.gs-home .gs-hd, #gsHome .gs-hd', function(x){
+      var h = x.querySelector('h2'), a = x.querySelector('a'), to = a && a.getAttribute('href') || '', t = h ? h.textContent : '';
+      if (/^#thisweek/.test(to) || /^Today at the lake/.test(t)) ptPut(h, live); else if (/^#planner/.test(to)) ptPut(h, ptOf('planner')); else if (/^#picks/.test(to)) ptPut(h, ptOf('picks'));
+    });
+    all('#gsHome .gs-slopes', function(x){ ptPut(x, live); });
+    all('[data-dir-chip="special"], .dir-chips [data-dir-chip*="special"]', function(x){ ptPut(x, live); });
+    all('#tcCard .tc-head b, .gs-tile[href="#concierge"] .gs-rt b', function(x){ ptPut(x, add(PRICING.concierge, 1)); });
+    if (sgOn()) all('.sg-scenecard, #gsHome .sg-hero, .sg-band', function(x){ if (getComputedStyle(x).position === 'static') x.style.position = 'relative'; ptPut(x, add(PRICING.signature).replace('pt-tag ', 'pt-tag pt-over ').replace('data-l="Add-on"', 'data-l="Signature look: add-on"')); });
+    all('#hc-t-edit, #hc-t-text', function(x){ ptPut(x, live); }); all('#hc-t-stats', function(x){ ptPut(x, add(PRICING.insights, 1)); });
+  }
+  function ptSoon(){ if (!GS_DEMO.on || PT.t) return; PT.t = setTimeout(ptPaint, 60); }
+  function ptKey(){ return '<span class="pt-key"><span class="pt-tag add" data-l="Add-on"></span> extra, or included with Open <span class="pt-tag live" data-l="Kept Current"></span> comes with Kept Current and Open. No label: in every guide.</span>'; }
+  function ptWire(){
+    var d = $('cfgDemo'); if (!d || $('cfgLabels')) return;
+    d.insertAdjacentHTML('beforeend', '<label class="cfg-sec cfg-plan" id="cfgLabels"><input type="checkbox"' + (PT.on ? ' checked' : '') + '><div class="t"><b>Show plan labels in the guide</b><small>' + ptKey() + '</small></div></label>');
+    d.querySelector('#cfgLabels input').addEventListener('change', function(e){
+      PT.on = e.target.checked; try { localStorage.setItem('dclguide-plan-labels', PT.on ? '1' : '0'); } catch (x) {}
+      if (!PT.on) document.querySelectorAll('main .pt-tag, .gs-side .pt-tag').forEach(function(x){ x.remove(); }); ptPaint();
+    });
+    if (window.MutationObserver) new MutationObserver(function(ms){ if (PT.on && ms.some(function(m){ return [].some.call(m.addedNodes, function(n){ return n.nodeType === 1 && !n.classList.contains('pt-tag'); }); })) ptSoon(); }).observe(document.body, { childList: true, subtree: true });
+    ptSoon();
+  }
+  // What comes with each plan, from the same lists and prices as the panel
+  function ptCompare(){
+    var el = document.querySelector('#cfgCmp > div'); if (!el || el.innerHTML && ptCompare.plan === state.plan) return; ptCompare.plan = state.plan;
+    var Y = '<i class="y" aria-label="Included">✓</i>', N = '<i class="n" aria-label="Not included">–</i>', P = function(p, mo){ return '<i class="p">+' + money(p) + (mo ? '/mo' : '') + '</i>'; };
+    var rows = [['Setup, one time', money(PRICING.base), money(PRICING.base), money(PRICING.openSetup)], ['Monthly', '$0', money(PRICING.keptCurrent), money(PRICING.openMonthly)],
+      [SECTIONS.filter(function(x){ return x.tier === 'base'; }).length + ' core sections, every theme, print and QR card', Y, Y, Y],
+      ['This Week at the Lake: events and forecast', N, Y, Y], ['Today\'s specials', N, Y, Y], ['Daily Today at the lake reel', N, Y, Y], ['Tonight\'s Sky planetarium', N, Y, Y],
+      ['Host corner: edit it yourself', N, Y, Y], ['Airbnb and Vrbo listing text', N, Y, Y], ['Changes we make for you', '$25 each', '2 a month', 'Unlimited']]
+      .concat(SECTIONS.filter(function(x){ return x.tier === 'add'; }).map(function(x){ var p = P(x.price || PRICING.addonSection); return [x.name, p, p, Y]; }))
+      .concat([['Signature look', P(PRICING.signature), P(PRICING.signature), Y], ['Guest Insights', P(PRICING.insights, 1), P(PRICING.insights, 1), Y], ['Trip Concierge', P(PRICING.concierge, 1), P(PRICING.concierge, 1), Y]]);
+    var at = ['guide', 'kept', 'open'].indexOf(state.plan) + 1;
+    el.innerHTML = '<table><thead><tr><th scope="col"><span class="sr-only">Feature</span></th>' + ['Guide', 'Kept Current', 'Open'].map(function(n, i){ return '<th scope="col"' + (i + 1 === at ? ' class="on"' : '') + '>' + n + '</th>'; }).join('') + '</tr></thead><tbody>'
+      + rows.map(function(r){ return '<tr><th scope="row">' + r[0] + '</th>' + r.slice(1).map(function(c, i){ return '<td' + (i + 1 === at ? ' class="on"' : '') + '>' + c + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table>';
+  }
+
   function buildPanel(){
     var th = $('cfgThemes');
     THEMES.forEach(function(t){
@@ -355,16 +416,17 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     pv.innerHTML = '<span>Preview the art in</span>' + ['winter','spring','summer','fall'].map(function(x){ return '<button type="button" data-season="' + x + '" data-tip="Show the whole guide as it looks in ' + x + ': the art, in-season plans and closed-for-the-season tags.">' + x.charAt(0).toUpperCase() + x.slice(1) + '</button>'; }).join('');
     sg.parentNode.insertBefore(pv, sg.nextSibling);
     pv.addEventListener('click', function(e){ var b = e.target.closest('[data-season]'); if (!b) return; if (!state.signature && state.plan !== 'open') state.signature = true; demoSet('season', SG.preview === b.dataset.season ? '' : b.dataset.season); });
-    demoPanel();
+    demoPanel(); ptWire();
     var pl = $('cfgPlans');
     PLANS.forEach(function(x){
       var pr = x.id==='open' ? money(PRICING.openSetup)+' + '+money(PRICING.openMonthly)+'/mo'
              : x.id==='kept' ? 'Setup + '+money(PRICING.keptCurrent)+'/mo' : 'Setup only';
       var l = document.createElement('label'); l.className = 'cfg-planopt'; l.setAttribute('data-tip', ({ guide: 'Built once: the house sections plus the Deep Creek directory with hours and drive times. No live events, forecast, daily reel, specials or planetarium; those come with Kept Current.', kept: 'Live every day: events and the forecast for each guest\'s stay, today\'s specials, the daily reel and a planetarium named after your house. We also keep your house info current every month.', open: 'Everything: every section, theme and extra, kept current every month.' })[x.id] || x.desc);
       l.innerHTML = '<input type="radio" name="cfgplan" value="'+x.id+'"><div class="t"><b>'+x.name+'</b><small>'+x.desc+'</small></div><div class="pr">'+pr+'</div>';
-      l.querySelector('input').addEventListener('change', function(){ state.plan = x.id; apply(); });
+      l.querySelector('input').addEventListener('change', function(){ pickPlan(x.id); });
       pl.appendChild(l);
     });
+    pl.insertAdjacentHTML('afterend', '<details class="cfg-cmp" id="cfgCmp"><summary>Compare what comes with each plan</summary><div></div></details>');
     $('cfgInsBox').addEventListener('change', function(e){ state.insights = e.target.checked; apply(); });
     $('cfgConLbl').setAttribute('data-tip', 'Lets guests ask for a custom day-by-day plan. Direct guests get it by email. Airbnb and Vrbo guests send the request in their booking messages, so no contact details are collected.');
     $('cfgInsLbl').setAttribute('data-tip', 'Shows you what guests read, saved and called, in your private Host corner. Updated weekly. Counts only, never names or contact details.');
@@ -374,10 +436,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     [['base','Base package'],['add','Add-ons']].forEach(function(g){
       var h = document.createElement('div'); h.style.cssText='font-weight:700;margin:12px 0 2px;font-size:14px';
       h.innerHTML = g[1] + (g[0]==='base' ? ' <span class="badge base">Included</span>' : ' <span class="badge add">+'+money(PRICING.addonSection)+' each unless marked</span>');
+      h.className = 'cfg-grp'; h.insertAdjacentHTML('beforeend', '<span class="cfg-all"><button type="button" data-all="' + g[0] + '" data-on="1">Select all</button><button type="button" data-all="' + g[0] + '" data-on="">Clear</button></span>');
       sc.appendChild(h);
       SECTIONS.filter(function(s){return s.tier===g[0];}).forEach(function(s){
         var l = document.createElement('label'); l.className='cfg-sec'; if (SECTION_TIPS[s.id]) l.setAttribute('data-tip', SECTION_TIPS[s.id]);
-        l.innerHTML = '<input type="checkbox" '+(has(s.id)?'checked':'')+'><div class="t"><b>'+s.name+(s.price ? ' <span class="badge add">+'+money(s.price)+'</span>' : '')+'</b><small>'+s.desc+'</small></div>';
+        l.innerHTML = '<input type="checkbox" data-sec="'+s.id+'" '+(has(s.id)?'checked':'')+'><div class="t"><b>'+s.name+(s.price ? ' <span class="badge add">+'+money(s.price)+'</span>' : '')+'</b><small>'+s.desc+'</small></div>';
         l.querySelector('input').addEventListener('change', function(e){
           if (e.target.checked){ if(!has(s.id)) state.sections.push(s.id); }
           else state.sections = state.sections.filter(function(x){return x!==s.id;});
@@ -389,6 +452,23 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       });
     });
   }
+
+  function setSections(ids){ state.sections = SECTIONS.map(function(x){ return x.id; }).filter(function(id){ return ids.indexOf(id) !== -1; }); }
+  function tierIds(t){ return SECTIONS.filter(function(x){ return x.tier === t; }).map(function(x){ return x.id; }); }
+  // Dec 22: Open includes every section, so choosing it ticks them all. Going back to Guide or Kept Current brings back
+  // the add-ons picked before, or none, so the price shown is that plan's own.
+  function pickPlan(id){
+    var was = state.plan; state.plan = id; if (was === id) return apply();
+    if (id === 'open') { pickPlan.before = state.sections.slice(); setSections(SECTIONS.map(function(x){ return x.id; })); }
+    else if (was === 'open') setSections(pickPlan.before || tierIds('base'));
+    apply();
+  }
+  $('cfgSections').addEventListener('click', function(e){
+    var b = e.target.closest('[data-all]'); if (!b) return;
+    var t = b.getAttribute('data-all'), other = state.sections.filter(function(id){ return tierIds(t).indexOf(id) === -1; });
+    // Explore Deep Creek and Help come with every guide, so Clear leaves them on
+    setSections(other.concat(b.getAttribute('data-on') ? tierIds(t) : t === 'base' ? ['local', 'help'] : [])); apply();
+  });
 
   function copy(text, btn){
     var done = function(){ var o=btn.textContent; btn.textContent='Copied!'; setTimeout(function(){btn.textContent=o;},1500); };
@@ -572,8 +652,17 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return get(FEED_BASE + m[1] + '.json?v=' + Math.floor(Date.now() / 6e5)).catch(function(){ return get(url); });
   }
   var HUB = { status: GUIDE_CONFIG.hub ? 'loading' : 'off', missing: [] };
+  function nearRoad(l, rd){
+    var best = null, bd = 0.5;
+    (HUB.list || []).forEach(function(x){
+      if (x.id === l.id || x.pinFixed || rd[x.id] == null || x.lat == null) return;
+      var d = 69 * Math.sqrt(Math.pow(x.lat - l.lat, 2) + Math.pow((x.lng - l.lng) * 0.77, 2)); if (d < bd) { bd = d; best = rd[x.id]; }
+    });
+    return best;
+  }
   function driveMin(l){
-    var rd = GUIDE_CONFIG.roads && GUIDE_CONFIG.roads.mi, mi = rd && l && rd[l.id];
+    var rd = GUIDE_CONFIG.roads && GUIDE_CONFIG.roads.mi, moved = rd && l && l.pinFixed && l.pinFixed >= String(GUIDE_CONFIG.roads.at || ''), mi = rd && l && !moved ? rd[l.id] : null;   // a distance measured to a pin that was later corrected doesn't count
+    if (moved) mi = nearRoad(l, rd);   // borrow the closest neighbor's measured distance (within half a mile)
     if (mi != null) return Math.max(2, Math.round(mi / 10 / 30 * 60) + 2);   // GD2 (Dec 16): road miles x10, measured at build; ~30 mph + 2 min to park
     var rr = GUIDE_CONFIG.rental; if (!rr || l.lat == null) return null;
     var R = 3958.8, toR = Math.PI/180, dLat = (l.lat-rr.lat)*toR, dLng = (l.lng-rr.lng)*toR;
@@ -598,8 +687,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (contacts.length) html += '<div style="font-size:.9em;margin-top:3px">' + contacts.join(' &nbsp;·&nbsp; ') + '</div>';
     if (l.hours && window.DCLHours) {
       // Open now / opens later / closed for the season — same wording as the site (js/hours.js, ROADMAP A51)
-      var H = window.DCLHours, hp = H.parse(l.hours), st = H.status(hp, H.now(), l.seasonalDates), tx = H.statusText(hp, H.now(), l.seasonalDates);
-      if (tx) html += '<div style="font-size:.85em;margin-top:3px;color:' + (st && st.open ? '#2e7d32' : 'var(--muted)') + ';font-weight:' + (st && st.open ? 600 : 400) + '">' + _hesc(tx) + (st && st.open ? '' : ' · today ' + _hesc(H.todayText(hp))) + '</div>';
+      var H = window.DCLHours, hp = H.parse(l.hours), shut = hrsClosed(l), st = shut ? null : H.status(hp, H.now(), l.seasonalDates), tx = hrsText(l);
+      if (tx) html += '<div style="font-size:.85em;margin-top:3px;color:' + (st && st.open ? '#2e7d32' : 'var(--muted)') + ';font-weight:' + (st && st.open ? 600 : 400) + '">' + _hesc(tx) + (shut || st && st.open ? '' : ' · today ' + _hesc(H.todayText(hp))) + '</div>';
     } else if (l.hours) {
       // Format pipe-separated hours into a compact display
       var today = new Date().toLocaleDateString('en-US',{weekday:'long'});
@@ -1202,7 +1291,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   // open or closed (or out of season), today's special, the drive, and Directions / Call / Menu / More.
   function pickLive(l){
     var H = window.DCLHours, tmp = l.status === 'temporarily-closed', off = gsSeasonOff(l), op = dirOpen(l), sp = dirSpecials(l), m = driveMin(l);
-    var tx = l.hours && H ? H.statusText(H.parse(l.hours), H.now(), l.seasonalDates) : '';
+    var tx = hrsText(l);
     var st = tmp ? '<span class="pl-st off">Temporarily closed</span>' : off && !/season/i.test(tx) ? '<span class="pl-st off">Closed for the season · ' + _hesc(off) + '</span>' : tx ? '<span class="pl-st' + (op ? ' on' : op === false ? ' off' : '') + '">' + _hesc(tx) + '</span>' : '';
     var dest = l.lat != null ? l.lat + ',' + l.lng : (l.address || l.name + ' ' + (l.town || '') + ' MD');
     var tk = function(a){ return ' data-gs-track="' + a + '" data-ml-lid="' + _hesc(l.id) + '"'; };
@@ -1315,7 +1404,17 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function dirFeat(l, k){ return !!(l.features && l.features[k]); }
   function dirKids(l){ return (l.vibes || []).indexOf('family') !== -1 || (l.tags || []).indexOf('Family') !== -1; }
-  function dirOpen(l){ if (!l.hours || !window.DCLHours) return null; var H = DCLHours, st = H.status(H.parse(l.hours), H.now(), l.seasonalDates); return st ? !!st.open : null; }
+  // A place that posted "Closed Christmas Day" is closed that day, whatever its usual hours say (Dec 22). The dates come
+  // with the specials data (closedDays), so they only apply once that has loaded.
+  function hrsClosed(l){
+    var c = window.HUB_SPECIALS && HUB_SPECIALS.closedDays && HUB_SPECIALS.closedDays[l.id]; if (!c || !window.DCLHours) return null;
+    var iso = DCLHours.now().iso, x = c.filter(function(d){ return d.date === iso; })[0]; return x ? { why: x.why || '' } : null;
+  }
+  function hrsText(l){
+    var H = window.DCLHours; if (!l.hours || !H) return ''; var c = hrsClosed(l);
+    return c ? 'Closed today' + (c.why ? ' · ' + c.why : '') : H.statusText(H.parse(l.hours), H.now(), l.seasonalDates);
+  }
+  function dirOpen(l){ if (!l.hours || !window.DCLHours) return null; if (hrsClosed(l)) return false; var H = DCLHours, st = H.status(H.parse(l.hours), H.now(), l.seasonalDates); return st ? !!st.open : null; }
   function dirSpecials(l){
     if (!SPC || !window.DCLSpecials || !gsLive()) return [];
     if (!dirSpecials._m || dirSpecials._d !== DCLSpecials.today().date) { dirSpecials._d = DCLSpecials.today().date; dirSpecials._m = DCLSpecials.byListing(dirSpecials._d, { locals: false }); }
@@ -1339,7 +1438,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function dirRow(l){
     var min = driveMin(l), op = dirOpen(l), sp = dirSpecials(l), isOpen = DIR.open === l.id, tmp = l.status === 'temporarily-closed', off = gsSeasonOff(l);
-    var H = window.DCLHours, tx = l.hours && H ? H.statusText(H.parse(l.hours), H.now(), l.seasonalDates) : '';
+    var H = window.DCLHours, tx = hrsText(l);
     var meta = [dirKind(l), l.town, min != null ? '~' + min + ' min' : ''].filter(Boolean).map(_hesc).join(' · ');
     var h = '<div class="dir-item' + (isOpen ? ' open' : '') + '" data-dir-id="' + _hesc(l.id) + '">'
       + '<button type="button" class="dir-head" aria-expanded="' + isOpen + '" data-dir-toggle="' + _hesc(l.id) + '"><span class="dir-t"><b>' + _hesc(l.name) + '</b><small>' + meta + '</small>'
@@ -1363,7 +1462,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (l.address) h += '<p class="dir-addr">' + _hesc(l.address) + '</p>';
     if (l.seasonalDates) h += '<p class="dir-addr">🗓 Season: ' + _hesc(l.seasonalDates) + '</p>';
     if (l.hours) {
-      var H = window.DCLHours, today = H ? H.todayText(H.parse(l.hours), H.now()) : '';
+      var H = window.DCLHours, today = hrsClosed(l) ? 'Closed' : H ? H.todayText(H.parse(l.hours), H.now()) : '';
       h += '<details class="dir-hours"><summary>Hours' + (today ? ': today ' + _hesc(today) : '') + '</summary><p>' + l.hours.split('|').map(function(x){ return _hesc(x.trim()); }).join('<br>') + '</p></details>';
     }
     if (sp.length) h += '<div class="dir-box"><b>⭐ Today\'s specials</b><ul>' + sp.slice(0, 4).map(function(i){ return '<li>' + _hesc(i.title) + (i.price ? ' · ' + _hesc(i.price) : '') + (i.time ? ' <small>(' + _hesc(i.time) + ')</small>' : '') + ' ' + mlBtn(mlSpecial(l, i), true) + '</li>'; }).join('') + '</ul></div>';
@@ -1945,8 +2044,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
 
     var home = document.createElement('div'); home.id = 'gsHome'; home.className = 'gs-view';
     var area = document.createElement('div'); area.id = 'gsArea'; area.className = 'gs-view';
-    var toc = document.createElement('aside'); toc.className = 'gs-toc'; toc.setAttribute('aria-label', 'On this page');
-    main.insertBefore(area, main.firstChild); main.insertBefore(home, area); main.appendChild(toc);
+    main.insertBefore(area, main.firstChild); main.insertBefore(home, area);
     main.setAttribute('tabindex', '-1');
 
     var srch = document.createElement('div'); srch.className = 'gs-search'; srch.hidden = true; srch.setAttribute('role', 'dialog'); srch.setAttribute('aria-label', 'Search the guide');
@@ -2013,7 +2111,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function gsShow(area, topic, sub){
     if (topic && !gsAvail(topic)) topic = null;
-    GS.area = area.id; GS.topic = topic;
+    GS.area = area.id; GS.topic = topic; document.body.setAttribute('data-gs-topic', topic || '');
     if (topic) gsOnce('section_open', 'section', topic);
     document.body.setAttribute('data-gs-view', topic ? 'topic' : (area.id === 'home' ? 'home' : 'area'));
     document.querySelectorAll('main > section').forEach(function(s){ s.classList.toggle('gs-cur', s.id === topic); });
@@ -2022,12 +2120,12 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     gsSideNav();
     var back = document.querySelector('.gs-back');
     back.hidden = !topic; back.setAttribute('href', '#' + area.route); back.querySelector('span').textContent = area.label;
-    gsToc(topic);
     if (topic && sub) {
       var hit = null;
       gsSec(topic).querySelectorAll('details').forEach(function(d){ var sm = d.querySelector('summary'); if (sm && gsSlug(sm.textContent) === sub) hit = d; });
       if (!hit) gsSec(topic).querySelectorAll('.card, .rule').forEach(function(c){ var t = c.querySelector('h3, b'); if (!hit && t && gsSlug(t.textContent) === sub) hit = c; });
-      if (hit) { if (hit.tagName === 'DETAILS') hit.open = true; hit.classList.add('gs-flash'); setTimeout(function(){ hit.scrollIntoView({ block:'center' }); }, 30); setTimeout(function(){ hit.classList.remove('gs-flash'); }, 2200); }
+      if (!hit) gsSec(topic).querySelectorAll('h3').forEach(function(h){ if (!hit && gsSlug(h.textContent) === sub) hit = h; });
+      if (hit) { if (hit.tagName === 'DETAILS') hit.open = true; hit.classList.add('gs-flash'); setTimeout(function(){ hit.scrollIntoView({ block: hit.tagName === 'H3' || hit.offsetHeight > innerHeight * .7 ? 'start' : 'center' }); }, 30); setTimeout(function(){ hit.classList.remove('gs-flash'); }, 2200); }
     } else window.scrollTo(0, 0);
     if (!GS.first) { var f = topic ? gsSec(topic).querySelector('h2') : document.querySelector(area.id === 'home' ? '#gsHome h1' : '#gsArea h1'); if (f) { f.setAttribute('tabindex', '-1'); f.focus({ preventScroll: !!sub }); } }
     GS.first = false;
@@ -2105,24 +2203,30 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsIsHost(){ try { return !!window.GS_HOST_KEY || !!localStorage.getItem('gs-host:' + location.pathname) || (!!GUIDE_CONFIG.sample && !!sessionStorage.getItem('gs-demo-hc')); } catch (x) { return !!window.GS_HOST_KEY; } }
   function gsSideNav(){
     var nav = document.querySelector('.gs-snav'); if (!nav) return;
-    var host = gsIsHost(), here = GS.area === 'hosts', unsaved = host && window.HostCorner && HostCorner.unsaved(), bl = document.querySelector('.hc-barlink');
+    var host = gsIsHost(), here = GS.area === 'hosts', unsaved = host && window.HostCorner && HostCorner.unsaved && HostCorner.unsaved(), bl = document.querySelector('.hc-barlink');
     if (bl) { bl.hidden = !host || here; bl.classList.toggle('dot', !!unsaved); bl.setAttribute('aria-label', unsaved ? 'Host corner, unsaved changes' : 'Host corner'); }
     nav.innerHTML = (host ? '<a class="gs-nav hc-nav' + (here ? ' on" aria-current="page' : '') + '" href="#for-hosts" data-gs-link>' + gi('key-round', 20) + 'Host corner' + (unsaved ? '<small>Unsaved</small>' : '') + '</a><p class="hc-navnote">Only you see this link. Below is your guide as guests see it.</p>' : '') + GS_AREAS.map(function(a){
       var on = a.id === GS.area, all = a.id !== 'home' ? gsTopicsOf(a) : [], subs = on ? all : [];
       var caret = all.length || a.id === 'explore' ? '<span class="gs-caret" aria-hidden="true">' + gi('chevron-down', 16) + '</span>' : '';   // more inside (Dec 16)
       var ml = a.id === 'explore' ? '<a href="#my-list" data-gs-link class="gs-sub-ml' + (GS.myList ? ' on" aria-current="page' : '') + '">★ My list' + (ML.length ? ' (' + ML.length + ')' : '') + '</a>' : '';
       return '<a class="gs-nav' + (on && !GS.myList ? ' on' : '') + '" href="#' + a.route + '" data-gs-link data-gs-area="' + a.id + '"' + (on && !GS.myList ? ' aria-current="page"' : '') + (caret ? ' aria-expanded="' + on + '"' : '') + '>' + gi(a.icon, 20) + a.label + caret + '</a>'
-        + (subs.length || ml ? '<div class="gs-sub">' + ml + subs.map(function(id){ return '<a href="#' + id + '" data-gs-link' + (id === GS.topic ? ' class="on" aria-current="page"' : '') + '>' + gsEsc(gsTitle(id)) + '</a>'; }).join('') + '</div>' : '');
+        + (subs.length || ml ? '<div class="gs-sub">' + ml + subs.map(function(id){ return '<a href="#' + id + '" data-gs-link' + (id === GS.topic ? ' class="on" aria-current="page"' : '') + '>' + gsEsc(gsTitle(id)) + '</a>'
+          + (id === GS.topic ? (function(p){ return p.length ? '<div class="gs-parts">' + p.map(function(x){ return '<a href="#' + id + '/' + x[0] + '" data-gs-link' + (location.hash === '#' + id + '/' + x[0] ? ' class="at"' : '') + '>' + gsEsc(x[1]) + '</a>'; }).join('') + '</div>' : ''; })(gsParts(id)) : ''); }).join('') + '</div>' : '');
     }).join('');
     var f = document.querySelector('.gs-sfoot');
     f.innerHTML = '<small>Questions about the house? Message your hosts in the app you booked with.</small>';
   }
-  function gsToc(topic){
-    var toc = document.querySelector('.gs-toc'); if (!toc) return;
-    if (!topic) { toc.innerHTML = ''; return; }
-    var items = [];
-    gsSec(topic).querySelectorAll('details > summary, .card > h3').forEach(function(e){ var t = gsClean(e.textContent); if (t && items.length < 10) items.push('<a href="#' + topic + '/' + gsSlug(t) + '" data-gs-link>' + gsEsc(t) + '</a>'); });
-    toc.innerHTML = (items.length > 1 ? '<div class="gs-card"><h3>On this page</h3>' + items.join('') + '</div>' : '') + gsHostCard();
+  // The sections of the open page, listed under it in the left menu (Chuck, Dec 22). This replaces the "On this page"
+  // panel on the right, which missed some pages and stopped at 10. Every page with two or more headed sections gets it.
+  function gsParts(topic){
+    var sec = gsSec(topic), seen = {}, out = []; if (!sec || sec.hidden) return out;
+    sec.querySelectorAll('details > summary, h3').forEach(function(e){
+      if (e.tagName === 'H3' ? e.closest('details') : e.parentNode.parentNode.closest('details')) return;
+      if (e.closest('[hidden]') || !e.getClientRects().length) return;
+      var c = e.cloneNode(true); c.querySelectorAll('small, button, a').forEach(function(x){ x.remove(); });
+      var t = gsClean(c.textContent), k = gsSlug(e.textContent); if (t && k && !seen[k]) { seen[k] = 1; out.push([k, t]); }
+    });
+    return out.length > 1 ? out : [];
   }
 
   /* ---------- For hosts: guest link with stay dates (#for-hosts; not in the menus) ---------- */
@@ -2584,7 +2688,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (GS.first) { gsRoute(); return; }
     if (GS.topic && !gsAvail(GS.topic)) { location.hash = '#' + gsArea(GS.area).route; return; }
     if (!GS.topic) { if (GS.area === 'home') gsRenderHome(); else gsRenderArea(gsArea(GS.area)); }
-    gsSideNav(); gsToc(GS.topic);
+    gsSideNav();
   }
   function gsData(){ if (!GS.ready || GS.first) return; document.querySelectorAll('.tw-d .e').forEach(function(e){ var d = WX && WX[[].indexOf.call(e.closest('.tw-fc').children, e.parentNode)]; if (d) e.innerHTML = gi(GS_WX(d.code), 24); }); if (!GS.topic) { if (GS.area === 'home') gsRenderHome(); else gsRenderArea(gsArea(GS.area)); } gsSideNav(); }
 

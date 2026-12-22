@@ -79,14 +79,6 @@
           "notes": "No price stated."
         },
         {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "CLOSED — Christmas",
-          "time": null,
-          "price": null,
-          "notes": "Closed Christmas Day."
-        },
-        {
           "day": "sat",
           "date": "2026-12-26",
           "title": "Ham",
@@ -446,14 +438,6 @@
           "time": "11 AM–5 PM",
           "price": null,
           "notes": null
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "CLOSED — Christmas Day",
-          "time": null,
-          "price": null,
-          "notes": null
         }
       ],
       "priceList": null,
@@ -516,22 +500,6 @@
           "time": "6–10 PM",
           "price": null,
           "notes": "Dinner 4-10 PM; Christmas Eve Eve Party 6-10 PM in the Pop-Up Bar — festive cocktails, Flipside Sounds / Terah Crawford holiday records, costumes."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "CLOSED Christmas Eve",
-          "time": null,
-          "price": null,
-          "notes": "Closed Christmas Eve."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "CLOSED Christmas Day",
-          "time": null,
-          "price": null,
-          "notes": "Closed Christmas Day."
         },
         {
           "day": "sat",
@@ -981,14 +949,6 @@
           "notes": "Happy Hour 4-6 PM. Wings $5 half dozen / $9 dozen."
         },
         {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "CLOSED",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
           "day": "wed",
           "date": "2026-12-23",
           "title": "$1 Tacos & $5 Margaritas",
@@ -1003,14 +963,6 @@
           "time": "5–9 PM",
           "price": null,
           "notes": "Christmas Eve: Build Your Own Burger $8 starting 4 PM; Music Express karaoke 5-9 PM per flyer (formal Christmas Eve Karaoke event in log starts 5:30 PM); Happy Hour 4-6 PM."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "CLOSED Christmas Day",
-          "time": null,
-          "price": null,
-          "notes": null
         },
         {
           "day": "sat",
@@ -1078,14 +1030,6 @@
           "time": null,
           "price": null,
           "notes": "Served with Roasted Potatoes, Green Beans and soft homemade bread."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "CLOSED — Christmas",
-          "time": null,
-          "price": null,
-          "notes": "Closed for Christmas."
         }
       ],
       "priceList": null,
@@ -1519,5 +1463,45 @@
       "status": "active",
       "lastVerified": "2026-12-22"
     }
-  ]
+  ],
+  "closedDays": {
+    "din-oak18": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas"
+      }
+    ],
+    "din-oak05": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-fri01": [
+      {
+        "date": "2026-12-24",
+        "why": "Christmas Eve"
+      },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-mch07": [
+      {
+        "date": "2026-12-22",
+        "why": ""
+      },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-grn05": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas"
+      }
+    ]
+  }
 }
