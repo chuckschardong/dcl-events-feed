@@ -82,7 +82,7 @@ window.HostCorner = (function () {
   // ── screens ──
   function todo() { return S.tickets.filter(function (t) { return t.status === 'host'; }); }
   function shell() {
-    var n = todo().length, tabs = [['todo', 'Needs attention' + (n ? ' <i>' + n + '</i>' : '')], ['edit', 'Edit my guide'], ['link', 'Guest link & printing'], ['text', 'Listing text'], ['stats', 'Insights'], ['help', 'Support']];
+    var n = todo().length, tabs = [['todo', 'Needs attention' + (n ? ' <i>' + n + '</i>' : '')], ['edit', 'Edit my guide'], ['link', 'Guest link & printing'], ['rules', 'Rental rules'], ['text', 'Listing text'], ['stats', 'Insights'], ['help', 'Support']];
     return '<div class="hc-top"><div><h1 class="gs-h1">Host corner</h1><p class="gs-hp">' + (S.demo ? '<b>Demo.</b> Try anything: changes stay in this browser tab and nobody else sees them.' : 'Private to you. Changes you make here go live right away.') + '</p></div>'
       + (S.demo ? '' : '<button type="button" class="gs-btn2" data-hc="out">Sign out</button>') + '</div>'
       + '<div class="hc-tabs" role="tablist">' + tabs.map(function (t) { return '<button type="button" role="tab" id="hc-t-' + t[0] + '" aria-controls="hc-p-' + t[0] + '" data-hc-tab="' + t[0] + '" aria-selected="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join('') + '</div>'
@@ -99,9 +99,63 @@ window.HostCorner = (function () {
   function drawTodo() {
     var l = todo();
     pane('todo').innerHTML = (l.length ? l.map(ticket).join('') : '<div class="gs-card hc-pad"><b>All clear.</b><p class="gs-hp">Nothing needs you right now. If we spot something in your guide, it shows up here.</p></div>')
-      + '<div class="gs-card hc-pad"><b>Tip: check your posted emergency sheet</b><p class="gs-hp">You may already have one up for your rental license. Make sure it shows the house address, because guests need it when they call 911 and cell service or Wi-Fi can drop. If it doesn\'t, or you don\'t have one, print our card.</p><button type="button" class="gs-btn2" data-hc-tab="link">Print the card</button></div>'
+      + '<div class="gs-card hc-pad"><b>Tip: check your posted emergency sheet</b><p class="gs-hp">You may already have one up for your rental license. Make sure it shows the house address, because guests need it when they call 911 and cell service or Wi-Fi can drop. If it doesn\'t, or you don\'t have one, print our card. The Rental rules tab lists what the state and county ask for.</p><button type="button" class="gs-btn2" data-hc-tab="link">Print the card</button> <button type="button" class="gs-btn2" data-hc-tab="rules">Rental rules</button></div>'
       + '<h2 class="gs-h2">Recent changes</h2><div class="gs-card hc-pad">' + (S.edits.length ? '<ul class="hc-log">' + S.edits.slice(0, 12).map(function (e) {
         return '<li><b>' + esc(label(e.field)) + '</b> <small>' + esc(when(e.at)) + ' · ' + (e.by === 'host' ? 'you' : 'put back by DCL') + (e.status === 'undone' ? ' · undone' : '') + '</small></li>'; }).join('') + '</ul>' : '<p class="gs-hp">No changes yet.</p>') + '</div>';
+  }
+  // ── Rental rules (GD36, Dec 22): the state and county rules as a checklist. Read from the sources below on RULES_AT;
+  // read them again before changing a line or the date. Ticks stay in this browser and are never sent.
+  var RULES_AT = 'December 22, 2026';
+  var RSRC = {
+    law: ['State law', 'https://mgaleg.maryland.gov/2026RS/chapters_noln/Ch_9_hb1221T.pdf'],
+    code: ['County code', 'https://codelibrary.amlegal.com/codes/garrettcounty/latest/garrettco_md/0-0-0-5858'],
+    ord: ['County ordinance', 'https://www.garrettcountymd.gov/sites/default/files/tvruordinance.pdf'],
+    app: ['License form', 'https://www.garrettcountymd.gov/sites/default/files/2026-12/STR_Application_Adop.%202026_0.pdf'],
+    page: ['County rental page', 'https://www.garrettcountymd.gov/community-development/planning-land-management/transient-vacation-rental-units-tvrus']
+  };
+  var RULES = [
+    ['Fire safety', 'Maryland\'s short-term rental fire safety law covers homes rented for fewer than 30 days in a row. It took effect October 1, 2026. The county has its own safety rules too.', [
+      ['exits', 'Evacuation diagram posted', 'Put it where guests will see it. Show every exit from the house, and from the building if the home is part of a larger one.', ['law']],
+      ['numbers', 'Emergency phone numbers posted', 'A list for police and for fire and rescue, where guests will see it. Adding the house address helps them when they call.', ['law']],
+      ['exting', 'Working fire extinguisher', 'The county wants it mounted on a wall in the kitchen area.', ['law', 'code']],
+      ['smoke', 'Working smoke alarms', 'The county asks for one in each bedroom, plus one more on each floor.', ['law', 'code']],
+      ['linked', 'Smoke alarms connected to each other', 'If your home needs more than one, setting one off has to set off all of them. The State Fire Marshal can approve another way to meet this.', ['law']],
+      ['heard', 'Alarms loud enough in every sleeping area', 'Test with the doors closed.', ['law']],
+      ['age', 'No smoke alarm past 10 years old', 'Look for the date on the back. Replace any that are over 10 years old, have no date or don\'t work.', ['law']],
+      ['co', 'Working carbon monoxide alarms', 'The law asks for these as well as smoke alarms.', ['law']],
+      ['egress', 'A way out of every bedroom, and an exit plan', 'Each bedroom needs a proper emergency escape opening, such as a window that is large enough.', ['code', 'app']]
+    ]],
+    ['County license and house rules', 'For homes licensed by Garrett County as a transient vacation rental unit (TVRU).', [
+      ['license', 'License is current', 'It renews every two years. Tell the county if the owner or rental agency changes.', ['ord', 'page']],
+      ['person', 'Someone can respond to problems', 'You or an agent must be able to deal with problems at the house, including emergencies.', ['code']],
+      ['water', 'Well water tested this year', 'Only if the house has a well. A state-certified sampler and lab do the test.', ['code', 'app']],
+      ['tub', 'Hot tub or pool kept by a certified operator', 'Only if you have one. It needs weekly care, with the records kept at the house.', ['code']],
+      ['people', 'Guest limit is right everywhere', 'The most allowed is two people per bedroom, plus four. Check your listings and this guide.', ['page', 'app']],
+      ['parking', 'One parking space per bedroom', 'Off the street, 9 by 18 feet each. Some townhouse and condo lots have a different count.', ['app']],
+      ['trash', 'Bear-proof trash enclosure and weekly pickup', 'At least 192 gallons for 1 to 4 bedrooms, 288 for 5 or 6, and 384 for 7 or 8.', ['page', 'app']],
+      ['quiet', 'Guests are told the quiet hours', 'The county\'s standard is 11 PM to 8 AM. Check that this guide and your listings say so.', ['app', 'ord']],
+      ['lease', 'Rules included in your rental agreement', 'If you use a written agreement, it should sum up the county\'s limits and conditions.', ['ord']],
+      ['tax', 'County room tax reported every month', 'The county page lists it as 8%. Ask your booking sites whether they collect any of it for you.', ['page']]
+    ]]
+  ];
+  var rkey = function () { return 'gs-hc-rules:' + location.pathname; };
+  function rdone() { try { return JSON.parse(localStorage.getItem(rkey()) || '{}') || {}; } catch (e) { return S.rd || {}; } }
+  function rcount(d) { var a = 0, n = 0; RULES.forEach(function (g) { g[2].forEach(function (x) { a++; if (d[x[0]]) n++; }); }); return n + ' of ' + a + ' checked'; }
+  function drawRules() {
+    var d = rdone();
+    pane('rules').innerHTML = '<div class="gs-card hc-pad"><h2 class="gs-h2">Rental rules checklist</h2><p class="gs-hp">The main state and Garrett County rules for renting your home, in plain words. Tick what you have done. Your ticks stay in this browser: we don\'t see them, and guests don\'t either.</p>'
+      + '<p class="hc-rn"><b id="hcRn" role="status">' + rcount(d) + '</b></p>'
+      + '<p class="hc-rnote"><b>This is information, not legal advice.</b> It may not list every rule for your home, and a full checklist doesn\'t mean you passed an inspection. We last read the sources on ' + RULES_AT + '. The county had rental rule changes on its November 17, 2026 agenda, so check with the licensing office before you rely on this: <a href="tel:3013341981">301-334-1981</a>.</p></div>'
+      + RULES.map(function (g) {
+        return '<section class="gs-card hc-pad hc-rl"><h3>' + g[0] + '</h3><p class="gs-hp">' + g[1] + '</p>' + g[2].map(function (x) {
+          return '<div class="hc-r"><label><input type="checkbox" data-rule="' + x[0] + '"' + (d[x[0]] ? ' checked' : '') + '><span><b>' + x[1] + '</b><small>' + x[2] + '</small></span></label><p>Source: ' + x[3].map(function (k) { return '<a href="' + RSRC[k][1] + '" target="_blank" rel="noopener">' + RSRC[k][0] + '</a>'; }).join(' · ') + '</p></div>'; }).join('') + '</section>'; }).join('')
+      + '<div class="gs-card hc-pad"><h3>Coming by July 1, 2028</h3><p class="gs-hp">Every Maryland county that allows short-term rentals must have yearly inspections for the state fire safety rules. Homes that pass get paperwork, and the law has booking sites ask hosts for it. <a href="' + RSRC.law[1] + '" target="_blank" rel="noopener">State law</a></p></div>'
+      + '<div class="gs-card hc-pad"><h3>Who to ask</h3><p class="gs-hp">County rental licensing: <a href="tel:3013341981">301-334-1981</a><br>County Health Department, for wells, septic and hot tubs: <a href="tel:3013347760">301-334-7760</a></p></div>';
+  }
+  function rtick(i) {
+    var d = rdone(); if (i.checked) d[i.getAttribute('data-rule')] = 1; else delete d[i.getAttribute('data-rule')];
+    S.rd = d; try { localStorage.setItem(rkey(), JSON.stringify(d)); } catch (e) {}
+    document.getElementById('hcRn').textContent = rcount(d);
   }
   // ── Text tools (GD25, Dec 22): what a host can type, buttons that type it for them, and a preview ──
   // Same format as tx() and lines() in build-guide.js; change them together.
@@ -261,9 +315,10 @@ window.HostCorner = (function () {
     }
   }
   function draw() {
-    box.innerHTML = shell(); drawTodo(); drawEdit(); drawHelp();
+    box.innerHTML = shell(); drawTodo(); drawEdit(); drawRules(); drawHelp();
     X.link(pane('link')); X.pack(pane('text')); X.insights(pane('stats'), S.insights, !!S.demo);
     if (!box._hc) { box._hc = true; box.addEventListener('click', click); box.addEventListener('input', typed);
+      box.addEventListener('change', function (e) { if (e.target.hasAttribute('data-rule')) rtick(e.target); });
       box.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.matches('[data-lw],[data-lu]')) { e.preventDefault(); addLink(e.target.closest('.hc-ttx')); } });
       box.addEventListener('toggle', function (e) { if (e.target.classList.contains('hc-leg')) try { localStorage.setItem('gs-hc-legend', e.target.open ? 'open' : 'closed'); } catch (x) {} }, true); }
   }
