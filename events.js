@@ -18764,6 +18764,620 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null
+    },
+    {
+      "type": "dated",
+      "name": "Christmas Eve Candlelight Service on the Mountain in Swanton",
+      "description": "Mt. Zion Community Church of the Nazarene in Swanton invites everyone to celebrate Christmas Eve on the mountain on Thursday, December 24.  5:00 p.m.: Hors d’oeuvres and Christmas fellowship6:00 p.m.: Christmas Eve Candlelight Service  The evening brings Scripture, Christmas carols, candlelight and the message of the Savior’s birth. Guests can also pick up a special Mt. Zion Christmas tree ornament. Families, friends and neighbors are all welcome.  Mt. Zion Community Church of the Nazarene is at 2445 Mt. Zion Road in Swanton.",
+      "category": "Holiday",
+      "location": "Mt. Zion Community Church of the Nazarene",
+      "address": "Mt. Zion Community Church of the Nazarene, 2445 Mt. Zion Road, Swanton, MD, 21561, United States",
+      "town": "Swanton",
+      "website": "https://deepcreektimes.com/event/christmas-eve-candlelight-service-on-the-mountain-in-swanton/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "time": "5:00 PM – 6:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-568",
+      "sourceUrl": "https://deepcreektimes.com/event/christmas-eve-candlelight-service-on-the-mountain-in-swanton/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Candlelight Christmas Eve Service at McHenry United Methodist Church",
+      "description": "McHenry United Methodist Church holds a candlelight Christmas Eve service at 6:00 p.m. on Thursday, December 24.  The church sits at the corner of Mosser Road and Bumble Bee Road in McHenry. Everyone is welcome at this casual Christmas Eve service.",
+      "category": "Holiday",
+      "location": "McHenry United Methodist Church",
+      "address": "McHenry United Methodist Church, 477 Mosser Road, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/candlelight-christmas-eve-service-at-mchenry-united-methodist-church/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-569",
+      "sourceUrl": "https://deepcreektimes.com/event/candlelight-christmas-eve-service-at-mchenry-united-methodist-church/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-570",
+      "type": "dated",
+      "name": "Christmas Eve Candlelight Service — Mt Zion",
+      "description": "Christmas Eve Candlelight Service at Mt Zion, 2445 Mt Zion Rd, Swanton, on Thursday, December 24, 2026 at 5:00 PM.",
+      "category": "Holiday",
+      "location": "Mt Zion, 2445 Mt Zion Rd, Swanton",
+      "address": null,
+      "town": "Swanton",
+      "website": "https://www.facebook.com/events/4823136051344941/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "time": "5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "christmas eve",
+        "candlelight service"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-571",
+      "type": "dated",
+      "name": "Scavenger Hunt — Canaan Valley Resort",
+      "description": "Scavenger Hunt at Canaan Valley Resort, Wednesday, December 23, 2026 at 1:00 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Sports & Fitness",
+      "location": "Canaan Valley Resort, 230 Main Lodge Rd, Davis, WV 26260-8088",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/2246816395904959/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "1:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "scavenger hunt",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-572",
+      "type": "dated",
+      "name": "Ornament Painting — Canaan Valley Resort",
+      "description": "Ornament Painting at Canaan Valley Resort, Wednesday, December 23, 2026 at 3:00 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Holiday",
+      "location": "Canaan Valley Resort, 230 Main Lodge Rd, Davis, WV 26260-8088",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/1452806103509907/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "3:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "ornament painting",
+        "crafts"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-573",
+      "type": "dated",
+      "name": "Elf PJ Party — Canaan Valley Resort",
+      "description": "Elf PJ Party at Canaan Valley Resort, Wednesday, December 23, 2026, 6:00–8:00 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Sports & Fitness",
+      "location": "Canaan Valley Resort, 230 Main Lodge Rd, Davis, WV 26260-8088",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/29325492273818072/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "notes": "6:00–8:00 PM",
+          "time": "6:00 PM"
+        }
+      ],
+      "tags": [
+        "holiday",
+        "elf pj party",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-574",
+      "type": "dated",
+      "name": "The Magic of Whoville — The Haunted Little House",
+      "description": "The Magic of Whoville at The Haunted Little House in Frostburg, with Grinch pictures from 6:00 to 8:00 PM. Admission $5.",
+      "category": "Holiday",
+      "location": "The Haunted Little House, 11330 Upper Georges Creek Rd SW, Frostburg, MD",
+      "address": null,
+      "town": "Frostburg",
+      "website": "https://www.facebook.com/events/1066282119835958/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "6:00 PM – 8:00 PM",
+          "notes": "Grinch pictures, $5"
+        },
+        {
+          "date": "2026-12-24",
+          "time": "6:00 PM – 8:00 PM",
+          "notes": "Grinch pictures, $5"
+        }
+      ],
+      "tags": [
+        "christmas",
+        "grinch",
+        "whoville"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-576",
+      "type": "dated",
+      "name": "Rock Hazel at Honi Honi Bar",
+      "description": "Rock Hazel live at Honi Honi Bar, Saturday, December 26, 2026 at 8:00 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "Honi Honi Bar",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1649607866490678/",
+      "phone": null,
+      "lat": 39.504602,
+      "lng": -79.324923,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "notes": null,
+          "time": "20:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
+    },
+    {
+      "id": "evt-577",
+      "type": "dated",
+      "name": "Kamp N Co at Honi Honi Bar",
+      "description": "Kamp N Co live at Honi Honi Bar, Tuesday, December 29, 2026 at 7:00 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "Honi Honi Bar",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2452438355494960/",
+      "phone": null,
+      "lat": 39.504602,
+      "lng": -79.324923,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "notes": null,
+          "time": "19:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
+    },
+    {
+      "id": "evt-578",
+      "type": "dated",
+      "name": "The Remedy at Honi Honi Bar",
+      "description": "The Remedy live at Honi Honi Bar, Friday, January 1, 2027 at 7:00 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "Honi Honi Bar",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1167296692758370/",
+      "phone": null,
+      "lat": 39.504602,
+      "lng": -79.324923,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "notes": null,
+          "time": "19:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
+    },
+    {
+      "id": "evt-579",
+      "type": "dated",
+      "name": "Take-a-Hike Tuesday — New Germany State Park",
+      "description": "Take-a-Hike Tuesday at New Germany State Park, Tuesday, December 22, 2026 at 10:00 AM at the Lake House. Join Ranger Hannah for a challenging 4-mile hike (weather-dependent); earn miles for the Maryland Trail Challenge.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by New Germany State Park — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Outdoors & Nature",
+      "location": "New Germany State Park",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1491855198961199/",
+      "phone": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-22",
+          "notes": null,
+          "time": "10:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-010"
+    },
+    {
+      "id": "evt-580",
+      "type": "dated",
+      "name": "Christmas Eve Eve Party at Harvest House",
+      "description": "Christmas Eve Eve Party in the Pop-Up Bar at Harvest House — festive cocktails, Flipside Sounds / Terah Crawford holiday records, and costumes. Dinner served 4-10 PM.",
+      "category": "Holiday",
+      "location": "Harvest House, 2132 Friendsville Rd, Friendsville, MD",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://www.facebook.com/events/1223776900589076/",
+      "phone": null,
+      "lat": 39.5947827,
+      "lng": -79.3826784,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "6:00 PM – 10:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "christmas",
+        "holiday party",
+        "pop-up bar"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-fri01"
+    },
+    {
+      "id": "evt-581",
+      "type": "dated",
+      "name": "Pajama Brunch at Harvest House",
+      "description": "Pajama Brunch at Harvest House — 10% off for guests in pajamas, brunch only.",
+      "category": "Food & Drink",
+      "location": "Harvest House, 2132 Friendsville Rd, Friendsville, MD",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://www.facebook.com/events/2233274530925940/",
+      "phone": null,
+      "lat": 39.5947827,
+      "lng": -79.3826784,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "time": "10:00 AM – 3:00 PM",
+          "notes": "10% off for guests in pajamas, brunch only."
+        }
+      ],
+      "tags": [
+        "brunch",
+        "pajama brunch"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-fri01"
+    },
+    {
+      "type": "dated",
+      "name": "Alexander/Hamilton at MoonShadow",
+      "description": "Alexander/Hamilton plays an acoustic set at MoonShadow Restaurant & Bar in McHenry on Sunday, December 27 at 11:00 AM. Real food, real music, real people.  Call (240) 442-5542 for reservations.",
+      "category": "Music",
+      "location": "MoonShadow",
+      "address": "MoonShadow, 145 Bumblebee Road, McHenry, MD, 21520, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/alexander-hamilton-at-moonshadow/",
+      "phone": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "time": "11:00 AM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Entertainment"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-582",
+      "sourceUrl": "https://deepcreektimes.com/event/alexander-hamilton-at-moonshadow/",
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-acc01"
+    },
+    {
+      "id": "evt-583",
+      "type": "dated",
+      "name": "Alpine Chargers 6-Week Ski Program — Canaan Valley Resort",
+      "description": "Alpine Chargers 6-Week Ski Program at Canaan Valley Resort — Saturdays January 2, 9, 23 and 30 and February 6 and 20, 2027, 9:30 AM-12:00 PM. For young skiers ages 8-14: building strong fundamentals, improving technique, and having fun in a supportive group setting. $450 per participant; price does not include lift ticket or rentals. Register at CanaanResort.com or call 304-866-4121 ext. 9276. Spots are limited.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Sports & Fitness",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/1026119120054672/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "notes": "Ages 8-14; $450 per participant, lift ticket/rentals excluded.",
+          "time": "9:30 AM – 12:00 PM"
+        },
+        {
+          "date": "2027-01-09",
+          "notes": "Ages 8-14; $450 per participant, lift ticket/rentals excluded.",
+          "time": "9:30 AM – 12:00 PM"
+        },
+        {
+          "date": "2027-01-23",
+          "notes": "Ages 8-14; $450 per participant, lift ticket/rentals excluded.",
+          "time": "9:30 AM – 12:00 PM"
+        },
+        {
+          "date": "2027-01-30",
+          "notes": "Ages 8-14; $450 per participant, lift ticket/rentals excluded.",
+          "time": "9:30 AM – 12:00 PM"
+        },
+        {
+          "date": "2027-02-06",
+          "notes": "Ages 8-14; $450 per participant, lift ticket/rentals excluded.",
+          "time": "9:30 AM – 12:00 PM"
+        },
+        {
+          "date": "2027-02-20",
+          "notes": "Ages 8-14; $450 per participant, lift ticket/rentals excluded.",
+          "time": "9:30 AM – 12:00 PM"
+        }
+      ],
+      "tags": [
+        "skiing",
+        "kids",
+        "series"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-584",
+      "type": "dated",
+      "name": "Holiday Movie Trivia at Hearth & Hops — Wisp Resort",
+      "description": "Holiday Movie Trivia at Hearth & Hops, Wisp Resort, Wednesday, December 23, 2026 at 6:00 PM. 50% off wings, $2.99 Yuengling/draft beers, $6.99 call-brand cocktails, and holiday-themed drinks. Winner takes home a $30 Hearth & Hops food gift card.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Food & Drink",
+      "location": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1158090173596496/",
+      "phone": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "6:00 PM",
+          "notes": "Hearth & Hops at Wisp Resort. 50% off wings, $2.99 Yuengling/draft beers, $6.99 call-brand cocktails, holiday-themed drinks; winner $30 Hearth & Hops food gift card. Group event: https://www.facebook.com/events/1158090173596496/ Source: https://facebook.com/reel/2416668299079466/"
+        }
+      ],
+      "tags": [
+        "trivia",
+        "Wisp Resort",
+        "Hearth & Hops",
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
     }
   ]
 };
