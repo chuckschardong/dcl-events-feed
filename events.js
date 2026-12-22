@@ -19223,7 +19223,7 @@ window.HUB_EVENTS = {
       "schedule": {
         "frequency": "annual",
         "dayOfWeek": "Deep Creek Lake Art, Wine & Spirits Festival",
-        "time": "",
+        "time": "2-day event",
         "months": []
       },
       "dates": [],
