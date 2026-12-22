@@ -92,7 +92,7 @@ var PRICING = { base: 199, addonSection: 29, signature: 69, keptCurrent: 19, ope
 
 var PLANS = [
   { id:'guide', name:'Guide',                desc:'We build it; later changes are $25 each.' },
-  { id:'kept',  name:'Guide + Kept Current', desc:'We keep it current: seasonal info, closures, new businesses, up to 2 changes a month. Adds This Week at the Lake: live events and the forecast for the guest\'s stay.' },
+  { id:'kept',  name:'Guide + Kept Current', desc:'We keep it current: seasonal info, closures, new businesses, up to 2 changes a month. Makes the guide live every day: This Week at the Lake (events and the forecast for the guest\'s stay), today\'s specials and the daily Today at the lake reel.' },
   { id:'open',  name:'Open',                 desc:'Launching spring 2027. Everything included and fully customized. Unlimited changes: request any change and we apply it, usually within 1 business day. This Week at the Lake, Trip Concierge and Guest Insights included.' }
 ];
 
@@ -262,12 +262,16 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     d.addEventListener('click', function(e){ var x = e.target.closest('[data-demo]'); if (x && x.getAttribute('aria-pressed') !== 'true') demoSet(x.dataset.demo, x.dataset.v); });
   }
 
+  /* Option 1 (Chuck, Dec 21): "live today" is what Kept Current and Open pay for. On the basic Guide plan there is no
+     This Week at the Lake (events, stay forecast, night sky, slopes), no live parts on Home, no daily reel and no
+     today's specials. The directory with hours, open-now and drive times stays on every plan. */
+  function gsLive(){ return state.plan !== 'guide'; }
   function apply(){
     document.body.setAttribute('data-theme', state.theme);
     var nav = $('navchips'); nav.innerHTML = '';
     document.querySelectorAll('[data-section]').forEach(function(el){
-      // Perk sections come with the plan, not as a purchase; the sample's Customize panel always shows them
-      var on = el.getAttribute('data-perk') ? (state.plan !== 'guide' || showCfg) : has(el.getAttribute('data-section'));
+      // Perks come with the plan. On the sales sample too: what the Customize panel shows is exactly what a host would get (Chuck, Dec 21)
+      var on = el.getAttribute('data-perk') ? gsLive() : has(el.getAttribute('data-section'));
       el.hidden = !on;
       if (on){ var a=document.createElement('a'); a.href='#'+el.id; a.textContent=el.getAttribute('data-label'); nav.appendChild(a); }
     });
@@ -313,7 +317,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     // Guests see the concierge card only when the host has it (or Open); the sample's Customize panel always shows it
     if ($('tcCard')) {
-      $('tcCard').hidden = !(p.conOn || showCfg) || (gsPlatformSafe() && !showCfg); $('tcPerk').hidden = p.conOn;   // GD7: the request form asks for an email
+      $('tcCard').hidden = !p.conOn || gsPlatformSafe(); $('tcPerk').hidden = true;   // only when bought (or Open), and never on Airbnb/Vrbo: the form asks for an email (GD7)
       // It sits in the Trip planner; without the planner it moves to Explore Deep Creek (a core section)
       var tc = $('tcCard'), call = document.querySelector('#planner .callout.gold');
       if (has('planner') && call) { if (tc.nextElementSibling !== call) call.parentNode.insertBefore(tc, call); }
@@ -325,6 +329,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (showCfg) try { history.replaceState(null,'', '?theme='+state.theme+'&s='+state.sections.join(',')+'&plan='+state.plan+(state.insights?'&ins=1':'')+(state.concierge?'&con=1':'')+(state.signature?'&sig=1':'')+location.hash); } catch(e){}
     updChecklist();
     gsRefresh();
+    // A plan change turns today's specials on or off in Explore and on the host's picks: redraw them
+    if (apply._plan !== undefined && apply._plan !== state.plan) { try { if (DIR.cat) dirRender(); mlWirePicks(); } catch (x) {} }
+    apply._plan = state.plan;
     sgRefresh();
   }
 
@@ -352,7 +359,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     PLANS.forEach(function(x){
       var pr = x.id==='open' ? money(PRICING.openSetup)+' + '+money(PRICING.openMonthly)+'/mo'
              : x.id==='kept' ? 'Setup + '+money(PRICING.keptCurrent)+'/mo' : 'Setup only';
-      var l = document.createElement('label'); l.className = 'cfg-planopt'; l.setAttribute('data-tip', ({ guide: 'Built once. The guide stays exactly as set up; later changes are paid one at a time.', kept: 'We update the guide every month and it adds This Week at the Lake: live events and the forecast for each guest\'s stay.', open: 'Everything: every section, theme and extra, kept current every month.' })[x.id] || x.desc);
+      var l = document.createElement('label'); l.className = 'cfg-planopt'; l.setAttribute('data-tip', ({ guide: 'Built once: the house sections plus the Deep Creek directory with hours and drive times. No live events, forecast, daily reel or specials; those come with Kept Current.', kept: 'Live every day: events and the forecast for each guest\'s stay, today\'s specials and the daily reel. We also keep your house info current every month.', open: 'Everything: every section, theme and extra, kept current every month.' })[x.id] || x.desc);
       l.innerHTML = '<input type="radio" name="cfgplan" value="'+x.id+'"><div class="t"><b>'+x.name+'</b><small>'+x.desc+'</small></div><div class="pr">'+pr+'</div>';
       l.querySelector('input').addEventListener('change', function(){ state.plan = x.id; apply(); });
       pl.appendChild(l);
@@ -1261,7 +1268,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function dirKids(l){ return (l.vibes || []).indexOf('family') !== -1 || (l.tags || []).indexOf('Family') !== -1; }
   function dirOpen(l){ if (!l.hours || !window.DCLHours) return null; var H = DCLHours, st = H.status(H.parse(l.hours), H.now(), l.seasonalDates); return st ? !!st.open : null; }
   function dirSpecials(l){
-    if (!SPC || !window.DCLSpecials) return [];
+    if (!SPC || !window.DCLSpecials || !gsLive()) return [];
     if (!dirSpecials._m || dirSpecials._d !== DCLSpecials.today().date) { dirSpecials._d = DCLSpecials.today().date; dirSpecials._m = DCLSpecials.byListing(dirSpecials._d, { locals: false }); }
     var its = []; (dirSpecials._m[l.id] || []).forEach(function(e){ e.items.forEach(function(i){ i._sid = e.s && e.s.id; its.push(i); }); }); return its;
   }
@@ -1272,7 +1279,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     sights:     [['kids', 'Good for kids', dirKids], ['indoor', 'Indoor', function(l){ return l.indoor === true; }], ['free', 'Free', function(l){ return (l.tags || []).indexOf('Free') !== -1; }]],
     services:   [['grocery', 'Groceries', function(l){ return /grocery|food/i.test(l.subcategory || ''); }], ['marina', 'Marinas & boats', function(l){ return /marina|boat/i.test(l.subcategory || ''); }], ['gear', 'Gear & rentals', function(l){ return /gear|rental/i.test(l.subcategory || ''); }]]
   };
-  function dirChipsOf(cat){ return DIR_CHIPS.any.slice(0, 1).concat(DIR_CHIPS[cat] || [], cat === 'services' ? [] : DIR_CHIPS.any.slice(1)); }
+  function dirChipsOf(cat){ return DIR_CHIPS.any.slice(0, 1).concat((DIR_CHIPS[cat] || []).filter(function(c){ return c[0] !== 'special' || gsLive(); }), cat === 'services' ? [] : DIR_CHIPS.any.slice(1)); }
   function dirKind(l){
     var k = (l.cuisines && l.cuisines.length ? l.cuisines.slice(0, 2).join(', ') : '') || l.subcategory || l.type || l.businessType || '';
     return String(k).replace(/_/g, ' ');
@@ -2065,7 +2072,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     $('gsHFrom').addEventListener('change', upd); $('gsHTo').addEventListener('change', upd); $('gsHSrc').addEventListener('change', upd); upd();
     $('gsHLink').addEventListener('focus', function(){ this.select(); });
     gsPack();
-    gsInsights();
+    if (state.insights || state.plan === 'open') gsInsights();
   }
   /* GD11 (Dec 21): Platform pack. Copy-ready text for Airbnb and Vrbo from this guide's own answers, so the guide and
      both listings say the same thing. Built from the readable saved answers; check-in steps and Wi-Fi are added only
@@ -2235,6 +2242,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   var REEL = { list: null, busy: false };
   var REEL_SLOT = { 'skinny-dip': 'Quick Skinny Dip', 'deep-dive': 'Deep Dive' };
   function reelNow(){
+    if (!gsLive()) return null;   // the daily reel is part of Kept Current and Open
     var t = Date.now();
     return (REEL.list || []).filter(function(r){ return r && r.guideSafe === true && r.guideFile && Date.parse(r.publishedAt) <= t && t < Date.parse(r.expiresAt); })
       .sort(function(a, b){ return Date.parse(b.publishedAt) - Date.parse(a.publishedAt); })[0] || null;
