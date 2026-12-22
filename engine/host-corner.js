@@ -34,6 +34,8 @@ window.HostCorner = (function () {
     readonly: 'Editing is off for this guide. Send us a change request under Support.', code: 'This looks like it has a door, gate or lock-box code. Codes never go in the guide: send them in your Airbnb or Vrbo messages.',
     toomany: 'That\'s a lot of changes in one day. Please try again tomorrow, or message us under Support.', toolong: 'That text is too long, or something is blank. Please check it and try again.'
   };
+  // Typing that isn't saved yet. Kept in this page's memory while the host looks around the guide (never stored: it can hold Wi-Fi details)
+  var draft = {}, opened = false;
   var X = null, S = null, tab = 'todo', box = null;   // X = what guide.js hands over, S = the host's data
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function when(iso) { var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ', ' + d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }); }
@@ -101,7 +103,7 @@ window.HostCorner = (function () {
         return '<li><b>' + esc(label(e.field)) + '</b> <small>' + esc(when(e.at)) + ' · ' + (e.by === 'host' ? 'you' : 'put back by DCL') + (e.status === 'undone' ? ' · undone' : '') + '</small></li>'; }).join('') + '</ul>' : '<p class="gs-hp">No changes yet.</p>') + '</div>';
   }
   function field(f, priv) {
-    var v = at(window.GS_LIVE && window.GS_LIVE.data, f[0]), a = ' data-f="' + f[0] + '" maxlength="' + (f[3] ? 12000 : 200) + '"' + (priv ? ' data-priv' : '');
+    var v = f[0] in draft ? draft[f[0]] : at(window.GS_LIVE && window.GS_LIVE.data, f[0]), a = ' data-f="' + f[0] + '" maxlength="' + (f[3] ? 12000 : 200) + '"' + (priv ? ' data-priv' : '');
     return '<label class="hc-l">' + esc(f[2]) + (f[4] ? '<small>' + esc(f[4]) + '</small>' : '') + (f[3] ? '<textarea rows="' + f[3] + '"' + a + '>' + esc(v) + '</textarea>' : '<input type="text"' + a + ' value="' + esc(v) + '">') + '</label>';
   }
   function drawEdit() {
@@ -113,9 +115,10 @@ window.HostCorner = (function () {
       : stale ? '<p class="gs-hp">These were saved with an older house PIN. Send us a message under Support and we\'ll sort it out.</p>'
       : L.open ? '<p class="gs-hp">Locked with your house PIN before they leave this device. We can see that you changed them, not what they say.</p>' + P.filter(has).map(function (f) { return field(f, true); }).join('')
       : '<p class="gs-hp">Unlock your guide with the house PIN on this device to change these.</p><button type="button" class="gs-btn2" data-unlock>Enter the house PIN</button>';
-    el.innerHTML = '<div class="gs-card hc-pad hc-form"><p class="gs-hp">Change what you like and save once. Guests see it the next time they open the guide. <b>Never enter door, gate or lock-box codes.</b></p>'
+    el.innerHTML = '<div class="gs-card hc-pad hc-form"><p class="gs-hp">Change what you like and save once. Guests see it the next time they open the guide. Look around the guide any time: <b>Host corner</b> in the menu brings you back. <b>Never enter door, gate or lock-box codes.</b></p>'
       + F.filter(has).map(function (f) { return field(f); }).join('') + '</div><h2 class="gs-h2">Private details</h2><div class="gs-card hc-pad hc-form">' + priv + '</div>'
       + '<div class="hc-save"><button type="button" class="gs-btn" data-hc="save">Save and publish</button><span class="hc-msg" role="status"></span></div>';
+    if (unsaved()) el.querySelector('.hc-save .hc-msg').textContent = 'You have changes that aren\'t saved yet.';
   }
   function drawHelp() {
     var l = S.tickets.filter(function (t) { return t.status !== 'host'; });
@@ -123,7 +126,17 @@ window.HostCorner = (function () {
       + '<label class="hc-l">Subject<input type="text" id="hcSub" maxlength="140"></label><label class="hc-l">Details<small>Please leave out guest names and contact details.</small><textarea id="hcBody" rows="4" maxlength="4000"></textarea></label>'
       + '<div class="hc-acts"><button type="button" class="gs-btn" data-hc="new">Send</button><span class="hc-msg" role="status"></span></div></div>'
       + '<h2 class="gs-h2">Your messages</h2>' + (l.length ? l.map(ticket).join('') : '<div class="gs-card hc-pad"><p class="gs-hp">None yet.</p></div>');
+    ['hcSub', 'hcBody'].forEach(function (i) { if (draft['#' + i]) document.getElementById(i).value = draft['#' + i]; });
   }
+  function unsaved() { return Object.keys(draft).some(function (k) { return k.charAt(0) !== '#'; }); }
+  function typed(e) {
+    var f = e.target.getAttribute && e.target.getAttribute('data-f'), id = e.target.id;
+    if (id === 'hcSub' || id === 'hcBody') { draft['#' + id] = e.target.value; return; }
+    if (!f) return;
+    if (e.target.value === at(window.GS_LIVE.data, f)) delete draft[f]; else draft[f] = e.target.value;
+    var m = pane('edit').querySelector('.hc-save .hc-msg'); m.className = 'hc-msg'; m.textContent = unsaved() ? 'You have changes that aren\'t saved yet.' : '';
+  }
+  window.addEventListener('beforeunload', function (e) { if (unsaved()) { e.preventDefault(); e.returnValue = ''; } });
   function show(id) {
     tab = id;
     box.querySelectorAll('[data-hc-tab]').forEach(function (b) { b.setAttribute('aria-selected', String(b.getAttribute('data-hc-tab') === id)); });
@@ -148,6 +161,7 @@ window.HostCorner = (function () {
       return send('host_save', { p_rev: S.rev, p_changes: ch, p_locked: sealed, p_locked_fields: pk.map(label) });
     }).then(function (r) {
       S.rev = r.rev; if (pk.length) L.priv = all;
+      draft = Object.keys(draft).reduce(function (o, k) { if (k.charAt(0) === '#') o[k] = draft[k]; return o; }, {});
       ck.concat(pk).forEach(function (f) { var k = f.split('.'); L.data[k[0]] = L.data[k[0]] || {}; L.data[k[0]][k[1]] = f in ch ? ch[f] : pr[f]; });
       if (!S.demo) { var now = new Date().toISOString(); ck.concat(pk.length ? ['private'] : []).forEach(function (f) { S.edits.unshift({ at: now, field: f, by: 'host', status: 'new' }); }); }
       drawTodo(); btn.disabled = false;
@@ -165,7 +179,7 @@ window.HostCorner = (function () {
     else if (a === 'new') {
       var s = document.getElementById('hcSub').value.trim(), b = document.getElementById('hcBody').value.trim();
       if (!s || !b) { msg.className = 'hc-msg err'; msg.textContent = 'Please add a subject and a few details.'; return; }
-      t.disabled = true; send('host_ticket', { p_kind: document.getElementById('hcKind').value, p_subject: s, p_body: b }).then(function (k) { put(k); var m = pane('help').querySelector('.hc-msg'); m.className = 'hc-msg ok'; m.textContent = 'Sent. We\'ll answer here.'; }).catch(fail);
+      t.disabled = true; send('host_ticket', { p_kind: document.getElementById('hcKind').value, p_subject: s, p_body: b }).then(function (k) { delete draft['#hcSub']; delete draft['#hcBody']; put(k); var m = pane('help').querySelector('.hc-msg'); m.className = 'hc-msg ok'; m.textContent = 'Sent. We\'ll answer here.'; }).catch(fail);
     } else if (a === 'reply' || a === 'done') {
       var c = t.closest('.hc-tk'), v = c.querySelector('textarea').value.trim(); if (a === 'reply' && !v) { msg.className = 'hc-msg err'; msg.textContent = 'Type your reply first.'; return; }
       t.disabled = true; send('host_reply', { p_ticket: +c.getAttribute('data-id'), p_body: v, p_done: a === 'done' }).then(put).catch(fail);
@@ -174,16 +188,16 @@ window.HostCorner = (function () {
   function draw() {
     box.innerHTML = shell(); drawTodo(); drawEdit(); drawHelp();
     X.link(pane('link')); X.pack(pane('text')); X.insights(pane('stats'), S.insights, !!S.demo);
-    if (!box._hc) { box._hc = true; box.addEventListener('click', click); }
+    if (!box._hc) { box._hc = true; box.addEventListener('click', click); box.addEventListener('input', typed); }
   }
   function start(x) {
     X = x; box = x.box;
     if (!X.key) { S = demoLoad(); return draw(); }
     box.innerHTML = '<p class="gs-hp">Opening your Host corner…</p>';
-    call('host_load', {}).then(function (j) { S = j; draw(); if (!todo().length) show('edit'); }).catch(function (e) {
+    call('host_load', {}).then(function (j) { S = j; draw(); if (!opened) { opened = true; if (!todo().length) show('edit'); } }).catch(function (e) {
       if (e.message === 'signin') { try { localStorage.removeItem('gs-host:' + location.pathname); } catch (y) {} window.GS_HOST_KEY = ''; X.key = ''; }
       box.innerHTML = '<div class="gs-card hc-pad"><b>Host corner didn\'t open</b><p class="gs-hp">' + esc(e.message === 'signin' ? ERR.signin : 'Couldn\'t reach the server. Check your connection and reload the page.') + '</p></div>';
     });
   }
-  return { start: start, FIELDS: F, PRIVATE: P };
+  return { start: start, unsaved: unsaved, FIELDS: F, PRIVATE: P };
 })();

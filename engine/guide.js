@@ -92,8 +92,8 @@ var PRICING = { base: 199, addonSection: 29, signature: 69, keptCurrent: 19, ope
 
 var PLANS = [
   { id:'guide', name:'Guide',                desc:'We build it; later changes are $25 each.' },
-  { id:'kept',  name:'Guide + Kept Current', desc:'We keep it current: seasonal info, closures, new businesses, up to 2 changes a month. Makes the guide live every day: This Week at the Lake (events and the forecast for the guest\'s stay), today\'s specials and the daily Today at the lake reel.' },
-  { id:'open',  name:'Open',                 desc:'Everything included and fully customized. Unlimited changes: request any change and we apply it, usually within 1 business day. This Week at the Lake, Trip Concierge and Guest Insights included.' }
+  { id:'kept',  name:'Guide + Kept Current', desc:'We keep it current: seasonal info, closures, new businesses, up to 2 changes a month. Makes the guide live every day: This Week at the Lake (events and the forecast for the guest\'s stay), today\'s specials, the daily Today at the lake reel, and Tonight\'s Sky: an interactive planetarium named after your house, with a guided tour and stargazing forecast.' },
+  { id:'open',  name:'Open',                 desc:'Everything included and fully customized. Unlimited changes: request any change and we apply it, usually within 1 business day. This Week at the Lake, Tonight\'s Sky planetarium, Trip Concierge and Guest Insights included.' }
 ];
 
 var THEMES = [
@@ -263,7 +263,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
 
   /* Option 1 (Chuck, Dec 21): "live today" is what Kept Current and Open pay for. On the basic Guide plan there is no
-     This Week at the Lake (events, stay forecast, night sky, slopes), no live parts on Home, no daily reel and no
+     This Week at the Lake (events, stay forecast, night sky, planetarium, slopes), no live parts on Home, no daily reel and no
      today's specials. The directory with hours, open-now and drive times stays on every plan. */
   function gsLive(){ return state.plan !== 'guide'; }
   function apply(){
@@ -360,7 +360,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     PLANS.forEach(function(x){
       var pr = x.id==='open' ? money(PRICING.openSetup)+' + '+money(PRICING.openMonthly)+'/mo'
              : x.id==='kept' ? 'Setup + '+money(PRICING.keptCurrent)+'/mo' : 'Setup only';
-      var l = document.createElement('label'); l.className = 'cfg-planopt'; l.setAttribute('data-tip', ({ guide: 'Built once: the house sections plus the Deep Creek directory with hours and drive times. No live events, forecast, daily reel or specials; those come with Kept Current.', kept: 'Live every day: events and the forecast for each guest\'s stay, today\'s specials and the daily reel. We also keep your house info current every month.', open: 'Everything: every section, theme and extra, kept current every month.' })[x.id] || x.desc);
+      var l = document.createElement('label'); l.className = 'cfg-planopt'; l.setAttribute('data-tip', ({ guide: 'Built once: the house sections plus the Deep Creek directory with hours and drive times. No live events, forecast, daily reel, specials or planetarium; those come with Kept Current.', kept: 'Live every day: events and the forecast for each guest\'s stay, today\'s specials, the daily reel and a planetarium named after your house. We also keep your house info current every month.', open: 'Everything: every section, theme and extra, kept current every month.' })[x.id] || x.desc);
       l.innerHTML = '<input type="radio" name="cfgplan" value="'+x.id+'"><div class="t"><b>'+x.name+'</b><small>'+x.desc+'</small></div><div class="pr">'+pr+'</div>';
       l.querySelector('input').addEventListener('change', function(){ state.plan = x.id; apply(); });
       pl.appendChild(l);
@@ -857,12 +857,39 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     if (window.NightSky) go(); else loadSiteJs('night-sky.js', function(ok){ if (ok && window.NightSky) go(); });
   }
+  /* GD23 (Dec 22): Tonight's Sky, the interactive planetarium from the website (/sky/), opened full screen inside the
+     guide and named after the house. Part of This Week at the Lake, so Kept Current and Open only. Loaded only when tapped;
+     embed=1 removes its link out and keeps Google Analytics off. One item: ?event=ID or ?at=MS (from NightSky.eventsHTML). */
+  var SKY_PAGE = '../sky/index.html';
+  function skyOpen(query){
+    if (!gsAvail('thisweek') || !window.HTMLDialogElement || $('gsSkyDlg')) return false;
+    var q = new URLSearchParams(query || ''), r = GUIDE_CONFIG.rental, d = document.createElement('dialog');
+    q.set('embed', '1');
+    if (r && r.lat && r.lng && GS.name) { q.set('house', GS.name.slice(0, 40)); q.set('lat', r.lat); q.set('lng', r.lng); }
+    d.id = 'gsSkyDlg'; d.className = 'gs-sky'; d.setAttribute('aria-label', 'Tonight\'s Sky planetarium');
+    d.innerHTML = '<div class="gs-skybar"><b>Tonight\'s Sky</b><button type="button" data-gs-skyx>' + gi('x', 18) + 'Close</button></div><iframe title="Tonight\'s Sky planetarium" src="' + gsEsc(SKY_PAGE + '?' + q) + '"></iframe>';
+    document.body.appendChild(d); d.showModal(); document.documentElement.classList.add('gs-skyon');
+    // The phone's Back button closes it, instead of leaving the screen underneath
+    var pushed = false, back = function(){ pushed = false; if (d.open) d.close(); };
+    try { history.pushState({ gsSky: 1 }, ''); pushed = true; } catch (x) {}
+    window.addEventListener('popstate', back);
+    d.addEventListener('close', function(){ window.removeEventListener('popstate', back); document.documentElement.classList.remove('gs-skyon'); d.remove(); if (pushed) history.back(); });
+    d.querySelector('[data-gs-skyx]').addEventListener('click', function(){ d.close(); });
+    gsTrack('sky_open', { k: 'sky', id: q.get('event') || (q.get('at') ? 'flyover' : 'tonight') });
+    return true;
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target.closest && e.target.closest('[data-gs-sky], a[href*="sky/index.html"]'); if (!t || e.ctrlKey || e.metaKey) return;
+    var h = t.getAttribute('href') || '';
+    if (skyOpen(h.indexOf('?') === -1 ? '' : h.slice(h.indexOf('?') + 1))) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
   function renderSky(){
     var box = $('twSky'); if (!box || !SKY) return;
     var items = NightSky.passesAsEvents(SKY).filter(function(p){ return /^International/.test(p.title); }).slice(0, 3).concat(SKY.events)
       .sort(function(a, b){ return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).slice(0, 6);
     box.innerHTML = NightSky.tonightHTML(SKY) + NightSky.nightsHTML(SKY)
-      + (items.length ? '<h3 class="tw-skyh">Coming up in the sky</h3>' + NightSky.eventsHTML(items, 6) : '')
+      + '<button type="button" class="gs-btn gs-skygo" data-gs-sky>' + gi('sparkles', 18) + 'Open the planetarium</button>'
+      + (items.length ? '<h3 class="tw-skyh">Coming up in the sky</h3>' + NightSky.eventsHTML(items, 6, SKY_PAGE) : '')
       + '<p class="tw-more">Tip: get away from house and dock lights, give your eyes 20 minutes to adjust, and use a red light.</p>';
     box.hidden = false;
     // Save a sky event to My list (Dec 16)
@@ -1904,6 +1931,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var bar = document.createElement('header'); bar.className = 'gs-bar';
     bar.innerHTML = '<a class="gs-back" href="#home" data-gs-link hidden>' + gi('chevron-left', 22) + '<span>Back</span></a>'
       + '<div class="gs-ttl"><b>' + gsEsc(GS.name) + '</b><small>' + sub + '</small></div>'
+      + '<a class="hc-barlink" href="#for-hosts" data-gs-link hidden>' + gi('key-round', 16) + '<span>Host corner</span></a>'
       + '<button type="button" class="gs-icbtn" data-gs-search aria-label="Search the guide">' + gi('search', 19) + '</button>';
     var side = document.createElement('aside'); side.className = 'gs-side'; side.setAttribute('aria-label', 'Guide menu');
     side.innerHTML = '<div class="gs-brand"><b>' + gsEsc(GS.name) + '</b><small>' + sub + '</small></div>'
@@ -2072,9 +2100,14 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     return '<a class="gs-card gs-tile" href="#' + id + '" data-gs-link><span class="gs-tt"><span class="gs-bub">' + gi(GS_ICON_OF[id] || 'info', 22) + '</span><span class="gs-rt"><b>' + gsEsc(gsTitle(id)) + '</b><small>' + gsEsc(gsSummary(id)) + '</small></span>' + gi('chevron-right', 18) + '</span>' + extra + '</a>';
   }
+  // GD19 (Dec 22): a signed-in host (or someone who opened the sample's demo) sees the guide as guests do, plus a way
+  // back to the Host corner on every screen. Guests never see it.
+  function gsIsHost(){ try { return !!window.GS_HOST_KEY || !!localStorage.getItem('gs-host:' + location.pathname) || (!!GUIDE_CONFIG.sample && !!sessionStorage.getItem('gs-demo-hc')); } catch (x) { return !!window.GS_HOST_KEY; } }
   function gsSideNav(){
     var nav = document.querySelector('.gs-snav'); if (!nav) return;
-    nav.innerHTML = GS_AREAS.map(function(a){
+    var host = gsIsHost(), here = GS.area === 'hosts', unsaved = host && window.HostCorner && HostCorner.unsaved(), bl = document.querySelector('.hc-barlink');
+    if (bl) { bl.hidden = !host || here; bl.classList.toggle('dot', !!unsaved); bl.setAttribute('aria-label', unsaved ? 'Host corner, unsaved changes' : 'Host corner'); }
+    nav.innerHTML = (host ? '<a class="gs-nav hc-nav' + (here ? ' on" aria-current="page' : '') + '" href="#for-hosts" data-gs-link>' + gi('key-round', 20) + 'Host corner' + (unsaved ? '<small>Unsaved</small>' : '') + '</a><p class="hc-navnote">Only you see this link. Below is your guide as guests see it.</p>' : '') + GS_AREAS.map(function(a){
       var on = a.id === GS.area, all = a.id !== 'home' ? gsTopicsOf(a) : [], subs = on ? all : [];
       var caret = all.length || a.id === 'explore' ? '<span class="gs-caret" aria-hidden="true">' + gi('chevron-down', 16) + '</span>' : '';   // more inside (Dec 16)
       var ml = a.id === 'explore' ? '<a href="#my-list" data-gs-link class="gs-sub-ml' + (GS.myList ? ' on" aria-current="page' : '') + '">★ My list' + (ML.length ? ' (' + ML.length + ')' : '') + '</a>' : '';
@@ -2102,12 +2135,13 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       box.innerHTML = '<div class="gs-card hc-pad"><b>' + gi('key-round', 18) + ' Host corner</b><p class="gs-hp">Hosts: open the private link we sent you to edit your guide, see your insights and send us messages. Lost it? Ask us for a new one.</p></div><div id="gsHLinkBox"></div>';
       return gsHostLink($('gsHLinkBox'));
     }
+    if (!key) { try { sessionStorage.setItem('gs-demo-hc', '1'); } catch (x) {} gsSideNav(); }
     box.setAttribute('data-hosts', '1'); box.innerHTML = '<p class="gs-hp">Opening your Host corner…</p>';
     var need = [['HostCorner', 'host-corner.js'], ['GuideBuilder', 'build-guide.js']].filter(function(n){ return !window[n[0]]; }), left = need.length;
     var go = function(){ if (GS.area !== 'hosts') { box.removeAttribute('data-hosts'); return; }
       HostCorner.start({ box: box, key: key, guide: GS_GUIDE, live: gsLive, sections: function(){ return state.sections; }, link: gsHostLink, pack: gsPack, insights: gsInsights }); };
     if (!left) return go();
-    need.forEach(function(n){ var el = document.createElement('script'); el.src = GS_ENGINE_BASE + n[1]; el.onload = function(){ if (!--left) go(); }; el.onerror = function(){ box.removeAttribute('data-hosts'); box.innerHTML = '<p class="gs-hp">Couldn\'t open the Host corner. Check your connection and reload.</p>'; }; document.head.appendChild(el); });
+    need.forEach(function(n){ var el = document.createElement('script'); el.src = GS_ENGINE_BASE + n[1] + (window.GS_V || ''); el.onload = function(){ if (!--left) go(); }; el.onerror = function(){ box.removeAttribute('data-hosts'); box.innerHTML = '<p class="gs-hp">Couldn\'t open the Host corner. Check your connection and reload.</p>'; }; document.head.appendChild(el); });
   }
   function gsHostLink(box){
     var L = window.GS_LIVE || {}, pin = L.open && L.pin || '';
@@ -2168,7 +2202,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         try { if (window.gtag) gtag('event', 'guide_platform_pack', { unlocked: !!document.documentElement.hasAttribute('data-unlocked') }); } catch (x) {}
       };
       if (window.PlatformPack) return go();
-      var s = document.createElement('script'); s.src = GS_ENGINE_BASE + 'platform-pack.js'; s.onload = go; s.onerror = function(){ $('gsPackOut').innerHTML = '<p class="gs-hp">Couldn\'t load the text maker. Check your connection and try again.</p>'; b.disabled = false; };
+      var s = document.createElement('script'); s.src = GS_ENGINE_BASE + 'platform-pack.js' + (window.GS_V || ''); s.onload = go; s.onerror = function(){ $('gsPackOut').innerHTML = '<p class="gs-hp">Couldn\'t load the text maker. Check your connection and try again.</p>'; b.disabled = false; };
       document.head.appendChild(s);
     });
     box.addEventListener('click', function(e){
@@ -2202,7 +2236,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var h = '<h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2>'
       + (j.demo ? '<p class="ins-demo">Demo numbers: what a host sees after a season with this guide. Not real guest data.</p>' : '')
       + '<p class="gs-hp">What your guests opened, saved, called and planned. No names or contact details are ever collected. Updated ' + gsEsc(j.updated || '') + '.</p>'
-      + '<div class="ins-row">' + stat(a.phones, 'guest phones') + stat(a.opens, 'guide opens') + stat(a.saves, 'saves') + stat(a.calendar, 'calendar adds') + stat(a.returning, 'returning guests') + '</div>';
+      + '<div class="ins-row">' + stat(a.phones, 'guest phones') + stat(a.opens, 'guide opens') + stat(a.saves, 'saves') + stat(a.calendar, 'calendar adds') + stat(a.returning, 'returning guests') + (a.sky ? stat(a.sky, 'planetarium opens') : '') + '</div>';
     if (!j.detail) return h + '<p class="gs-hp">Place-by-place numbers appear once at least ' + n(j.minPhones || 5) + ' guest phones have used the guide (so far ' + n(a.phones) + '), so no single guest\'s choices can be picked out.</p>';
     if ((j.places || []).length) h += '<h3>Places your guests were most interested in</h3><table class="ins-t"><thead><tr><th>Place</th><th>Saved</th><th>Called</th><th>Directions</th></tr></thead><tbody>'
       + j.places.slice(0, 8).map(function(p){ return '<tr><td>' + gsEsc(p.name) + '</td><td>' + n(p.saved) + '</td><td>' + n(p.called) + '</td><td>' + n(p.directions) + '</td></tr>'; }).join('') + '</tbody></table>';
@@ -2404,7 +2438,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var sk = SKY.nights[0], ps = (SKY.passes || []).filter(function(p){ return p.short === 'ISS' && NightSky.etISO(p.start) === sk.date && p.start > new Date(); })[0];
       var skEv = SKY.events.filter(function(x){ return x.date === sk.date; })[0];
       right += '<div class="gs-hd"><h2>Tonight\'s sky</h2><a href="#thisweek" data-gs-link>Night sky ›</a></div><a class="gs-card gs-now" href="#thisweek" data-gs-link><span class="gs-bub gold" style="font-weight:800">' + (sk.score == null ? '–' : sk.score) + '</span><span class="gs-rt"><b>' + gsEsc(sk.label + ' ' + sk.emoji) + '</b><small>'
-        + gsEsc(sk.text) + (ps ? ' 🛰 Space station overhead at ' + NightSky.etTime(ps.start) + '.' : '') + (skEv ? ' ' + gsEsc(skEv.title) + '.' : '') + (SKY.aurora ? ' 🟢 Northern lights possible.' : '') + '</small></span>' + gi('chevron-right', 18) + '</a>';
+        + gsEsc(sk.text) + (ps ? ' 🛰 Space station overhead at ' + NightSky.etTime(ps.start) + '.' : '') + (skEv ? ' ' + gsEsc(skEv.title) + '.' : '') + (SKY.aurora ? ' 🟢 Northern lights possible.' : '') + '</small></span>' + gi('chevron-right', 18) + '</a><button type="button" class="gs-btn2 gs-skygo" data-gs-sky>' + gi('sparkles', 16) + 'Open the planetarium</button>';
     }
     if (gsAvail('planner') && TP.plans && TP.plans.length) {
       right += '<div class="gs-hd"><h2>Plan your days</h2><a href="#planner" data-gs-link>All plans ›</a></div><div class="gs-card gs-list">'
