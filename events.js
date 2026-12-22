@@ -19131,7 +19131,7 @@ window.HUB_EVENTS = {
       "category": "Festival",
       "location": "Garrett County Fairgrounds",
       "address": null,
-      "town": "Cumberland",
+      "town": "McHenry",
       "website": "https://www.deepcreekwinefest.com/",
       "phone": null,
       "lat": 39.5568404,
