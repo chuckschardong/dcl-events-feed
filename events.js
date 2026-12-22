@@ -19378,6 +19378,78 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "lod-spc02"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Wrestling – vs. Berkeley Springs – at Northern High",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/wrestling-vs-berkeley-springs-at-northern/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-21",
+          "time": "6:00 PM – 7:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-585",
+      "sourceUrl": "https://deepcreektimes.com/event/wrestling-vs-berkeley-springs-at-northern/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Wrestling – Home vs. Berkeley Springs",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": null,
+      "address": null,
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-wrestling-home-vs-berkeley-springs/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-21",
+          "time": "6:00 PM – 7:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-586",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-wrestling-home-vs-berkeley-springs/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 };
