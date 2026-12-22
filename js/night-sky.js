@@ -10,7 +10,7 @@
  *   NightSky.css()                 → inject the shared styles once (classes start with ns-)
  *   NightSky.tonightHTML(data)     → "Tonight's sky" card
  *   NightSky.nightsHTML(data)      → 7-night strip
- *   NightSky.eventsHTML(list, n)   → list of sky events
+ *   NightSky.eventsHTML(list, n, planetarium) → list of sky events; planetarium = path to sky/index.html adds "See it in the sky" links
  *   NightSky.asEvents(data)        → sky events in the site's event format (calendar, .ics downloads)
  *
  * Everything runs in the visitor's browser with free data, no keys, no Netlify Functions:
@@ -358,12 +358,15 @@
       return '<div class="ns-n ' + c + '" title="' + esc(n.text + (sh ? ' · ' + sh.name + ' meteor shower active' : '')) + '"><b>' + dayLabel(n.date, i) + '</b><i>' + (n.score == null ? '–' : n.score) + '</i>' + (n.score == null ? 'later' : esc(n.label.split(' ')[0])) + mark + '</div>';
     }).join('') + '</div>';
   }
-  function eventsHTML(list, max) {
+  // planetarium page (sky/index.html) opened on this item: calendar items by id, flyovers by exact time
+  function skyLink(x) { var m = /^sky-pass-.*-(\d+)$/.exec(x.id || ''); return m ? '?at=' + m[1] : '?event=' + encodeURIComponent(x.id); }
+  function eventsHTML(list, max, planetarium) {
     return '<ul class="ns-list">' + list.slice(0, max || 8).map(function (x) {
       var d = new Date(x.date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
       return '<li class="ns-ev"><span class="i">' + x.icon + '</span><div><span class="d">' + d + (x.time ? ' · ' + esc(x.time) : '') + '</span><b>' + esc(x.title)
         + '<span class="ns-tag' + (x.kind === 'man-made' ? ' mm' : '') + '">' + (x.kind === 'man-made' ? '🛰 Man-made' : '🌠 Natural') + '</span></b><small>' + esc(x.text)
-        + (x.link ? ' <a href="' + esc(x.link) + '" target="_blank" rel="noopener">More ↗</a>' : '') + '</small></div></li>';
+        + (x.link ? ' <a href="' + esc(x.link) + '" target="_blank" rel="noopener">More ↗</a>' : '') + '</small>'
+        + (planetarium ? '<a href="' + esc(planetarium + skyLink(x)) + '" style="display:inline-block;margin-top:4px;font-size:13px;font-weight:700;color:#1f6f78">See it in the sky →</a>' : '') + '</div></li>';
     }).join('') + '</ul>';
   }
   // passes as list items (same look as events)
@@ -377,7 +380,7 @@
   function asEvents(data) {
     return data.events.map(function (x) {
       return { id: x.id, type: 'dated', name: x.icon.replace(/✨/, '') + ' ' + x.title, description: x.text + (x.link ? ' ' + x.link : ''), category: 'Night Sky',
-        location: 'Anywhere with a dark, open view of the sky', town: null, website: x.link || SITE + '/weather.html#sky',
+        location: 'Anywhere with a dark, open view of the sky', town: null, website: x.link || SITE + '/sky/index.html' + skyLink(x),
         dates: (x.dates || [x.date]).map(function (d) { return { date: d, time: x.time || null, notes: x.peak ? (d === x.peak ? 'Peak night' : d < x.peak ? 'Night before the peak' : 'Night after the peak') : null }; }),
         tags: ['night sky', x.kind], seasons: [], status: 'active', local: false, sky: true };
     });

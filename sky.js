@@ -24,7 +24,7 @@ window.HUB_SKY = {
     },
     {
       "name": "Quadrantids",
-      "peak": "2027-01-02",
+      "peak": "2027-01-03",
       "active": [
         "2026-12-28",
         "2027-01-12"
@@ -68,7 +68,7 @@ window.HUB_SKY = {
     },
     {
       "name": "Perseids",
-      "peak": "2027-08-11",
+      "peak": "2027-08-12",
       "active": [
         "2027-07-17",
         "2027-08-24"
