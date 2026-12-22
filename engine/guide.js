@@ -678,20 +678,20 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function driveMin(l){
     var rd = GUIDE_CONFIG.roads && GUIDE_CONFIG.roads.mi, moved = rd && l && l.pinFixed && l.pinFixed >= String(GUIDE_CONFIG.roads.at || ''), mi = rd && l && !moved ? rd[l.id] : null;   // a distance measured to a pin that was later corrected doesn't count
-    if (moved) mi = nearRoad(l, rd);   // borrow the closest neighbor's measured distance (within half a mile)
+    if (rd && l && mi == null && l.lat != null) mi = nearRoad(l, rd);   // moved pin, or added after the guide was built: borrow the closest neighbor's measured distance (within half a mile)
     if (mi != null) return Math.max(2, Math.round(mi / 10 / 30 * 60) + 2);   // GD2 (Dec 16): road miles x10, measured at build; ~30 mph + 2 min to park
     var rr = GUIDE_CONFIG.rental; if (!rr || l.lat == null) return null;
     var R = 3958.8, toR = Math.PI/180, dLat = (l.lat-rr.lat)*toR, dLng = (l.lng-rr.lng)*toR;
     var a = Math.sin(dLat/2)*Math.sin(dLat/2) + Math.cos(rr.lat*toR)*Math.cos(l.lat*toR)*Math.sin(dLng/2)*Math.sin(dLng/2);
     var miles = 2*R*Math.asin(Math.sqrt(a)) * 1.35;          // road distance is roughly 1.35x straight-line here
-    return Math.max(2, Math.round(miles / 32 * 60));          // about 32 mph average on local roads
+    return Math.max(2, Math.round(miles / (l.outsideArea ? 45 : 32) * 60));   // about 32 mph on local roads, 45 on the highways to Cumberland or Morgantown
   }
   function hubContactCard(l) {
     // Build a rich contact card for a service listing
     var html = '<div style="margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--line)">';
     var nameStr = '<b>' + _hesc(l.name) + '</b>';
     var distStr = '';
-    var m = l.outsideArea ? null : driveMin(l);
+    var m = driveMin(l);
     if (m) distStr = ' <span style="color:var(--muted);font-size:.88em">(~' + m + ' min)</span>';
     html += '<div style="margin-bottom:4px">' + nameStr + distStr;
     if (l.tags && l.tags.indexOf('24 Hours') !== -1 && !(l.hours && window.DCLHours)) html += ' <span style="font-size:.8em;color:#2e7d32;font-weight:600">· 24 hrs</span>';
@@ -768,6 +768,56 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       after = box;
       hubFillSection(g[0], ls);
     });
+    hmSet(open);
+  }
+  /* GD34 (Dec 22): "What's nearest" on Help & emergencies. Closest emergency room, urgent care and pharmacy, then a map of
+     every health listing. The map loads only when a guest scrolls to it (gsMapDraw, GD18). Buttons are also the color key. */
+  var HM = { list: [], on: { er: 1, uc: 1, rx: 1 } };
+  var HM_KIND = [['er', 'Emergency rooms', '#b42318', 'H'], ['uc', 'Urgent & walk-in care', '#b45309', 'U'], ['rx', 'Pharmacies', '#1f7a3d', 'P'], ['dr', 'Doctors', '#1d5fa8', 'D'], ['pt', 'Physical therapy', '#6d3fb0', 'T'], ['de', 'Dentists & eyes', '#0f766e', 'E']];
+  function hmKind(l){
+    var c = l.subcategory || '';
+    return /^Medical/.test(c) ? ((l.tags || []).indexOf('Emergency') !== -1 ? 'er' : 'uc') : /^Pharmacy/.test(c) ? 'rx' : c === 'Doctors & Clinics' ? 'dr' : c === 'Physical Therapy & Rehab' ? 'pt' : c === 'Dental & Eye Care' ? 'de' : '';
+  }
+  function hmSet(open){
+    HM.list = open.map(function(l){ return { l: l, k: hmKind(l), m: driveMin(l) }; }).filter(function(x){ return x.k && x.l.lat != null; }).sort(function(a, b){ return (a.m || 999) - (b.m || 999); });
+    hmRender();
+  }
+  function hmNear(k){   // the closest one open right now, or the closest one if none is
+    var a = HM.list.filter(function(x){ return x.k === k; });
+    return a.filter(function(x){ return dirOpen(x.l) === true; })[0] || a[0] || null;
+  }
+  function hmRender(){
+    var med = document.getElementById('hub-medical-body'), first = med && med.closest('details'); if (!first) return;
+    var box = $('hmBox'); if (!HM.list.length) { if (box) box.remove(); return; }
+    if (!box) {
+      box = document.createElement('div'); box.id = 'hmBox'; box.className = 'gs-card hm';
+      box.innerHTML = '<h3>What\'s nearest to you</h3><div id="hmNear" class="hm-near"></div><div class="hm-key" id="hmKey" role="group" aria-label="Show on the map"></div><div class="gsm-box hm-map" id="hmMap" aria-label="Map of medical care and pharmacies"></div><p class="hm-note">Drive times are estimates in good weather. In an emergency, call 911 instead of driving.</p>';
+      first.parentNode.insertBefore(box, first);
+      box.addEventListener('click', function(e){
+        var b = e.target.closest('[data-hm]'); if (!b) return;
+        var k = b.getAttribute('data-hm'); HM.on[k] = HM.on[k] ? 0 : 1; b.setAttribute('aria-pressed', HM.on[k] ? 'true' : 'false'); hmMap();
+      });
+      if (window.IntersectionObserver) new IntersectionObserver(function(es){ if (es.some(function(x){ return x.isIntersecting; }) && !HM.seen) { HM.seen = true; hmMap(); } }, { rootMargin: '200px' }).observe($('hmMap'));
+      else { HM.seen = true; }
+    }
+    $('hmNear').innerHTML = [['er', 'Emergency room'], ['uc', 'Urgent care'], ['rx', 'Pharmacy']].map(function(t){
+      var x = hmNear(t[0]); if (!x) return ''; var l = x.l, day = hrsText(l);
+      return '<div class="hm-n"><small>' + t[1] + '</small><b>' + _hesc(l.name) + '</b><span>' + [x.m ? '~' + x.m + ' min drive' : '', t[0] === 'er' ? 'Open 24 hours' : _hesc(day)].filter(Boolean).join(' · ') + '</span><span class="hm-a">'
+        + '<a href="https://www.google.com/maps/dir/?api=1&amp;destination=' + encodeURIComponent(l.lat + ',' + l.lng) + '" target="_blank" rel="noopener" data-gs-track="directions" data-ml-lid="' + _hesc(l.id) + '">Directions</a>'
+        + (l.phone ? '<a href="tel:' + _hesc(l.phone.replace(/[^0-9+]/g, '')) + '" data-gs-track="call" data-ml-lid="' + _hesc(l.id) + '">' + _hesc(l.phone) + '</a>' : '') + '</span></div>';
+    }).join('');
+    $('hmKey').innerHTML = HM_KIND.filter(function(k){ return HM.list.some(function(x){ return x.k === k[0]; }); }).map(function(k){
+      return '<button type="button" data-hm="' + k[0] + '" aria-pressed="' + (HM.on[k[0]] ? 'true' : 'false') + '"><i style="background:' + k[2] + '">' + k[3] + '</i>' + _hesc(k[1]) + '</button>'; }).join('');
+    if (HM.seen) hmMap();
+  }
+  function hmMap(){
+    if (!$('hmMap')) return;
+    var used = {}, shown = HM.list.filter(function(x){ return HM.on[x.k]; }), near = shown.filter(function(x){ return x.m && x.m <= 25; }).length;
+    gsMapDraw('help', $('hmMap'), shown.map(function(x){
+      var l = x.l, k = HM_KIND.filter(function(y){ return y[0] === x.k; })[0], at = l.lat.toFixed(4) + l.lng.toFixed(4), n = used[at] = (used[at] || 0) + 1;   // two offices in one building sit side by side
+      return { lat: l.lat, lng: l.lng + (n - 1) * 0.0004, id: l.id, name: l.name, n: k[3], color: k[2], top: x.k === 'er',
+        sub: [k[1].replace(/s$/, ''), x.m ? '~' + x.m + ' min drive' : '', x.k === 'er' ? 'Open 24 hours' : hrsText(l), l.phone].filter(Boolean).join(' · ') };
+    }), { focus: near || shown.length });
   }
   function loadHub(){
     if (!GUIDE_CONFIG.hub) { document.body.setAttribute('data-hub-status','off'); return; }
@@ -1383,8 +1433,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var nHome = b.length;
       (pts || []).forEach(function(p){
         if (p.lat == null || p.lng == null) return;
-        var html = p.n ? '<span class="gsm-n">' + p.n + '</span>' : '<span class="gsm-dot' + (p.on ? ' on' : '') + '"></span>';
-        var mk = L.marker([p.lat, p.lng], { icon: L.divIcon({ className: 'gsm-pin', html: html, iconSize: p.n ? [26, 26] : [16, 16], iconAnchor: p.n ? [13, 13] : [8, 8] }), title: p.name });
+        var html = p.n ? '<span class="gsm-n"' + (p.color ? ' style="background:' + p.color + '"' : '') + '>' + p.n + '</span>' : '<span class="gsm-dot' + (p.on ? ' on' : '') + '"></span>';
+        var mk = L.marker([p.lat, p.lng], { icon: L.divIcon({ className: 'gsm-pin', html: html, iconSize: p.n ? [26, 26] : [16, 16], iconAnchor: p.n ? [13, 13] : [8, 8] }), title: p.name, zIndexOffset: p.top ? 900 : 0 });
         mk.bindPopup('<b>' + _hesc(p.name) + '</b>' + (p.sub ? '<br><small>' + _hesc(p.sub) + '</small>' : '') + (p.html ? '<div class="gsm-evs">' + p.html + '</div>' : '')
           + (opts && opts.open && p.id ? '<br><button type="button" class="gsm-open" data-gsm-open="' + _hesc(p.id) + '">Details</button>' : '')
           + '<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=' + encodeURIComponent(p.lat + ',' + p.lng) + '" target="_blank" rel="noopener" data-gs-track="directions" data-ml-lid="' + _hesc(p.id || '') + '">Directions</a>');
@@ -1941,6 +1991,30 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (hero && hero.parentNode) hero.parentNode.insertBefore(box, hero.nextSibling); else if (main) main.parentNode.insertBefore(box, main);
   });
   window.addEventListener('afterprint', function(){ var t = document.getElementById('gsPrintToc'); if (t) t.remove(); });
+  /* GD35 (Dec 22): emergency card for the fridge, printed by the host from the Host corner, alone or as a page of the
+     printed guidebook. The address is typed for this one print or written by hand: never saved, never sent. */
+  var EC = { addr: '' };
+  function ecIn(){ try { return localStorage.getItem('gs-ecard') !== 'off'; } catch (x) { return true; } }
+  function ecHTML(){
+    var er = HM.list.filter(function(x){ return x.k === 'er'; })[0], uc = HM.list.filter(function(x){ return x.k === 'uc'; })[0];
+    var place = function(t, x){ if (!x) return ''; var l = x.l, ad = l.address || ''; if (l.town && ad.indexOf(l.town) === -1) ad += ', ' + l.town;
+      return '<div><small>' + t + '</small><b>' + _hesc(l.name) + '</b><span>' + _hesc(ad) + '<br>' + _hesc(l.phone || '') + (x.m ? ' · about ' + x.m + ' minutes' : '') + '</span></div>'; };
+    return '<div class="ec-top"><small>' + _hesc(GS.name || 'Guest house') + '</small><h2>Emergency? Call 911</h2></div>'
+      + '<div class="ec-addr"><small>You are at this address</small>' + (EC.addr ? '<b>' + _hesc(EC.addr) + '</b>' : '<i></i><i></i>') + '</div>'
+      + '<div class="ec-g"><div><small>Poison Control, day and night</small><b>1-800-222-1222</b></div><div><small>Crisis line, day and night</small><b>Call or text 988</b></div>'
+      + place('Nearest emergency room, open 24 hours', er) + place('Nearest urgent care', uc) + '</div>'
+      + '<div class="ec-w"><div><small>Fire extinguisher is</small><i></i></div><div><small>Water shut-off is</small><i></i></div><div><small>Host or property manager</small><i></i></div></div>'
+      + '<p>Printed ' + new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) + '. Check the phone numbers once a year.</p>';
+  }
+  function ecPut(only){
+    var old = document.getElementById('gsECard'); if (old) old.remove();
+    var d = document.createElement('div'); d.id = 'gsECard'; d.className = 'gs-ecard'; d.innerHTML = ecHTML();
+    var toc = !only && document.getElementById('gsPrintToc'); if (toc) toc.parentNode.insertBefore(d, toc.nextSibling); else document.body.appendChild(d);
+  }
+  function ecPrint(){ ecPut(true); document.body.classList.add('ec-only'); window.print(); }
+  window.addEventListener('beforeprint', function(){ if (!document.body.classList.contains('ec-only') && gsIsHost() && ecIn()) ecPut(false); });
+  // Some phones say "done printing" while the page is still being drawn, so wait a moment
+  window.addEventListener('afterprint', function(){ setTimeout(function(){ document.body.classList.remove('ec-only'); var d = document.getElementById('gsECard'); if (d) d.remove(); }, 1000); });
 
   // GD8 (Dec 21): Airbnb/Vrbo guests (and unknown bookings) never give a name or email. The form writes their request as
   // text to paste into their booking messages; the host passes it to us in the Host corner and sends the plan back there.
@@ -2322,7 +2396,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsHostLink(box){
     var L = window.GS_LIVE || {}, pin = L.open && L.pin || '';
     var base = location.origin + location.pathname, t = gsToday();
-    box.innerHTML = '<div class="gs-card gs-hprint"><b>' + gi('printer', 18) + ' Printed guidebook</b><small>Print the whole guide for a binder in the house, or choose "Save as PDF" in the print window to email it. It starts with a contents page; the printed copy notes that the live guide is the up-to-date one.</small><button type="button" class="gs-btn" onclick="window.print()">Print or save as PDF</button></div>'
+    box.innerHTML = '<div class="gs-card gs-hprint"><b>' + gi('printer', 18) + ' Printed guidebook</b><small>Print the whole guide for a binder in the house, or choose "Save as PDF" in the print window to email it. It starts with a contents page; the printed copy notes that the live guide is the up-to-date one.</small><label class="hc-chk"><input type="checkbox" id="ecIn"' + (ecIn() ? ' checked' : '') + '> <span>Include the emergency card as a page</span></label><button type="button" class="gs-btn" onclick="window.print()">Print or save as PDF</button></div>'
+      + '<div class="gs-card gs-hprint" id="ecBox"><b>' + gi('siren', 18) + ' Emergency card for the fridge</b><small>Cell service or Wi-Fi can drop just when a guest needs your address. Print this card and put it on the fridge or by the door. It has 911, your address, Poison Control, the 988 crisis line, the nearest emergency room and urgent care, and lines to write where the fire extinguisher and water shut-off are.</small>'
+      + '<label class="hc-l">House address (optional)<input type="text" id="ecAddr" maxlength="120" autocomplete="off" placeholder="Leave blank to write it by hand"></label><small>The address is only used for this print. It is not saved, sent to us or shown to guests online.</small><button type="button" class="gs-btn" id="ecGo">' + gi('printer', 16) + 'Print the card</button></div>'
       + '<span class="gs-tbub">' + gi('key-round', 24) + '</span><h1 class="gs-h1">Guest link with stay dates</h1>'
       + '<p class="gs-hp">Optional. Send this link in your booking messages and the guide opens with the guest\'s dates already filled in: a countdown before they arrive, check-in steps on arrival day, the stay forecast, and the check-out list on their last morning.</p>'
       + '<div class="gs-card gs-hl"><label>Arriving<input type="date" id="gsHFrom" min="' + t + '"></label><label>Leaving<input type="date" id="gsHTo" min="' + t + '"></label>'
@@ -2341,6 +2417,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var sv = $('gsHSrc').value, u = (f ? base + '?stay=' + f + (to ? '..' + to : '') : base) + (f ? '&' : '?') + 'src=' + sv + (pin && $('gsHPin').checked ? '#k=' + encodeURIComponent(pin) : '');
       $('gsHLink').value = u; $('gsHCopy').setAttribute('data-gs-copy', u); $('gsHTry').href = u;
     };
+    $('ecAddr').value = EC.addr; $('ecAddr').addEventListener('input', function(){ EC.addr = this.value.trim(); }); $('ecGo').addEventListener('click', ecPrint);
+    $('ecIn').addEventListener('change', function(){ try { if (this.checked) localStorage.removeItem('gs-ecard'); else localStorage.setItem('gs-ecard', 'off'); } catch (x) {} });
     $('gsHFrom').addEventListener('change', upd); $('gsHTo').addEventListener('change', upd); $('gsHSrc').addEventListener('change', upd); if ($('gsHPin')) $('gsHPin').addEventListener('change', upd); upd();
     $('gsHLink').addEventListener('focus', function(){ this.select(); });
   }

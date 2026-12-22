@@ -82,7 +82,7 @@ window.HostCorner = (function () {
   // ── screens ──
   function todo() { return S.tickets.filter(function (t) { return t.status === 'host'; }); }
   function shell() {
-    var n = todo().length, tabs = [['todo', 'Needs attention' + (n ? ' <i>' + n + '</i>' : '')], ['edit', 'Edit my guide'], ['link', 'Guest link'], ['text', 'Listing text'], ['stats', 'Insights'], ['help', 'Support']];
+    var n = todo().length, tabs = [['todo', 'Needs attention' + (n ? ' <i>' + n + '</i>' : '')], ['edit', 'Edit my guide'], ['link', 'Guest link & printing'], ['text', 'Listing text'], ['stats', 'Insights'], ['help', 'Support']];
     return '<div class="hc-top"><div><h1 class="gs-h1">Host corner</h1><p class="gs-hp">' + (S.demo ? '<b>Demo.</b> Try anything: changes stay in this browser tab and nobody else sees them.' : 'Private to you. Changes you make here go live right away.') + '</p></div>'
       + (S.demo ? '' : '<button type="button" class="gs-btn2" data-hc="out">Sign out</button>') + '</div>'
       + '<div class="hc-tabs" role="tablist">' + tabs.map(function (t) { return '<button type="button" role="tab" id="hc-t-' + t[0] + '" aria-controls="hc-p-' + t[0] + '" data-hc-tab="' + t[0] + '" aria-selected="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join('') + '</div>'
@@ -99,6 +99,7 @@ window.HostCorner = (function () {
   function drawTodo() {
     var l = todo();
     pane('todo').innerHTML = (l.length ? l.map(ticket).join('') : '<div class="gs-card hc-pad"><b>All clear.</b><p class="gs-hp">Nothing needs you right now. If we spot something in your guide, it shows up here.</p></div>')
+      + '<div class="gs-card hc-pad"><b>Tip: put an emergency card on the fridge</b><p class="gs-hp">Guests need your address when they call 911, and cell service or Wi-Fi can drop. Print a card with your address, emergency numbers and the nearest hospital.</p><button type="button" class="gs-btn2" data-hc-tab="link">Print the card</button></div>'
       + '<h2 class="gs-h2">Recent changes</h2><div class="gs-card hc-pad">' + (S.edits.length ? '<ul class="hc-log">' + S.edits.slice(0, 12).map(function (e) {
         return '<li><b>' + esc(label(e.field)) + '</b> <small>' + esc(when(e.at)) + ' · ' + (e.by === 'host' ? 'you' : 'put back by DCL') + (e.status === 'undone' ? ' · undone' : '') + '</small></li>'; }).join('') + '</ul>' : '<p class="gs-hp">No changes yet.</p>') + '</div>';
   }
