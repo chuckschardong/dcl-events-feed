@@ -18,7 +18,7 @@
   "planner": "<!-- ============ ADD-ON: Trip planner ============ -->\n<section id=\"planner\" data-section=\"planner\" data-label=\"Trip planner\">\n  <div class=\"wrap\">\n    <h2>Plan your days</h2>\n    <p class=\"lead\">Pick your kind of trip and how many days. Each plan uses real local businesses, with the drive time from the cabin and one tap to call, visit the website or get directions.</p>\n    <div class=\"card\">\n      <div class=\"tp-label\" id=\"tpTypeLbl\">Your trip</div>\n      <div class=\"tp-chips\" id=\"tpTypes\" role=\"group\" aria-labelledby=\"tpTypeLbl\"></div>\n      <div class=\"tp-label\" id=\"tpDaysLbl\">How many days?</div>\n      <div class=\"tp-chips\" id=\"tpDays\" role=\"group\" aria-labelledby=\"tpDaysLbl\"></div>\n    </div>\n    <!-- Trip Concierge: host add-on (PRICING.concierge per month, up to 4 custom plans a month; included in Open). Free for guests. -->\n    <div class=\"card tc\" id=\"tcCard\" hidden>\n      <p class=\"tw-perk\" id=\"tcPerk\" hidden>Trip Concierge add-on for hosts: <b>+$29/month</b>, up to 4 custom plans a month (included in <b>Open</b>). Free for your guests.</p>\n      <div class=\"tc-head\"><span class=\"e\" aria-hidden=\"true\">✨</span><div><b>Want a plan made just for you?</b><small>Free for guests of this home. Tell us about your trip and our local trip concierge will email you a day-by-day plan built from real Deep Creek places.</small></div></div>\n      <button type=\"button\" class=\"tc-open\" id=\"tcOpen\" aria-expanded=\"false\" aria-controls=\"tcForm\">Request my custom plan</button>\n      <form class=\"tc-form\" id=\"tcForm\" name=\"concierge-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\" hidden>\n        <input type=\"hidden\" name=\"form-name\" value=\"concierge-request\">\n        <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n        <input type=\"hidden\" name=\"guide\" id=\"tcGuide\">\n        <input type=\"hidden\" name=\"guide_url\" id=\"tcGuideUrl\">\n        <input type=\"hidden\" name=\"interests\" id=\"tcInterests\">\n        <div class=\"tc-grid\">\n          <label>Your name<input name=\"name\" id=\"tcName\" autocomplete=\"name\" required></label>\n          <label>Email<input name=\"email\" id=\"tcEmail\" type=\"email\" autocomplete=\"email\" required></label>\n          <label>Arriving<input name=\"arrival\" id=\"tcArrive\" type=\"date\"></label>\n          <label>Nights<select name=\"nights\"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option></select></label>\n        </div>\n        <label>Who's coming?<input name=\"group\" placeholder=\"e.g. 2 adults, kids 6 and 9, one dog\"></label>\n        <fieldset class=\"tc-int\"><legend>What sounds fun?</legend>\n          <label><input type=\"checkbox\" value=\"Outdoors &amp; hiking\"> 🌲 Outdoors &amp; hiking</label>\n          <label><input type=\"checkbox\" value=\"On the water\"> 🚤 On the water</label>\n          <label><input type=\"checkbox\" value=\"Skiing &amp; snow\"> ⛷️ Skiing &amp; snow</label>\n          <label><input type=\"checkbox\" value=\"Kids' activities\"> 👨‍👩‍👧 Kids' activities</label>\n          <label><input type=\"checkbox\" value=\"Food &amp; drink\"> 🍽️ Food &amp; drink</label>\n          <label><input type=\"checkbox\" value=\"Live music &amp; nightlife\"> 🎵 Live music &amp; nightlife</label>\n          <label><input type=\"checkbox\" value=\"Shopping &amp; local makers\"> 🛍️ Shopping &amp; makers</label>\n          <label><input type=\"checkbox\" value=\"Rainy-day ideas\"> 🌧️ Rainy-day ideas</label>\n        </fieldset>\n        <label>Anything else we should know?<textarea name=\"notes\" rows=\"3\" placeholder=\"Celebrating something? Mobility needs? Must-dos or don't-want-tos?\"></textarea></label>\n        <p class=\"tc-note\">Please ask at least 3 days before you arrive. We'll email your plan, usually within 1–2 days. We only use your details for this plan.</p>\n        <button type=\"submit\" class=\"tc-send\" id=\"tcSend\">Send my request</button>\n        <div id=\"tcMsg\" role=\"status\" aria-live=\"polite\"></div>\n      </form>\n    </div>\n\n    <div class=\"callout gold\"><b>Please call ahead.</b> Hours, menus and seasonal openings change, sometimes without notice. Use the phone number or website on each stop to confirm before you go.</div>\n    <div class=\"tw-hint\" id=\"tpHint\" hidden></div>\n    <div id=\"tpOut\" aria-live=\"polite\"></div>\n  </div>\n</section>\n",
   "local": "<!-- ============ BASE: Explore Deep Creek (native directory, ROADMAP ME1 2026-12-15) ============ -->\n<section id=\"local\" data-section=\"local\" data-label=\"Local guide\">\n  <div class=\"wrap\">\n    <h2>Explore Deep Creek</h2>\n    <p class=\"lead\">Restaurants, things to do and services around the lake, closest to the house first. Updated every day.</p>\n    <div id=\"dirBox\" hidden>\n      <div class=\"dir-cats\" role=\"group\" aria-label=\"Category\">\n        <button type=\"button\" data-dir-cat=\"dining\" aria-pressed=\"true\"><span class=\"e\">🍽️</span>Restaurants</button>\n        <button type=\"button\" data-dir-cat=\"activities\" aria-pressed=\"false\"><span class=\"e\">🛶</span>Things to do</button>\n        <button type=\"button\" data-dir-cat=\"sights\" aria-pressed=\"false\"><span class=\"e\">🌲</span>Parks &amp; sights</button>\n        <button type=\"button\" data-dir-cat=\"services\" aria-pressed=\"false\"><span class=\"e\">🛒</span>Services</button>\n      </div>\n      <div class=\"dir-tools\"><input type=\"search\" id=\"dirQ\" placeholder=\"Search by name or kind (pizza, kayak, grocery…)\" aria-label=\"Search this category\"><div class=\"dir-chips\" id=\"dirChips\" role=\"group\" aria-label=\"Filters\"></div></div>\n      <p class=\"dir-count\" id=\"dirCount\" aria-live=\"polite\"></p>\n      <div class=\"dir-list\" id=\"dirList\"></div>\n      <button type=\"button\" class=\"dir-more-btn\" id=\"dirMore\" hidden>Show more</button>\n    </div>\n    <div class=\"local\" id=\"dirFallback\">\n      <a href=\"https://deepcreeklake-tourism.netlify.app/restaurants.html\"><span class=\"e\">🍽️</span>Restaurants<small>With map</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html\"><span class=\"e\">🛶</span>Activities<small>By season</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/activities.html?list=sights\"><span class=\"e\">🌲</span>Parks &amp; sights<small>Swallow Falls &amp; more</small></a>\n      <a href=\"https://deepcreeklake-tourism.netlify.app/services.html\"><span class=\"e\">🛒</span>Services<small>Groceries, gear, firewood</small></a>\n    </div>\n    <p class=\"dir-site\"><a id=\"dirSite\" href=\"https://deepcreeklake-tourism.netlify.app/restaurants.html\" target=\"_blank\" rel=\"noopener\">See everything, with the map, on DCL Tourism ↗</a></p>\n  </div>\n</section>\n",
   "footer": "<footer>\n  <div class=\"wrap\">\n    <button class=\"printbtn\" type=\"button\" onclick=\"window.print()\">Print this guide</button>\n    <p style=\"margin-top:18px;opacity:.7;max-width:520px;margin-left:auto;margin-right:auto\">Local business details change. Please confirm hours and availability before you go. For lock or gate codes, check your booking messages.</p>\n    <p style=\"opacity:.7\" data-sample-only hidden>Sample guide · Details shown for demonstration</p>\n  </div>\n</footer>\n",
-  "cfg": "<!-- ============ CONFIGURATOR ============ -->\n<button class=\"cfg-fab\" id=\"cfgOpen\" type=\"button\" hidden>🎨 Customize this guide <span class=\"tot\" id=\"fabTotal\"></span></button>\n<div class=\"cfg-scrim\" id=\"cfgScrim\"></div>\n<aside class=\"cfg-panel\" id=\"cfgPanel\" aria-label=\"Customize this guide\">\n  <div class=\"cfg-head\">\n    <div><h2>Build your guide</h2><p>Pick a look and the sections your rental needs.</p></div>\n    <button class=\"cfg-x\" id=\"cfgClose\" type=\"button\" aria-label=\"Close\">×</button>\n  </div>\n  <div class=\"cfg-body\">\n   <div id=\"cfgReq\">\n    <form class=\"rq\" id=\"rqForm\" name=\"guide-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\">\n      <input type=\"hidden\" name=\"form-name\" value=\"guide-request\">\n      <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n      <h3 style=\"margin-top:12px\">Request this guide</h3>\n      <p style=\"margin:0;color:#4b5563;font-size:14px\">Send your setup and we'll reply within 1–2 business days to confirm details and next steps. No payment yet.</p>\n      <label for=\"rqName\">Your name</label>\n      <input id=\"rqName\" name=\"name\" autocomplete=\"name\" required>\n      <label for=\"rqEmail\">Email</label>\n      <input id=\"rqEmail\" name=\"email\" type=\"email\" autocomplete=\"email\" required>\n      <label for=\"rqPhone\">Phone <small>(optional)</small></label>\n      <input id=\"rqPhone\" name=\"phone\" type=\"tel\" autocomplete=\"tel\">\n      <label for=\"rqRental\">Rental name or area</label>\n      <input id=\"rqRental\" name=\"rental\" placeholder=\"e.g. Lakeview Chalet, McHenry\">\n      <label for=\"rqCount\">How many rentals?</label>\n      <select id=\"rqCount\" name=\"rental_count\"><option>1</option><option>2–3</option><option>4–10</option><option>More than 10</option></select>\n      <label for=\"rqNotes\">Anything else? <small>(optional)</small></label>\n      <textarea id=\"rqNotes\" name=\"notes\" placeholder=\"Timing, questions, special features…\"></textarea>\n      <input type=\"hidden\" name=\"setup\" id=\"rqSetup\">\n      <input type=\"hidden\" name=\"theme\" id=\"rqTheme\">\n      <input type=\"hidden\" name=\"sections\" id=\"rqSections\">\n      <input type=\"hidden\" name=\"plan\" id=\"rqPlan\">\n      <input type=\"hidden\" name=\"guest_insights\" id=\"rqIns\">\n      <input type=\"hidden\" name=\"trip_concierge\" id=\"rqCon\">\n      <input type=\"hidden\" name=\"monthly\" id=\"rqMonthly\">\n      <input type=\"hidden\" name=\"estimate\" id=\"rqEstimate\">\n      <input type=\"hidden\" name=\"config_link\" id=\"rqLink\">\n      <div class=\"rq-sum\" id=\"rqSum\"></div>\n      <div class=\"cfg-actions\" style=\"margin-top:14px\"><button class=\"pri\" type=\"submit\" id=\"rqSend\">Send request</button></div>\n      <p class=\"cfg-note\">By sending, you agree to our <a href=\"/terms.html\">Terms</a> and <a href=\"/privacy.html\">Privacy Policy</a>.</p>\n      <div id=\"rqMsg\" role=\"status\" aria-live=\"polite\"></div>\n      <button type=\"button\" class=\"rq-back\" id=\"rqBack\">← Back to customizing</button>\n    </form>\n   </div>\n   <div id=\"cfgBuild\">\n    <div class=\"cfg-opennote\" id=\"cfgOpenNote\" hidden><b>Open plan:</b> every section, the Trip planner and every theme are included. Pick what you want guests to see.</div>\n    <h3>Theme</h3>\n    <div class=\"cfg-themes\" id=\"cfgThemes\"></div>\n    <h3>Sections</h3>\n    <div id=\"cfgSections\"></div>\n    <h3>Plan</h3>\n    <div id=\"cfgPlans\" role=\"radiogroup\" aria-label=\"Plan\"></div>\n    <h3>Extras</h3>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgConLbl\"><input type=\"checkbox\" id=\"cfgConBox\"><div class=\"t\"><b>Trip Concierge <span class=\"badge add\" id=\"conBadge\"></span></b><small>Your guests request a custom day-by-day plan from the guide; we build it from real local places and email it to them. Up to 4 plans a month. Free for guests.</small></div></label>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgInsLbl\"><input type=\"checkbox\" id=\"cfgInsBox\"><div class=\"t\"><b>Guest Insights <span class=\"badge add\" id=\"insBadge\"></span></b><small>Launching spring 2027. A monthly report on how guests use your guide: opens, the sections they read, trip styles they pick, and the businesses they call. Counts only, no personal data.</small></div></label>\n   </div>\n  </div>\n  <div class=\"cfg-foot\">\n    <div id=\"cfgLines\"></div>\n    <div class=\"cfg-total\"><span>One-time setup</span><span id=\"cfgTotal\"></span></div>\n    <div class=\"cfg-total cfg-mo\" id=\"cfgMonthly\" hidden><span id=\"cfgMoLbl\">Monthly</span><span id=\"cfgMoAmt\"></span></div>\n    <div class=\"cfg-actions\">\n      <button class=\"sec\" id=\"cfgShare\" type=\"button\">Copy link</button>\n      <button class=\"pri\" id=\"cfgSummary\" type=\"button\">Request this guide</button>\n    </div>\n    <div class=\"cfg-note\">Setup includes QR code fridge card &amp; print version.</div>\n  </div>\n</aside>\n",
+  "cfg": "<!-- ============ CONFIGURATOR ============ -->\n<button class=\"cfg-fab\" id=\"cfgOpen\" type=\"button\" hidden>🎨 Customize this guide <span class=\"tot\" id=\"fabTotal\"></span></button>\n<div class=\"cfg-scrim\" id=\"cfgScrim\"></div>\n<aside class=\"cfg-panel\" id=\"cfgPanel\" aria-label=\"Customize this guide\">\n  <div class=\"cfg-head\">\n    <div><h2>Build your guide</h2><p>Pick a look and the sections your rental needs.</p></div>\n    <button class=\"cfg-x\" id=\"cfgClose\" type=\"button\" aria-label=\"Close\">×</button>\n  </div>\n  <div class=\"cfg-body\">\n   <div id=\"cfgReq\">\n    <form class=\"rq\" id=\"rqForm\" name=\"guide-request\" method=\"POST\" data-netlify=\"true\" netlify-honeypot=\"bot-field\">\n      <input type=\"hidden\" name=\"form-name\" value=\"guide-request\">\n      <p class=\"hp\"><label>Leave this empty <input name=\"bot-field\" tabindex=\"-1\" autocomplete=\"off\"></label></p>\n      <h3 style=\"margin-top:12px\">Request this guide</h3>\n      <p style=\"margin:0;color:#4b5563;font-size:14px\">Send your setup and we'll reply within 1–2 business days to confirm details and next steps. No payment yet.</p>\n      <label for=\"rqName\">Your name</label>\n      <input id=\"rqName\" name=\"name\" autocomplete=\"name\" required>\n      <label for=\"rqEmail\">Email</label>\n      <input id=\"rqEmail\" name=\"email\" type=\"email\" autocomplete=\"email\" required>\n      <label for=\"rqPhone\">Phone <small>(optional)</small></label>\n      <input id=\"rqPhone\" name=\"phone\" type=\"tel\" autocomplete=\"tel\">\n      <label for=\"rqRental\">Rental name or area</label>\n      <input id=\"rqRental\" name=\"rental\" placeholder=\"e.g. Lakeview Chalet, McHenry\">\n      <label for=\"rqCount\">How many rentals?</label>\n      <select id=\"rqCount\" name=\"rental_count\"><option>1</option><option>2–3</option><option>4–10</option><option>More than 10</option></select>\n      <label for=\"rqNotes\">Anything else? <small>(optional)</small></label>\n      <textarea id=\"rqNotes\" name=\"notes\" placeholder=\"Timing, questions, special features…\"></textarea>\n      <input type=\"hidden\" name=\"setup\" id=\"rqSetup\">\n      <input type=\"hidden\" name=\"theme\" id=\"rqTheme\">\n      <input type=\"hidden\" name=\"sections\" id=\"rqSections\">\n      <input type=\"hidden\" name=\"plan\" id=\"rqPlan\">\n      <input type=\"hidden\" name=\"guest_insights\" id=\"rqIns\">\n      <input type=\"hidden\" name=\"trip_concierge\" id=\"rqCon\">\n      <input type=\"hidden\" name=\"monthly\" id=\"rqMonthly\">\n      <input type=\"hidden\" name=\"estimate\" id=\"rqEstimate\">\n      <input type=\"hidden\" name=\"config_link\" id=\"rqLink\">\n      <div class=\"rq-sum\" id=\"rqSum\"></div>\n      <div class=\"cfg-actions\" style=\"margin-top:14px\"><button class=\"pri\" type=\"submit\" id=\"rqSend\">Send request</button></div>\n      <p class=\"cfg-note\">By sending, you agree to our <a href=\"/terms.html\">Terms</a> and <a href=\"/privacy.html\">Privacy Policy</a>.</p>\n      <div id=\"rqMsg\" role=\"status\" aria-live=\"polite\"></div>\n      <button type=\"button\" class=\"rq-back\" id=\"rqBack\">← Back to customizing</button>\n    </form>\n   </div>\n   <div id=\"cfgBuild\">\n    <div class=\"cfg-opennote\" id=\"cfgOpenNote\" hidden><b>Open plan:</b> every section, the Trip planner and every theme are included. Pick what you want guests to see.</div>\n    <h3>Theme</h3>\n    <div class=\"cfg-themes\" id=\"cfgThemes\"></div>\n    <h3>Sections</h3>\n    <div id=\"cfgSections\"></div>\n    <h3>Plan</h3>\n    <div id=\"cfgPlans\" role=\"radiogroup\" aria-label=\"Plan\"></div>\n    <h3>Extras</h3>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgConLbl\"><input type=\"checkbox\" id=\"cfgConBox\"><div class=\"t\"><b>Trip Concierge <span class=\"badge add\" id=\"conBadge\"></span></b><small>Your guests request a custom day-by-day plan from the guide; we build it from real local places and email it to them. Up to 4 plans a month. Free for guests.</small></div></label>\n    <label class=\"cfg-sec cfg-plan\" id=\"cfgInsLbl\"><input type=\"checkbox\" id=\"cfgInsBox\"><div class=\"t\"><b>Guest Insights <span class=\"badge add\" id=\"insBadge\"></span></b><small>See what your guests use in your private Host corner, updated every week: guide opens, the sections they read, trip styles they pick, and the places they save and call. Counts only, no personal data.</small></div></label>\n   </div>\n  </div>\n  <div class=\"cfg-foot\">\n    <div id=\"cfgLines\"></div>\n    <div class=\"cfg-total\"><span>One-time setup</span><span id=\"cfgTotal\"></span></div>\n    <div class=\"cfg-total cfg-mo\" id=\"cfgMonthly\" hidden><span id=\"cfgMoLbl\">Monthly</span><span id=\"cfgMoAmt\"></span></div>\n    <div class=\"cfg-actions\">\n      <button class=\"sec\" id=\"cfgShare\" type=\"button\">Copy link</button>\n      <button class=\"pri\" id=\"cfgSummary\" type=\"button\">Request this guide</button>\n    </div>\n    <div class=\"cfg-note\">Setup includes QR code fridge card &amp; print version.</div>\n  </div>\n</aside>\n",
   "nav": "<nav class=\"chips\" aria-label=\"Guide sections\"><div class=\"wrap\" id=\"navchips\"></div></nav>"
 };
   function frag(html){ var t = document.createElement('template'); t.innerHTML = html.trim(); return t.content; }
@@ -93,7 +93,7 @@ var PRICING = { base: 199, addonSection: 29, signature: 69, keptCurrent: 19, ope
 var PLANS = [
   { id:'guide', name:'Guide',                desc:'We build it; later changes are $25 each.' },
   { id:'kept',  name:'Guide + Kept Current', desc:'We keep it current: seasonal info, closures, new businesses, up to 2 changes a month. Makes the guide live every day: This Week at the Lake (events and the forecast for the guest\'s stay), today\'s specials and the daily Today at the lake reel.' },
-  { id:'open',  name:'Open',                 desc:'Launching spring 2027. Everything included and fully customized. Unlimited changes: request any change and we apply it, usually within 1 business day. This Week at the Lake, Trip Concierge and Guest Insights included.' }
+  { id:'open',  name:'Open',                 desc:'Everything included and fully customized. Unlimited changes: request any change and we apply it, usually within 1 business day. This Week at the Lake, Trip Concierge and Guest Insights included.' }
 ];
 
 var THEMES = [
@@ -117,7 +117,7 @@ var SECTIONS = [
   { id:'house',     name:'The house',                tier:'base', desc:'Rooms, heat/AC, TV, kitchen, laundry' },
   { id:'checkout',  name:'Check-out checklist',      tier:'base', desc:'Interactive tap-to-complete list' },
   { id:'local',     name:'Explore Deep Creek',       tier:'base', desc:'Local directory, closest to the house first' },
-  { id:'help',      name:'Help & emergencies',       tier:'base', desc:'Host contact, hospital, pharmacy' },
+  { id:'help',      name:'Help & emergencies',       tier:'base', desc:'How to reach help, nearest hospital, pharmacy' },
   { id:'outdoors',  name:'Outdoor amenities',        tier:'add',  desc:'Hot tub, deck, grills, fire pit' },
   { id:'community', name:'Community / HOA rules',    tier:'add',  desc:'Association rules and contact' },
   { id:'lake',      name:'Lake & dock access',       tier:'add',  desc:'Directions, docks, beach rules' },
@@ -221,7 +221,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     ['last', 'Last day', 'Check-out day: the check-out list, plus the Come back card with book-again links.']
   ];
   var DEMO_SRC = [
-    ['airbnb', 'Airbnb', 'Platform-safe mode: no guest book or name fields, no Trip Concierge form, nothing that points to booking elsewhere.'],
+    ['airbnb', 'Airbnb', 'Platform-safe mode: no guest book or name fields, Trip Concierge requests go through booking messages, nothing that points to booking elsewhere.'],
     ['vrbo', 'Vrbo', 'Platform-safe mode, the same as Airbnb.'],
     ['direct', 'Direct', 'Booked with you: the guest book and the Trip Concierge request form appear.'],
     ['unknown', 'Not known', 'A plain link or QR code: the guide plays safe and runs platform-safe mode.']
@@ -255,7 +255,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var d = document.createElement('div'); d.className = 'cfg-demo'; d.id = 'cfgDemo';
     d.innerHTML = '<h3>Demo controls</h3><p class="cfg-demo-why">Show any guest moment. Only on this sample, and only in this browser.</p>'
       + row('stage', 'Stay', DEMO_STAGES, demoStage(), 'Uses dates around today, so events and weather stay real.')
-      + row('src', 'Booked on', DEMO_SRC, GS_SRC, 'Airbnb, Vrbo and Not known run platform-safe mode. Direct shows the guest book and Trip Concierge form.')
+      + row('src', 'Booked on', DEMO_SRC, GS_SRC, 'Airbnb, Vrbo and Not known run platform-safe mode. Direct shows the guest book and the Trip Concierge email form.')
       + row('season', 'Season', [['', 'Now', 'Use today\'s real season.']].concat(['winter','spring','summer','fall'].map(function(x){ return [x, x.charAt(0).toUpperCase() + x.slice(1), 'Show the guide as it looks in ' + x + ': in-season plans, closed-for-the-season tags and the art.']; })), GS_DEMO.season,
             'Changes plans, closed-for-the-season tags, Explore order and the art. Events, weather and hours stay live.');
     var b = $('cfgBuild'); b.insertBefore(d, b.firstChild);
@@ -317,7 +317,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     // Guests see the concierge card only when the host has it (or Open); the sample's Customize panel always shows it
     if ($('tcCard')) {
-      $('tcCard').hidden = !p.conOn || gsPlatformSafe(); $('tcPerk').hidden = true;   // only when bought (or Open), and never on Airbnb/Vrbo: the form asks for an email (GD7)
+      $('tcCard').hidden = !p.conOn; $('tcPerk').hidden = true;   // only when bought (or Open)
+      tcSafeMode();
       // It sits in the Trip planner; without the planner it moves to Explore Deep Creek (a core section)
       var tc = $('tcCard'), call = document.querySelector('#planner .callout.gold');
       if (has('planner') && call) { if (tc.nextElementSibling !== call) call.parentNode.insertBefore(tc, call); }
@@ -365,8 +366,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       pl.appendChild(l);
     });
     $('cfgInsBox').addEventListener('change', function(e){ state.insights = e.target.checked; apply(); });
-    $('cfgConLbl').setAttribute('data-tip', 'Lets guests ask for a custom day-by-day plan, which we email to them. Shown only to guests who booked directly; on Airbnb and Vrbo it stays hidden to follow their rules.');
-    $('cfgInsLbl').setAttribute('data-tip', 'A monthly report for you on what guests opened, saved and called. Counts only, never names or contact details.');
+    $('cfgConLbl').setAttribute('data-tip', 'Lets guests ask for a custom day-by-day plan. Direct guests get it by email. Airbnb and Vrbo guests send the request in their booking messages, so no contact details are collected.');
+    $('cfgInsLbl').setAttribute('data-tip', 'Shows you what guests read, saved and called, in your private Host corner. Updated weekly. Counts only, never names or contact details.');
     cfgTips();
     $('cfgConBox').addEventListener('change', function(e){ state.concierge = e.target.checked; apply(); });
     var sc = $('cfgSections');
@@ -488,6 +489,13 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function gsOutdoor(l){ return !!l && l.indoor === false && l.category !== 'dining' && l.category !== 'services' && l.category !== 'lodging'; }
   function tpInSeason(p){ return !(p.seasons || []).length || p.seasons.indexOf(SEASON_OF[tpMonth()]) !== -1; }
+  // Hub picks: ski plans go last while Wisp's report says the slopes are closed
+  function tpHub(){
+    var shut = SLOPES && SLOPES.status && SLOPES.status !== 'open', ski = function(p){ return /\bski|snowboard/i.test(p.name); };
+    return shut ? TP.plans.filter(function(p){ return !ski(p); }).concat(TP.plans.filter(ski)) : TP.plans;
+  }
+  // The planner opened on a ski plan before Wisp's report arrived, and the guest hasn't picked one: show the next plan instead
+  function tpFirst(){ if (!TP.auto || tp.type !== TP.auto || !TP.plans || !TP.plans.length) return; var f = tpHub()[0].id; if (f !== tp.type) { tp.type = TP.auto = f; tpRender(); } }
   function tpPlan(id){ return (TP.plans || []).filter(function(p){ return p.id === id; })[0] || null; }
   function tpFind(re){ return (TP.plans || []).filter(function(p){ return re.test(p.name + ' ' + (p.bestFor || []).join(' ')); })[0] || null; }
   function loadPlans(){
@@ -511,7 +519,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     feedFetchJSON(src)
       .then(function(j){ use(j); TP.status = 'loaded'; try { localStorage.setItem(KEY, JSON.stringify(j)); } catch (x) {} })
       .catch(function(){ var c = null; try { c = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (x) {} if (c) { use(c); TP.status = 'cached'; } else TP.status = 'failed'; })
-      .then(function(){ if (TP.plans && TP.plans.length && !tpPlan(tp.type)) tp.type = TP.plans[0].id; tpRender(); gsData(); });
+      .then(function(){ if (TP.plans && TP.plans.length && !tpPlan(tp.type)) { tp.type = tpHub()[0].id; TP.auto = tp.type; } tpRender(); gsData(); });
   }
   var HUB_BY_ID = null, HUB_BY_LIST = null;
   function hubById(id){
@@ -658,7 +666,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function tpChips(){
     var t = $('tpTypes'), d = $('tpDays');
     if (!t) return;
-    t.innerHTML = (TP.plans || []).map(function(p){ return '<button type="button" class="tp-chip" data-k="' + _hesc(p.id) + '" aria-pressed="' + (tp.type === p.id) + '">' + _hesc((p.emoji ? p.emoji + ' ' : '') + p.name) + '</button>'; }).join('');
+    t.innerHTML = (TP.plans ? tpHub() : []).map(function(p){ return '<button type="button" class="tp-chip" data-k="' + _hesc(p.id) + '" aria-pressed="' + (tp.type === p.id) + '">' + _hesc((p.emoji ? p.emoji + ' ' : '') + p.name) + '</button>'; }).join('');
     var cur = tpPlan(tp.type), max = cur ? TP_MAX : 0;
     if (!tp.picked) tp.days = tpStayDays() || Math.max(1, Math.min(2, cur ? cur.days.length : 2));   // match the stay, else the plan (up to 2)
     var ns = []; for (var n = 1; n <= max; n++) ns.push(n);
@@ -800,7 +808,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   document.addEventListener('click', function(e){
     var b = e.target.closest && e.target.closest('.tp-chip'); if (!b) return;
-    if (b.dataset.k) tp.type = b.dataset.k;
+    if (b.dataset.k) { TP.auto = ''; tp.type = b.dataset.k; gsOnce('trip_style', 'plan', b.dataset.k); }
     if (b.dataset.n) { tp.days = +b.dataset.n; tp.picked = true; }
     tpRender();
   });
@@ -912,7 +920,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   var SLOPES = null;
   function loadSlopes(){
     if (!$('twRoad')) return;
-    function go(){ window.DCLSlopes.load().then(function(s){ SLOPES = s || null; renderSlopes(); if (SLOPES) gsData(); }).catch(function(){}); }
+    function go(){ window.DCLSlopes.load().then(function(s){ SLOPES = s || null; renderSlopes(); if (SLOPES) { tpFirst(); gsData(); } }).catch(function(){}); }
     if (window.DCLSlopes) go(); else loadSiteJs('slopes.js', function(ok){ if (ok && window.DCLSlopes) go(); });
   }
   function renderSlopes(){
@@ -988,7 +996,10 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (cur && ML.length) mlArchive(cur);
     try { localStorage.setItem(ML_KEY + ':stay', st.from); } catch (x) {}
   }
+  // Not guests: the host's own signed-in browser, and anyone trying the sample's demo controls
+  function gsNotGuest(){ try { return !!window.GS_HOST_KEY || !!localStorage.getItem('gs-host:' + location.pathname) || !!GS_DEMO.season || !!sessionStorage.getItem('gs-demo-live'); } catch (x) { return false; } }
   function gsTrack(action, it){
+    if (gsNotGuest()) return;
     var d = { guide_id: GS_GUIDE, item_kind: it && it.k || '', item_id: it && it.id || '', listing_id: it && (it.listingId || (it.k === 'place' ? it.id : '')) || '' };
     try { if (window.gtag) gtag('event', 'guide_' + action, d); } catch (x) {}
     if (GS_STATS && window.fetch && !/[?&]nostats\b/.test(location.search)) {
@@ -1001,11 +1012,18 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   // Usage counts for host insights (GA3), with no identity: one 'open' per browser session, and one 'stay' per
   // phone per stay (or per month when the guide has no stay dates). Lets reports say how many guest phones used
   // the guide, and hold back numbers until enough guests are counted.
+  // Host insights promise "sections they read" and "trip styles they pick": each counted once per visit
+  function gsOnce(action, kind, id){
+    try { var k = 'dclguide-once:' + GS_GUIDE + ':' + action + ':' + id; if (sessionStorage.getItem(k)) return; sessionStorage.setItem(k, '1'); } catch (x) {}
+    gsTrack(action, { k: kind, id: id });
+  }
   function gsCountVisit(){
+    if (gsNotGuest()) return;
     try {
       if (!sessionStorage.getItem('dclguide-open:' + GS_GUIDE)) { sessionStorage.setItem('dclguide-open:' + GS_GUIDE, '1'); gsTrack('open', { k: 'guide', id: GS_GUIDE }); }
       var st = typeof gsStay === 'function' ? gsStay() : null, d = new Date();
-      var key = 'dclguide-counted:' + GS_GUIDE + ':' + (st && st.from ? st.from : 'm' + d.getFullYear() + '-' + (d.getMonth() + 1));
+      // Dec 21: once per phone per month, whatever dates are set, so one phone can't pass for five (the 5-phone privacy rule)
+      var key = 'dclguide-counted:' + GS_GUIDE + ':m' + d.getFullYear() + '-' + (d.getMonth() + 1);
       if (!localStorage.getItem(key)) { localStorage.setItem(key, '1'); gsTrack('stay', { k: 'guide', id: st && st.from ? 'dated' : 'undated' }); }
     } catch (x) {}
   }
@@ -1204,6 +1222,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
           .bindTooltip('Your stay (approximate area)', { direction: 'top' });
         b.push([rr.lat, rr.lng]);
       }
+      var nHome = b.length;
       (pts || []).forEach(function(p){
         if (p.lat == null || p.lng == null) return;
         var html = p.n ? '<span class="gsm-n">' + p.n + '</span>' : '<span class="gsm-dot' + (p.on ? ' on' : '') + '"></span>';
@@ -1215,7 +1234,10 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       });
       setTimeout(function(){
         M.map.invalidateSize();
-        if (b.length > 1) M.map.fitBounds(b, { padding: [28, 28], maxZoom: 14 }); else if (b.length) M.map.setView(b[0], 13); else M.map.setView([39.52, -79.38], 11);
+        // opts.focus = how many of the (closest-first) places to frame at the start, with the house; the rest stay on
+        // the map for zooming out (Chuck, Dec 21: don't open the Explore map out at Cumberland and Morgantown)
+        var fb = opts && opts.focus ? b.slice(0, nHome + opts.focus) : b;
+        if (fb.length > 1) M.map.fitBounds(fb, { padding: [28, 28], maxZoom: 14 }); else if (fb.length) M.map.setView(fb[0], 13); else M.map.setView([39.52, -79.38], 11);
       }, 30);
     });
   }
@@ -1363,7 +1385,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (DIR.view === 'list') return;
     gsMapDraw('dir', $('dirMap'), list.slice(0, 300).map(function(l){
       var m = driveMin(l); return { lat: l.lat, lng: l.lng, id: l.id, name: l.name, sub: [dirKind(l), m != null ? '~' + m + ' min drive' : ''].filter(Boolean).join(' · '), on: dirOpen(l) === true };
-    }), { open: true });
+    }), { open: true, focus: Math.min(DIR.shown || 20, 20) });
   }
   (function dirWire(){
     var box = $('dirBox'); if (!box) return;
@@ -1752,15 +1774,36 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   });
   window.addEventListener('afterprint', function(){ var t = document.getElementById('gsPrintToc'); if (t) t.remove(); });
 
-  // Trip Concierge request (guests): Netlify form "concierge-request"
+  // GD8 (Dec 21): Airbnb/Vrbo guests (and unknown bookings) never give a name or email. The form writes their request as
+  // text to paste into their booking messages; the host passes it to us in the Host corner and sends the plan back there.
+  function tcSafeMode(){
+    var safe = gsPlatformSafe(), f = $('tcForm'); if (!f) return;
+    ['tcName', 'tcEmail'].forEach(function(id){ var i = $(id); if (i) { i.required = !safe; i.disabled = safe; i.closest('label').hidden = safe; } });
+    var sm = $('tcCard').querySelector('.tc-head small'), nt = f.querySelector('.tc-note'), b = $('tcSend');
+    if (!sm.dataset.d) { sm.dataset.d = sm.textContent; nt.dataset.d = nt.textContent; }
+    sm.textContent = safe ? 'Free for guests of this home. Tell us about your trip, then send the request to your host in your booking messages. Your day-by-day plan comes back the same way.' : sm.dataset.d;
+    nt.textContent = safe ? 'Please ask at least 3 days before you arrive. Nothing you type here is sent or saved by this guide: you copy it and send it to your host yourself.' : nt.dataset.d;
+    if (!b.disabled) b.textContent = safe ? 'Copy my request' : 'Send my request';
+  }
+  function tcText(f){
+    var v = function(n){ var x = f.querySelector('[name="' + n + '"]'); return x ? x.value.trim() : ''; }, int = $('tcInterests').value;
+    return ['Trip Concierge request', v('arrival') ? 'Arriving: ' + v('arrival') : '', 'Nights: ' + v('nights'), v('group') ? 'Who\'s coming: ' + v('group') : '', int ? 'Sounds fun: ' + int : '', v('notes') ? 'Notes: ' + v('notes') : ''].filter(Boolean).join('\n');
+  }
+  // Trip Concierge request (direct bookings): Netlify form "concierge-request"
   (function(){
     var open = $('tcOpen'), form = $('tcForm'); if (!open || !form) return;
-    open.addEventListener('click', function(){ var show = form.hidden; form.hidden = !show; open.setAttribute('aria-expanded', String(show)); if (show) setTimeout(function(){ $('tcName').focus(); }, 30); });
+    open.addEventListener('click', function(){ var show = form.hidden; form.hidden = !show; open.setAttribute('aria-expanded', String(show)); if (show) setTimeout(function(){ (gsPlatformSafe() ? $('tcArrive') : $('tcName')).focus(); }, 30); });
     form.addEventListener('submit', function(e){
       e.preventDefault();
       var btn = $('tcSend'), msg = $('tcMsg');
       $('tcGuide').value = document.title; $('tcGuideUrl').value = location.href.split(/[?#]/)[0];
       $('tcInterests').value = Array.prototype.filter.call(form.querySelectorAll('.tc-int input'), function(c){ return c.checked; }).map(function(c){ return c.value; }).join(', ');
+      if (gsPlatformSafe()) {
+        var tx = tcText(form), ok = function(){ msg.className = 'rq-msg ok'; msg.textContent = 'Copied. Paste it into your booking messages to your host.'; }, no = function(){ msg.className = 'rq-msg'; msg.innerHTML = 'Copy this text and send it to your host:<textarea readonly rows="6">' + gsEsc(tx) + '</textarea>'; };
+        gsTrack('concierge_copy', { k: 'guide', id: GS_GUIDE });
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(tx).then(ok, no); else no();
+        return;
+      }
       var fd = new FormData(form); fd.delete && fd.delete('');
       var body = new URLSearchParams(fd).toString();
       btn.disabled = true; btn.textContent = 'Sending…';
@@ -1827,7 +1870,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var n = gsUpcoming(7).length;
       return n ? n + ' event' + (n === 1 ? '' : 's') + ' in the next 7 days · forecast' : 'Events and the forecast for your stay';
     }
-    if (id === 'planner') return TP.plans && TP.plans.length ? TP.plans.slice(0, 2).map(function(p){ return p.name; }).join(' · ') + (TP.plans.length > 2 ? ' · +' + (TP.plans.length - 2) + ' more' : '') : 'Day-by-day plans with real local places';
+    if (id === 'planner') return TP.plans && TP.plans.length ? tpHub().slice(0, 2).map(function(p){ return p.name; }).join(' · ') + (TP.plans.length > 2 ? ' · +' + (TP.plans.length - 2) + ' more' : '') : 'Day-by-day plans with real local places';
     if (id === 'local') return 'Restaurants, things to do and services, closest first';
     if (id === 'help') return 'Emergencies, your hosts, hospital, pharmacy';
     if (id === 'checkout') { var n2 = s.querySelectorAll('.checklist input').length, co = gsFact('check-out'); return n2 + ' quick step' + (n2 === 1 ? '' : 's') + (co ? ' · by ' + co : ''); }
@@ -1943,6 +1986,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsShow(area, topic, sub){
     if (topic && !gsAvail(topic)) topic = null;
     GS.area = area.id; GS.topic = topic;
+    if (topic) gsOnce('section_open', 'section', topic);
     document.body.setAttribute('data-gs-view', topic ? 'topic' : (area.id === 'home' ? 'home' : 'area'));
     document.querySelectorAll('main > section').forEach(function(s){ s.classList.toggle('gs-cur', s.id === topic); });
     if (!topic) { if (area.id === 'home') gsRenderHome(); else gsRenderArea(area); }
@@ -1972,6 +2016,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function gsRenderArea(area){
     if (area.id === 'hosts') return gsRenderHosts();
+    $('gsArea').removeAttribute('data-hosts');
     var html = (sgOn() ? sgBand() : '') + '<h1 class="gs-h1">' + area.label + '</h1>' + (area.desc ? '<p class="gs-desc">' + gsEsc(area.desc) + '</p>' : '');
     if (area.id === 'stay') html += gsAboutHouse();
     if (area.id === 'stay') html += '<button type="button" class="gs-sfield" data-gs-search>' + gi('search', 17) + '<span>Search the guide — hot tub, trash, Wi-Fi…</span></button>';
@@ -2048,15 +2093,32 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
 
   /* ---------- For hosts: guest link with stay dates (#for-hosts; not in the menus) ---------- */
+  /* GD19 (Dec 21): #for-hosts is the Host corner (engine/host-corner.js, loaded only here). Signed-in hosts, and the
+     sample as a demo, get the whole thing; anyone else sees how to sign in plus the guest-link maker. */
   function gsRenderHosts(){
-    var box = $('gsArea'); if (!box || $('gsHFrom')) return;          // already open: keep what the host typed when data refreshes
+    var box = $('gsArea'); if (!box || $('gsHFrom') || box.getAttribute('data-hosts')) return;          // already open: keep what the host typed when data refreshes
+    var key = window.GS_HOST_KEY || ''; try { key = key || localStorage.getItem('gs-host:' + location.pathname) || ''; } catch (x) {}
+    if (!key && !GUIDE_CONFIG.sample) {
+      box.innerHTML = '<div class="gs-card hc-pad"><b>' + gi('key-round', 18) + ' Host corner</b><p class="gs-hp">Hosts: open the private link we sent you to edit your guide, see your insights and send us messages. Lost it? Ask us for a new one.</p></div><div id="gsHLinkBox"></div>';
+      return gsHostLink($('gsHLinkBox'));
+    }
+    box.setAttribute('data-hosts', '1'); box.innerHTML = '<p class="gs-hp">Opening your Host corner…</p>';
+    var need = [['HostCorner', 'host-corner.js'], ['GuideBuilder', 'build-guide.js']].filter(function(n){ return !window[n[0]]; }), left = need.length;
+    var go = function(){ if (GS.area !== 'hosts') { box.removeAttribute('data-hosts'); return; }
+      HostCorner.start({ box: box, key: key, guide: GS_GUIDE, live: gsLive, sections: function(){ return state.sections; }, link: gsHostLink, pack: gsPack, insights: gsInsights }); };
+    if (!left) return go();
+    need.forEach(function(n){ var el = document.createElement('script'); el.src = GS_ENGINE_BASE + n[1]; el.onload = function(){ if (!--left) go(); }; el.onerror = function(){ box.removeAttribute('data-hosts'); box.innerHTML = '<p class="gs-hp">Couldn\'t open the Host corner. Check your connection and reload.</p>'; }; document.head.appendChild(el); });
+  }
+  function gsHostLink(box){
+    var L = window.GS_LIVE || {}, pin = L.open && L.pin || '';
     var base = location.origin + location.pathname, t = gsToday();
     box.innerHTML = '<div class="gs-card gs-hprint"><b>' + gi('printer', 18) + ' Printed guidebook</b><small>Print the whole guide for a binder in the house, or choose "Save as PDF" in the print window to email it. It starts with a contents page; the printed copy notes that the live guide is the up-to-date one.</small><button type="button" class="gs-btn" onclick="window.print()">Print or save as PDF</button></div>'
       + '<span class="gs-tbub">' + gi('key-round', 24) + '</span><h1 class="gs-h1">Guest link with stay dates</h1>'
       + '<p class="gs-hp">Optional. Send this link in your booking messages and the guide opens with the guest\'s dates already filled in: a countdown before they arrive, check-in steps on arrival day, the stay forecast, and the check-out list on their last morning.</p>'
       + '<div class="gs-card gs-hl"><label>Arriving<input type="date" id="gsHFrom" min="' + t + '"></label><label>Leaving<input type="date" id="gsHTo" min="' + t + '"></label>'
       + '<label>Where did they book?<select id="gsHSrc"><option value="airbnb">Airbnb</option><option value="vrbo">Vrbo</option><option value="direct">Directly with you</option></select></label>'
-      + '<p class="gs-hsrc">For Airbnb and Vrbo guests the guide follows their rules: no guest book or name fields, no Trip Concierge email form, nothing that points to booking elsewhere. Pick "Directly with you" only for your own bookings.</p>'
+      + '<p class="gs-hsrc">For Airbnb and Vrbo guests the guide follows their rules: no guest book or name fields, Trip Concierge requests go through their booking messages, nothing that points to booking elsewhere. Pick "Directly with you" only for your own bookings.</p>'
+      + (pin ? '<label class="hc-chk"><input type="checkbox" id="gsHPin" checked> <span>Open the private parts without typing the PIN<small>For guests who have booked. Anyone with this link can see the Wi-Fi and check-in steps.</small></span></label>' : document.getElementById('guide-locked') ? '<p class="gs-hsrc">Unlock the guide with the house PIN on this device and this link can open the private parts for guests, with no PIN to type.</p>' : '')
       + '<label class="gs-hout">Guest link<input type="text" id="gsHLink" readonly value="' + gsEsc(base) + '"></label>'
       + '<div class="gs-dlgacts"><a class="gs-btn2" id="gsHTry" href="' + gsEsc(base) + '" target="_blank" rel="noopener">Preview</a><button type="button" class="gs-btn" id="gsHCopy" data-gs-copy="' + gsEsc(base) + '">' + gi('copy', 16) + 'Copy link</button></div></div>'
       + '<div class="gs-card gs-about"><p><b>No dates? No problem.</b> The plain guide link works exactly the same. Guests can tap <i>Set my stay dates</i> themselves, or skip it and Home shows today\'s events and weather.</p>'
@@ -2066,13 +2128,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var f = $('gsHFrom').value, to = $('gsHTo').value;
       if (f && to && to < f) { var x = f; f = to; to = x; }
       if (f) $('gsHTo').min = f;
-      var sv = $('gsHSrc').value, u = (f ? base + '?stay=' + f + (to ? '..' + to : '') : base) + (f ? '&' : '?') + 'src=' + sv;
+      var sv = $('gsHSrc').value, u = (f ? base + '?stay=' + f + (to ? '..' + to : '') : base) + (f ? '&' : '?') + 'src=' + sv + (pin && $('gsHPin').checked ? '#k=' + encodeURIComponent(pin) : '');
       $('gsHLink').value = u; $('gsHCopy').setAttribute('data-gs-copy', u); $('gsHTry').href = u;
     };
-    $('gsHFrom').addEventListener('change', upd); $('gsHTo').addEventListener('change', upd); $('gsHSrc').addEventListener('change', upd); upd();
+    $('gsHFrom').addEventListener('change', upd); $('gsHTo').addEventListener('change', upd); $('gsHSrc').addEventListener('change', upd); if ($('gsHPin')) $('gsHPin').addEventListener('change', upd); upd();
     $('gsHLink').addEventListener('focus', function(){ this.select(); });
-    gsPack();
-    if (state.insights || state.plan === 'open') gsInsights();
   }
   /* GD11 (Dec 21): Platform pack. Copy-ready text for Airbnb and Vrbo from this guide's own answers, so the guide and
      both listings say the same thing. Built from the readable saved answers; check-in steps and Wi-Fi are added only
@@ -2086,8 +2146,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     });
     return o;
   }
-  function gsPack(){
-    var box = $('gsArea'); if (!box || $('gsPack')) return;
+  function gsPack(box){
+    if (!gsLive()) { box.innerHTML = '<div class="gs-card hc-pad"><b>Airbnb and Vrbo text</b><p class="gs-hp">Comes with Guide + Kept Current and Open: copy-ready text for both listings and your booking messages, made from this guide.</p></div>'; return; }
     box.insertAdjacentHTML('beforeend', '<div class="gs-card gs-pack" id="gsPack"><h2 class="gs-h2">' + gi('list-checks', 20) + ' Airbnb and Vrbo text</h2>'
       + '<p class="gs-hp">Copy-ready text for your listings and booking messages, made from this guide. Paste each part where it says, and make it again after you change the guide so everything matches. No codes are included: use each platform\'s own fields for lock-box and door codes.</p>'
       + '<button type="button" class="gs-btn" id="gsPackGo">' + gi('sparkles', 16) + 'Make the text</button><div id="gsPackOut"></div></div>');
@@ -2096,6 +2156,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var go = function(){
         var src = document.getElementById('guide-source'), d = null;
         try { d = JSON.parse(src.textContent); } catch (x) {}
+        if (window.GS_LIVE && GS_LIVE.data) d = GS_LIVE.data;   // with the host's own edits
         if (!d || !window.PlatformPack) { $('gsPackOut').innerHTML = '<p class="gs-hp">This guide has no saved answers to work from. Ask us for the text.</p>'; b.disabled = false; return; }
         var P = gsPackPrivate(), packs = PlatformPack.build(d, { url: location.origin + location.pathname, private: P });
         var blk = function(x){ return '<div class="pk-item"><div class="pk-h"><b>' + gsEsc(x.title) + '</b><small>' + gsEsc(x.where) + '</small></div><textarea readonly rows="' + Math.min(12, x.text.split('\n').length + 1) + '">' + gsEsc(x.text) + '</textarea><button type="button" class="gs-btn2" data-gs-copy="' + gsEsc(x.text) + '">' + gi('copy', 14) + 'Copy</button></div>'; };
@@ -2118,14 +2179,22 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   // GA3 (Dec 16): Guest insights for the host, from the weekly summary in the data feed (insights/<guide>.json).
   // Place-by-place detail only once 5+ guest phones are counted. The sales sample shows labelled demo numbers.
-  function gsInsights(){
-    var box = $('gsArea'); if (!box) return;
-    box.insertAdjacentHTML('beforeend', '<div class="gs-card gs-ins" id="gsIns"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">Loading…</p></div>');
+  // Dec 21: real numbers come only through the host's sign-in (no longer in the public data feed); the sample shows demo numbers.
+  function gsInsights(box, j, demo){
+    if (!demo && !j) { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">' + (state.insights || state.plan === 'open' ? 'No guest numbers yet. They appear here after guests start using the guide (updated every Monday).' : 'Guest Insights isn\'t part of your plan. Ask us under Support to add it.') + '</p></div>'; return; }
+    if (demo && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">An add-on: see what your guests read, save and call. Included with Open.</p></div>'; return; }
+    box.innerHTML = '<div class="gs-card gs-ins" id="gsIns"><p class="gs-hp">Loading…</p></div>';
+    if (!demo) { $('gsIns').innerHTML = gsInsightsHTML(j); return; }
     var feed = window.GS_FEED || 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/';
-    var name = GUIDE_CONFIG.sample ? 'demo' : GS_GUIDE;
-    fetch(feed + 'insights/' + name + '.json?v=' + Math.floor(Date.now() / 36e5), { cache: 'no-cache' }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function(j){ var el = $('gsIns'); if (el) el.innerHTML = gsInsightsHTML(j); })
-      .catch(function(){ var el = $('gsIns'); if (el) el.querySelector('.gs-hp').textContent = 'No guest numbers yet. They appear here after guests start using the guide (updated every Monday).'; });
+    fetch(feed + 'insights/demo.json?v=' + Math.floor(Date.now() / 36e5), { cache: 'no-cache' }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(x){ var el = $('gsIns'); if (el) el.innerHTML = gsInsightsHTML(x); })
+      .catch(function(){ var el = $('gsIns'); if (el) el.innerHTML = '<p class="gs-hp">Couldn\'t load the demo numbers.</p>'; });
+  }
+  // One or two things worth doing, straight from the numbers
+  function gsInsTips(j){
+    var picks = ''; try { picks = String(GS_LIVE.data.picks.items || '').toLowerCase(); } catch (x) {}
+    var miss = (j.places || []).filter(function(p){ return p.saved + p.called + p.directions > 1 && picks.indexOf(String(p.name).toLowerCase()) === -1; }).slice(0, 2).map(function(p){ return gsEsc(p.name); });
+    return miss.length ? '<p class="ins-tip"><b>Worth doing:</b> your guests like ' + miss.join(' and ') + ', but ' + (miss.length > 1 ? 'they aren\'t' : 'it isn\'t') + ' in your picks. Add ' + (miss.length > 1 ? 'them' : 'it') + ' under Edit my guide.</p>' : '';
   }
   function gsInsightsHTML(j){
     var a = j.all || {}, n = function(v){ return v == null ? 0 : v; };
@@ -2137,6 +2206,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (!j.detail) return h + '<p class="gs-hp">Place-by-place numbers appear once at least ' + n(j.minPhones || 5) + ' guest phones have used the guide (so far ' + n(a.phones) + '), so no single guest\'s choices can be picked out.</p>';
     if ((j.places || []).length) h += '<h3>Places your guests were most interested in</h3><table class="ins-t"><thead><tr><th>Place</th><th>Saved</th><th>Called</th><th>Directions</th></tr></thead><tbody>'
       + j.places.slice(0, 8).map(function(p){ return '<tr><td>' + gsEsc(p.name) + '</td><td>' + n(p.saved) + '</td><td>' + n(p.called) + '</td><td>' + n(p.directions) + '</td></tr>'; }).join('') + '</tbody></table>';
+    h += gsInsTips(j);
+    var bars = function(t, l, nm){ return (l || []).length ? '<h3>' + t + '</h3><ul class="ins-l">' + l.map(function(x){ return '<li>' + gsEsc(nm(x)) + ' <small>' + n(x.count) + (x.count === 1 ? ' visit' : ' visits') + '</small></li>'; }).join('') + '</ul>' : ''; };
+    h += bars('Sections they read', j.sections, function(x){ return x.name; }) + bars('Trip styles they picked', j.styles, function(x){ return x.name; });
     if ((j.events || []).length) h += '<h3>Events they saved</h3><ul class="ins-l">' + j.events.map(function(e){ return '<li>' + gsEsc(e.name) + ' <small>' + n(e.saved) + ' saved · ' + n(e.calendar) + ' to calendar</small></li>'; }).join('') + '</ul>';
     if ((j.seasons || []).length) h += '<h3>By season</h3><ul class="ins-l">' + j.seasons.map(function(s){ return '<li><b>' + gsEsc(s.season) + '</b> <small>' + n(s.phones) + ' guest phones · ' + n(s.saves) + ' saves</small>' + (s.top && s.top.length ? '<br><small>Top: ' + s.top.map(gsEsc).join(', ') + '</small>' : '') + '</li>'; }).join('') + '</ul>';
     return h + '<p class="gs-hp"><small>A family with several phones counts each phone. "Called" and "Directions" are taps on those buttons in the guide.</small></p>';
@@ -2203,6 +2275,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     for (var i = 0; i < days; i++) {
       var iso = U.addDays(t, i), occ = U.occurrencesOn(list, iso).filter(function(o){ return o.kind !== 'season'; });
       if (i === 0) { var B = U.dayBuckets(occ, nowMin); B.now.forEach(function(o){ o.now = true; }); occ = B.now.concat(B.allDay, B.later); }
+      var quiet = function(o){ return evIsLocal(o.e) || /library|story ?time|town (council|meeting)/i.test(o.e.name + ' ' + (o.e.venue || '') + ' ' + (o.e.location || '')); };   // visitors' events first
+      occ = occ.filter(function(o){ return !quiet(o); }).concat(occ.filter(quiet));
       occ.forEach(function(o){ if (seen[o.e.id]) return; seen[o.e.id] = 1; o.iso = iso; o.when = i === 0 ? 'Today' : i === 1 ? 'Tmrw' : isoDate(iso).toLocaleDateString('en-US', { weekday:'short' }); out.push(o); });
     }
     return out;
@@ -2334,7 +2408,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     if (gsAvail('planner') && TP.plans && TP.plans.length) {
       right += '<div class="gs-hd"><h2>Plan your days</h2><a href="#planner" data-gs-link>All plans ›</a></div><div class="gs-card gs-list">'
-        + TP.plans.slice(0, 2).map(function(p){ return '<a class="gs-row" href="#planner" data-gs-link data-gs-plan="' + gsEsc(p.id) + '"><span class="gs-bub">' + gi(/ski|snow/i.test(p.name) ? 'snowflake' : /rain/i.test(p.name) ? 'cloud-rain' : /famil/i.test(p.name) ? 'users' : 'map', 20) + '</span><span class="gs-rt"><b>' + gsEsc(p.name) + '</b><small>' + gsEsc(p.tagline || p.duration || '') + '</small></span>' + gi('chevron-right', 18) + '</a>'; }).join('') + '</div>';
+        + tpHub().slice(0, 2).map(function(p){ return '<a class="gs-row" href="#planner" data-gs-link data-gs-plan="' + gsEsc(p.id) + '"><span class="gs-bub">' + gi(/ski|snow/i.test(p.name) ? 'snowflake' : /rain/i.test(p.name) ? 'cloud-rain' : /famil/i.test(p.name) ? 'users' : 'map', 20) + '</span><span class="gs-rt"><b>' + gsEsc(p.name) + '</b><small>' + gsEsc(p.tagline || p.duration || '') + '</small></span>' + gi('chevron-right', 18) + '</a>'; }).join('') + '</div>';
     }
     left += gsFactCard();
     right += '<div class="gs-hostwrap">' + gsHostCard() + '</div>';
@@ -2443,7 +2517,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (t.closest('.gs-search') && (t.closest('[data-gs-close]') || t === document.querySelector('.gs-search'))) { gsSearchClose(); if (!t.closest('a')) return; }
     if ((b = t.closest('[data-gs-copy]'))) { copy(b.getAttribute('data-gs-copy'), b); return; }
     if ((b = t.closest('[data-gs-ev]'))) { var ev = evById(b.getAttribute('data-gs-ev')); if (ev) evDialog(ev, b.getAttribute('data-iso'), b.getAttribute('data-time') || null); return; }
-    if ((b = t.closest('[data-gs-plan]'))) { tp.type = b.getAttribute('data-gs-plan'); tpRender(); }
+    if ((b = t.closest('[data-gs-plan]'))) { TP.auto = ''; tp.type = b.getAttribute('data-gs-plan'); gsOnce('trip_style', 'plan', tp.type); tpRender(); }
     if ((b = t.closest('[data-gs-explore]'))) {   // a pick's "More" opens its card in Explore (GD10)
       e.preventDefault(); DIR.cat = b.getAttribute('data-gs-cat'); DIR.on = {}; DIR.q = ''; DIR.shown = 50; DIR.open = b.getAttribute('data-gs-explore'); dirRender(); location.hash = '#local';
       setTimeout(function(){ var el = document.querySelector('[data-dir-id="' + DIR.open + '"]'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center' }); }, 60);

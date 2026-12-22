@@ -83,15 +83,83 @@
   });
   document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('[data-unlock]')) { e.preventDefault(); panel(); } });
 
+  // ── Links that carry a key after the # (never sent to any server) ──
+  //  #k=<house PIN>     a guest link from the Host corner: opens the private parts without typing
+  //  #host=<host key>   the host's own sign-in link (GD19)
+  (function () {
+    var h = location.hash || '', m = h.match(/[#&]k=([A-Za-z0-9]{4,12})(?=&|$)/), o = h.match(/[#&]host=([a-f0-9]{40,64})(?=&|$)/);
+    if (m) set(KEY, m[1].toLowerCase());
+    if (o) { window.GS_HOST_KEY = o[1]; set('gs-host:' + location.pathname, o[1]); }
+    if (m || o) try { history.replaceState(null, '', location.pathname + location.search + (o ? '#for-hosts' : '')); } catch (e) {}
+  })();
+
+  // ── The host's live edits (GD19) ──
+  // guide_live returns only what the host changed since the guide was built; private parts are encrypted with the house PIN.
+  // Wait up to 1.5 s for it, else use this phone's last copy, else show the guide as built. Never blocks the guide.
+  var GUIDE = (location.pathname.split('/').pop() || '').replace(/\.html?$/i, ''), LIVE_KEY = 'gs-live:' + location.pathname;
+  var API = { url: 'https://prqwjhvltzlsohkvjqqy.supabase.co/rest/v1/rpc/', key: 'sb_publishable__XnNSrmJS9CoktvRXAhZOQ_V3JbdI5u' };
+  window.GS_HOST_API = API;
+  function page() { try { return JSON.parse(document.getElementById('guide-source').textContent); } catch (e) { return null; } }
+  function cached() { try { return JSON.parse(get(LIVE_KEY) || 'null'); } catch (e) { return null; } }
+  function getLive() {
+    var d = page(), demo = null;
+    if (d && d.sample) try { demo = JSON.parse(sessionStorage.getItem('gs-demo-live') || 'null'); } catch (e) {}   // sample: edits tried out in this tab only
+    if (demo) return Promise.resolve(demo);
+    if (!window.fetch) return Promise.resolve(cached());
+    return new Promise(function (done) {
+      var t = setTimeout(function () { done(cached()); }, 1500);
+      fetch(API.url + 'guide_live', { method: 'POST', headers: { apikey: API.key, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_guide: GUIDE }) })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (j) { set(LIVE_KEY, j ? JSON.stringify(j) : null); clearTimeout(t); done(j); })
+        .catch(function () { clearTimeout(t); done(cached()); });
+    });
+  }
+  function loadBuilder() {
+    if (window.GuideBuilder) return Promise.resolve();
+    return new Promise(function (ok, no) {
+      var s = document.createElement('script'); s.src = (window.GS_FEED || '') + 'engine/build-guide.js' + (window.GS_V || '');
+      s.onload = ok; s.onerror = function () { var t = document.createElement('script'); t.src = 'engine/build-guide.js'; t.onload = ok; t.onerror = no; document.head.appendChild(t); };
+      document.head.appendChild(s);
+    });
+  }
+  function applyLive(live, secret, pin) {   // secret = the opened page lock, or null
+    var d = page(); if (!d) return Promise.resolve();
+    if (secret && secret.source) Object.keys(secret.source).forEach(function (k) { var v = secret.source[k]; d[k] = v && typeof v === 'object' && !Array.isArray(v) ? Object.assign({}, d[k] || {}, v) : v; });
+    window.GS_LIVE = { rev: live && live.rev || 0, live: live, data: d, open: !!secret, pin: secret ? pin : '', priv: null };
+    if (!live || !(live.rev > (+d.hostRev || 0))) return Promise.resolve();
+    return loadBuilder().then(function () {
+      var B = window.GuideBuilder, fresh = live.locked && live.locked.rev > (+d.hostRev || 0);
+      return (secret && fresh ? B.openData(live.locked.box, pin) : Promise.resolve(null)).then(function (priv) {
+        var m = B.mergeHost(d, live, priv), ids = {}; window.GS_LIVE.data = m.data; window.GS_LIVE.priv = priv;
+        if (!m.changed.length) return;
+        m.changed.forEach(function (f) { var a = f.split('.')[0]; if (a === 'quick') ids.arrival = 1; else ids[a] = 1; });
+        if (!secret) delete ids.arrival;   // all of it is private: its PIN box stays
+        var out = B.partial(m.data, Object.keys(ids), !!secret);
+        Object.keys(out.sections).forEach(function (id) {
+          var old = document.querySelector('main > section#' + id); if (!old) return;
+          var t = document.createElement('template'); t.innerHTML = out.sections[id].trim(); var nw = t.content.firstElementChild;
+          if (!secret) { nw.querySelectorAll('[data-lock]').forEach(function (n) { n.remove(); }); var bx = old.querySelector('[data-lock]'); if (bx) nw.querySelector('.wrap').appendChild(bx); }
+          old.replaceWith(nw);
+        });
+        var q = document.querySelector('.quick');
+        if (q && m.changed.some(function (f) { return f.indexOf('quick.') === 0; })) {
+          var lk = !secret && q.querySelector('[data-lock]');
+          q.innerHTML = out.quick.join('\n'); if (lk) { q.querySelectorAll('[data-lock]').forEach(function (n) { n.remove(); }); q.insertBefore(lk, q.firstChild); }
+        }
+      });
+    }).catch(function () {});
+  }
+
   // ── start ──
-  var saved = get(KEY);
-  if (!box || !saved) { start(); return; }
+  var saved = get(KEY), liveP = getLive();
+  function go(secret) { liveP.then(function (lv) { return applyLive(lv, secret, saved); }).then(start, start); }
+  if (!box || !saved) { go(null); return; }
   open(saved).then(function (data) {
     if (data) {
       apply(data);
       var y = null; try { y = sessionStorage.getItem('gs-unlock-scroll'); sessionStorage.removeItem('gs-unlock-scroll'); } catch (e) {}
       if (y) setTimeout(function () { window.scrollTo(0, +y); }, 400);
     } else set(KEY, null);   // the host changed the PIN: ask again
-    start();
+    go(data);
   });
 })();
