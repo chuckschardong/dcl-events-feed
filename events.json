@@ -18596,42 +18596,6 @@
       "sourceLabel": "Deep Creek Times"
     },
     {
-      "id": "evt-570",
-      "type": "dated",
-      "name": "Christmas Eve Candlelight Service — Mt Zion",
-      "description": "Christmas Eve Candlelight Service at Mt Zion, 2445 Mt Zion Rd, Swanton, on Thursday, December 24, 2026 at 5:00 PM.",
-      "category": "Holiday",
-      "location": "Mt Zion, 2445 Mt Zion Rd, Swanton",
-      "address": null,
-      "town": "Swanton",
-      "website": "https://www.facebook.com/events/4823136051344941/",
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-24",
-          "time": "5:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "christmas eve",
-        "candlelight service"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
-    },
-    {
       "id": "evt-571",
       "type": "dated",
       "name": "Scavenger Hunt — Canaan Valley Resort",
