@@ -99,7 +99,7 @@ window.HostCorner = (function () {
   function drawTodo() {
     var l = todo();
     pane('todo').innerHTML = (l.length ? l.map(ticket).join('') : '<div class="gs-card hc-pad"><b>All clear.</b><p class="gs-hp">Nothing needs you right now. If we spot something in your guide, it shows up here.</p></div>')
-      + '<div class="gs-card hc-pad"><b>Tip: put an emergency card on the fridge</b><p class="gs-hp">Guests need your address when they call 911, and cell service or Wi-Fi can drop. Print a card with your address, emergency numbers and the nearest hospital.</p><button type="button" class="gs-btn2" data-hc-tab="link">Print the card</button></div>'
+      + '<div class="gs-card hc-pad"><b>Tip: check your posted emergency sheet</b><p class="gs-hp">You may already have one up for your rental license. Make sure it shows the house address, because guests need it when they call 911 and cell service or Wi-Fi can drop. If it doesn\'t, or you don\'t have one, print our card.</p><button type="button" class="gs-btn2" data-hc-tab="link">Print the card</button></div>'
       + '<h2 class="gs-h2">Recent changes</h2><div class="gs-card hc-pad">' + (S.edits.length ? '<ul class="hc-log">' + S.edits.slice(0, 12).map(function (e) {
         return '<li><b>' + esc(label(e.field)) + '</b> <small>' + esc(when(e.at)) + ' · ' + (e.by === 'host' ? 'you' : 'put back by DCL') + (e.status === 'undone' ? ' · undone' : '') + '</small></li>'; }).join('') + '</ul>' : '<p class="gs-hp">No changes yet.</p>') + '</div>';
   }
