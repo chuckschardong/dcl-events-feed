@@ -131,6 +131,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-17"
     },
     {
+      "id": "spc-6973c68fe0",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Smashburger Tuesday — Dec 22",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-22",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Smashburger — starting $9.09",
+          "time": null,
+          "price": null,
+          "notes": "Smashburger Tuesday until 8:00 PM; crispy edges, gooey melted cheese, sweet caramelized onions. Starting at $9.09."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid0wG1wLWYcww6ds6mdiaaX8rKAM9fmZ2p336NAT11xMMAAKxLzMzRG7yYCnK3q6pxWl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -218,6 +245,41 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-2b23b4285d",
+      "listingId": "din-oak23",
+      "venue": "Brewery and the Beast Social House",
+      "title": "Club Sandwich Special — Dec 22",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-22",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Club Sandwich with choice of side — $15",
+          "time": null,
+          "price": null,
+          "notes": "Club Sandwich with choice of side $15."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Soups — Basil Tomato Soup & Brisket Vegetable",
+          "time": null,
+          "price": null,
+          "notes": "Soups: Basil Tomato Soup & Brisket Vegetable. No soup price stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61590770894481/posts/pfbid02EZsn5S4zXL1yDEmHGsEYpN8hb2pYVFgQ6YryJraS2rAbqMqdj75uriZt8uPiedhEl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-ff23966612",
@@ -449,6 +511,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-21"
     },
     {
+      "id": "spc-79f6a94bb9",
+      "listingId": "din-oak05",
+      "venue": "El Canelo Mexican Restaurant",
+      "title": "Taco Tuesday — Tue Dec 22",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-22",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Barbecue Chicken Tacos — 3 for $7.95",
+          "time": null,
+          "price": null,
+          "notes": "Shredded barbecue chicken, lettuce, cheese, sour cream, pico de gallo, fresh jalapeño. Today only per venue post Dec 22, 2026 11:04 AM. Taco Tuesday dish rotates weekly at $7.95 — this is today's verified dish; do not present standing BBQ pork entry as current."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063506295461/posts/pfbid02Whb5wtdznr7WdUz9uNS6TcoZ6LgFKoKvAAj7hhaCT5miEpmJFae7ero7H6R93Nx1l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
       "id": "spc-d6a2f7079c",
       "listingId": "din-fri04",
       "venue": "Friendsville Public House",
@@ -474,6 +563,49 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-19"
+    },
+    {
+      "id": "spc-7e74c5e4b5",
+      "listingId": "din-fri04",
+      "venue": "Friendsville Public House",
+      "title": "Taco Tuesday — Dec 22",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-22",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Taco Tuesday — Buffalo Chicken or Beef Tacos $10",
+          "time": null,
+          "price": null,
+          "notes": "Buffalo Chicken or Beef Tacos $10."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Chicken or Steak Quesadilla $12",
+          "time": null,
+          "price": null,
+          "notes": "Chicken or Steak Quesadilla $12."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Steak Taco Salad $13.50",
+          "time": null,
+          "price": null,
+          "notes": "Limited-time: seasoned steak, lettuce, tomatoes, onions, shredded cheese, choice of dressing in crispy tortilla bowl."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/groups/33324373623/permalink/10165573849848624/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-26d541f3c4",
@@ -525,6 +657,84 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "spc-9ca8ec3231",
+      "listingId": "din-mul02",
+      "venue": "High Ground Brewing",
+      "title": "Holiday Week Hours & Deals Dec 23-27",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Christmas Eve EVE Townie Night — 10% off entire bill (Preston County locals)",
+          "time": "4–8 PM",
+          "price": null,
+          "notes": "Open 4–8 PM. Christmas Eve EVE Townie Night: 10% off entire bill for Preston County locals; $10 BONUS gift card per $50 in gift cards; 10% off merch for all customers. Deals Dec 23–24 only, while supplies last, one discount per transaction."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve open 12–4 PM — gift-card bonus, 10% off merch & 4-packs",
+          "time": "12–4 PM",
+          "price": null,
+          "notes": "Open 12–4 PM Christmas Eve: $10 BONUS gift card per $50 in gift cards, 10% off merch, 10% off 4-packs. Deals Dec 23–24 only, while supplies last, one discount per transaction."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open 12–9 PM",
+          "time": "12–9 PM",
+          "price": null,
+          "notes": "Open 12–9 PM."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Open 1–6 PM",
+          "time": "1–6 PM",
+          "price": null,
+          "notes": "Open 1–6 PM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063746975146/posts/pfbid0tBtuRCDJchjT8MJr52Gx9JGSQHDY8cyq7FGSu3UkWqbFtkghGoLuZwYSpmm5oFzal/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "spc-c8927379f3",
+      "listingId": "act-012",
+      "venue": "High Mountain Sports",
+      "title": "Socks BOGO 50% Off Dec 22",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-22",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Socks: buy one, get one 50% off any style",
+          "time": null,
+          "price": null,
+          "notes": "Today only; sale ends at the end of the day and excludes heated socks. Brands shown in reel: FITS, Darn Tough, Smartwool."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.instagram.com/reel/DhQOkEgBjd8/",
+      "sourceLabel": "instagram.com",
+      "status": "active",
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-e869e7af0b",
@@ -655,10 +865,10 @@ window.HUB_SPECIALS = {
         {
           "day": "tue",
           "date": "2026-12-22",
-          "title": "Mexican Chicken Cornbread Bake with chips and salsa",
+          "title": "Pork Rib Sandwich, mac & cheese and slaw — $12.99",
           "time": null,
           "price": null,
-          "notes": "Tuesday lunch special. No price stated."
+          "notes": "Tuesday lunch special, corrected Dec 22, 2026 (supersedes Mexican Chicken Cornbread Bake from Dec 21 weekly flyer). Price $12.99. Ask about soup of the day."
         },
         {
           "day": "wed",
@@ -691,7 +901,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://facebook.com/100053636087926/posts/pfbid0EX39bPM1pHX7YnCyugBJMrHQX9i1z5EG1CYyw3abvF8BwbmpAi4nwitrmpzvXMMJl/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-21"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-9460a07950",
@@ -719,6 +929,124 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-81752aed35",
+      "listingId": "din-oak08",
+      "venue": "Pawn Run Bar + Kitchen",
+      "title": "Holiday Hours Dec 21–Jan 1",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Open 4–9 PM",
+          "time": "4–9 PM",
+          "price": null,
+          "notes": "Holiday hours."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Open 4–9 PM",
+          "time": "4–9 PM",
+          "price": null,
+          "notes": "Holiday hours."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Open 4–9 PM — Christmas Eve",
+          "time": "4–9 PM",
+          "price": null,
+          "notes": "Christmas Eve open 4–9 PM."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open 4–10 PM",
+          "time": "4–10 PM",
+          "price": null,
+          "notes": "Holiday hours."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Open 4–10 PM",
+          "time": "4–10 PM",
+          "price": null,
+          "notes": "Holiday hours."
+        },
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Open 4–9 PM",
+          "time": "4–9 PM",
+          "price": null,
+          "notes": "Holiday hours."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-29",
+          "title": "Open 4–9 PM",
+          "time": "4–9 PM",
+          "price": null,
+          "notes": "Holiday hours."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Open 4–9 PM",
+          "time": "4–9 PM",
+          "price": null,
+          "notes": "Holiday hours."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Open 4 PM–12 AM — New Year's Eve",
+          "time": "4 PM–12 AM",
+          "price": null,
+          "notes": "New Year's Eve open 4 PM–12 AM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100083271642701/posts/pfbid037fqbPqaNULwndncCVxLbtDkpvuUqVYN29NdLRSa4cZ4psrXnQvJBRqACKn1XPEcql/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "spc-a263e36b24",
+      "listingId": "din-grn04",
+      "venue": "Penn Alps Restaurant & Craft Shop",
+      "title": "Daily special Dec 22",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-22",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Chicken and stuffing with choice of potato — $11.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063508933491/posts/pfbid0MCBqdqt4tQ5rZ32HHZm9rCzwm6BkqrdZt5BmH8NcncSugzmYUpNU3E85RdRdPLK6l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-4e3be546b4",
@@ -990,6 +1318,41 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-22"
     },
     {
+      "id": "spc-70bf4052ef",
+      "listingId": "din-oak15",
+      "venue": "The Casselman Bakery & Cafe",
+      "title": "Lunch Special — Tue Dec 22",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-22",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Ultimate chicken salad bagel (also on bread or wrap), served with chips or macaroni salad and a drink",
+          "time": null,
+          "price": null,
+          "notes": "No price stated."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Soups: Maryland crab, chicken noodle, sweet cheesy chicken",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid02jfAxQeiyqGr4ynLrS25nVuJvwjkezNzhV1jfF5yLUxMjKWgLXNEheVfFj2CxCVUZl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
       "id": "spc-cf8d1fc8db",
       "listingId": "din-grn05",
       "venue": "The Casselman Inn and Restaurant",
@@ -1149,6 +1512,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-475fae46c8",
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "title": "Weekly Special — Soup and Grilled Cheese, Week of Dec 22",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-22",
+      "items": [
+        {
+          "day": "any",
+          "date": "2026-12-22",
+          "title": "Soup and a grilled cheese sandwich",
+          "time": null,
+          "price": null,
+          "notes": "Weekly special. Soup choices: Chicken Noodle and Baked Potato. No price stated; end date not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid0QyNYvbdk89PagezmybLLjoEZ9snT9qwXNfwVwjQgxLD68GpWdY4ePEo47Kzhkf4il/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
       "id": "spc-18d4e4d484",
       "listingId": "din-oak10",
       "venue": "The Rowdy Rooster Bar & Grille",
@@ -1209,6 +1599,49 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-1ff7b863cc",
+      "listingId": "din-oak11",
+      "venue": "Tomanetti's Pizzeria and Italian Eatery",
+      "title": "Weekly Specials Dec 22-26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Baked Ziti",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Lasagna",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Lasagna",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063508003950/posts/pfbid02LZPAAKdrbPCbWmH9dXA2oj2uvQY3awFk7UMwntaByghsz1tmj1Q3U31q6VWLwH9hl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-b949395ebc",
@@ -1487,6 +1920,26 @@ window.HUB_SPECIALS = {
         "why": "Christmas Day"
       }
     ],
+    "din-mul02": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-oak08": [
+      {
+        "date": "2026-12-22",
+        "why": ""
+      },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      },
+      {
+        "date": "2027-01-01",
+        "why": "New Year's Day"
+      }
+    ],
     "din-mch07": [
       {
         "date": "2026-12-22",
@@ -1501,6 +1954,16 @@ window.HUB_SPECIALS = {
       {
         "date": "2026-12-25",
         "why": "Christmas"
+      }
+    ],
+    "din-oak11": [
+      {
+        "date": "2026-12-24",
+        "why": "Christmas Eve"
+      },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
       }
     ]
   }
