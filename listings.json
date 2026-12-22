@@ -12000,7 +12000,17 @@
         "Medical",
         "Urgent Care",
         "Essential"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=17943604780151609170",
+      "ratings": {
+        "google": 3.4,
+        "googleCount": 54
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-grn03",
@@ -12019,7 +12029,17 @@
       "tags": [
         "Medical",
         "Walk-in"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=15928889863883591955",
+      "ratings": {
+        "google": 3.8,
+        "googleCount": 23
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-fmd01",
@@ -12036,7 +12056,20 @@
         "Medical",
         "Urgent Care"
       ],
-      "outsideArea": true
+      "outsideArea": true,
+      "website": "https://providers.upmc.com/provider/upmc-urgent-care-frostburg/2563087?utm_source=google&utm_medium=organic&utm_campaign=business-profile&utm_content=urgent-care-md-upmc-urgent-care",
+      "googleBusiness": "https://maps.google.com/?cid=8911876485771219001",
+      "lat": 39.6473381,
+      "lng": -78.91167380000002,
+      "ratings": {
+        "google": 3,
+        "googleCount": 23
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-cmd01",
@@ -12055,7 +12088,19 @@
         "Emergency",
         "24 Hours"
       ],
-      "outsideArea": true
+      "outsideArea": true,
+      "website": "https://www.upmc.com/locations/hospitals/western-maryland?utm_source=google&utm_medium=organic&utm_campaign=business-profile&utm_content=hospital-md-upmc-western-maryland",
+      "googleBusiness": "https://maps.google.com/?cid=836436376462948426",
+      "lat": 39.6483691,
+      "lng": -78.7328124,
+      "ratings": {
+        "google": 2.3,
+        "googleCount": 324
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     },
     {
       "id": "svc-mwv01",
@@ -12074,7 +12119,20 @@
         "Emergency",
         "24 Hours"
       ],
-      "outsideArea": true
+      "outsideArea": true,
+      "website": "http://wvumedicine.org/ruby-memorial-hospital/",
+      "googleBusiness": "https://maps.google.com/?cid=1350685990257605937",
+      "lat": 39.6538906,
+      "lng": -79.95788,
+      "ratings": {
+        "google": 3.1,
+        "googleCount": 663
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-oak08",
@@ -12089,11 +12147,21 @@
       "description": "Community health center with family doctors, a lab and a pharmacy in the building.",
       "hours": "Monday: 7:30 AM – 7:00 PM | Tuesday: 7:30 AM – 7:00 PM | Wednesday: 7:30 AM – 5:30 PM | Thursday: 7:30 AM – 7:00 PM | Friday: 7:30 AM – 5:00 PM | Saturday: Closed | Sunday: Closed",
       "lat": 39.4174479,
-      "lng": -79.3922949,
+      "lng": -79.39229490000001,
       "tags": [
         "Medical",
         "Doctor"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=3439810349111035877",
+      "ratings": {
+        "google": 4.2,
+        "googleCount": 99
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-grn04",
@@ -12108,11 +12176,21 @@
       "description": "Family doctors at the Grantsville office of Mountain Laurel.",
       "hours": "Monday: 7:30 AM – 7:00 PM | Tuesday: 7:30 AM – 7:00 PM | Wednesday: 7:30 AM – 5:00 PM | Thursday: 7:00 AM – 5:00 PM | Friday: 7:30 AM – 5:00 PM | Saturday: Closed | Sunday: Closed",
       "lat": 39.6998014,
-      "lng": -79.1575205,
+      "lng": -79.15752049999999,
       "tags": [
         "Medical",
         "Doctor"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=6835108377801068423",
+      "ratings": {
+        "google": 3.9,
+        "googleCount": 19
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-oak09",
@@ -12126,12 +12204,22 @@
       "subcategory": "Doctors & Clinics",
       "description": "Family doctors next to the hospital, with a weekday lab.",
       "hours": "Monday: 7:45 AM – 4:30 PM | Tuesday: 8:00 AM – 6:00 PM | Wednesday: 8:00 AM – 4:30 PM | Thursday: 7:45 AM – 4:30 PM | Friday: 7:45 AM – 4:30 PM | Saturday: Closed | Sunday: Closed",
-      "lat": 39.4140961,
-      "lng": -79.4001812,
+      "lat": 39.414096099999995,
+      "lng": -79.40018119999999,
       "tags": [
         "Medical",
         "Doctor"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=15286331279175696422",
+      "ratings": {
+        "google": 2.9,
+        "googleCount": 17
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-fri04",
@@ -12146,11 +12234,21 @@
       "description": "Family medicine office next door to Friendsville Pharmacy.",
       "hours": "Monday: 8:00 AM – 4:30 PM | Tuesday: 8:00 AM – 4:30 PM | Wednesday: 8:00 AM – 4:30 PM | Thursday: 8:00 AM – 4:30 PM | Friday: 8:00 AM – 12:00 PM | Saturday: Closed | Sunday: Closed",
       "lat": 39.6634229,
-      "lng": -79.4036657,
+      "lng": -79.40366569999999,
       "tags": [
         "Medical",
         "Doctor"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=11152324398847396776",
+      "ratings": {
+        "google": 5,
+        "googleCount": 8
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-oak10",
@@ -12168,7 +12266,19 @@
       "tags": [
         "Medical",
         "Doctor"
-      ]
+      ],
+      "website": "http://cornerstonefamilymedicine.co/",
+      "googleBusiness": "https://maps.google.com/?cid=15715149728198510111",
+      "ratings": {
+        "google": 4.6,
+        "googleCount": 45
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true,
+        "wheelchairSeating": true
+      }
     },
     {
       "id": "svc-oak11",
@@ -12182,12 +12292,22 @@
       "subcategory": "Doctors & Clinics",
       "description": "Family doctor office next to the hospital.",
       "hours": "Monday: 8:00 AM – 7:00 PM | Tuesday: 8:00 AM – 5:00 PM | Wednesday: 8:00 AM – 5:00 PM | Thursday: 8:00 AM – 5:00 PM | Friday: 8:00 AM – 4:00 PM | Saturday: Closed | Sunday: Closed",
-      "lat": 39.4140961,
-      "lng": -79.4001812,
+      "lat": 39.414096099999995,
+      "lng": -79.40018119999999,
       "tags": [
         "Medical",
         "Doctor"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=14651974597130711567",
+      "ratings": {
+        "google": 4.4,
+        "googleCount": 77
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-oak12",
@@ -12201,11 +12321,22 @@
       "description": "Public health office for the county, including a dental clinic.",
       "hours": "Monday: 8:00 AM – 4:30 PM | Tuesday: 8:00 AM – 4:30 PM | Wednesday: 8:00 AM – 4:30 PM | Thursday: 8:00 AM – 4:30 PM | Friday: 8:00 AM – 4:30 PM | Saturday: Closed | Sunday: Closed",
       "lat": 39.4162732,
-      "lng": -79.3923931,
+      "lng": -79.39239309999999,
       "tags": [
         "Medical",
         "Public Health"
-      ]
+      ],
+      "website": "https://garretthealth.org/",
+      "googleBusiness": "https://maps.google.com/?cid=5057369110298442568",
+      "ratings": {
+        "google": 4.3,
+        "googleCount": 18
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-oak13",
@@ -12219,12 +12350,22 @@
       "subcategory": "Physical Therapy & Rehab",
       "description": "Outpatient physical therapy and rehabilitation.",
       "hours": "Monday: 7:00 AM – 5:30 PM | Tuesday: 7:00 AM – 4:00 PM | Wednesday: 7:00 AM – 5:30 PM | Thursday: 7:00 AM – 5:30 PM | Friday: 7:00 AM – 4:00 PM | Saturday: Closed | Sunday: Closed",
-      "lat": 39.4259071,
+      "lat": 39.425907099999996,
       "lng": -79.3922882,
       "tags": [
         "Medical",
         "Physical Therapy"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=13390053838065513875",
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 23
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-oak14",
@@ -12242,7 +12383,17 @@
       "tags": [
         "Medical",
         "Physical Therapy"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=10230282750532079758",
+      "ratings": {
+        "google": 4.6,
+        "googleCount": 11
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-grn05",
@@ -12280,7 +12431,16 @@
         "Pharmacy",
         "Essential",
         "Chain"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=6867421050073170732",
+      "ratings": {
+        "google": 3.6,
+        "googleCount": 37
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     },
     {
       "id": "svc-oak16",
@@ -12294,13 +12454,22 @@
       "subcategory": "Pharmacy",
       "description": "Hours shown are for the pharmacy counter. The store itself stays open later.",
       "hours": "Monday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Tuesday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Wednesday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Thursday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Friday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Saturday: 9:00 AM – 1:30 PM, 2:00 PM – 6:00 PM | Sunday: 10:00 AM – 1:30 PM, 2:00 PM – 6:00 PM",
-      "lat": 39.4129987,
+      "lat": 39.412998699999996,
       "lng": -79.4034008,
       "tags": [
         "Pharmacy",
         "Essential",
         "Chain"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=15473182251402154914",
+      "ratings": {
+        "google": 4.1,
+        "googleCount": 12
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     },
     {
       "id": "svc-oak17",
@@ -12314,13 +12483,23 @@
       "subcategory": "Pharmacy",
       "description": "Pharmacy counter inside the Walmart Supercenter. The hours shown are for the pharmacy.",
       "hours": "Monday: 9:00 AM – 7:00 PM | Tuesday: 9:00 AM – 7:00 PM | Wednesday: 9:00 AM – 7:00 PM | Thursday: 9:00 AM – 7:00 PM | Friday: 9:00 AM – 7:00 PM | Saturday: 9:00 AM – 7:00 PM | Sunday: 10:00 AM – 6:00 PM",
-      "lat": 39.422186,
+      "lat": 39.422185999999996,
       "lng": -79.3910772,
       "tags": [
         "Pharmacy",
         "Essential",
         "Chain"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=5764255350399739113",
+      "ratings": {
+        "google": 3.2,
+        "googleCount": 23
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-oak18",
@@ -12339,7 +12518,17 @@
         "Pharmacy",
         "Essential",
         "Local"
-      ]
+      ],
+      "website": "https://greggspharmacy.com/?cid=glbc",
+      "googleBusiness": "https://maps.google.com/?cid=5408554943947861591",
+      "ratings": {
+        "google": 4.3,
+        "googleCount": 36
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      }
     },
     {
       "id": "svc-fri05",
@@ -12352,12 +12541,22 @@
       "subcategory": "Pharmacy",
       "description": "Independent pharmacy in Friendsville.",
       "hours": "Monday: 9:00 AM – 5:00 PM | Tuesday: 9:00 AM – 5:00 PM | Wednesday: 9:00 AM – 5:00 PM | Thursday: 9:00 AM – 5:00 PM | Friday: 9:00 AM – 5:00 PM | Saturday: 9:00 AM – 12:00 PM | Sunday: Closed",
-      "lat": 39.663406,
-      "lng": -79.403583,
+      "lat": 39.663405999999995,
+      "lng": -79.40358300000001,
       "tags": [
         "Pharmacy",
         "Local"
-      ]
+      ],
+      "googleBusiness": "https://maps.google.com/?cid=3594682906154103021",
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 12
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairSeating": true
+      }
     },
     {
       "id": "svc-grn06",
@@ -12371,11 +12570,17 @@
       "description": "Main Street pharmacy, formerly Beachy's.",
       "hours": "Monday: 9:00 AM – 6:00 PM | Tuesday: 9:00 AM – 6:00 PM | Wednesday: 9:00 AM – 6:00 PM | Thursday: 9:00 AM – 6:00 PM | Friday: 9:00 AM – 6:00 PM | Saturday: 9:00 AM – 1:00 PM | Sunday: Closed",
       "lat": 39.696876,
-      "lng": -79.1557183,
+      "lng": -79.15571829999999,
       "tags": [
         "Pharmacy",
         "Local"
-      ]
+      ],
+      "website": "https://grantsville.medicineshoppe.com/",
+      "googleBusiness": "https://maps.google.com/?cid=1889526205802244425",
+      "ratings": {
+        "google": 5,
+        "googleCount": 2
+      }
     },
     {
       "id": "svc-oak19",
@@ -12392,7 +12597,18 @@
       "lng": -79.370493,
       "tags": [
         "Dental"
-      ]
+      ],
+      "website": "http://www.dentistryatdeepcreek.com/",
+      "googleBusiness": "https://maps.google.com/?cid=18356481515693383458",
+      "ratings": {
+        "google": 4.9,
+        "googleCount": 144
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-acc03",
@@ -12406,10 +12622,21 @@
       "description": "Dentists in Accident, and open on Fridays.",
       "hours": "Monday: Closed | Tuesday: 8:00 AM – 5:00 PM | Wednesday: 8:00 AM – 5:00 PM | Thursday: 8:00 AM – 5:00 PM | Friday: 8:00 AM – 5:00 PM | Saturday: Closed | Sunday: Closed",
       "lat": 39.625097,
-      "lng": -79.321959,
+      "lng": -79.32195899999999,
       "tags": [
         "Dental"
-      ]
+      ],
+      "website": "http://www.dentistryatdeepcreek.com/",
+      "googleBusiness": "https://maps.google.com/?cid=10441286259307234011",
+      "ratings": {
+        "google": 5,
+        "googleCount": 58
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-oak20",
@@ -12426,7 +12653,18 @@
       "lng": -79.3876068,
       "tags": [
         "Dental"
-      ]
+      ],
+      "website": "https://facebook.com/pages/category/General-Dentist/Mullins-Family-Dentistry-141777532535224/",
+      "googleBusiness": "https://maps.google.com/?cid=7998018637804181046",
+      "ratings": {
+        "google": 4.5,
+        "googleCount": 12
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-grn07",
@@ -12443,7 +12681,18 @@
       "lng": -79.1579589,
       "tags": [
         "Dental"
-      ]
+      ],
+      "website": "http://www.grantsvillefamilydds.com/",
+      "googleBusiness": "https://maps.google.com/?cid=9448291115335410939",
+      "ratings": {
+        "google": 4.5,
+        "googleCount": 23
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     },
     {
       "id": "svc-oak21",
@@ -12460,7 +12709,18 @@
       "lng": -79.3927046,
       "tags": [
         "Eye Care"
-      ]
+      ],
+      "website": "https://www.readocs.com/",
+      "googleBusiness": "https://maps.google.com/?cid=6000174241084725192",
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 104
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      }
     }
   ]
 }
