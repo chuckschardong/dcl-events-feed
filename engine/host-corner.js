@@ -14,16 +14,16 @@ window.HostCorner = (function () {
     ['welcome.title', 'welcome', 'Welcome heading', 0],
     ['welcome.text', 'welcome', 'Welcome message', 6, 'Blank line = new paragraph.'],
     ['quick.checkout', '', 'Check-out time', 0], ['quick.quiet', '', 'Quiet hours', 0], ['quick.trash', '', 'Trash day', 0],
-    ['picks.lead', 'picks', 'Your picks: intro', 2], ['picks.items', 'picks', 'Your picks', 7, 'One per line: Label — Place — why you like it'],
-    ['rules.items', 'rules', 'House rules', 7, 'One per line: Title — details'], ['rules.important', 'rules', 'Important warning', 2],
-    ['house.details', 'house', 'How the house works', 10, 'Topics separated by a blank line. First line of each is its heading, then Item — details.'],
-    ['outdoors.lead', 'outdoors', 'Hot tub and outdoors: intro', 2], ['outdoors.items', 'outdoors', 'Hot tub and outdoors', 6, 'One per line: Title — details'],
-    ['community.lead', 'community', 'Community: intro', 2], ['community.rules', 'community', 'Community rules', 5, 'One per line: Title — details'],
-    ['lake.lead', 'lake', 'Lake access: intro', 2], ['winter.text', 'winter', 'Winter notes', 5], ['pets.rules', 'pets', 'Pet rules', 5, 'One per line: Title — details'],
-    ['checkout.items', 'checkout', 'Check-out list', 6, 'One per line: Title — details']
+    ['picks.lead', 'picks', 'Your picks: intro', 2], ['picks.items', 'picks', 'Your picks', 7, 'One per line: Label - Place - why you like it'],
+    ['rules.items', 'rules', 'House rules', 7, 'One per line: Title - details'], ['rules.important', 'rules', 'Important warning', 2],
+    ['house.details', 'house', 'How the house works', 10, 'Topics separated by a blank line. First line of each is its heading, then Item - details.'],
+    ['outdoors.lead', 'outdoors', 'Hot tub and outdoors: intro', 2], ['outdoors.items', 'outdoors', 'Hot tub and outdoors', 6, 'One per line: Title - details'],
+    ['community.lead', 'community', 'Community: intro', 2], ['community.rules', 'community', 'Community rules', 5, 'One per line: Title - details'],
+    ['lake.lead', 'lake', 'Lake access: intro', 2], ['winter.text', 'winter', 'Winter notes', 5], ['pets.rules', 'pets', 'Pet rules', 5, 'One per line: Title - details'],
+    ['checkout.items', 'checkout', 'Check-out list', 6, 'One per line: Title - details']
   ];
   var P = [
-    ['quick.wifi', '', 'Wi-Fi network', 0], ['quick.wifiPassword', '', 'Wi-Fi password', 0], ['arrival.steps', 'arrival', 'Check-in steps', 6, 'One per line: Title — details. Never door or lock-box codes.'],
+    ['quick.wifi', '', 'Wi-Fi network', 0], ['quick.wifiPassword', '', 'Wi-Fi password', 0], ['arrival.steps', 'arrival', 'Check-in steps', 6, 'One per line: Title - details. Never door or lock-box codes.'],
     ['arrival.wifiNotes', 'arrival', 'Wi-Fi notes', 2], ['arrival.parking', 'arrival', 'Parking', 3], ['arrival.trash', 'arrival', 'Trash details', 3],
     ['community.contactName', 'community', 'Community contact', 0], ['community.contactPhone', 'community', 'Community phone', 0],
     ['lake.directions', 'lake', 'Lake directions', 4], ['lake.details', 'lake', 'Lake details', 6]
@@ -102,9 +102,79 @@ window.HostCorner = (function () {
       + '<h2 class="gs-h2">Recent changes</h2><div class="gs-card hc-pad">' + (S.edits.length ? '<ul class="hc-log">' + S.edits.slice(0, 12).map(function (e) {
         return '<li><b>' + esc(label(e.field)) + '</b> <small>' + esc(when(e.at)) + ' · ' + (e.by === 'host' ? 'you' : 'put back by DCL') + (e.status === 'undone' ? ' · undone' : '') + '</small></li>'; }).join('') + '</ul>' : '<p class="gs-hp">No changes yet.</p>') + '</div>';
   }
+  // ── Text tools (GD25, Dec 22): what a host can type, buttons that type it for them, and a preview ──
+  // Same format as tx() and lines() in build-guide.js; change them together.
+  function legend() {
+    var hide = false; try { hide = localStorage.getItem('gs-hc-legend') === 'closed'; } catch (e) {}
+    var row = function (w, t, r) { return '<tr><th scope="row">' + w + '</th><td><code>' + t + '</code></td><td>' + r + '</td></tr>'; };
+    return '<details class="gs-card hc-leg"' + (hide ? '' : ' open') + '><summary>How to format your text</summary><div class="hc-legb">'
+      + '<p class="gs-hp">The buttons above each box do this for you. Select some words first, then tap a button. <b>Preview</b> shows how it will look before you save.</p>'
+      + '<table><thead><tr><th scope="col">To do this</th><th scope="col">Type this</th><th scope="col">Guests see</th></tr></thead><tbody>'
+      + row('Bold', '**quiet hours**', '<b>quiet hours</b>')
+      + row('Link a local business', '[Firewater](place:din-oak01)', '<u>Firewater</u>, which opens its card in your guide. Use the <b>Place</b> button: it finds the business and fills this in.')
+      + row('Link a web page', '[trail map](https://dnr.maryland.gov)', '<u>trail map</u>, which opens in a new tab. The address must start with https://')
+      + row('New paragraph', 'Leave a blank line', 'A new paragraph (welcome, winter and direction boxes)')
+      + row('List item', 'Trash - Bag it and latch the lid', '<b>Trash</b> with the details beside it. One item per line, with a space on each side of the dash.')
+      + row('Your own icon', '🐻 Bears - Keep trash inside', 'Your emoji as the icon. Leave it out and we pick one.')
+      + row('One of your picks', 'Rainy day - Simon Pearce - Watch the glassblowers', 'Your label, the place and why. Local places here get hours and directions by themselves, so no link is needed.')
+      + row('House topic', 'Topic name, then its items on the lines below', 'A heading guests tap to open. Leave a blank line before the next topic.')
+      + '</tbody></table>'
+      + '<p class="gs-hp"><b>Please leave out:</b> door, gate and lock-box codes; links or text that send guests somewhere else to book, pay or leave a review. We look over new web links, phone numbers and email addresses as a safety check.</p></div></details>';
+  }
+  function tools(lab) {
+    var b = function (k, t, l) { return '<button type="button" data-tt="' + k + '" aria-label="' + l + ': ' + esc(lab) + '">' + t + '</button>'; };
+    return '<div class="hc-tt">' + b('bold', '<b>B</b> Bold', 'Bold') + b('place', '📍 Place', 'Link a local business') + b('link', '🔗 Web link', 'Link a web page') + b('view', '👁 Preview', 'Preview') + '</div><div class="hc-ttx" hidden></div>';
+  }
+  function put2(ta, a, b, text, s0, s1) {   // replace a…b, then select s0…s1 of the new text
+    ta.value = ta.value.slice(0, a) + text + ta.value.slice(b); ta.focus(); ta.setSelectionRange(a + s0, a + s1); typed({ target: ta });
+  }
+  // Words shown in a link: no brackets, and no " - ", which would split a list item in two
+  function words(s) { return String(s).replace(/[\[\]]/g, '').replace(/\s+[—–-]\s+/g, ', ').replace(/\s+/g, ' ').trim(); }
+  function tool(btn) {
+    var w = btn.closest('.hc-fw'), ta = w.querySelector('textarea'), x = w.querySelector('.hc-ttx'), k = btn.getAttribute('data-tt'), a = ta.selectionStart, b = ta.selectionEnd, sel = ta.value.slice(a, b);
+    if (k === 'bold') {
+      x.hidden = true; var lead = sel.match(/^\s*/)[0].length, core = sel.trim(); a += lead; b = a + core.length;
+      if (/\n/.test(core)) { x.hidden = false; x.innerHTML = '<p class="hc-msg err">Bold works within one line. Select words on a single line.</p>'; return; }
+      if (/^\*\*[^*]+\*\*$/.test(core)) return put2(ta, a, b, core.slice(2, -2), 0, core.length - 4);
+      if (ta.value.slice(a - 2, a) === '**' && ta.value.slice(b, b + 2) === '**') return put2(ta, a - 2, b + 2, core, 0, core.length);
+      var t = core || 'your words'; return put2(ta, a, b, '**' + t + '**', 2, 2 + t.length);
+    }
+    if (!x.hidden && x.getAttribute('data-k') === k) { x.hidden = true; return; }
+    x.hidden = false; x.setAttribute('data-k', k); x._at = [a, b]; x._sel = words(sel);   // selected words stay as the link's words
+    if (k === 'link') x.innerHTML = '<label>Words guests see<input type="text" data-lw maxlength="80" value="' + esc(words(sel)) + '"></label><label>Web address<input type="url" inputmode="url" data-lu placeholder="https://" maxlength="400"></label><button type="button" class="gs-btn" data-tt-add>Add link</button><span class="hc-msg" role="status"></span>';
+    else if (k === 'place') { x.innerHTML = '<label>Find a business or attraction<input type="search" data-pq autocomplete="off" placeholder="Start typing a name" value="' + (sel.length < 40 ? esc(words(sel)) : '') + '"></label><div class="hc-pl" role="list"></div>'; found(x); }
+    else if (k === 'view') { preview(w, x); return; }
+    var i = x.querySelector(k === 'link' && sel ? '[data-lu]' : 'input'); i.focus();
+  }
+  function found(x) {
+    var q = x.querySelector('[data-pq]').value.toLowerCase().replace(/['’]/g, '').trim(), all = X.places ? X.places() : [], n = function (p) { return p.name.toLowerCase().replace(/['’]/g, ''); };
+    var hit = q.length < 2 ? [] : all.filter(function (p) { return n(p).indexOf(q) !== -1; }).sort(function (a, b) { return (n(a).indexOf(q) === 0 ? 0 : 1) - (n(b).indexOf(q) === 0 ? 0 : 1) || (a.name < b.name ? -1 : 1); }).slice(0, 8);
+    x.querySelector('.hc-pl').innerHTML = !all.length ? '<p class="gs-hp">The local directory is still loading. Try again in a moment.</p>' : hit.length ? hit.map(function (p) { return '<button type="button" role="listitem" data-pid="' + esc(p.id) + '" data-pn="' + esc(p.name) + '"><b>' + esc(p.name) + '</b><small>' + esc(p.town) + '</small></button>'; }).join('')
+      : '<p class="gs-hp">' + (q.length < 2 ? 'Type at least two letters.' : 'No match in our directory. Tell us under Support and we\'ll add it, or use Web link.') + '</p>';
+  }
+  function insert(x, text) { var ta = x.closest('.hc-fw').querySelector('textarea'), p = x._at || [ta.value.length, ta.value.length]; x.hidden = true; put2(ta, p[0], p[1], text, text.length, text.length); }
+  function addLink(x) {
+    var w = words(x.querySelector('[data-lw]').value), u = x.querySelector('[data-lu]').value.trim(), m = x.querySelector('.hc-msg'), say = function (t) { m.className = 'hc-msg err'; m.textContent = t; };
+    if (u && !/^[a-z]+:/i.test(u)) u = 'https://' + u; u = u.replace(/^http:/i, 'https:').replace(/\(/g, '%28').replace(/\)/g, '%29');
+    if (!w) return say('Type the words guests will see.');
+    if (!/^https:\/\/[^\s<>"\/]+\.[^\s<>"]+$/i.test(u)) return say('That doesn\'t look like a web address. Copy it from your browser\'s address bar.');
+    insert(x, '[' + w + '](' + u.replace(/^https:/i, 'https:') + ')');
+  }
+  // The section as guests will see it, with everything typed so far
+  function preview(w, x) {
+    var ta = w.querySelector('textarea'), f = ta.getAttribute('data-f'), id = f.split('.')[0], d = JSON.parse(JSON.stringify(window.GS_LIVE.data || {}));
+    pane('edit').querySelectorAll('[data-f]').forEach(function (i) { var k = i.getAttribute('data-f').split('.'); d[k[0]] = d[k[0]] || {}; d[k[0]][k[1]] = i.value; });
+    var html = window.GuideBuilder.partial(d, [id], true).sections[id] || ''; if (!html) { x.innerHTML = '<p class="gs-hp">No preview for this one.</p>'; return; }
+    var t = document.createElement('template'); t.innerHTML = html; var s = t.content.querySelector('.wrap');
+    s.querySelectorAll('[id]').forEach(function (e) { e.removeAttribute('id'); }); s.querySelectorAll('details').forEach(function (e) { e.open = true; }); s.querySelectorAll('input,button').forEach(function (e) { e.disabled = true; });
+    x.innerHTML = '<div class="hc-pvh"><b>Preview</b> <small>Not saved yet</small></div><div class="hc-pv"></div>'; x.lastChild.appendChild(s); if (X.links) X.links(x);
+    x.querySelectorAll('.hc-pv a').forEach(function (l) { l.removeAttribute('data-gs-explore'); l.addEventListener('click', function (e) { if (!l.target) e.preventDefault(); }); });
+  }
   function field(f, priv) {
     var v = f[0] in draft ? draft[f[0]] : at(window.GS_LIVE && window.GS_LIVE.data, f[0]), a = ' data-f="' + f[0] + '" maxlength="' + (f[3] ? 12000 : 200) + '"' + (priv ? ' data-priv' : '');
-    return '<label class="hc-l">' + esc(f[2]) + (f[4] ? '<small>' + esc(f[4]) + '</small>' : '') + (f[3] ? '<textarea rows="' + f[3] + '"' + a + '>' + esc(v) + '</textarea>' : '<input type="text"' + a + ' value="' + esc(v) + '">') + '</label>';
+    if (!f[3]) return '<label class="hc-l">' + esc(f[2]) + (f[4] ? '<small>' + esc(f[4]) + '</small>' : '') + '<input type="text"' + a + ' value="' + esc(v) + '"></label>';
+    var id = 'hcf-' + f[0].replace('.', '-');
+    return '<div class="hc-l hc-fw"><label for="' + id + '">' + esc(f[2]) + '</label>' + (f[4] ? '<small>' + esc(f[4]) + '</small>' : '') + tools(f[2]) + '<textarea id="' + id + '" rows="' + f[3] + '"' + a + '>' + esc(v) + '</textarea></div>';
   }
   function drawEdit() {
     var L = window.GS_LIVE, el = pane('edit'), on = X.sections(), has = function (f) { return !f[1] || on.indexOf(f[1]) !== -1; };
@@ -115,7 +185,7 @@ window.HostCorner = (function () {
       : stale ? '<p class="gs-hp">These were saved with an older house PIN. Send us a message under Support and we\'ll sort it out.</p>'
       : L.open ? '<p class="gs-hp">Locked with your house PIN before they leave this device. We can see that you changed them, not what they say.</p>' + P.filter(has).map(function (f) { return field(f, true); }).join('')
       : '<p class="gs-hp">Unlock your guide with the house PIN on this device to change these.</p><button type="button" class="gs-btn2" data-unlock>Enter the house PIN</button>';
-    el.innerHTML = '<div class="gs-card hc-pad hc-form"><p class="gs-hp">Change what you like and save once. Guests see it the next time they open the guide. Look around the guide any time: <b>Host corner</b> in the menu brings you back. <b>Never enter door, gate or lock-box codes.</b></p>'
+    el.innerHTML = legend() + '<div class="gs-card hc-pad hc-form"><p class="gs-hp">Change what you like and save once. Guests see it the next time they open the guide. Look around the guide any time: <b>Host corner</b> in the menu brings you back. <b>Never enter door, gate or lock-box codes.</b></p>'
       + F.filter(has).map(function (f) { return field(f); }).join('') + '</div><h2 class="gs-h2">Private details</h2><div class="gs-card hc-pad hc-form">' + priv + '</div>'
       + '<div class="hc-save"><button type="button" class="gs-btn" data-hc="save">Save and publish</button><span class="hc-msg" role="status"></span></div>';
     if (unsaved()) el.querySelector('.hc-save .hc-msg').textContent = 'You have changes that aren\'t saved yet.';
@@ -130,6 +200,7 @@ window.HostCorner = (function () {
   }
   function unsaved() { return Object.keys(draft).some(function (k) { return k.charAt(0) !== '#'; }); }
   function typed(e) {
+    if (e.target.hasAttribute && e.target.hasAttribute('data-pq')) return found(e.target.closest('.hc-ttx'));
     var f = e.target.getAttribute && e.target.getAttribute('data-f'), id = e.target.id;
     if (id === 'hcSub' || id === 'hcBody') { draft['#' + id] = e.target.value; return; }
     if (!f) return;
@@ -170,6 +241,8 @@ window.HostCorner = (function () {
     }).catch(function (e) { btn.disabled = false; say(why(e), 'err'); });
   }
   function click(e) {
+    var tt = e.target.closest && e.target.closest('[data-tt],[data-tt-add],[data-pid]');
+    if (tt) { var x = tt.closest('.hc-ttx'); return tt.hasAttribute('data-tt') ? tool(tt) : tt.hasAttribute('data-pid') ? insert(x, '[' + (x._sel || words(tt.getAttribute('data-pn'))) + '](place:' + tt.getAttribute('data-pid') + ')') : addLink(x); }
     var t = e.target.closest && e.target.closest('[data-hc-tab],[data-hc]'); if (!t) return;
     if (t.hasAttribute('data-hc-tab')) return show(t.getAttribute('data-hc-tab'));
     var a = t.getAttribute('data-hc'), msg = t.parentNode.querySelector('.hc-msg'), fail = function (er) { t.disabled = false; if (msg) { msg.className = 'hc-msg err'; msg.textContent = why(er); } };
@@ -189,7 +262,9 @@ window.HostCorner = (function () {
   function draw() {
     box.innerHTML = shell(); drawTodo(); drawEdit(); drawHelp();
     X.link(pane('link')); X.pack(pane('text')); X.insights(pane('stats'), S.insights, !!S.demo);
-    if (!box._hc) { box._hc = true; box.addEventListener('click', click); box.addEventListener('input', typed); }
+    if (!box._hc) { box._hc = true; box.addEventListener('click', click); box.addEventListener('input', typed);
+      box.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.matches('[data-lw],[data-lu]')) { e.preventDefault(); addLink(e.target.closest('.hc-ttx')); } });
+      box.addEventListener('toggle', function (e) { if (e.target.classList.contains('hc-leg')) try { localStorage.setItem('gs-hc-legend', e.target.open ? 'open' : 'closed'); } catch (x) {} }, true); }
   }
   function start(x) {
     X = x; box = x.box;

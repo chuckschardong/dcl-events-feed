@@ -49,6 +49,7 @@
   var CAT = { Festival: 4, Holiday: 3, 'Outdoors & Nature': 2, Music: 1, 'Arts & Theater': 1, 'Food & Drink': 1, Market: 1, 'Sports & Fitness': 1, 'Family & Kids': 1 };
   var BIG = /festival|fest\b|fireworks|parade|new year'?s eve|first day (fossil )?hike|carnival|county fair|ball drop|season opens|craft show|winter classic/i;
   var NOT = /zumba|yoga|\btap with|training|meeting|\bclass(es)?\b|\bprogram\b|support group|auction|\bservice\b|trip preview|chamber|\bbook(s|store)?\b|vfrd|bingo|trivia|karaoke|take-a-hike|meditation|brunch|ladies night|library/i;
+  var SIGNATURE = [{ name: 'Deep Creek Lake Art, Wine & Spirits Festival', month: 9, re: /art,? wine/i }, { name: 'Autumn Glory Festival', month: 10, re: /^(\d+\w* annual )?autumn glory festival/i }];
   function miles(e) { if (e.lat == null || e.lng == null) return null; var r = Math.PI / 180, a = 39.52, b = -79.32, x = (e.lng - b) * r * Math.cos(a * r), y = (e.lat - a) * r; return Math.sqrt(x * x + y * y) * 3959; }
   function score(e) { var m = miles(e); return (CAT[e.category] || 0) + (BIG.test(e.name) ? 3 : 0) - (NOT.test(e.name) ? 6 : 0) - (m != null && m > 28 ? 2 : 0); }
   function monthOnly(e) { return e.type !== 'dated' && e.schedule && !e.schedule.dayOfWeek && !(e.dates || []).length; }   // "December and January": no exact days
@@ -75,8 +76,18 @@
       from = add(to, 1);
     }
     var later = [], got = {};
-    for (var q = add(end, 1), i = 0; i < 275; i++, q = add(q, 1)) EU.occurrencesOn(L, q).forEach(function (o) { var e = o.e || o; if (monthOnly(e) || e.type === 'recurring' || got[e.id] || score(e) < 3) return; got[e.id] = 1; later.push({ name: e.name, date: q }); });
-    return { today: today, weeks: weeks, later: later.slice(0, 8) };
+    for (var q = add(end, 1), i = 0; i < 275; i++, q = add(q, 1)) EU.occurrencesOn(L, q).forEach(function (o) {
+      var e = o.e || o, g = got[e.id]; if (g) { if (g.last === add(q, -1)) g.last = q; return; }
+      if (monthOnly(e) || e.type === 'recurring' || score(e) < 3) return;
+      g = got[e.id] = { name: e.name, date: q, last: q, maybe: (e.dates || []).some(function (d) { return d.date === q && /approx|verify|tentative|not confirmed|updated dates/i.test(d.notes || ''); }) }; later.push(g);
+    });
+    // The lake's two big annual festivals always show, even before next year's dates are out (Chuck, Dec 22)
+    SIGNATURE.forEach(function (f) {
+      var soon = function (e) { return f.re.test(e.name) && (e.dates || []).some(function (d) { return d.date >= today; }); }; if (L.some(soon)) return;
+      var y = +today.slice(0, 4), m = ('0' + f.month).slice(-2); if (today.slice(5, 7) > m) y++; later.push({ name: f.name, date: y + '-' + m + '-28', month: y + '-' + m });
+    });
+    later.sort(function (a, b) { return a.date < b.date ? -1 : 1; });
+    return { today: today, weeks: weeks, later: later.slice(0, 12) };
   }
   function strong(w) { return !!w.holiday || w.draws.some(function (d) { return d.s > 2; }); }
   function reasons(w) {
@@ -107,7 +118,7 @@
   }
   function norm(s) { return String(s || '').toLowerCase().replace(/&/g, 'and').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
   function same(a, b) { a = norm(a); b = norm(b); return a === b || a.length > 5 && b.indexOf(a) === 0 || b.length > 5 && a.indexOf(b) === 0; }
-  function pickNames(items) { return String(items || '').split('\n').map(function (l) { var p = l.split(/\s+[—–]\s+|\s+-\s+/); return (p[1] || '').trim(); }).filter(Boolean); }
+  function pickNames(items) { return String(items || '').replace(/\[([^\[\]]+)\]\([^\s()]+\)/g, '$1').replace(/\*\*/g, '').split('\n').map(function (l) { var p = l.split(/\s+[—–]\s+|\s+-\s+/); return (p[1] || '').trim(); }).filter(Boolean); }
   function used(p) { return n0(p.saved) + n0(p.called) + n0(p.directions) + n0(p.web); }
   function pickUse(j, picks) { var pl = j.allPlaces || j.places || []; return (picks || []).map(function (n) { var p = pl.filter(function (x) { return same(x.name, n); })[0] || {}; return { name: n, saved: n0(p.saved), called: n0(p.called), directions: n0(p.directions), used: used(p), opened: n0(p.opened) }; }); }
   // Months to compare: the last full month and the one before
@@ -177,7 +188,7 @@
           return '<details class="gi-wk' + (st ? ' top' : '') + '" data-wk="' + w.from + '"><summary><span class="gi-d">' + esc(range(w.from, w.to, true)) + '</span><span class="gi-w">' + (w.holiday ? '<b>' + esc(w.holiday) + '</b>' : '') + '<small>' + (r.length ? esc(r.slice(0, 2).join(' · ')) + (r.length > 2 ? ' · +' + (r.length - 2) + ' more' : '') : 'Nothing big posted yet') + '</small></span></summary>'
             + '<div class="gi-tx"><label>Text to paste (change anything you like)<textarea rows="' + Math.min(12, r.length + 8) + '">' + esc(paste(w, ctx.house)) + '</textarea></label><button type="button" class="gs-btn" data-gi-copy>Copy</button></div></details>';
         }).join('') + '</div>'
-        + (out.later.length ? '<h3>Further out: open these dates early</h3><ul class="ins-l">' + out.later.map(function (e) { return '<li>' + esc(e.name) + ' <small>' + esc(md(e.date) + ', ' + e.date.slice(0, 4)) + '</small></li>'; }).join('') + '</ul>' : '')
+        + (out.later.length ? '<h3>Further out: open these dates early</h3><ul class="ins-l">' + out.later.map(function (e) { return '<li>' + esc(e.name) + ' <small>' + esc(e.month ? mName(e.month, 1) + ', dates not announced yet' : range(e.date, e.last || e.date) + ', ' + e.date.slice(0, 4) + (e.maybe ? ' (date not confirmed)' : '')) + '</small></li>'; }).join('') + '</ul>' : '')
         + '<p class="gs-hp"><small>From our events calendar, updated daily. Later weeks fill in as events are announced. Organizers can change dates, so check before you promise one.</small></p>';
     }
     h += '</section>';

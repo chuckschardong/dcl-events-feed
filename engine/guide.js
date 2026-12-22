@@ -389,7 +389,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var rows = [['Setup, one time', money(PRICING.base), money(PRICING.base), money(PRICING.openSetup)], ['Monthly', '$0', money(PRICING.keptCurrent), money(PRICING.openMonthly)],
       [SECTIONS.filter(function(x){ return x.tier === 'base'; }).length + ' core sections, every theme, print and QR card', Y, Y, Y],
       ['This Week at the Lake: events and forecast', N, Y, Y], ['Today\'s specials', N, Y, Y], ['Daily Today at the lake reel', N, Y, Y], ['Tonight\'s Sky planetarium', N, Y, Y],
-      ['Host corner: edit it yourself', N, Y, Y], ['Airbnb and Vrbo listing text', N, Y, Y], ['Changes we make for you', '$25 each', '2 a month', 'Unlimited']]
+      ['Host corner: guest links and support', Y, Y, Y], ['Edit your guide yourself', N, Y, Y], ['Airbnb and Vrbo listing text', N, Y, Y], ['Changes we make for you', '$25 each', '2 a month', 'Unlimited']]
       .concat(SECTIONS.filter(function(x){ return x.tier === 'add'; }).map(function(x){ var p = P(x.price || PRICING.addonSection); return [x.name, p, p, Y]; }))
       .concat([['Signature look', P(PRICING.signature), P(PRICING.signature), Y], ['Guest Insights', P(PRICING.insights, 1), P(PRICING.insights, 1), Y], ['Trip Concierge', P(PRICING.concierge, 1), P(PRICING.concierge, 1), Y]]);
     var at = ['guide', 'kept', 'open'].indexOf(state.plan) + 1;
@@ -714,7 +714,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
 
   function applyHub(listings){
-    HUB.list = listings;
+    HUB.list = listings; plLinks();
     var byId = {}; listings.forEach(function(l){ byId[l.id] = l; });
     HUB.missing = []; HUB.unverified = [];
     // Trip plan stops are matched to the hub when the planner draws (closed or missing stops are skipped and reported)
@@ -1959,7 +1959,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     // desc: one line under each main heading explaining what's there (ME3, 2026-12-15)
     { id:'home',    route:'home',     label:'Hub',      icon:'house', desc:'Your home base for the trip: today at the lake, what\'s coming up, and the quickest way to everything else.' },
     { id:'stay',    route:'stay',     label:'Your Stay', icon:'bed-double', desc:'Everything about the house: arriving, house rules, how things work, and checking out.', groups:[['Arriving',['arrival','rules']], ['The property',['house','outdoors','lake','pets','community']], ['Leaving',['checkout']]] },
-    { id:'explore', route:'explore',  label:'Explore',  icon:'compass',    desc:'Things to do, places to eat and what\'s happening around Deep Creek Lake, updated every day.', groups:[['',['thisweek','planner','picks','local']]] },
+    { id:'explore', route:'explore',  label:'Explore',  icon:'compass',    desc:'Things to do, places to eat and what\'s happening around Deep Creek Lake, updated every day.', groups:[['',['thisweek','picks','planner','local']]] },
     { id:'help',    route:'get-help', label:'Assistance', tab:'Assistance', icon:'life-buoy', desc:'Who to contact, from your hosts to emergencies, plus the nearest hospital and pharmacy.', groups:[['',['help','winter']]] }
   ];
   var GS_ICON_OF = { arrival:'key-round', rules:'scroll-text', house:'sofa', outdoors:'flame', lake:'waves', pets:'paw-print', community:'users', checkout:'list-checks',
@@ -2243,9 +2243,17 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     box.setAttribute('data-hosts', '1'); box.innerHTML = '<p class="gs-hp">Opening your Host corner…</p>';
     var need = [['HostCorner', 'host-corner.js'], ['GuideBuilder', 'build-guide.js']].filter(function(n){ return !window[n[0]]; }), left = need.length;
     var go = function(){ if (GS.area !== 'hosts') { box.removeAttribute('data-hosts'); return; }
-      HostCorner.start({ box: box, key: key, guide: GS_GUIDE, live: gsLive, sections: function(){ return state.sections; }, link: gsHostLink, pack: gsPack, insights: gsInsights }); };
+      HostCorner.start({ box: box, key: key, guide: GS_GUIDE, live: gsLive, sections: function(){ return state.sections; }, link: gsHostLink, pack: gsPack, insights: gsInsights,
+        places: function(){ return (HUB.list || []).filter(plOpen).map(function(l){ return { id: l.id, name: l.name, town: l.town || '' }; }); }, links: plLinks }); };
     if (!left) return go();
     need.forEach(function(n){ var el = document.createElement('script'); el.src = GS_ENGINE_BASE + n[1] + (window.GS_V || ''); el.onload = function(){ if (!--left) go(); }; el.onerror = function(){ box.removeAttribute('data-hosts'); box.innerHTML = '<p class="gs-hp">Couldn\'t open the Host corner. Check your connection and reload.</p>'; }; document.head.appendChild(el); });
+  }
+  // GD25: places a host linked in their text ([name](place:id)). A place that has closed or left the directory goes back to plain words.
+  function plCat(l){ return l && { dining: 'dining', activities: 'activities', attractions: 'sights', services: 'services' }[l.category]; }
+  function plOpen(l){ return l && l.status !== 'closed' && l.status !== 'removed' && plCat(l); }
+  function plLinks(root){
+    if (!HUB.list) return;
+    (root || document).querySelectorAll('a.gs-pl').forEach(function(a){ var id = a.getAttribute('data-gs-explore'); if (!plOpen(HUB.list.filter(function(l){ return l.id === id; })[0])) a.replaceWith(document.createTextNode(a.textContent)); });
   }
   function gsHostLink(box){
     var L = window.GS_LIVE || {}, pin = L.open && L.pin || '';
@@ -2642,7 +2650,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if ((b = t.closest('[data-gs-ev]'))) { var ev = evById(b.getAttribute('data-gs-ev')); if (ev) evDialog(ev, b.getAttribute('data-iso'), b.getAttribute('data-time') || null); return; }
     if ((b = t.closest('[data-gs-plan]'))) { TP.auto = ''; tp.type = b.getAttribute('data-gs-plan'); gsOnce('trip_style', 'plan', tp.type); tpRender(); }
     if ((b = t.closest('[data-gs-explore]'))) {   // a pick's "More" opens its card in Explore (GD10)
-      e.preventDefault(); DIR.cat = b.getAttribute('data-gs-cat'); DIR.on = {}; DIR.q = ''; DIR.shown = 50; DIR.open = b.getAttribute('data-gs-explore'); dirRender(); location.hash = '#local';
+      e.preventDefault(); DIR.cat = b.getAttribute('data-gs-cat') || plCat((HUB.list || []).filter(function(l){ return l.id === b.getAttribute('data-gs-explore'); })[0]) || 'dining'; DIR.on = {}; DIR.q = ''; DIR.shown = 50; DIR.open = b.getAttribute('data-gs-explore'); dirRender(); location.hash = '#local';
       setTimeout(function(){ var el = document.querySelector('[data-dir-id="' + DIR.open + '"]'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center' }); }, 60);
     }
     if ((b = t.closest('[data-ev-more]'))) { EV_MORE[b.getAttribute('data-ev-more')] = true; evRender(); }

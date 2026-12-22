@@ -122,8 +122,11 @@
   }
 
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-  // Host text: escaped, plus **bold** and [[placeholder]] (DM1, Dec 16)
-  function tx(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[\[(.+?)\]\]/g, '<span class="ph">$1</span>'); }
+  // Host text: escaped, plus **bold** and [[placeholder]] (DM1, Dec 16), and links (GD25, Dec 22):
+  //   [words](https://…)      a web page, opens in a new tab. Only https addresses become links.
+  //   [words](place:din-oak01)  a business in our directory: opens its card in Explore, inside the guide (guide.js)
+  function tx(s) { return esc(s).replace(/\[([^\[\]]+)\]\(place:([a-z]{2,4}-[a-z0-9-]{2,24})\)/g, '<a class="gs-pl" href="#local" data-gs-explore="$2">$1</a>')
+    .replace(/\[([^\[\]]+)\]\((https:\/\/[^\s()<>"]+)\)/g, '<a href="$2" target="_blank" rel="noopener nofollow">$1</a>').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[\[(.+?)\]\]/g, '<span class="ph">$1</span>'); }
   // A title may start with its own emoji ("🥣 Bowls provided"): use it as the icon
   var EMO = /^((?:\p{Extended_Pictographic}|\p{Emoji_Presentation})(?:\uFE0F|\u200D(?:\p{Extended_Pictographic}|\p{Emoji_Presentation}))*\uFE0F?)\s*/u;
   function ownIcon(t) { var m = String(t || '').match(EMO); return m ? { e: m[1], t: String(t).slice(m[0].length) } : null; }
@@ -169,7 +172,7 @@
   }
   function section(id, label, h2, lead, inner) {
     return '<section id="' + id + '" data-section="' + id + '" data-label="' + esc(label) + '">\n  <div class="wrap">\n    <h2>' + esc(h2) + '</h2>\n'
-      + (lead ? '    <p class="lead">' + esc(lead) + '</p>\n' : '') + '    ' + inner.trim() + '\n  </div>\n</section>\n';
+      + (lead ? '    <p class="lead">' + tx(lead) + '</p>\n' : '') + '    ' + inner.trim() + '\n  </div>\n</section>\n';
   }
 
   var BUILD = {

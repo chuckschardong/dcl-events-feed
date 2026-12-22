@@ -16,7 +16,7 @@
  */
 (function (w) {
   var plain = function (s) {
-    return String(s == null ? '' : s).replace(/\r/g, '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/[ \t]+\n/g, '\n').trim();
+    return String(s == null ? '' : s).replace(/\r/g, '').replace(/\[([^\[\]]+)\]\((?:https:\/\/|place:)[^\s()]+\)/g, '$1').replace(/\*\*(.+?)\*\*/g, '$1').replace(/[ \t]+\n/g, '\n').trim();
   };
   // A blank [[fill-in]] the host still has to complete stays visible as [[...]] so it's easy to spot.
   var lines = function (s) { return plain(s).split('\n').map(function (x) { return x.trim(); }).filter(Boolean); };
