@@ -11981,6 +11981,486 @@
       "accessibility": {
         "wheelchairParking": true
       }
+    },
+    {
+      "id": "svc-mch15",
+      "category": "services",
+      "name": "WVU Medicine Urgent Care McHenry",
+      "status": "open",
+      "town": "McHenry",
+      "address": "24441 Garrett Hwy, Ground Floor",
+      "phone": "301-387-8718",
+      "website": "https://wvumedicine.org/wvum-services/urgent-care/maryland/mchenry/",
+      "subcategory": "Medical & Urgent Care",
+      "description": "The urgent care closest to the lake, for walk-in care every day. The family doctors of Garrett Medical Group see patients here too.",
+      "hours": "Monday: 7:00 AM – 7:00 PM | Tuesday: 7:00 AM – 7:00 PM | Wednesday: 7:00 AM – 7:00 PM | Thursday: 7:00 AM – 7:00 PM | Friday: 7:00 AM – 7:00 PM | Saturday: 7:00 AM – 7:00 PM | Sunday: 7:00 AM – 7:00 PM",
+      "lat": 39.5598409,
+      "lng": -79.3549948,
+      "tags": [
+        "Medical",
+        "Urgent Care",
+        "Essential"
+      ]
+    },
+    {
+      "id": "svc-grn03",
+      "category": "services",
+      "name": "Grantsville Medical Center (WVU Medicine)",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "32 Corporate Dr",
+      "phone": "301-895-8750",
+      "website": "https://wvumedicine.org/wvum-services/primary-care/maryland/",
+      "subcategory": "Medical & Urgent Care",
+      "description": "Walk-in care on weekdays, with a lab and X-ray on site. The hours shown are for walk-ins.",
+      "hours": "Monday: 8:00 AM – 3:30 PM | Tuesday: 8:00 AM – 3:30 PM | Wednesday: 8:00 AM – 3:30 PM | Thursday: 8:00 AM – 3:30 PM | Friday: 8:00 AM – 3:30 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.6910934,
+      "lng": -79.152481,
+      "tags": [
+        "Medical",
+        "Walk-in"
+      ]
+    },
+    {
+      "id": "svc-fmd01",
+      "category": "services",
+      "name": "UPMC Urgent Care Frostburg",
+      "status": "open",
+      "town": "Frostburg",
+      "address": "10701 New Georges Creek Rd SW",
+      "phone": "301-689-3229",
+      "subcategory": "Medical & Urgent Care",
+      "description": "Walk-in urgent care, open an hour later than McHenry in the evening. Handy if you are east of the lake.",
+      "hours": "Monday: 8:00 AM – 8:00 PM | Tuesday: 8:00 AM – 8:00 PM | Wednesday: 8:00 AM – 8:00 PM | Thursday: 8:00 AM – 8:00 PM | Friday: 8:00 AM – 8:00 PM | Saturday: 8:00 AM – 8:00 PM | Sunday: 8:00 AM – 8:00 PM",
+      "tags": [
+        "Medical",
+        "Urgent Care"
+      ],
+      "outsideArea": true
+    },
+    {
+      "id": "svc-cmd01",
+      "category": "services",
+      "name": "UPMC Western Maryland (Cumberland hospital)",
+      "status": "open",
+      "town": "Cumberland",
+      "address": "12500 Willowbrook Rd",
+      "phone": "240-964-7000",
+      "subcategory": "Medical & Urgent Care",
+      "description": "Larger hospital with a 24-hour emergency room, roughly an hour east of the lake.",
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "tags": [
+        "Medical",
+        "Hospital",
+        "Emergency",
+        "24 Hours"
+      ],
+      "outsideArea": true
+    },
+    {
+      "id": "svc-mwv01",
+      "category": "services",
+      "name": "J.W. Ruby Memorial Hospital (WVU Medicine)",
+      "status": "open",
+      "town": "Morgantown",
+      "address": "1 Medical Center Dr",
+      "phone": "304-598-4000",
+      "subcategory": "Medical & Urgent Care",
+      "description": "Large university hospital with a 24-hour emergency room, roughly an hour west of the lake.",
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "tags": [
+        "Medical",
+        "Hospital",
+        "Emergency",
+        "24 Hours"
+      ],
+      "outsideArea": true
+    },
+    {
+      "id": "svc-oak08",
+      "category": "services",
+      "name": "Mountain Laurel Medical Center, Oakland",
+      "status": "open",
+      "town": "Oakland",
+      "address": "1027 Memorial Dr",
+      "phone": "301-533-3300",
+      "website": "https://www.mtnlaurel.org/",
+      "subcategory": "Doctors & Clinics",
+      "description": "Community health center with family doctors, a lab and a pharmacy in the building.",
+      "hours": "Monday: 7:30 AM – 7:00 PM | Tuesday: 7:30 AM – 7:00 PM | Wednesday: 7:30 AM – 5:30 PM | Thursday: 7:30 AM – 7:00 PM | Friday: 7:30 AM – 5:00 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.4174479,
+      "lng": -79.3922949,
+      "tags": [
+        "Medical",
+        "Doctor"
+      ]
+    },
+    {
+      "id": "svc-grn04",
+      "category": "services",
+      "name": "Mountain Laurel Medical Center, Grantsville",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "28 Hershberger Ln",
+      "phone": "844-652-8735",
+      "website": "https://www.mtnlaurel.org/",
+      "subcategory": "Doctors & Clinics",
+      "description": "Family doctors at the Grantsville office of Mountain Laurel.",
+      "hours": "Monday: 7:30 AM – 7:00 PM | Tuesday: 7:30 AM – 7:00 PM | Wednesday: 7:30 AM – 5:00 PM | Thursday: 7:00 AM – 5:00 PM | Friday: 7:30 AM – 5:00 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.6998014,
+      "lng": -79.1575205,
+      "tags": [
+        "Medical",
+        "Doctor"
+      ]
+    },
+    {
+      "id": "svc-oak09",
+      "category": "services",
+      "name": "Garrett Medical Group, Oakland (WVU Medicine)",
+      "status": "open",
+      "town": "Oakland",
+      "address": "311 N 4th St",
+      "phone": "301-334-8171",
+      "website": "https://wvumedicine.org/wvum-services/primary-care/maryland/",
+      "subcategory": "Doctors & Clinics",
+      "description": "Family doctors next to the hospital, with a weekday lab.",
+      "hours": "Monday: 7:45 AM – 4:30 PM | Tuesday: 8:00 AM – 6:00 PM | Wednesday: 8:00 AM – 4:30 PM | Thursday: 7:45 AM – 4:30 PM | Friday: 7:45 AM – 4:30 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.4140961,
+      "lng": -79.4001812,
+      "tags": [
+        "Medical",
+        "Doctor"
+      ]
+    },
+    {
+      "id": "svc-fri04",
+      "category": "services",
+      "name": "Garrett Medical Group, Friendsville (WVU Medicine)",
+      "status": "open",
+      "town": "Friendsville",
+      "address": "250 Maple St",
+      "phone": "301-746-4160",
+      "website": "https://wvumedicine.org/wvum-services/primary-care/maryland/",
+      "subcategory": "Doctors & Clinics",
+      "description": "Family medicine office next door to Friendsville Pharmacy.",
+      "hours": "Monday: 8:00 AM – 4:30 PM | Tuesday: 8:00 AM – 4:30 PM | Wednesday: 8:00 AM – 4:30 PM | Thursday: 8:00 AM – 4:30 PM | Friday: 8:00 AM – 12:00 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.6634229,
+      "lng": -79.4036657,
+      "tags": [
+        "Medical",
+        "Doctor"
+      ]
+    },
+    {
+      "id": "svc-oak10",
+      "category": "services",
+      "name": "Cornerstone Family Medicine",
+      "status": "open",
+      "town": "Oakland",
+      "address": "255 N 4th St #1",
+      "phone": "301-533-1046",
+      "subcategory": "Doctors & Clinics",
+      "description": "Family doctor office next to the hospital.",
+      "hours": "Monday: 8:00 AM – 7:00 PM | Tuesday: 8:00 AM – 7:00 PM | Wednesday: 8:00 AM – 4:00 PM | Thursday: 8:00 AM – 7:00 PM | Friday: 9:00 AM – 4:00 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.413958,
+      "lng": -79.40127,
+      "tags": [
+        "Medical",
+        "Doctor"
+      ]
+    },
+    {
+      "id": "svc-oak11",
+      "category": "services",
+      "name": "Wellspring Family Medicine",
+      "status": "open",
+      "town": "Oakland",
+      "address": "311 N 4th St Ste 1",
+      "phone": "301-334-7855",
+      "website": "http://wellspringfm.com",
+      "subcategory": "Doctors & Clinics",
+      "description": "Family doctor office next to the hospital.",
+      "hours": "Monday: 8:00 AM – 7:00 PM | Tuesday: 8:00 AM – 5:00 PM | Wednesday: 8:00 AM – 5:00 PM | Thursday: 8:00 AM – 5:00 PM | Friday: 8:00 AM – 4:00 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.4140961,
+      "lng": -79.4001812,
+      "tags": [
+        "Medical",
+        "Doctor"
+      ]
+    },
+    {
+      "id": "svc-oak12",
+      "category": "services",
+      "name": "Garrett County Health Department",
+      "status": "open",
+      "town": "Oakland",
+      "address": "1025 Memorial Dr",
+      "phone": "301-334-7777",
+      "subcategory": "Doctors & Clinics",
+      "description": "Public health office for the county, including a dental clinic.",
+      "hours": "Monday: 8:00 AM – 4:30 PM | Tuesday: 8:00 AM – 4:30 PM | Wednesday: 8:00 AM – 4:30 PM | Thursday: 8:00 AM – 4:30 PM | Friday: 8:00 AM – 4:30 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.4162732,
+      "lng": -79.3923931,
+      "tags": [
+        "Medical",
+        "Public Health"
+      ]
+    },
+    {
+      "id": "svc-oak13",
+      "category": "services",
+      "name": "GO PT (Garrett Orthopedic Physical Therapy)",
+      "status": "open",
+      "town": "Oakland",
+      "address": "13141 Garrett Hwy",
+      "phone": "301-334-5220",
+      "website": "http://www.garrettgopt.com/",
+      "subcategory": "Physical Therapy & Rehab",
+      "description": "Outpatient physical therapy and rehabilitation.",
+      "hours": "Monday: 7:00 AM – 5:30 PM | Tuesday: 7:00 AM – 4:00 PM | Wednesday: 7:00 AM – 5:30 PM | Thursday: 7:00 AM – 5:30 PM | Friday: 7:00 AM – 4:00 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.4259071,
+      "lng": -79.3922882,
+      "tags": [
+        "Medical",
+        "Physical Therapy"
+      ]
+    },
+    {
+      "id": "svc-oak14",
+      "category": "services",
+      "name": "First Choice Physical Therapy",
+      "status": "open",
+      "town": "Oakland",
+      "address": "1533 Memorial Dr",
+      "phone": "301-334-1123",
+      "website": "https://firstchoice-therapy.com",
+      "subcategory": "Physical Therapy & Rehab",
+      "description": "Outpatient physical therapy. Call for hours.",
+      "lat": 39.4179161,
+      "lng": -79.383169,
+      "tags": [
+        "Medical",
+        "Physical Therapy"
+      ]
+    },
+    {
+      "id": "svc-grn05",
+      "category": "services",
+      "name": "MRS Physical Therapy, Grantsville",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "12580 National Pike",
+      "phone": "301-895-5793",
+      "website": "https://www.mrsphysicaltherapy.com/maryland/",
+      "subcategory": "Physical Therapy & Rehab",
+      "description": "Outpatient physical therapy. Call for hours.",
+      "lat": 39.6943976,
+      "lng": -79.1009453,
+      "tags": [
+        "Medical",
+        "Physical Therapy"
+      ]
+    },
+    {
+      "id": "svc-oak15",
+      "category": "services",
+      "name": "CVS Pharmacy, Oakland",
+      "status": "open",
+      "town": "Oakland",
+      "address": "220 N 3rd St",
+      "phone": "301-334-8182",
+      "website": "https://www.cvs.com",
+      "subcategory": "Pharmacy",
+      "description": "Hours shown are for the pharmacy counter. The store itself is open 8 AM to 9 PM.",
+      "hours": "Monday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Tuesday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Wednesday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Thursday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Friday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Saturday: 9:00 AM – 1:30 PM, 2:00 PM – 6:00 PM | Sunday: 10:00 AM – 1:30 PM, 2:00 PM – 6:00 PM",
+      "lat": 39.4138269,
+      "lng": -79.4042272,
+      "tags": [
+        "Pharmacy",
+        "Essential",
+        "Chain"
+      ]
+    },
+    {
+      "id": "svc-oak16",
+      "category": "services",
+      "name": "Walgreens Pharmacy, Oakland",
+      "status": "open",
+      "town": "Oakland",
+      "address": "209 N 3rd St",
+      "phone": "301-334-1597",
+      "website": "https://www.walgreens.com/locator/walgreens-209+n+3rd+st-oakland-md-21550/id=12266",
+      "subcategory": "Pharmacy",
+      "description": "Hours shown are for the pharmacy counter. The store itself stays open later.",
+      "hours": "Monday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Tuesday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Wednesday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Thursday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Friday: 9:00 AM – 1:30 PM, 2:00 PM – 8:00 PM | Saturday: 9:00 AM – 1:30 PM, 2:00 PM – 6:00 PM | Sunday: 10:00 AM – 1:30 PM, 2:00 PM – 6:00 PM",
+      "lat": 39.4129987,
+      "lng": -79.4034008,
+      "tags": [
+        "Pharmacy",
+        "Essential",
+        "Chain"
+      ]
+    },
+    {
+      "id": "svc-oak17",
+      "category": "services",
+      "name": "Walmart Pharmacy, Oakland",
+      "status": "open",
+      "town": "Oakland",
+      "address": "13164 Garrett Hwy",
+      "phone": "301-334-9129",
+      "website": "https://www.walmart.com",
+      "subcategory": "Pharmacy",
+      "description": "Pharmacy counter inside the Walmart Supercenter. The hours shown are for the pharmacy.",
+      "hours": "Monday: 9:00 AM – 7:00 PM | Tuesday: 9:00 AM – 7:00 PM | Wednesday: 9:00 AM – 7:00 PM | Thursday: 9:00 AM – 7:00 PM | Friday: 9:00 AM – 7:00 PM | Saturday: 9:00 AM – 7:00 PM | Sunday: 10:00 AM – 6:00 PM",
+      "lat": 39.422186,
+      "lng": -79.3910772,
+      "tags": [
+        "Pharmacy",
+        "Essential",
+        "Chain"
+      ]
+    },
+    {
+      "id": "svc-oak18",
+      "category": "services",
+      "name": "Gregg's Pharmacy",
+      "status": "open",
+      "town": "Oakland",
+      "address": "20 N 3rd St",
+      "phone": "301-334-2197",
+      "subcategory": "Pharmacy",
+      "description": "Pharmacy in downtown Oakland.",
+      "hours": "Monday: 8:30 AM – 7:00 PM | Tuesday: 8:30 AM – 7:00 PM | Wednesday: 8:30 AM – 7:00 PM | Thursday: 8:30 AM – 7:00 PM | Friday: 8:30 AM – 7:00 PM | Saturday: 8:30 AM – 4:00 PM | Sunday: Closed",
+      "lat": 39.41117,
+      "lng": -79.4058103,
+      "tags": [
+        "Pharmacy",
+        "Essential",
+        "Local"
+      ]
+    },
+    {
+      "id": "svc-fri05",
+      "category": "services",
+      "name": "Friendsville Pharmacy",
+      "status": "open",
+      "town": "Friendsville",
+      "address": "248 Maple St",
+      "phone": "301-746-5881",
+      "subcategory": "Pharmacy",
+      "description": "Independent pharmacy in Friendsville.",
+      "hours": "Monday: 9:00 AM – 5:00 PM | Tuesday: 9:00 AM – 5:00 PM | Wednesday: 9:00 AM – 5:00 PM | Thursday: 9:00 AM – 5:00 PM | Friday: 9:00 AM – 5:00 PM | Saturday: 9:00 AM – 12:00 PM | Sunday: Closed",
+      "lat": 39.663406,
+      "lng": -79.403583,
+      "tags": [
+        "Pharmacy",
+        "Local"
+      ]
+    },
+    {
+      "id": "svc-grn06",
+      "category": "services",
+      "name": "The Medicine Shoppe of Grantsville",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "149 Main St",
+      "phone": "301-895-5177",
+      "subcategory": "Pharmacy",
+      "description": "Main Street pharmacy, formerly Beachy's.",
+      "hours": "Monday: 9:00 AM – 6:00 PM | Tuesday: 9:00 AM – 6:00 PM | Wednesday: 9:00 AM – 6:00 PM | Thursday: 9:00 AM – 6:00 PM | Friday: 9:00 AM – 6:00 PM | Saturday: 9:00 AM – 1:00 PM | Sunday: Closed",
+      "lat": 39.696876,
+      "lng": -79.1557183,
+      "tags": [
+        "Pharmacy",
+        "Local"
+      ]
+    },
+    {
+      "id": "svc-oak19",
+      "category": "services",
+      "name": "Dental Health Group, Oakland",
+      "status": "open",
+      "town": "Oakland",
+      "address": "15703 Garrett Hwy",
+      "phone": "301-334-2225",
+      "subcategory": "Dental & Eye Care",
+      "description": "Dentists on Garrett Highway between Oakland and the lake.",
+      "hours": "Monday: 8:00 AM – 5:00 PM | Tuesday: 8:00 AM – 5:00 PM | Wednesday: 8:00 AM – 5:00 PM | Thursday: 8:00 AM – 5:00 PM | Friday: Closed | Saturday: Closed | Sunday: Closed",
+      "lat": 39.458313,
+      "lng": -79.370493,
+      "tags": [
+        "Dental"
+      ]
+    },
+    {
+      "id": "svc-acc03",
+      "category": "services",
+      "name": "Dental Health Group North, Accident",
+      "status": "open",
+      "town": "Accident",
+      "address": "101 Drane Dr",
+      "phone": "301-746-8480",
+      "subcategory": "Dental & Eye Care",
+      "description": "Dentists in Accident, and open on Fridays.",
+      "hours": "Monday: Closed | Tuesday: 8:00 AM – 5:00 PM | Wednesday: 8:00 AM – 5:00 PM | Thursday: 8:00 AM – 5:00 PM | Friday: 8:00 AM – 5:00 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.625097,
+      "lng": -79.321959,
+      "tags": [
+        "Dental"
+      ]
+    },
+    {
+      "id": "svc-oak20",
+      "category": "services",
+      "name": "Oakcrest Dental Group",
+      "status": "open",
+      "town": "Oakland",
+      "address": "1279 Memorial Dr",
+      "phone": "301-533-0633",
+      "subcategory": "Dental & Eye Care",
+      "description": "Dentists on Memorial Drive.",
+      "hours": "Monday: Closed | Tuesday: 8:00 AM – 5:30 PM | Wednesday: 8:00 AM – 5:30 PM | Thursday: 8:00 AM – 5:30 PM | Friday: Closed | Saturday: Closed | Sunday: Closed",
+      "lat": 39.4172497,
+      "lng": -79.3876068,
+      "tags": [
+        "Dental"
+      ]
+    },
+    {
+      "id": "svc-grn07",
+      "category": "services",
+      "name": "Grantsville Family Dentistry",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "170 Miller St",
+      "phone": "301-895-8076",
+      "subcategory": "Dental & Eye Care",
+      "description": "Dentist in Grantsville, open on Fridays.",
+      "hours": "Monday: 9:00 AM – 6:00 PM | Tuesday: 8:00 AM – 5:00 PM | Wednesday: 8:00 AM – 5:00 PM | Thursday: 8:00 AM – 5:00 PM | Friday: 7:00 AM – 2:00 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.6979713,
+      "lng": -79.1579589,
+      "tags": [
+        "Dental"
+      ]
+    },
+    {
+      "id": "svc-oak21",
+      "category": "services",
+      "name": "Regional Eye Associates",
+      "status": "open",
+      "town": "Oakland",
+      "address": "888 Memorial Dr #201",
+      "phone": "301-334-1146",
+      "subcategory": "Dental & Eye Care",
+      "description": "Eye doctors in Oakland.",
+      "hours": "Monday: 8:00 AM – 4:00 PM | Tuesday: 8:00 AM – 4:00 PM | Wednesday: 8:00 AM – 4:00 PM | Thursday: 8:00 AM – 4:00 PM | Friday: 8:00 AM – 4:00 PM | Saturday: Closed | Sunday: Closed",
+      "lat": 39.4147705,
+      "lng": -79.3927046,
+      "tags": [
+        "Eye Care"
+      ]
     }
   ]
 }
