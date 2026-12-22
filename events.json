@@ -129,47 +129,6 @@
       "lastVerified": null
     },
     {
-      "id": "evt-008",
-      "type": "recurring",
-      "name": "Mountain Maryland Craft Beer Festival",
-      "description": "Annual craft beer festival celebrating local and regional breweries in the mountains of western Maryland. Features tastings, food vendors, live music, and a competition for best local brew.",
-      "category": "Festival",
-      "location": "Garrett County Fairgrounds",
-      "address": "Oakland, MD 21550",
-      "town": "Oakland",
-      "website": null,
-      "phone": null,
-      "lat": 39.5568404,
-      "lng": -79.3502462,
-      "schedule": {
-        "frequency": "annual",
-        "dayOfWeek": "Saturday",
-        "time": "12:00 PM – 6:00 PM",
-        "months": [
-          "June",
-          "July"
-        ]
-      },
-      "dates": [],
-      "tags": [
-        "Beer",
-        "Festival",
-        "Annual",
-        "Summer",
-        "Music"
-      ],
-      "seasons": [
-        "Summer"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "venueId": "att-mch09"
-    },
-    {
       "id": "evt-009",
       "type": "dated",
       "name": "July 4th Fireworks over Deep Creek Lake",
