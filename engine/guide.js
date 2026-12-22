@@ -1994,6 +1994,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      Printing still prints every included section as one document.
      Icons: Lucide (lucide.dev, ISC licence), embedded so the guide works offline.
      ========================================================= */
+  // GD33 (Dec 22): the street address is never on this public page, so point to where the guest already has it
+  var GS_ADDR = 'They will ask where you are: the house address is in the app you booked with, or in your booking confirmation.';
   function gsLines(){   // GD32 (Dec 22): free national lines, open 24/7
     return '<div class="gs-card gs-lines"><a href="tel:18002221222"><b>Poison Control: 1-800-222-1222</b><small>Swallowed, touched or breathed in something harmful. Free, day and night.</small></a>'
       + '<a href="tel:988"><b>Crisis line: call or text 988</b><small>If you or someone with you is struggling. Free, day and night.</small></a></div>';
@@ -2129,7 +2131,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       h.setAttribute('tabindex', '-1');
     });
     // GD32: Poison Control and 988 under "Call 911" in Help & emergencies, on every guide (also on paper)
-    var h911 = document.querySelector('#help .callout'); if (h911 && !document.querySelector('#help .gs-lines')) h911.insertAdjacentHTML('afterend', gsLines());
+    var h911 = document.querySelector('#help .callout'); if (h911 && !document.querySelector('#help .gs-lines')) { h911.insertAdjacentHTML('beforeend', '<small class="gs-addr">' + GS_ADDR + '</small>'); h911.insertAdjacentHTML('afterend', gsLines()); }
     document.querySelectorAll('main summary').forEach(function(sm){ if (!sm.querySelector('.gs-chev')) sm.insertAdjacentHTML('beforeend', '<span class="gs-chev">' + gi('chevron-down', 18) + '</span>'); });
     document.querySelectorAll('.rule .ic, .pick .e, .local .e, .tc-head .e').forEach(gsIconify);
     document.querySelectorAll('main .card > h3').forEach(function(h){
@@ -2198,7 +2200,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var html = (sgOn() ? sgBand() : '') + '<h1 class="gs-h1">' + area.label + '</h1>' + (area.desc ? '<p class="gs-desc">' + gsEsc(area.desc) + '</p>' : '');
     if (area.id === 'stay') html += gsAboutHouse();
     if (area.id === 'stay') html += '<button type="button" class="gs-sfield" data-gs-search>' + gi('search', 17) + '<span>Search the guide — hot tub, trash, Wi-Fi…</span></button>';
-    if (area.id === 'help') html += '<a class="gs-card gs-sos" href="tel:911">' + gi('siren', 24) + '<div><b>Emergency? Call 911</b><small>Fire, police or ambulance</small></div></a>' + gsLines() + gsHostCard();
+    if (area.id === 'help') html += '<a class="gs-card gs-sos" href="tel:911">' + gi('siren', 24) + '<div><b>Emergency? Call 911</b><small>Fire, police or ambulance. ' + GS_ADDR + '</small></div></a>' + gsLines() + gsHostCard();
     if (area.id === 'explore') {
       html += '<a class="gs-card gs-tile ml-tile" href="#my-list" data-gs-link><span class="gs-tt"><span class="gs-bub gold">' + gi('star', 22) + '</span><span class="gs-rt"><b>My list</b><small data-ml-count>' + (ML.length ? ML.length + ' saved' : 'Nothing saved yet') + '</small></span>' + gi('chevron-right', 18) + '</span></a>';
       html += gsRainyTile();
