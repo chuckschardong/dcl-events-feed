@@ -114,6 +114,10 @@
     if (!j || !j.byMonth) return j;
     var o = JSON.parse(JSON.stringify(j)), y = +today.slice(0, 4), m = +today.slice(5, 7), part = +today.slice(8) / 30; o.months = []; o.updated = today; o.all = Object.assign({ phones: 0, opens: 0, saves: 0 }, j.all);
     for (var i = 0; i < 15; i++) { var b = j.byMonth[m - 1], f = i === 0 ? Math.min(1, part) : i > 11 ? 0.7 : 1, x = { m: y + '-' + ('0' + m).slice(-2), phones: Math.round(b[0] * f), opens: Math.round(b[1] * f), saves: Math.round(b[2] * f) }; o.months.push(x); ['phones', 'opens', 'saves'].forEach(function (k) { o.all[k] += x[k]; }); if (--m < 1) { m = 12; y--; } }
+    if (o.did) o.did.saved = o.all.saves;
+    // last 8 weeks for the dashboard: each month's guests spread over its weeks, a little unevenly
+    var wm = monday(today), mix = [0.9, 1.2, 0.8, 1.1, 1.25, 0.85, 1.15, 1]; o.weeks = [];
+    for (var q = 7; q >= 0; q--) { var wk = add(wm, -7 * q), b2 = j.byMonth[+wk.slice(5, 7) - 1], g = mix[q] * 7 / 30 * (q ? 1 : ((D(today).getUTCDay() + 6) % 7 + 1) / 7); o.weeks.push({ w: wk, phones: Math.round(b2[0] * g), opens: Math.round(b2[1] * g), saves: Math.round(b2[2] * g) }); }
     return o;
   }
   function norm(s) { return String(s || '').toLowerCase().replace(/&/g, 'and').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
@@ -157,19 +161,64 @@
 
   // ── screen ──
   var METRIC = { phones: 'Guest phones', saves: 'Saves', opens: 'Guide opens' };
-  function chart(ms, key, nowK) {
-    var W = 640, H = 200, L = 34, B = 26, T = 18, n = ms.length, max = Math.max.apply(null, ms.map(function (m) { return m[key]; }).concat(1));
+  // Columns: rows = [{ v: number or null (held back), lab: axis label, tip: hover words, part: still counting }]
+  function cols(rows, name, one, wide) {
+    var W = wide || 640, H = 200, L = 34, B = 26, T = 18, n = rows.length, max = Math.max.apply(null, rows.map(function (m) { return n0(m.v); }).concat(1));
     var step = [1, 2, 5, 10, 20, 25, 50, 100, 200, 500, 1000, 2000, 5000].filter(function (s) { return max / s <= 4; })[0] || Math.ceil(max / 4), top = Math.ceil(max / step) * step, slot = (W - L) / n, bw = Math.min(24, slot * 0.62), y = function (v) { return T + (H - T - B) * (1 - v / top); };
-    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + METRIC[key] + ' by month. The numbers are in the table below.">';
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(name) + '">';
     for (var v = 0; v <= top; v += step) s += '<line x1="' + L + '" x2="' + W + '" y1="' + y(v) + '" y2="' + y(v) + '" class="gi-grid"/><text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>';
-    var hi = ms.reduce(function (b, m, i) { return m[key] > ms[b][key] ? i : b; }, 0);
-    ms.forEach(function (m, i) {
-      var x = L + slot * i + (slot - bw) / 2, h = y(0) - y(m[key]), r = Math.min(4, h), part = m.k === nowK, tx = m[key] == null ? 'held back, fewer than 5 phones' : m[key];
-      if (h > 0) s += '<path class="gi-bar' + (part ? ' part' : '') + '" d="M' + x + ' ' + y(0) + 'v' + -(h - r) + 'q0 ' + -r + ' ' + r + ' ' + -r + 'h' + (bw - 2 * r) + 'q' + r + ' 0 ' + r + ' ' + r + 'v' + (h - r) + 'z"/>';
-      if (m[key] != null && (i === hi || i === n - 1)) s += '<text class="gi-val" x="' + (x + bw / 2) + '" y="' + (y(m[key]) - 5) + '" text-anchor="middle">' + m[key] + '</text>';
-      s += '<text x="' + (x + bw / 2) + '" y="' + (H - 8) + '" text-anchor="middle">' + mName(m.k).slice(0, 3) + '</text><rect class="gi-hit" tabindex="0" x="' + (L + slot * i) + '" y="0" width="' + slot + '" height="' + H + '" data-tip="' + mName(m.k, 1) + (part ? ' so far' : '') + ': ' + tx + '" aria-label="' + mName(m.k, 1) + ': ' + tx + '"/>';
+    var hi = rows.reduce(function (b, m, i) { return n0(m.v) > n0(rows[b].v) ? i : b; }, 0);
+    rows.forEach(function (m, i) {
+      var x = L + slot * i + (slot - bw) / 2, h = y(0) - y(n0(m.v)), r = Math.min(4, h);
+      if (h > 0) s += '<path class="gi-bar' + (m.part ? ' part' : '') + '" d="M' + x + ' ' + y(0) + 'v' + -(h - r) + 'q0 ' + -r + ' ' + r + ' ' + -r + 'h' + (bw - 2 * r) + 'q' + r + ' 0 ' + r + ' ' + r + 'v' + (h - r) + 'z"/>';
+      if (m.v && (i === hi || !one && i === n - 1)) s += '<text class="gi-val" x="' + (x + bw / 2) + '" y="' + (y(m.v) - 5) + '" text-anchor="middle">' + m.v + '</text>';
+      s += '<text x="' + (x + bw / 2) + '" y="' + (H - 8) + '" text-anchor="middle"' + (n > 8 && (n - 1 - i) % 2 ? ' class="gi-alt"' : '') + '>' + esc(m.lab) + '</text><rect class="gi-hit" tabindex="0" x="' + (L + slot * i) + '" y="0" width="' + slot + '" height="' + H + '" data-tip="' + esc(m.tip) + '" aria-label="' + esc(m.tip) + '"/>';
     });
     return s + '</svg>';
+  }
+  function held(v) { return v == null ? 'held back, fewer than 5 phones' : v; }
+  function chart(ms, key, nowK) { return cols(ms.map(function (m) { var part = m.k === nowK; return { v: m[key], lab: mName(m.k).slice(0, 3), part: part, tip: mName(m.k, 1) + (part ? ' so far' : '') + ': ' + held(m[key]) }; }), METRIC[key] + ' by month. The numbers are in the table below.'); }
+
+  // ── dashboard (GD30, Dec 22): pictures first, from the guide's first week on ──
+  function monday(iso) { return add(iso, -((D(iso).getUTCDay() + 6) % 7)); }
+  function weeksOf(j, today) {   // the last 8 weeks, quiet ones filled in, so there is a picture from week one
+    var by = {}, out = [], w = monday(today); (j.weeks || []).forEach(function (x) { by[x.w] = x; });
+    for (var i = 7; i >= 0; i--) { var k = add(w, -7 * i), x = by[k] || {}; out.push({ k: k, phones: n0(x.phones), opens: x.held ? null : n0(x.opens), saves: x.held ? null : n0(x.saves) }); }
+    return out;
+  }
+  function weekChart(ws, key) { return cols(ws.map(function (x, i) { var part = i === ws.length - 1; return { v: x[key], lab: md(x.k, true), part: part, tip: 'Week of ' + md(x.k, true) + (part ? ' so far' : '') + ': ' + held(x[key]) }; }), METRIC[key] + ' by week. The numbers are in the table below.'); }
+  var KIND = [['saved', 'Saved'], ['directions', 'Directions'], ['called', 'Called']];
+  function legend() { return '<p class="gi-leg">' + KIND.map(function (k, i) { return '<span><i class="gi-k' + (i + 1) + '"></i>' + k[1] + '</span>'; }).join('') + '</p>'; }
+  // Sideways bars. Each row: { name, parts: [n, n, n] } or { name, v }
+  function bars(rows, none) {
+    var tot = function (r) { return r.parts ? r.parts.reduce(function (a, b) { return a + b; }, 0) : r.v; }, max = Math.max.apply(null, rows.map(tot).concat(1));
+    return '<div class="gi-bars">' + rows.map(function (r) {
+      var t = tot(r), tip = r.name + ': ' + (r.parts ? KIND.map(function (k, i) { return k[1].toLowerCase() + ' ' + r.parts[i]; }).join(', ') : t);
+      return '<div class="gi-b" title="' + esc(tip) + '"><span class="gi-bn">' + esc(r.name) + '</span><span class="gi-bt">' + (t ? '<span class="gi-bf" style="width:' + Math.max(2, t / max * 100).toFixed(1) + '%">' + (r.parts || [r.v]).map(function (v, i) { return v ? '<i class="gi-k' + (r.parts ? i + 1 : 0) + '" style="flex:' + v + '"></i>' : ''; }).join('') + '</span>' : '') + '<b' + (t ? '' : ' class="no"') + '>' + (t || none || 0) + '</b></span></div>';
+    }).join('') + '</div>';
+  }
+  var CLOCK = ['12–3 AM', '3–6 AM', '6–9 AM', '9 AM–12', '12–3 PM', '3–6 PM', '6–9 PM', '9 PM–12'];
+  function level(w) { return strong(w) ? 2 : reasons(w).length ? 1 : 0; }
+  function dash_(j, out, ctx, ms, lf) {
+    var ws = weeksOf(j, ctx.today), real = (j.weeks || []).length, h = '', a = j.all || {}, now = ws[7], was = ws[6], picks = pickUse(j, ctx.picks), usedN = picks.filter(function (p) { return p.used || p.opened; }).length;
+    var tile = function (n, v, sub) { return '<div class="ins-n"><small>' + n + '</small><b>' + v + '</b><small class="gi-ch">' + sub + '</small></div>'; };
+    h += '<section class="gs-card gi-c gi-dash"><h2 class="gs-h2">Your dashboard</h2><div class="ins-row">'
+      + tile('Guest phones', n0(a.phones), real ? now.phones + ' this week, ' + was.phones + ' last week' : 'all time')
+      + tile('Guide opens', n0(a.opens), 'all time') + tile('Saved for the trip', n0(a.saves), 'places and events')
+      + (picks.length && j.detail ? tile('Your picks used', usedN + ' <em>of ' + picks.length + '</em>', '<span class="gi-meter"><i style="width:' + Math.round(usedN / picks.length * 100) + '%"></i></span>') : tile('Came back', n0(a.returning), 'returning guests')) + '</div>';
+    if (real) h += '<div class="gi-hd"><h3>Week by week</h3><div class="gi-tabs" role="group" aria-label="Show">' + Object.keys(METRIC).map(function (k, i) { return '<button type="button" data-gi-w="' + k + '" aria-pressed="' + !i + '">' + METRIC[k] + '</button>'; }).join('') + '</div></div><div class="gi-ch-box"><div class="gi-svg" data-gi-weeks>' + weekChart(ws, 'phones') + '</div><div class="gi-tip" hidden></div></div><p class="gs-hp"><small>Each bar is one week, starting Monday. The lighter bar is this week so far.</small></p>';
+    else h += '<p class="gs-hp">The week-by-week chart appears after the next update (every Monday).</p>';
+    if (j.detail) {
+      var top = (j.places || []).slice(0, 6).map(function (p) { return { name: p.name, parts: [n0(p.saved), n0(p.directions), n0(p.called)] }; }).filter(function (r) { return r.parts[0] + r.parts[1] + r.parts[2]; });
+      var pr = picks.map(function (p) { return { name: p.name, parts: [p.saved, p.directions, p.called] }; }).sort(function (x, y) { return y.parts[0] + y.parts[1] + y.parts[2] - x.parts[0] - x.parts[1] - x.parts[2]; });
+      h += '<div class="gi-pair">' + (top.length ? '<div><h3>Places guests liked most</h3>' + legend() + bars(top) + '</div>' : '') + (pr.length ? '<div><h3>How your picks are doing</h3>' + legend() + bars(pr, 'not used yet') + '</div>' : '') + '</div>';
+      var d = j.did, dd = d && [['Saved a place or event', d.saved], ['Got directions', d.directions], ['Opened a website or menu', d.web], ['Watched the daily reel', d.reels], ['Called a place', d.called], ['Opened the planetarium', d.sky], ['Added to their calendar', d.calendar]].map(function (x) { return { name: x[0], v: n0(x[1]) }; }).filter(function (x) { return x.v; }).sort(function (x, y) { return y.v - x.v; });
+      var hr = j.hours, ht = hr ? hr.reduce(function (x, y) { return x + y; }, 0) : 0, hb = hr ? hr.indexOf(Math.max.apply(null, hr)) : 0;
+      if (dd && dd.length || ht) h += '<div class="gi-pair">' + (dd && dd.length ? '<div><h3>What guests do</h3>' + bars(dd) + '</div>' : '')
+        + (ht ? '<div><h3>Busiest from ' + CLOCK[hb].replace('–12', '–midnight').replace('AM–midnight', 'AM to noon') + '</h3><div class="gi-ch-box">' + cols(hr.map(function (v, i) { return { v: v, lab: ['12a', '3a', '6a', '9a', '12p', '3p', '6p', '9p'][i], tip: CLOCK[i] + ': ' + Math.round(v / ht * 100) + '% of activity' }; }), 'Guide activity by time of day', true, 380) + '<div class="gi-tip" hidden></div></div><p class="gs-hp"><small>All taps in your guide, by time of day. A good time to send guests a message.</small></p></div>' : '') + '</div>';
+    } else h += '<p class="gs-hp">More charts appear once ' + n0(j.minPhones || 5) + ' guest phones have used the guide (so far ' + n0(a.phones) + '), so no single guest\'s choices can be picked out.</p>';
+    if (ctx.full && out) h += '<h3>Your next 90 days at a glance</h3><div class="gi-strip">' + out.weeks.map(function (w) { var l = level(w), t = w.holiday || (w.draws.slice().sort(function (x, y) { return y.s - x.s; })[0] || {}).name || (l ? 'Some events' : 'Nothing big yet'); return '<button type="button" class="l' + l + '" data-gi-week="' + w.from + '" aria-label="' + esc(range(w.from, w.to) + ': ' + ['quiet so far', 'some reasons to visit', 'big reason to visit'][l] + '. ' + t) + '"><b>' + esc(md(w.from, true)) + '</b><span>' + esc(t) + '</span></button>'; }).join('') + '</div><p class="gi-leg gi-lv"><span><i class="l2"></i>Big reason to visit</span><span><i class="l1"></i>Some reasons</span><span><i class="l0"></i>Nothing big posted yet</span></p><p class="gs-hp"><small>Tap a week for text to post. Shows what\'s happening at the lake, not your bookings.</small></p>';
+    return h + '</section>';
   }
   function dash(v) { return v == null ? '–' : v; }
   function change(a, b, w) { if (!b || a == null) return ''; var d = a - b; return '<small class="gi-ch">' + (d === 0 ? 'Same as ' : (d > 0 ? '▲ ' : '▼ ') + Math.abs(d) + (d > 0 ? ' more' : ' fewer') + ' than ') + w + '</small>'; }
@@ -178,6 +227,7 @@
     var act = function (a) { return '<li><b>' + esc(a.t) + '</b><span>' + esc(a.why) + '</span><button type="button" class="gs-btn2" ' + (a.week ? 'data-gi-week="' + a.week + '"' : 'data-hc-tab="' + a.tab + '"') + '>' + esc(a.b) + '</button></li>'; };
     h += (j.demo ? '<p class="ins-demo">Demo guest numbers, not real guests. Dates and events below are real.</p>' : '');
     if (ctx.full) h += '<section class="gs-card gi-c gi-prem"><h2 class="gs-h2">What to do this month</h2>' + (acts.length ? '<ol class="gi-act">' + acts.map(act).join('') + '</ol>' : '<p class="gs-hp">Nothing stands out yet. Check back once more guests have used the guide.</p>') + '</section>';
+    h = h.replace(/^(<p class="ins-demo">.*?<\/p>)?/, function (m) { return m + dash_(j, out, ctx, ms, lf); });   // pictures first
     // next 90 days
     if (ctx.full) {
     h += '<section class="gs-card gi-c gi-prem" id="giAhead"><h2 class="gs-h2">Your next 90 days</h2>';
@@ -195,40 +245,43 @@
     h += '</section>';
     }
     // trends
-    h += '<section class="gs-card gi-c"><h2 class="gs-h2">Trends</h2>';
+    h += '<section class="gs-card gi-c"><h2 class="gs-h2">Month by month</h2>';
     if (!ms.length) h += '<p class="gs-hp">No guest numbers yet. They appear here after guests start using the guide (updated every Monday).</p>';
     else {
       var c = lf.cur, tile = function (k) { return '<div class="ins-n"><small>' + METRIC[k] + ', ' + mName((c || ms[ms.length - 1]).k) + (c ? '' : ' so far') + '</small><b>' + dash((c || ms[ms.length - 1])[k]) + '</b>' + (c && lf.prev ? change(c[k], lf.prev[k], mName(lf.prev.k)) : '') + (c && lf.yearAgo ? change(c[k], lf.yearAgo[k], 'a year ago') : '') + '</div>'; };
-      h += '<div class="ins-row">' + tile('phones') + tile('saves') + tile('opens') + '</div>';
+      if (c) h += '<div class="ins-row">' + tile('phones') + tile('saves') + tile('opens') + '</div>';
       var show = ms.slice(-12);
-      if (show.length > 1) h += '<div class="gi-tabs" role="group" aria-label="Show">' + Object.keys(METRIC).map(function (k) { return '<button type="button" data-gi-m="' + k + '" aria-pressed="' + (k === sel) + '">' + METRIC[k] + '</button>'; }).join('') + '</div><div class="gi-ch-box"><div class="gi-svg">' + chart(show, sel, nowK) + '</div><div class="gi-tip" hidden></div></div>'
+      if (show.length > 1) h += '<div class="gi-tabs" role="group" aria-label="Show">' + Object.keys(METRIC).map(function (k) { return '<button type="button" data-gi-m="' + k + '" aria-pressed="' + (k === sel) + '">' + METRIC[k] + '</button>'; }).join('') + '</div><div class="gi-ch-box"><div class="gi-svg" data-gi-months>' + chart(show, sel, nowK) + '</div><div class="gi-tip" hidden></div></div>'
         + (show[show.length - 1].k === nowK ? '<p class="gs-hp"><small>The lighter bar is this month so far.' + (show.some(function (m) { return m.saves == null; }) ? ' Saves and opens are held back in months with fewer than 5 guest phones.' : '') + '</small></p>' : '')
         + '<details class="gi-tbl"><summary>See the numbers</summary><table class="ins-t"><thead><tr><th>Month</th><th>Phones</th><th>Saves</th><th>Opens</th></tr></thead><tbody>' + ms.slice().reverse().map(function (m) { return '<tr><td>' + mName(m.k, 1) + '</td><td>' + m.phones + '</td><td>' + dash(m.saves) + '</td><td>' + dash(m.opens) + '</td></tr>'; }).join('') + '</tbody></table></details>';
-      else h += '<p class="gs-hp">The month-by-month chart starts with your second month.</p>';
+      else h += '<p class="gs-hp">This fills in as months go by. Until then, see the week-by-week chart above.</p>';
     }
     h += '</section>';
     // what guests liked
     if (ms.length || j.all) {
-      h += '<section class="gs-card gi-c"><h2 class="gs-h2">What guests liked</h2>';
+      h += '<section class="gs-card gi-c"><h2 class="gs-h2">More detail</h2>';
       if (!j.detail) h += '<p class="gs-hp">Place-by-place numbers appear once at least ' + n0(j.minPhones || 5) + ' guest phones have used the guide (so far ' + n0(j.all && j.all.phones) + '), so no single guest\'s choices can be picked out.</p>';
       else {
         var tb = function (cap, rows, first) { return '<h3>' + cap + '</h3><table class="ins-t"><thead><tr><th>' + first + '</th><th>Saved</th><th>Called</th><th>Directions</th></tr></thead><tbody>' + rows.map(function (p) { return '<tr><td>' + esc(p.name) + (p.idle ? ' <small class="gi-idle">not used yet</small>' : '') + '</td><td>' + n0(p.saved) + '</td><td>' + n0(p.called) + '</td><td>' + n0(p.directions) + '</td></tr>'; }).join('') + '</tbody></table>'; };
         var pu = pickUse(j, ctx.picks).map(function (p) { p.idle = !p.used && !p.opened; return p; }), li = function (cap, l, f) { return (l || []).length ? '<div><h3>' + cap + '</h3><ul class="ins-l">' + l.map(function (x) { return '<li>' + esc(x.name) + ' <small>' + f(x) + '</small></li>'; }).join('') + '</ul></div>' : ''; };
-        if ((j.places || []).length) h += tb('Places they liked most', j.places.slice(0, 6), 'Place');
-        if (pu.length) h += tb('How your own picks did', pu.sort(function (a, b) { return b.used - a.used; }), 'Your pick');
-        h += '<div class="gi-two">' + li('Sections they read', j.sections, function (x) { return many(n0(x.count), 'visit'); }) + li('Events they saved', j.events, function (x) { return n0(x.saved) + ' saved'; }) + li('Trip styles they picked', j.styles, function (x) { return many(n0(x.count), 'time'); }) + '</div>';
+        var tl = ''; if ((j.places || []).length) tl += tb('Places they liked most', j.places.slice(0, 6), 'Place');
+        if (pu.length) tl += tb('How your own picks did', pu.sort(function (a, b) { return b.used - a.used; }), 'Your pick');
+        var ws = weeksOf(j, ctx.today); if ((j.weeks || []).length) tl += '<h3>Week by week</h3><table class="ins-t"><thead><tr><th>Week of</th><th>Phones</th><th>Saves</th><th>Opens</th></tr></thead><tbody>' + ws.slice().reverse().map(function (w) { return '<tr><td>' + md(w.k) + '</td><td>' + w.phones + '</td><td>' + dash(w.saves) + '</td><td>' + dash(w.opens) + '</td></tr>'; }).join('') + '</tbody></table>';
+        if (tl) tl = '<details class="gi-tbl"><summary>See the numbers behind the charts</summary><div>' + tl + '</div></details>';
+        h += '<div class="gi-two">' + li('Sections they read', j.sections, function (x) { return many(n0(x.count), 'visit'); }) + li('Events they saved', j.events, function (x) { return n0(x.saved) + ' saved'; }) + li('Trip styles they picked', j.styles, function (x) { return many(n0(x.count), 'time'); }) + '</div>' + tl;
       }
       h += '<p class="gs-hp"><small>No names or contact details are ever collected. A family with several phones counts each phone. "Called" and "Directions" are taps on those buttons in the guide.</small></p></section>';
     }
     if (!ctx.full) h += '<section class="gs-card gi-c"><h2 class="gs-h2">With Premier</h2><p class="gs-hp">You\'d also see what to do each month and your next 90 days, with text to post for open nights, plus a short email on the first of each month. Ask us under Support.</p></section>';
     if (out && ctx.full) { var em = email(j, out, ctx); h += '<section class="gs-card gi-c gi-prem"><h2 class="gs-h2">Your monthly email</h2><p class="gs-hp">We send you a short version on the first of each month, so you don\'t have to remember to look here.</p><details class="gi-tbl"><summary>' + (j.demo ? 'See a sample' : 'See what it says today') + '</summary><p class="gi-sub"><b>Subject:</b> ' + esc(em.subject) + '</p><pre class="gi-mail">' + esc(em.text) + '</pre></details></section>'; }
     box.innerHTML = '<div class="gs-ins gi">' + h + '</div>';
-    var root_ = box.firstChild, tip = root_.querySelector('.gi-tip');
-    var show_ = function (e) { var r = e.target.closest && e.target.closest('.gi-hit'); if (!tip) return; if (!r) { tip.hidden = true; return; } tip.textContent = r.getAttribute('data-tip'); tip.hidden = false; var a = r.getBoundingClientRect(), b = tip.parentNode.getBoundingClientRect(); tip.style.left = Math.max(60, Math.min(b.width - 60, a.left - b.left + a.width / 2)) + 'px'; };
-    ['mouseover', 'focusin', 'click'].forEach(function (ev) { root_.addEventListener(ev, show_); }); root_.addEventListener('mouseleave', function () { if (tip) tip.hidden = true; });
+    var root_ = box.firstChild;
+    var show_ = function (e) { var r = e.target.closest && e.target.closest('.gi-hit'), tip = r && r.closest('.gi-ch-box').querySelector('.gi-tip'); root_.querySelectorAll('.gi-tip').forEach(function (x) { if (x !== tip) x.hidden = true; }); if (!tip) return; tip.textContent = r.getAttribute('data-tip'); tip.hidden = false; var a = r.getBoundingClientRect(), b = tip.parentNode.getBoundingClientRect(), hw = tip.offsetWidth / 2; tip.style.left = Math.max(hw, Math.min(b.width - hw, a.left - b.left + a.width / 2)) + 'px'; };
+    ['mouseover', 'focusin', 'click'].forEach(function (ev) { root_.addEventListener(ev, show_); }); root_.addEventListener('mouseleave', function () { root_.querySelectorAll('.gi-tip').forEach(function (x) { x.hidden = true; }); });
     root_.addEventListener('click', function (e) {
       var t = e.target.closest('button'); if (!t) return;
-      if (t.hasAttribute('data-gi-m')) { sel = t.getAttribute('data-gi-m'); root_.querySelectorAll('[data-gi-m]').forEach(function (b) { b.setAttribute('aria-pressed', b === t); }); root_.querySelector('.gi-svg').innerHTML = chart(ms.slice(-12), sel, nowK); }
+      if (t.hasAttribute('data-gi-m')) { sel = t.getAttribute('data-gi-m'); root_.querySelectorAll('[data-gi-m]').forEach(function (b) { b.setAttribute('aria-pressed', b === t); }); root_.querySelector('[data-gi-months]').innerHTML = chart(ms.slice(-12), sel, nowK); }
+      else if (t.hasAttribute('data-gi-w')) { root_.querySelectorAll('[data-gi-w]').forEach(function (b) { b.setAttribute('aria-pressed', b === t); }); root_.querySelector('[data-gi-weeks]').innerHTML = weekChart(weeksOf(j, ctx.today), t.getAttribute('data-gi-w')); }
       else if (t.hasAttribute('data-gi-week')) { var d = root_.querySelector('[data-wk="' + t.getAttribute('data-gi-week') + '"]'); if (d) { d.open = true; d.scrollIntoView({ block: 'center' }); d.querySelector('summary').focus({ preventScroll: true }); } }
       else if (t.hasAttribute('data-gi-copy')) { var a = t.parentNode.querySelector('textarea'), ok = function () { t.textContent = 'Copied'; setTimeout(function () { t.textContent = 'Copy'; }, 1800); }; a.select(); if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(a.value).then(ok, function () { document.execCommand('copy'); ok(); }); else { document.execCommand('copy'); ok(); } }
     });

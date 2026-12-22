@@ -2357,6 +2357,15 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   // Place-by-place detail only once 5+ guest phones are counted. The sales sample shows labelled demo numbers.
   // Dec 21: real numbers come only through the host's sign-in (no longer in the public data feed); the sample shows demo numbers.
   function gsInsights(box, j, demo){
+    // GD30: signed in on the sales sample, the host can flip between example data (a busy year, labeled) and the real
+    // numbers. Only the sample has example data; a client's guide always shows its own.
+    if (GUIDE_CONFIG.sample && !demo && j) {
+      var ex = gsInsights.real !== true;
+      box.innerHTML = '<div class="gi-sw" role="group" aria-label="Which numbers to show"><button type="button" aria-pressed="' + ex + '">Example data</button><button type="button" aria-pressed="' + !ex + '">My real numbers</button></div><div></div>';
+      box.querySelectorAll('.gi-sw button').forEach(function(b, i){ b.addEventListener('click', function(){ gsInsights.real = i === 1; gsInsights(box, j, false); }); });
+      return gsInsights(box.lastChild, ex ? null : j, ex ? true : 'own');
+    }
+    if (demo === 'own') demo = false;
     if (!demo && !j && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">Guest Insights isn\'t part of your plan. Ask us under Support to add it.</p></div>'; return; }
     if (demo && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">An add-on: see what your guests read, save and call. Included with Premier, which also shows your next 90 days and what to do each month.</p></div>'; return; }
     // GA8 (Dec 22): engine/insights.js draws the screen (actions, next 90 days, trends) and writes the monthly emails too
