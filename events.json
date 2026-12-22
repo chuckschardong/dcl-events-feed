@@ -19291,6 +19291,38 @@
       "id": "evt-586",
       "sourceUrl": "https://deepcreektimes.com/event/northern-high-wrestling-home-vs-berkeley-springs/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-587",
+      "type": "recurring",
+      "name": "September 10-11, 20267",
+      "description": "Join us for the festival’s signature tasting experience—enjoy hand-selected wines from around the world and an expanded spirits program featuring bourbons, tequilas and craft cocktails, all as part of the scenic backdrop of the mountains in Western Maryland.  Proceeds from this event benefit HART for Animals",
+      "category": "Festival",
+      "location": "Garrett County Fairgrounds",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.deepcreekwinefest.com/",
+      "phone": null,
+      "lat": 39.5568404,
+      "lng": -79.3502462,
+      "schedule": {
+        "frequency": "annual",
+        "dayOfWeek": "September 11-12, 2026",
+        "time": null,
+        "months": []
+      },
+      "dates": [],
+      "tags": [],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "venueId": "att-mch09"
     }
   ]
 }
