@@ -19208,7 +19208,7 @@ window.HUB_EVENTS = {
     {
       "id": "evt-587",
       "type": "recurring",
-      "name": "September 10-11, 20267",
+      "name": "Deep Creek Lake Art, Wine & Spirits Festival",
       "description": "Join us for the festival’s signature tasting experience—enjoy hand-selected wines from around the world and an expanded spirits program featuring bourbons, tequilas and craft cocktails, all as part of the scenic backdrop of the mountains in Western Maryland.  Proceeds from this event benefit HART for Animals",
       "category": "Festival",
       "location": "Garrett County Fairgrounds",
