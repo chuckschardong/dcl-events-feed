@@ -102,7 +102,7 @@ window.HUB_EVENTS = {
       "lng": -79.396,
       "schedule": {
         "frequency": "annual",
-        "dayOfWeek": null,
+        "dayOfWeek": "October 4 – 8, 2025",
         "time": "5-day event",
         "months": [
           "October"
@@ -126,7 +126,9 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "sourceUrl": null,
+      "sourceLabel": null
     },
     {
       "id": "evt-009",
