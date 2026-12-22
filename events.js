@@ -257,51 +257,6 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-013",
-      "type": "dated",
-      "name": "Garrett Pumpkin Festival",
-      "description": "Family-friendly fall festival with pumpkin picking, hayrides, apple cider, costume contests, and live bluegrass music. A warm autumn tradition in the Garrett County countryside.",
-      "category": "Festival",
-      "location": "Garrett County Fairgrounds",
-      "address": "Oakland, MD 21550",
-      "town": "Oakland",
-      "website": null,
-      "phone": null,
-      "lat": 39.5568404,
-      "lng": -79.3502462,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-10-09",
-          "time": "10:00 AM – 5:00 PM",
-          "notes": "Weekend event — check for updated dates"
-        },
-        {
-          "date": "2027-10-10",
-          "time": "10:00 AM – 5:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "Fall",
-        "Festival",
-        "Family",
-        "Pumpkin",
-        "Halloween",
-        "Autumn"
-      ],
-      "seasons": [
-        "Fall"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "venueId": "att-mch09"
-    },
-    {
       "id": "evt-014",
       "type": "dated",
       "name": "New Year's Eve Party at Wisp Resort",
