@@ -18418,41 +18418,6 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-566",
-      "type": "dated",
-      "name": "Team Bingo at Mountain State Brewing Co (Dec 31)",
-      "description": "Team bingo night at Mountain State Brewing Co in McHenry on New Year's Eve.",
-      "category": "Food & Drink",
-      "location": "Mountain State Brewing Co, McHenry, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": null,
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-31",
-          "time": "6:30 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "bingo",
-        "brewery",
-        "McHenry",
-        "New Year's Eve"
-      ],
-      "seasons": [],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-567",
       "type": "dated",
       "name": "Children's Story Time (Kitzmiller)",
@@ -19874,43 +19839,6 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak16"
-    },
-    {
-      "id": "evt-608",
-      "type": "dated",
-      "name": "First Day Hikes at New Germany State Park",
-      "description": "First Day Hikes at New Germany State Park, with hikes at 11:00 AM and 4:30 PM.",
-      "category": "Outdoors & Nature",
-      "location": "New Germany State Park, 403 McAndrews Hill Rd, Grantsville, MD 21536",
-      "address": null,
-      "town": "Grantsville",
-      "website": "https://www.facebook.com/events/2462660671210108/",
-      "phone": null,
-      "lat": 39.630052704785456,
-      "lng": -79.12941320021368,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-01",
-          "time": "11:00 AM & 4:30 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "hiking",
-        "first day hike"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "att-010"
     },
     {
       "id": "evt-609",
