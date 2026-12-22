@@ -129,47 +129,6 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-006",
-      "type": "recurring",
-      "name": "WinterFest at Wisp",
-      "description": "Annual winter celebration at Wisp Resort with tubing, ice skating, s'mores stations, holiday decorations, and special event weekends through December and January. Great for families.",
-      "category": "Festival",
-      "location": "Wisp Resort",
-      "address": "296 Marsh Hill Rd, McHenry, MD 21541",
-      "town": "McHenry",
-      "website": "https://wispresort.com",
-      "phone": "301-387-4911",
-      "lat": 39.55703727284126,
-      "lng": -79.36340368466048,
-      "schedule": {
-        "frequency": "annual",
-        "dayOfWeek": null,
-        "time": "Throughout winter season",
-        "months": [
-          "December",
-          "January"
-        ]
-      },
-      "dates": [],
-      "tags": [
-        "Winter",
-        "Family",
-        "Holiday",
-        "Resort",
-        "Annual"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "venueId": "lod-spc02"
-    },
-    {
       "id": "evt-008",
       "type": "recurring",
       "name": "Mountain Maryland Craft Beer Festival",
