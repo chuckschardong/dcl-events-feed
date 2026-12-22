@@ -18313,40 +18313,6 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-561",
-      "type": "dated",
-      "name": "Team Bingo at Mountain State Brewing Co (Dec 27)",
-      "description": "Team bingo night at Mountain State Brewing Co in McHenry.",
-      "category": "Food & Drink",
-      "location": "Mountain State Brewing Co, McHenry, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": null,
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "time": "1:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "bingo",
-        "brewery",
-        "McHenry"
-      ],
-      "seasons": [],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-562",
       "type": "dated",
       "name": "Celebrate Kwanzaa with GCNAACP and Friends",
