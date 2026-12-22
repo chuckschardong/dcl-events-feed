@@ -11967,6 +11967,18 @@ window.HUB_DATA={
       "businessType": "local",
       "sponsor": {
         "tier": "free"
+      },
+      "website": "https://christianklaywinery.com/",
+      "hours": "Monday: 12:00 – 6:00 PM | Tuesday: 12:00 – 6:00 PM | Wednesday: 12:00 – 6:00 PM | Thursday: 12:00 – 6:00 PM | Friday: 11:00 AM – 7:00 PM | Saturday: 11:00 AM – 7:00 PM | Sunday: 12:00 – 6:00 PM",
+      "googleBusiness": "https://maps.google.com/?cid=539548324716300638",
+      "lat": 39.822891399999996,
+      "lng": -79.592478,
+      "ratings": {
+        "google": 4.9,
+        "googleCount": 10
+      },
+      "accessibility": {
+        "wheelchairParking": true
       }
     }
   ]
