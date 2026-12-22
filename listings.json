@@ -11947,6 +11947,27 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       }
+    },
+    {
+      "id": "din-fpa01",
+      "category": "dining",
+      "subcategory": "Winery & Wine Bar",
+      "name": "Christian Klay Winery",
+      "status": "open",
+      "town": "Farmington, PA",
+      "address": "412 Fayette Springs Rd, Chalkhill, PA 15421",
+      "phone": "724-439-4353",
+      "description": "tbd",
+      "features": {
+        "diningOptions": [
+          "dine-in",
+          "outdoor"
+        ]
+      },
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      }
     }
   ]
 }
