@@ -19307,8 +19307,8 @@ window.HUB_EVENTS = {
       "lng": -79.3502462,
       "schedule": {
         "frequency": "annual",
-        "dayOfWeek": "September 11-12, 2026",
-        "time": null,
+        "dayOfWeek": "Deep Creek Lake Art, Wine & Spirits Festival",
+        "time": "",
         "months": []
       },
       "dates": [],
@@ -19322,7 +19322,9 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "venueId": "att-mch09"
+      "venueId": "att-mch09",
+      "sourceUrl": null,
+      "sourceLabel": null
     }
   ]
 };
