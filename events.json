@@ -89,7 +89,7 @@
     },
     {
       "id": "evt-005",
-      "type": "recurring",
+      "type": "dated",
       "name": "Autumn Glory Festival",
       "description": "Western Maryland's premier fall festival celebrating the stunning Garrett County foliage. Five days of parades, live music, craft shows, antiques, and maple syrup demonstrations in downtown Oakland. One of Maryland's oldest and most beloved festivals.",
       "category": "Festival",
@@ -100,15 +100,34 @@
       "phone": "301-334-1948",
       "lat": 39.407,
       "lng": -79.396,
-      "schedule": {
-        "frequency": "annual",
-        "dayOfWeek": "October 13 – 17, 2027",
-        "time": "5-day event",
-        "months": [
-          "October"
-        ]
-      },
-      "dates": [],
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-10-13",
+          "time": null,
+          "notes": "60th annual, October 13 – 17. Kick-Off Reception & Dinner."
+        },
+        {
+          "date": "2027-10-14",
+          "time": null,
+          "notes": null
+        },
+        {
+          "date": "2027-10-15",
+          "time": null,
+          "notes": "State Banjo, Mandolin & Fiddle Championships."
+        },
+        {
+          "date": "2027-10-16",
+          "time": null,
+          "notes": "Grand Feature Parade."
+        },
+        {
+          "date": "2027-10-17",
+          "time": null,
+          "notes": null
+        }
+      ],
       "tags": [
         "Fall",
         "Festival",
@@ -19106,7 +19125,7 @@
     },
     {
       "id": "evt-587",
-      "type": "recurring",
+      "type": "dated",
       "name": "Deep Creek Lake Art, Wine & Spirits Festival",
       "description": "Join us for the festival’s signature tasting experience—enjoy hand-selected wines from around the world and an expanded spirits program featuring bourbons, tequilas and craft cocktails, all as part of the scenic backdrop of the mountains in Western Maryland.  Proceeds from this event benefit HART for Animals",
       "category": "Festival",
@@ -19117,13 +19136,19 @@
       "phone": null,
       "lat": 39.5568404,
       "lng": -79.3502462,
-      "schedule": {
-        "frequency": "annual",
-        "dayOfWeek": "Deep Creek Lake Art, Wine & Spirits Festival",
-        "time": "2-day event",
-        "months": []
-      },
-      "dates": [],
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-09-10",
+          "time": null,
+          "notes": "2-day event."
+        },
+        {
+          "date": "2027-09-11",
+          "time": null,
+          "notes": null
+        }
+      ],
       "tags": [],
       "seasons": [
         "Summer"
@@ -20172,6 +20197,46 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "svc-fri03"
+    },
+    {
+      "id": "evt-618",
+      "type": "dated",
+      "name": "Oakland Winter Fest",
+      "description": "Oakland's annual winter celebration downtown. Past years have had ice sculptures, family activities, local shopping and a ticketed Wine Walk (21+).",
+      "category": "Festival",
+      "location": "Downtown Oakland",
+      "address": "Oakland, MD 21550",
+      "town": "Oakland",
+      "website": "https://www.oaklandmd.gov/events",
+      "phone": null,
+      "lat": 39.407,
+      "lng": -79.396,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-13",
+          "time": null,
+          "notes": "Times not posted yet."
+        }
+      ],
+      "tags": [
+        "Winter",
+        "Festival",
+        "Annual",
+        "Family",
+        "Ice sculptures"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceUrl": null,
+      "sourceLabel": null
     }
   ]
 }
