@@ -18998,7 +18998,7 @@
     },
     {
       "type": "dated",
-      "name": "Alexander/Hamilton at MoonShadow",
+      "name": "Alexander Hamilton Duo at MoonShadow",
       "description": "Alexander/Hamilton plays an acoustic set at MoonShadow Restaurant & Bar in McHenry on Sunday, December 27 at 11:00 AM. Real food, real music, real people.  Call (240) 442-5542 for reservations.",
       "category": "Music",
       "location": "MoonShadow",
@@ -19017,7 +19017,9 @@
         }
       ],
       "tags": [
-        "Entertainment"
+        "Entertainment",
+        "live music",
+        "brunch"
       ],
       "seasons": [
         "Winter"
@@ -19527,6 +19529,791 @@
       },
       "status": "active",
       "lastVerified": null
+    },
+    {
+      "id": "evt-596",
+      "type": "dated",
+      "name": "Cornhole Night — Shorthorns Tavern & Grill",
+      "description": "Cornhole Tournament at Shorthorns Tavern & Grill, Tuesday, December 22, 2026, play starts 6:30 PM. Register on Scoreholio (https://share.scoreholio.com/7yt2WbhlY8b) or in person.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Shorthorns Tavern & Grill — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "Shorthorns Tavern & Grill, 402 E State Ave",
+      "address": null,
+      "town": "Terra Alta, WV",
+      "website": "https://www.facebook.com/events/1191122296805339/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-22",
+          "time": "6:30 PM",
+          "notes": "Play starts 6:30 PM; register on Scoreholio or in person. https://www.facebook.com/events/1191122296805339/"
+        }
+      ],
+      "tags": [
+        "cornhole",
+        "tournament",
+        "Terra Alta"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-597",
+      "type": "dated",
+      "name": "Pool Tournament — Shorthorns Tavern & Grill",
+      "description": "Pool Tournament at Shorthorns Tavern & Grill, Wednesday, December 23, 2026 — tables open 6:00 PM for warm-ups, play starts 7:00 PM. $10 buy-in, cash prizes for 1st and 2nd plus the 8-ball break pot. Moved to Wednesday this week.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Shorthorns Tavern & Grill — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "Shorthorns Tavern & Grill, 402 E State Ave",
+      "address": null,
+      "town": "Terra Alta, WV",
+      "website": "https://www.facebook.com/events/1176841331990214/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "7:00 PM",
+          "notes": "Tables open 6 PM warm-ups, play 7 PM, $10 buy-in. https://www.facebook.com/events/1176841331990214/"
+        }
+      ],
+      "tags": [
+        "pool",
+        "tournament",
+        "Terra Alta"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-598",
+      "type": "dated",
+      "name": "Gingerbread House Decorating — Canaan Valley Resort",
+      "description": "Gingerbread House Decorating at Canaan Valley Resort, Thursday, December 24, 2026, 10:00 AM–12:00 PM, Hemlock Room.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Holiday",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/1003894065803128/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "time": "10:00 AM",
+          "notes": "Ends 12:00 PM. Hemlock Room."
+        }
+      ],
+      "tags": [
+        "gingerbread",
+        "christmas",
+        "canaan valley",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-599",
+      "type": "dated",
+      "name": "Christmas Cookie Decorating — Canaan Valley Resort",
+      "description": "Christmas Cookie Decorating at Canaan Valley Resort, Thursday, December 24, 2026, 12:00–2:00 PM, Hemlock Room.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Holiday",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/1700874341777448/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "time": "12:00 PM",
+          "notes": "Ends 2:00 PM. Hemlock Room."
+        }
+      ],
+      "tags": [
+        "cookies",
+        "christmas",
+        "canaan valley",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-600",
+      "type": "dated",
+      "name": "Christmas Cocoa with Santa & Mrs. Claus — Canaan Valley Resort",
+      "description": "Christmas Cocoa with Santa & Mrs. Claus at Canaan Valley Resort, Thursday, December 24, 2026, 7:00–8:00 PM, Lodge Lobby, with a reading of 'Twas the Night Before Christmas.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Holiday",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/1881488063048450/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "time": "7:00 PM",
+          "notes": "Ends 8:00 PM. Lodge Lobby, with 'Twas the Night Before Christmas reading."
+        }
+      ],
+      "tags": [
+        "santa",
+        "cocoa",
+        "christmas eve",
+        "canaan valley",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-601",
+      "type": "dated",
+      "name": "Family Christmas Movie: The Nightmare Before Christmas — Canaan Valley Resort",
+      "description": "Family Christmas Movie: The Nightmare Before Christmas at Canaan Valley Resort, Thursday, December 24, 2026, 8:00–10:00 PM, Pine Room.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Holiday",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road, Davis, WV 26260",
+      "address": null,
+      "town": "Davis",
+      "website": "https://www.facebook.com/events/1479443264300066/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "time": "8:00 PM",
+          "notes": "Ends 10:00 PM. Pine Room."
+        }
+      ],
+      "tags": [
+        "movie",
+        "christmas eve",
+        "canaan valley",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-603",
+      "type": "dated",
+      "name": "Christmas Eve EVE - Townie Night",
+      "description": "Christmas Eve EVE Townie Night at High Ground Brewing: 10% off the entire bill for Preston County locals, $10 bonus gift card per $50 in gift cards, and 10% off merch for all customers.",
+      "category": "Food & Drink",
+      "location": "High Ground Brewing, 102 Railroad Ave, Terra Alta, WV",
+      "address": null,
+      "town": "Terra Alta",
+      "website": "https://www.facebook.com/events/1562380232464025/",
+      "phone": null,
+      "lat": 39.4441646,
+      "lng": -79.54678729999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "4:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "locals night",
+        "brewery"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mul02"
+    },
+    {
+      "id": "evt-604",
+      "type": "dated",
+      "name": "Denise Krestal - Baldwin at The Black Bear Tavern",
+      "description": "Live music with Denise Krestal - Baldwin at The Black Bear Tavern & Restaurant.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/2024519661590268/",
+      "phone": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
+    },
+    {
+      "id": "evt-605",
+      "type": "dated",
+      "name": "DJ Thoro at The Black Bear Tavern",
+      "description": "DJ Thoro at The Black Bear Tavern & Restaurant, Saturday night into Sunday morning.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1159647993288875/",
+      "phone": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "time": "10:00 PM – 2:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "dj",
+        "nightlife"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
+    },
+    {
+      "id": "evt-606",
+      "type": "dated",
+      "name": "HABATAT NYE Party @ Moonshadow",
+      "description": "HABATAT New Year's Eve Party at MoonShadow Cafe. Note: the venue's post listed a 10 PM show time; the formal event lists 6:00 PM.",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/2452193205319146/",
+      "phone": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "new year's eve",
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
+    },
+    {
+      "id": "evt-607",
+      "type": "dated",
+      "name": "FREE NYE Dance Party @ Green Room!",
+      "description": "Free New Year's Eve Dance Party at The Green Room Lounge.",
+      "category": "Holiday",
+      "location": "The Green Room Lounge, 119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1693948205711672/",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "10:00 PM – 12:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "new year's eve",
+        "dance party"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-608",
+      "type": "dated",
+      "name": "First Day Hikes at New Germany State Park",
+      "description": "First Day Hikes at New Germany State Park, with hikes at 11:00 AM and 4:30 PM.",
+      "category": "Outdoors & Nature",
+      "location": "New Germany State Park, 403 McAndrews Hill Rd, Grantsville, MD 21536",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/2462660671210108/",
+      "phone": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "11:00 AM & 4:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "hiking",
+        "first day hike"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-010"
+    },
+    {
+      "id": "evt-609",
+      "type": "dated",
+      "name": "9th Annual Cocoa Crawl — Frostburg",
+      "description": "The 9th Annual Cocoa Crawl in Frostburg.",
+      "category": "Other",
+      "location": "Frostburg, MD",
+      "address": null,
+      "town": "Frostburg",
+      "website": "https://www.facebook.com/events/1201791256068060/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "11:00 AM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "cocoa crawl",
+        "frostburg"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-610",
+      "type": "dated",
+      "name": "Community XC Skiing — Herrington Manor State Park",
+      "description": "Community cross-country skiing at Herrington Manor State Park.",
+      "category": "Sports & Fitness",
+      "location": "Herrington Manor State Park, 222 Herrington Manor Lane, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1203027522170052/",
+      "phone": null,
+      "lat": 39.4537994,
+      "lng": -79.4481708,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-17",
+          "time": "12:00 PM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "cross-country skiing",
+        "winter"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-oak08"
+    },
+    {
+      "id": "evt-611",
+      "type": "dated",
+      "name": "Team Bingo — Mountain State Brewing Co. in Deep Creek Lake",
+      "description": "Team Bingo at Mountain State Brewing Co. in Deep Creek Lake, Sunday, December 27, 2026, 1:00 PM. End time and price not stated.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Mountain State Brewing Co. in Deep Creek Lake — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\nSource: Deep Creek Times Dec 27, 2026 listing",
+      "category": "Food & Drink",
+      "location": "Mountain State Brewing Co. in Deep Creek Lake, 6690 Sang Run Road, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "",
+      "phone": null,
+      "lat": 39.5644479,
+      "lng": -79.3813426,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "time": "13:00",
+          "notes": "Website events sync Dec 22 (evt-561); no formal found; created group event teal/nobody/disclaimer+Source. Mountain State site Cloudflare-blocked in browser check; verified via Deep Creek Times listing. End/price not stated."
+        }
+      ],
+      "tags": [
+        "food & drink"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch03"
+    },
+    {
+      "id": "evt-612",
+      "type": "dated",
+      "name": "Team Trivia — Mountain State Brewing Co. in Deep Creek Lake",
+      "description": "Team Trivia at Mountain State Brewing Co. in Deep Creek Lake, Thursday, December 31, 2026, 6:30 PM. End time and price not stated.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Mountain State Brewing Co. in Deep Creek Lake — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\nSource: Deep Creek Times Dec 31, 2026 listing",
+      "category": "Food & Drink",
+      "location": "Mountain State Brewing Co. in Deep Creek Lake, 6690 Sang Run Road, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "",
+      "phone": null,
+      "lat": 39.5644479,
+      "lng": -79.3813426,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "18:30",
+          "notes": "Website events sync Dec 22 (evt-566 originally read as Team Bingo; corrected Dec 22 browser check: Dec 31 is Team Trivia Thursdays 6:30 PM per Deep Creek Times/weekly pattern, not Bingo). No formal; created group event teal/nobody/disclaimer+Source. End/price not stated."
+        }
+      ],
+      "tags": [
+        "food & drink"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch03"
+    },
+    {
+      "id": "evt-613",
+      "type": "dated",
+      "name": "Mah-Jongg — Friendsville Library",
+      "description": "Mah-Jongg at Ruth Enlow Library – Friendsville, Tuesday, December 29, 2026, 1:30–4:00 PM. Weekly Tuesdays; newcomers taught. First-timers contact 301-746-5663.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Ruth Enlow Library – Friendsville — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\nSource: https://relib.librarymarket.com/event/mah-jongg-9129",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Friendsville, 315 Chestnut St, Friendsville, MD 21531",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://relib.librarymarket.com/event/mah-jongg-9129",
+      "phone": null,
+      "lat": 39.6623161,
+      "lng": -79.4050188,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "time": "13:30",
+          "notes": "Website events sync Dec 22 (evt-565); no formal; created group event teal/nobody/disclaimer+Source. Price/registration not stated."
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-fri03"
+    },
+    {
+      "id": "evt-614",
+      "type": "dated",
+      "name": "Fireside Chats with Ina Hicks — Part 1: The Beginning - John Friend & the Shawnee Indians",
+      "description": "Fireside Chats with local historian/genealogist Ina Hicks — Friendsville–The Beginning: The Friend Family and the Shawnee. Saturday, 2027-01-09, 11:00 AM–1:00 PM at Ruth Enlow Library – Friendsville, 315 Chestnut St, Friendsville, MD 21531. Q&A and light refreshments. No price or registration requirement stated. Library page: https://relib.librarymarket.com/event/fireside-chats-local-historian-ina-hicks-part-1-9068\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by the Ruth Enlow Library of Garrett County — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\nSource: https://facebook.com/100064881308884/posts/pfbid02edN2zMiH4yFoBGvjnxjUcJDz7tebzx97eCCe8vmU7CUSx8jQr6r1b2gbHRbULXsHl/",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Friendsville, 315 Chestnut St",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://relib.librarymarket.com/event/fireside-chats-local-historian-ina-hicks-part-1-9068",
+      "phone": null,
+      "lat": 39.6623161,
+      "lng": -79.4050188,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "11:00 AM – 1:00 PM",
+          "notes": "Group event https://www.facebook.com/events/1587295540090511/"
+        }
+      ],
+      "tags": [
+        "library",
+        "history",
+        "fireside-chats"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-fri03"
+    },
+    {
+      "id": "evt-615",
+      "type": "dated",
+      "name": "Fireside Chats with Ina Hicks — Part 2: Community Grows",
+      "description": "Fireside Chats with local historian/genealogist Ina Hicks — The Community Grows. Saturday, 2027-01-16, 11:00 AM–1:00 PM at Ruth Enlow Library – Friendsville, 315 Chestnut St, Friendsville, MD 21531. Q&A and light refreshments. No price or registration requirement stated. Library page: https://relib.librarymarket.com/event/fireside-chats-local-historian-ina-hicks-part-2-9069\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by the Ruth Enlow Library of Garrett County — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\nSource: https://facebook.com/100064881308884/posts/pfbid02edN2zMiH4yFoBGvjnxjUcJDz7tebzx97eCCe8vmU7CUSx8jQr6r1b2gbHRbULXsHl/",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Friendsville, 315 Chestnut St",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://relib.librarymarket.com/event/fireside-chats-local-historian-ina-hicks-part-2-9069",
+      "phone": null,
+      "lat": 39.6623161,
+      "lng": -79.4050188,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-16",
+          "time": "11:00 AM – 1:00 PM",
+          "notes": "Group event https://www.facebook.com/events/1307352858280568/"
+        }
+      ],
+      "tags": [
+        "library",
+        "history",
+        "fireside-chats"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-fri03"
+    },
+    {
+      "id": "evt-616",
+      "type": "dated",
+      "name": "Fireside Chats with Ina Hicks — Part 3: Industry",
+      "description": "Fireside Chats with local historian/genealogist Ina Hicks — Industry Comes to Friendsville. Saturday, 2027-01-23, 11:00 AM–1:00 PM at Ruth Enlow Library – Friendsville, 315 Chestnut St, Friendsville, MD 21531. Q&A and light refreshments. No price or registration requirement stated. Library page: https://relib.librarymarket.com/event/fireside-chats-local-historian-ina-hicks-part-3-9070\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by the Ruth Enlow Library of Garrett County — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\nSource: https://facebook.com/100064881308884/posts/pfbid02edN2zMiH4yFoBGvjnxjUcJDz7tebzx97eCCe8vmU7CUSx8jQr6r1b2gbHRbULXsHl/",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Friendsville, 315 Chestnut St",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://relib.librarymarket.com/event/fireside-chats-local-historian-ina-hicks-part-3-9070",
+      "phone": null,
+      "lat": 39.6623161,
+      "lng": -79.4050188,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-23",
+          "time": "11:00 AM – 1:00 PM",
+          "notes": "Group event https://www.facebook.com/events/1177431505007678/"
+        }
+      ],
+      "tags": [
+        "library",
+        "history",
+        "fireside-chats"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-fri03"
+    },
+    {
+      "id": "evt-617",
+      "type": "dated",
+      "name": "Fireside Chats with Ina Hicks — Part 4: WWII to Today",
+      "description": "Fireside Chats with local historian/genealogist Ina Hicks — Impact of World War II and Friendsville Today. Saturday, 2027-01-30, 11:00 AM–1:00 PM at Ruth Enlow Library – Friendsville, 315 Chestnut St, Friendsville, MD 21531. Q&A and light refreshments. No price or registration requirement stated. Library page: https://relib.librarymarket.com/event/fireside-chats-local-historian-ina-hicks-part-4-9071\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by the Ruth Enlow Library of Garrett County — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\nSource: https://facebook.com/100064881308884/posts/pfbid02edN2zMiH4yFoBGvjnxjUcJDz7tebzx97eCCe8vmU7CUSx8jQr6r1b2gbHRbULXsHl/",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Friendsville, 315 Chestnut St",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://relib.librarymarket.com/event/fireside-chats-local-historian-ina-hicks-part-4-9071",
+      "phone": null,
+      "lat": 39.6623161,
+      "lng": -79.4050188,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-30",
+          "time": "11:00 AM – 1:00 PM",
+          "notes": "Group event https://www.facebook.com/events/2513606342724112/"
+        }
+      ],
+      "tags": [
+        "library",
+        "history",
+        "fireside-chats"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-fri03"
     }
   ]
 }
