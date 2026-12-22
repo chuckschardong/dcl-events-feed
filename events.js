@@ -18488,41 +18488,6 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-558",
-      "type": "dated",
-      "name": "Yarn Tales at George's Creek Library",
-      "description": "Yarn Tales craft and storytelling gathering at George's Creek Library in Lonaconing.",
-      "category": "Arts & Theater",
-      "location": "George's Creek Library, Lonaconing, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": null,
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-22",
-          "time": "5:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "yarn",
-        "crafts",
-        "library",
-        "Lonaconing"
-      ],
-      "seasons": [],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-559",
       "type": "dated",
       "name": "GGBA Meeting at Penn Alps",
