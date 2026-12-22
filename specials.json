@@ -104,6 +104,33 @@
       "lastVerified": "2026-12-22"
     },
     {
+      "id": "spc-b12e675e42",
+      "listingId": "din-oak18",
+      "venue": "3rd Street Diner",
+      "title": "Dinner Special — Tue Dec 22",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-22",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Cranberry-Orange Glazed Chicken with wild rice pilaf and roasted carrots, 4:00–8:00 PM",
+          "time": "4:00–8:00 PM",
+          "price": null,
+          "notes": "Tonight's dinner special, Dec 22, 4:00–8:00 PM. No price stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid02zwXEgjnxKXaZWieZSknwrkMtLmiHc9pV9nW4MhtP2hYWn8pPNVbXE4pWjMhDdTSkl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
       "id": "spc-ab84920414",
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
@@ -608,6 +635,92 @@
       "lastVerified": "2026-12-22"
     },
     {
+      "id": "spc-7fef2c704f",
+      "listingId": "din-fri04",
+      "venue": "Friendsville Public House",
+      "title": "Christmas Week Specials Dec 23-27",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Grilled Chicken Salad",
+          "time": null,
+          "price": null,
+          "notes": "Christmas Week special per venue post Tue Dec 22, 2026 11:07 AM ET. No price or serving times stated."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Burger & Fries",
+          "time": null,
+          "price": null,
+          "notes": "Christmas Week special per venue post Tue Dec 22, 2026 11:07 AM ET. No price or serving times stated. Venue closed Christmas Eve and Christmas Day, back open Saturday with full menu."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Spaghetti & Meatballs",
+          "time": null,
+          "price": null,
+          "notes": "Christmas Week special per venue post Tue Dec 22, 2026 11:07 AM ET. No price or serving times stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse/posts/pfbid0m2hi7G9BiabeXDrFfYyaQzipjuMNGDueRJXTMrqEF5g6MFFX3gkyBnS3rHMD92ul",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "spc-6446d107c3",
+      "listingId": "din-fri04",
+      "venue": "Friendsville Public House",
+      "title": "Christmas Week Specials Dec 23-26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "The Whipped Sweet Burger",
+          "time": null,
+          "price": null,
+          "notes": "Burger Wednesday: juicy burger patty, pickled jalapeños, fresh lettuce, sweet cream cheese, garlic mayo. No price or serving times stated."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Country Fried Chicken — Christmas Eve, open until 4 PM",
+          "time": null,
+          "price": null,
+          "notes": "Country fried chicken with mashed potatoes and white gravy. Open Christmas Eve until 4 PM; no Wing Thursday this week. No price or opening time stated."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Chicken Chesapeake",
+          "time": null,
+          "price": null,
+          "notes": "Chicken Chesapeake with baby potatoes and asparagus; back open Saturday. No price or serving times stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse/posts/pfbid0m2hi7G9BiabeXDrFfYyaQzipjuMNGDueRJXTMrqEF5g6MFFX3gkyBnS3rHMD92ul",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
       "id": "spc-26d541f3c4",
       "listingId": "din-fri01",
       "venue": "Harvest House",
@@ -657,6 +770,73 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "spc-944015f365",
+      "listingId": "din-fmd01",
+      "venue": "Hen House Restaurant",
+      "title": "Holiday Hours Dec 24–Jan 3",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2027-01-03",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open noon–9 PM",
+          "time": null,
+          "price": null,
+          "notes": "Holiday hours."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Open noon–7 PM",
+          "time": null,
+          "price": null,
+          "notes": "Holiday hours."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Open 5–9 PM — New Year's Eve",
+          "time": "5–9 PM",
+          "price": null,
+          "notes": "New Year's Eve open 5–9 PM; venue teased very special New Year's Eve/Day specials, details not stated."
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Open 5–9 PM — New Year's Day",
+          "time": "5–9 PM",
+          "price": null,
+          "notes": "New Year's Day open 5–9 PM; venue teased very special New Year's Eve/Day specials, details not stated."
+        },
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Open noon–9 PM",
+          "time": null,
+          "price": null,
+          "notes": "Holiday hours."
+        },
+        {
+          "day": "sun",
+          "date": "2027-01-03",
+          "title": "Open noon–7 PM",
+          "time": null,
+          "price": null,
+          "notes": "Holiday hours."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0rtRxTv3wGmuM9nFMJkyzcngRXtvDPj88tCbs5qdtJo42YPrNvm46wzULWDxGPoPxl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-9ca8ec3231",
@@ -843,6 +1023,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-5a23000295",
+      "listingId": "din-mch03",
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "title": "Wing Night + Holiday Closures Dec 22–25",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-25",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Wing Night — open 5–9 PM",
+          "time": "5–9 PM",
+          "price": null,
+          "notes": "Wing Night tonight, open 5–9 PM. No price/deal stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02TYE1er5Vu3SXPSw5udz4kQmQAq2Hs41u1JYF85pLu4qJpVgBCF6fnoKokw9VWZTEl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-4572ce8a5c",
@@ -1101,6 +1308,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-5fc792f1a9",
+      "listingId": "din-mch04",
+      "venue": "Pine Lodge Steakhouse",
+      "title": "Festive Featured Cocktails — Tue Dec 22",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-22",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Mrs. Claus Margarita; Peppermint Bark Martini",
+          "time": null,
+          "price": null,
+          "notes": "Festive Featured Cocktails tonight Tue Dec 22 per venue post 1:16 PM ET (shared in Garrett County What's Happening). No price or times stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1/posts/pfbid0gpvQ94W6znn6KemyHpufGB4ZPFGJTphNW6eRHCNSYc8Z5SEBW94u8Ag1jJCLvRrXl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-e77f76f988",
@@ -1910,6 +2144,12 @@
         "why": "Christmas Day"
       }
     ],
+    "din-fri04": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
     "din-fri01": [
       {
         "date": "2026-12-24",
@@ -1920,7 +2160,31 @@
         "why": "Christmas Day"
       }
     ],
+    "din-fmd01": [
+      {
+        "date": "2026-12-24",
+        "why": "Christmas Eve"
+      },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
     "din-mul02": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-mch03": [
+      {
+        "date": "2026-12-23",
+        "why": "private party"
+      },
+      {
+        "date": "2026-12-24",
+        "why": "Christmas Eve"
+      },
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
