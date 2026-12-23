@@ -5,7 +5,7 @@
  *       nights: [{ date, score, label, emoji, text, best: {from, to}, dark: {from, to}, moon: {pct, phase, rise, set} }],
  *       aurora: null | { kp, when, text },
  *       events: [{ id, date, time, title, kind: 'natural'|'man-made', icon, text, link }],   // next 60 days
- *       passes: [{ sat, start, end, maxEl, from, to, bright }]                               // next 4 nights
+ *       passes: [{ sat, start, end, maxEl, from, to, bright, path, train }]                  // next 4 nights: ISS, Tiangong, new Starlink trains
  *   }>
  *   NightSky.css()                 → inject the shared styles once (classes start with ns-)
  *   NightSky.tonightHTML(data)     → "Tonight's sky" card
@@ -219,35 +219,83 @@
   }
   var COMPASS = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'];
   function compass(deg) { return COMPASS[Math.round(((deg % 360) + 360) % 360 / 22.5) % 16]; }
+  // ── new Starlink launches ──
+  // CelesTrak publishes one orbit file per launch (from SpaceX). A launch looks like a "train" only for its first days,
+  // so older ones are left out. Satellites launched since July 2026 have 6-digit numbers, which don't fit the old TLE
+  // format, so the file is read as CSV and rebuilt as a TLE with a placeholder number.
+  var CT = 'https://celestrak.org/NORAD/elements/supplemental/', TRAIN_DAYS = 3;
+  function expo(x) { x = +x || 0; if (!x) return ' 00000+0'; var e = Math.floor(Math.log(Math.abs(x)) / Math.LN10) + 1, m = Math.round(Math.abs(x) / Math.pow(10, e) * 1e5); if (m >= 1e5) { m = 1e4; e++; } return (x < 0 ? '-' : ' ') + ('0000' + m).slice(-5) + (e < 0 ? '-' : '+') + Math.abs(e); }
+  function toTLE(r) {
+    var ep = new Date(r.EPOCH.slice(0, 23) + 'Z'), y = ep.getUTCFullYear(), doy = (ep - Date.UTC(y, 0, 1)) / dayMs + 1, nd = +r.MEAN_MOTION_DOT || 0;
+    function f(x, w, d) { return ('            ' + (+x).toFixed(d)).slice(-w); }
+    function z(x, w, d) { return ('000000000000' + (+x).toFixed(d)).slice(-w); }
+    return [('1 99999U 26001A   ' + ('0' + y % 100).slice(-2) + z(doy, 12, 8) + ' ' + (nd < 0 ? '-' : ' ') + Math.abs(nd).toFixed(8).slice(1) + ' ' + expo(r.MEAN_MOTION_DDOT) + ' ' + expo(r.BSTAR) + ' 0  9990'),
+      '2 99999 ' + f(r.INCLINATION, 8, 4) + ' ' + f(r.RA_OF_ASC_NODE, 8, 4) + ' ' + (+r.ECCENTRICITY).toFixed(7).slice(2) + ' ' + f(r.ARG_OF_PERICENTER, 8, 4) + ' ' + f(r.MEAN_ANOMALY, 8, 4) + ' ' + f(r.MEAN_MOTION, 11, 8) + '    10'];
+  }
+  function text(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }); }
+  function trains() {
+    return cache('dcl-sky-trains-1', 6, function () {
+      return text(CT).then(function (h) {
+        var files = [], m, re = /FILE=(starlink-g\d+-\d+)&(?:amp;)?FORMAT=csv/gi;   // skips backup launch times (…b1, b2)
+        while ((m = re.exec(h))) if (files.indexOf(m[1]) < 0) files.push(m[1]);
+        return Promise.all(files.slice(0, 5).map(function (f) {
+          return text(CT + 'sup-gp.php?FILE=' + f + '&FORMAT=csv').then(function (t) {
+            var L = t.trim().split(/\r?\n/).map(function (x) { return x.split(','); }), rows = L.slice(1).map(function (v) { var o = {}; L[0].forEach(function (k, i) { o[k] = v[i]; }); return o; });
+            var r = rows.filter(function (x) { return /SINGLE/.test(x.OBJECT_NAME); })[0] || rows[0]; if (!r || !r.EPOCH) return null;
+            var name = f.replace('starlink-g', 'G');
+            return { group: name, epoch: Date.parse(r.EPOCH.slice(0, 23) + 'Z'), planned: new RegExp('Starlink\\s+' + name + '\\s+Pre-Launch', 'i').test(h.replace(/<[^>]*>/g, ' ')), tle: toTLE(r) };
+          }).catch(function () { return null; });
+        }));
+      }).then(function (a) { return a.filter(Boolean); });
+    });
+  }
+
+  // Each pass: { sat, short, start, end, maxEl, from, to, minutes, bright, path: [[ms, azimuth, height, sunlit 0/1], …] }
+  // plus train: true, group, planned for Starlink. start/end = the part you can see (dark sky, sunlit, above 10°);
+  // path = the whole arc from horizon to horizon, for the planetarium.
   function passes(lat, lng, nights) {
     return loadSatLib().then(function (S) {
-      return Promise.all(SATS.map(function (sat) { return tle(sat.id).then(function (l) { return { sat: sat, rec: S.twoline2satrec(l[0], l[1]) }; }).catch(function () { return null; }); }))
-        .then(function (recs) {
-          var gd = { latitude: lat * rad, longitude: lng * rad, height: 0.75 }, out = [];
-          var start = Date.now(), end = start + nights * dayMs, step = 20e3, Re = 6371;
-          recs.filter(Boolean).forEach(function (o) {
-            var cur = null;
-            for (var t = start; t < end; t += step) {
-              var date = new Date(t), pv = S.propagate(o.rec, date); if (!pv || !pv.position) continue;
-              var gmst = S.gstime(date), look = S.ecfToLookAngles(gd, S.eciToEcf(pv.position, gmst)), el = look.elevation / rad;
-              var visible = false;
-              if (el > 10 && sunAlt(date, lat, lng) < -6) {
-                var sc = sunCoords(toDays(date)), sx = cos(sc.dec) * cos(sc.ra), sy = cos(sc.dec) * sin(sc.ra), sz = sin(sc.dec);
-                var p = pv.position, dot = p.x * sx + p.y * sy + p.z * sz;
-                var perp = Math.sqrt(Math.pow(p.x - dot * sx, 2) + Math.pow(p.y - dot * sy, 2) + Math.pow(p.z - dot * sz, 2));
-                visible = dot > 0 || perp > Re;   // sunlit (not in Earth's shadow)
-              }
-              if (visible) {
-                if (!cur) cur = { sat: o.sat.name, short: o.sat.short, start: date, maxEl: el, from: compass(look.azimuth / rad), to: '', bright: o.sat.bright };
-                if (el > cur.maxEl) cur.maxEl = el;
-                cur.end = date; cur.to = compass(look.azimuth / rad);
-              } else if (cur) { if (cur.end - cur.start >= 60e3) out.push(cur); cur = null; }
-            }
-            if (cur && cur.end - cur.start >= 60e3) out.push(cur);
-          });
-          return out.map(function (p) { p.maxEl = Math.round(p.maxEl); p.minutes = Math.max(1, Math.round((p.end - p.start) / 60e3)); return p; })
-            .sort(function (a, b) { return a.start - b.start; });
+      var fixed = SATS.map(function (sat) { return tle(sat.id).then(function (l) { return { sat: sat, rec: S.twoline2satrec(l[0], l[1]) }; }).catch(function () { return null; }); });
+      var tr = trains().then(function (a) {
+        return a.map(function (t) { return { sat: { name: 'Starlink train', short: 'Starlink', bright: false }, rec: S.twoline2satrec(t.tle[0], t.tle[1]), train: t, from: t.epoch + 30 * 6e4, to: t.epoch + TRAIN_DAYS * dayMs }; });
+      }).catch(function () { return []; });
+      return Promise.all(fixed.concat(tr)).then(function (r) {
+        var recs = [].concat.apply([], r).filter(Boolean), gd = { latitude: lat * rad, longitude: lng * rad, height: 0.75 }, out = [];
+        var now = Date.now(), last = now + nights * dayMs, step = 20e3, Re = 6371;
+        function look(rec, t) {
+          var date = new Date(t), pv = S.propagate(rec, date); if (!pv || !pv.position) return null;
+          var a = S.ecfToLookAngles(gd, S.eciToEcf(pv.position, S.gstime(date)));
+          return { t: t, az: (a.azimuth / rad + 360) % 360, el: a.elevation / rad, p: pv.position };
+        }
+        function sunlit(l) {
+          var sc = sunCoords(toDays(new Date(l.t))), sx = cos(sc.dec) * cos(sc.ra), sy = cos(sc.dec) * sin(sc.ra), sz = sin(sc.dec), p = l.p, dot = p.x * sx + p.y * sy + p.z * sz;
+          return dot > 0 || Math.sqrt(Math.pow(p.x - dot * sx, 2) + Math.pow(p.y - dot * sy, 2) + Math.pow(p.z - dot * sz, 2)) > Re;   // not in Earth's shadow
+        }
+        function arc(rec, mid) {
+          var a = [], l, t; function pt(l) { return [l.t, Math.round(l.az * 100) / 100, Math.round(l.el * 100) / 100, sunlit(l) ? 1 : 0]; }
+          for (t = mid; (l = look(rec, t)) && l.el > 0 && mid - t < 9e5; t -= 1e4) a.unshift(pt(l));
+          for (t = mid + 1e4; (l = look(rec, t)) && l.el > 0 && t - mid < 9e5; t += 1e4) a.push(pt(l));
+          return a;
+        }
+        recs.forEach(function (o) {
+          var cur = null;
+          function done() {
+            if (cur && cur.end - cur.start >= 60e3 && (!o.train || cur.maxEl >= 20)) { cur.path = arc(o.rec, cur.start.valueOf()); out.push(cur); }
+            cur = null;
+          }
+          for (var t = Math.max(now, o.from || 0); t < Math.min(last, o.to || last); t += step) {
+            var l = look(o.rec, t); if (!l) continue;
+            if (l.el > 10 && sunAlt(new Date(t), lat, lng) < -6 && sunlit(l)) {
+              if (!cur) { cur = { sat: o.sat.name, short: o.sat.short, start: new Date(t), maxEl: l.el, from: compass(l.az), to: '', bright: o.sat.bright }; if (o.train) { cur.train = true; cur.group = o.train.group; cur.planned = o.train.planned; } }
+              if (l.el > cur.maxEl) cur.maxEl = l.el;
+              cur.end = new Date(t); cur.to = compass(l.az);
+            } else done();
+          }
+          done();
         });
+        return out.map(function (p) { p.maxEl = Math.round(p.maxEl); p.minutes = Math.max(1, Math.round((p.end - p.start) / 60e3)); return p; })
+          .sort(function (a, b) { return a.start - b.start; });
+      });
     });
   }
 
@@ -346,7 +394,7 @@
       + (n.showers && n.showers.length ? '<div class="ns-alert" style="background:#3b2a63;border-color:#b89cff">🌠 ' + n.showers.map(function (s) {
           return s.name + ' meteor shower ' + (s.daysToPeak === 0 ? '<b>peaks tonight</b>' : Math.abs(s.daysToPeak) === 1 ? (s.daysToPeak > 0 ? 'peaks <b>tomorrow night</b>' : 'peaked last night — still good tonight') : s.daysToPeak > 0 ? 'is active — peak in ' + s.daysToPeak + ' nights (' + niceDate(s.peak) + ')' : 'is winding down (peaked ' + niceDate(s.peak) + ')');
         }).join(' · ') + (n.showers.some(function (s) { return Math.abs(s.daysToPeak) <= 1; }) ? '. Best after the moon sets, away from lights.' : '. Expect a few meteors an hour until the peak.') + '</div>' : '')
-      + (pass ? '<div class="ns-alert" style="background:#22406b;border-color:#8fb6ff">🛰 ' + esc(pass.short) + ' flies over ' + (etISO(pass.start) === n.date ? 'tonight' : 'soon') + ' at ' + etTime(pass.start) + ' — look ' + pass.from + ', it crosses to the ' + pass.to + ' (about ' + pass.minutes + ' min, ' + pass.maxEl + '° high' + (pass.bright ? ', very bright' : '') + ').</div>' : '')
+      + (pass ? '<div class="ns-alert" style="background:#22406b;border-color:#8fb6ff">🛰 ' + (pass.train ? 'A Starlink train' : esc(pass.short)) + ' flies over ' + (etISO(pass.start) === n.date ? 'tonight' : 'soon') + ' at ' + etTime(pass.start) + ' — look ' + pass.from + ', it crosses to the ' + pass.to + ' (about ' + pass.minutes + ' min, ' + pass.maxEl + '° high' + (pass.bright ? ', very bright' : '') + ').</div>' : '')
       + (data.aurora ? '<div class="ns-alert">🟢 ' + esc(data.aurora.text) + '</div>' : '')
       + '</div>';
   }
@@ -373,7 +421,8 @@
   function passesAsEvents(data) {
     return (data.passes || []).map(function (p) {
       return { id: 'sky-pass-' + p.short + '-' + p.start.valueOf(), date: etISO(p.start), time: etTime(p.start), kind: 'man-made', icon: '🛰',
-        title: p.sat + ' flyover', text: 'Look ' + p.from + ' at ' + etTime(p.start) + '; it glides to the ' + p.to + ' in about ' + p.minutes + ' min, up to ' + p.maxEl + '° high. Looks like a bright, steady star moving fast — no blinking lights.' };
+        title: p.sat + ' flyover', text: 'Look ' + p.from + ' at ' + etTime(p.start) + '; it glides to the ' + p.to + ' in about ' + p.minutes + ' min, up to ' + p.maxEl + '° high. '
+          + (p.train ? 'A line of small lights from a new launch' + (p.planned ? ', if it goes up on schedule' : '') + '. The time can be off by a few minutes, so start looking early.' : 'Looks like a bright, steady star moving fast — no blinking lights.') };
     });
   }
   // sky events in the site's event format, so the Events calendar and .ics downloads can use them

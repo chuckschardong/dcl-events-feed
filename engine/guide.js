@@ -1106,7 +1106,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }, true);
   function renderSky(){
     var box = $('twSky'); if (!box || !SKY) return;
-    var items = NightSky.passesAsEvents(SKY).filter(function(p){ return /^International/.test(p.title); }).slice(0, 3).concat(SKY.events)
+    var items = NightSky.passesAsEvents(SKY).filter(function(p){ return /^(International|Starlink)/.test(p.title); }).slice(0, 3).concat(SKY.events)
       .sort(function(a, b){ return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).slice(0, 6);
     box.innerHTML = NightSky.tonightHTML(SKY) + NightSky.nightsHTML(SKY)
       + (gsPremier() ? '<button type="button" class="gs-btn gs-skygo" data-gs-sky>' + gi('sparkles', 18) + 'Open the planetarium ↗</button>' : '')
