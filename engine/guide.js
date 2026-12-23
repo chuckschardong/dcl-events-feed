@@ -1210,8 +1210,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   /* ---------- LAKE & RIVER (ROADMAP A52) ----------
      Live lake level + water temperature (USGS gauge) and the next Upper Yough whitewater release, in the
      "This week at the lake" forecast card under the road / slopes notes. js/lake.js from the free feed. Fails quietly. */
-  /* GD48 (Chuck, Dec 23): the same card also opens the guide's own lake section, with wind in the boating months. December to
-     March an ice warning shows on every plan: in the lake section, or in Help when a guide has no lake section. The Hub gets one line. */
+  /* GD48 (Chuck, Dec 23): the same card also opens the guide's own lake section, with wind in the boating months. Once the water
+     nears freezing (js/lake.js season()) an ice warning shows on every plan: in the lake section, or in Help when a guide has no lake section. The Hub gets one line. */
   function loadLake(){
     var ok2 = function(){ LAKE.js = true; gsLakeDraw(); gsData(); };
     if (window.DCLLake) ok2(); else loadSiteJs('lake.js', function(ok){ if (ok && window.DCLLake) ok2(); });
@@ -1227,9 +1227,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsLakeDraw(){
     var K = window.DCLLake; if (!LAKE.js || !K || !K.iceHTML) return;
     var x = gsLakeInfo(), live = gsAvail('thisweek');
-    if (live && !LAKE.asked) { LAKE.asked = true; K.load().then(function(s){ LAKE.data = s; gsData(); }); }   // readings only where the plan shows them
+    if ((live || gsLakeNow().getMonth() > 9) && !LAKE.asked) { LAKE.asked = true; K.load().then(function(s){ LAKE.data = s; gsData(); }); }   // readings show only on Live and Premier; in November and December every plan needs them to know when to warn
     var now = gsLakeNow(), o = { cams: true, wind: x.wind, now: now, example: x.example };
-    var html = live && (LAKE.data || x.example) ? K.card(x.lake, x.ww, o) : '', ice = K.season(now) === 'ice' ? K.iceHTML() : '';
+    var html = live && (LAKE.data || x.example) ? K.card(x.lake, x.ww, o) : '', ice = K.season(now, x.lake) === 'ice' ? K.iceHTML() : '';
     var tw = $('twLake'), after = $('twSlopes') || $('twRoad');
     if (!tw && after) { tw = document.createElement('div'); tw.id = 'twLake'; after.parentNode.insertBefore(tw, after.nextSibling); }
     gsLakePut(tw, html);
@@ -1244,7 +1244,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsLakePut(el, html){ if (el && el._h !== html) { el._h = html; el.innerHTML = html; } }   // redraw only what changed, so webcams don't reload
   function gsLakeLine(){
     var K = window.DCLLake; if (!LAKE.js || !K || !K.line) return '';
-    var ice = K.season(gsLakeNow()) === 'ice', x = gsLakeInfo(); if (!ice && !gsAvail('thisweek')) return '';
+    var x = gsLakeInfo(), ice = K.season(gsLakeNow(), x.lake) === 'ice'; if (!ice && !gsAvail('thisweek')) return '';
     var t = K.line({ lake: x.lake, wind: x.wind, now: gsLakeNow() }); if (!t) return '';
     var to = ice || gsAvail('lake') ? gsLakeSpot() : 'thisweek';
     return '<a class="gs-warn' + (ice ? '' : ' gs-slopes') + '" href="#' + to + '" data-gs-link>' + gi(ice ? 'triangle-alert' : 'waves', 16) + '<span>' + gsEsc((x.example && !ice ? 'Example. ' : '') + t) + ' ›</span></a>';

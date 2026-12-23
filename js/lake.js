@@ -8,7 +8,8 @@
  *
  *   DCLLake.load()                → Promise<{ lake, ww }>   (each part null if it couldn't be loaded)
  *   DCLLake.card(lake, ww, opts)  → compact card HTML (guides, Weather page); opts.cams adds the lake webcams
- *   DCLLake.season(now)           → 'ice' (December–March) or 'water'
+ *   DCLLake.season(now, lake)     → 'ice' or 'water'. Ice: January–March always; November and December once the gauge has read
+ *                                   35°F or colder in the past week (Chuck, Dec 23)
  *   DCLLake.iceHTML()             → ice safety card, Maryland DNR's advice (nobody measures the ice, so no reading is ever shown)
  *   DCLLake.line({ lake, wind, now }) → one plain-text line for the season (guide Hub, website home page)
  *   DCLLake.camsHTML()            → the two lake webcams (still + live player), ROADMAP A59
@@ -47,11 +48,12 @@
       }
       return [];
     }
-    return Promise.all([getJSON(base + '&parameterCd=00062,00010'), getJSON(base + '&parameterCd=00062&period=P8D').catch(function () { return null; })]).then(function (res) {
-      var lv = series(res[0], '00062'), tp = series(res[0], '00010'), wk = series(res[1], '00062');
+    return Promise.all([getJSON(base + '&parameterCd=00062,00010'), getJSON(base + '&parameterCd=00062,00010&period=P8D').catch(function () { return null; })]).then(function (res) {
+      var lv = series(res[0], '00062'), tp = series(res[0], '00010'), wk = series(res[1], '00062'), tw = series(res[1], '00010').map(function (v) { return +v.value; }).filter(function (c) { return c > -2 && c < 40; });
       var out = {};
       if (lv.length) { var l = lv[lv.length - 1]; out.levelFt = +l.value; out.levelTime = l.dateTime; }
       if (tp.length) { var t = tp[tp.length - 1], c = +t.value; if (c > -2 && c < 40) { out.tempF = Math.round(c * 9 / 5 + 32); out.tempTime = t.dateTime; } }
+      if (tw.length) out.minF = Math.round(Math.min.apply(null, tw) * 9 / 5 + 32);
       if (wk.length > 1 && out.levelFt != null) out.change7d = out.levelFt - +wk[0].value;
       return out.levelFt != null || out.tempF != null ? out : null;
     }).catch(function () { return null; });
@@ -119,7 +121,12 @@
   // Sources: Maryland DNR, "Marylanders should practice ice safety awareness" (Jan 23, 2026) and its Deep Creek Lake ice
   // guide. DNR does not measure ice thickness, so never add a reading or say the ice is safe. Phones: DNR's park page.
   var DNR_ICE = 'https://news.maryland.gov/dnr/2026/01/23/marylanders-should-practice-ice-safety-awareness-as-temperatures-drop/';
-  function season(now) { var m = (now || new Date()).getMonth(); return m === 11 || m < 3 ? 'ice' : 'water'; }
+  // The coldest reading of the week counts, so one mild afternoon doesn't take the warning down. No gauge: it starts January 1.
+  var ICE_F = 35;
+  function season(now, lake) {
+    var m = (now || new Date()).getMonth(), t = lake ? Math.min.apply(null, [lake.tempF, lake.minF].filter(function (x) { return x != null; }).concat([999])) : 999;
+    return m < 3 || (m > 9 && t <= ICE_F) ? 'ice' : 'water';
+  }
   function iceHTML() {
     addStyles();
     return '<div class="lk-card lk-ice"><div class="lk-h">❄️ Before you step on the ice</div>'
@@ -135,9 +142,9 @@
   function tempWord(t) { return t < 50 ? 'dangerously cold if you fall in' : t < 60 ? 'too cold to swim comfortably' : t < 70 ? 'brisk' : 'good for swimming'; }
   function line(o) {
     o = o || {};
-    if (season(o.now) === 'ice') return 'Lake ice is never guaranteed safe. Read this first';
+    if (season(o.now, o.lake) === 'ice') return 'Lake ice is never guaranteed safe. Read this first';
     var p = [];
-    if (o.lake && o.lake.tempF != null) p.push('water ' + o.lake.tempF + '°F');
+    if (o.lake && o.lake.tempF != null) p.push('water ' + o.lake.tempF + '°F' + (o.lake.tempF < 50 ? ', dangerously cold' : ''));
     if (o.wind && o.wind.mph != null) p.push('wind ' + o.wind.mph + ' mph, ' + windWord(o.wind));
     return p.length ? 'On the lake: ' + p.join(' · ') : '';
   }
@@ -152,7 +159,7 @@
         + (ch != null && Math.abs(ch) >= 0.1 ? ' · ' + (ch > 0 ? '▲ up ' : '▼ down ') + Math.abs(ch).toFixed(1) + ' ft this week' : '') + '</small></div>');
     }
     if (lake && lake.tempF != null) rows.push('<div class="lk-stat"><span>Water</span><b>' + lake.tempF + '°F</b><small>' + tempWord(lake.tempF) + '</small></div>');
-    if (opts.wind && opts.wind.mph != null && season(opts.now) === 'water') rows.push('<div class="lk-stat"><span>Wind</span><b>' + opts.wind.mph + ' mph</b><small>' + (opts.wind.gust > opts.wind.mph ? 'gusts ' + opts.wind.gust + ' · ' : '') + windWord(opts.wind) + '</small></div>');
+    if (opts.wind && opts.wind.mph != null && season(opts.now, lake) === 'water') rows.push('<div class="lk-stat"><span>Wind</span><b>' + opts.wind.mph + ' mph</b><small>' + (opts.wind.gust > opts.wind.mph ? 'gusts ' + opts.wind.gust + ' · ' : '') + windWord(opts.wind) + '</small></div>');
     var rel = releaseLine(ww, opts.now);
     if (!rows.length && !rel && !opts.cams) return '';
     return '<div class="lk-card">'
