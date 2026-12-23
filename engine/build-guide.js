@@ -29,9 +29,9 @@
   var CODE_RE = /\b(door|lock\s?box|lockbox|gate|keypad|alarm|garage|entry|key)\s*(code|combo|combination)?\s*(is|:|#|-)?\s*\d{3,8}\b(?!\s*(?:feet|ft|yards|yds|miles|steps)\b)/i;
   // GD19: the fields a host can change in the Host corner. Same list as dcl_host.field_ok in tools/supabase/host_corner.sql
   var HOST_FIELDS = ['welcome.title', 'welcome.text', 'quick.checkout', 'quick.quiet', 'quick.trash', 'rules.items', 'rules.important', 'house.details', 'outdoors.lead', 'outdoors.items',
-    'community.lead', 'community.rules', 'lake.lead', 'winter.text', 'pets.rules', 'checkout.items', 'picks.lead', 'picks.items'];
+    'community.lead', 'community.rules', 'lake.lead', 'winter.text', 'pets.rules', 'checkout.items', 'picks.lead', 'picks.items', 'cams.items'];
   // …and the private ones: always encrypted with the house PIN before they leave the host's browser
-  var HOST_PRIVATE = ['quick.wifi', 'quick.wifiPassword', 'arrival.steps', 'arrival.wifiNotes', 'arrival.parking', 'arrival.trash', 'community.contactName', 'community.contactPhone', 'lake.directions', 'lake.details'];
+  var HOST_PRIVATE = ['quick.wifi', 'quick.wifiPassword', 'arrival.steps', 'arrival.wifiNotes', 'arrival.parking', 'arrival.trash', 'community.contactName', 'community.contactPhone', 'lake.directions', 'lake.details', 'cams.own'];
 
   // ── House PIN (GS7) ──
   var LOCK = null;   // during build(): the private HTML blocks, in page order (null = no PIN)
@@ -222,9 +222,9 @@
     },
     winter: function (d) {
       var w = d.winter || {};
-      return section('winter', 'Winter', 'Winter travel', '',
+      return section('winter', 'Roads & winter', 'Roads & winter travel', '',
         '<div class="card">\n      ' + (paras(w.text) || '<p>Mountain winters can change quickly. Snow-capable tires or four-wheel drive are strongly recommended from November through March, and some hill roads are steep.</p>\n      <p>Never park on the road: plows need it clear and cars left there can be towed.</p>')
-        + '\n      <p><a href="https://chart.maryland.gov/" target="_blank" rel="noopener">Check Maryland road conditions →</a></p>\n    </div>');
+        + '\n    </div>');   // live roads and cameras: engine/roads.js (GD37)
     },
     pets: function (d) {
       var p = d.pets || {}, items = lines(p.rules);
@@ -359,7 +359,7 @@
       var take = function (sec, keys) { var o = {}; keys.forEach(function (k) { if (pub[sec] && pub[sec][k] != null) { o[k] = pub[sec][k]; delete pub[sec][k]; } }); if (Object.keys(o).length) secret[sec] = o; };
       secret = {};
       take('quick', ['wifi', 'wifiPassword']); take('host', ['phone']); take('arrival', ['steps', 'wifiNotes', 'parking', 'trash']);
-      take('community', ['contactName', 'contactPhone']); take('lake', ['directions', 'details']);
+      take('community', ['contactName', 'contactPhone']); take('lake', ['directions', 'details']); take('cams', ['own']);
       if (d.address) secret.address = d.address;   // the street address can live inside the lock (Dec 16)
       if (d.location && d.location.lat != null) secret.location = d.location;   // and the exact map point
       pub.locked = true;

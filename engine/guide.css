@@ -1082,3 +1082,19 @@ main > section a.gs-pl,.hc-pv a{color:var(--accent);text-decoration:underline;te
 .hc-rl h3,.hc-pad h3{margin:0 0 4px}.hc-rn{margin:0 0 10px;font-size:18px}.hc-rnote{margin:0;font-size:14px;line-height:1.5;padding:10px 12px;border-radius:10px;background:rgba(217,164,65,.12)}
 .hc-r{border-top:1px solid var(--line);padding:12px 0}.hc-r label{display:flex;gap:12px;align-items:flex-start;cursor:pointer}.hc-r input{width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:var(--btn-bg)}
 .hc-r b{display:block;font-size:16px}.hc-r small{display:block;font-size:14px;line-height:1.45;color:var(--muted);margin-top:2px}.hc-r p{margin:4px 0 0 34px;font-size:13px;color:var(--muted)}.hc-r p a{color:inherit;display:inline-block;padding:4px 0}
+
+/* GD37 Alerts on every page */
+#gsAlert{margin:0 0 14px}
+#gsAlert button{display:flex;gap:10px;align-items:center;width:100%;min-height:48px;box-sizing:border-box;padding:10px 14px;border:1px solid #e3c27a;border-radius:12px;background:#fff3d6;color:#4a3200;font:500 15px/1.4 Inter,system-ui,sans-serif;text-align:left;cursor:pointer}
+#gsAlert button.big{background:#b42318;border-color:#b42318;color:#fff}#gsAlert svg{flex:none}#gsAlert span{flex:1}
+.al-dlg{max-width:520px}.al-dlg article{padding:0 0 12px;margin:0 0 12px;border-bottom:1px solid var(--line)}.al-dlg h3{display:flex;gap:8px;align-items:center;margin:0}.al-dlg .big h3{color:var(--warn)}
+.al-w{margin:4px 0 10px;font-weight:600;font-size:14px}.al-t{white-space:pre-line;font-size:14px;line-height:1.5;margin-top:8px}.al-dlg details{border:0;background:none;box-shadow:none;margin:0;padding:0}.al-dlg summary{cursor:pointer;padding:10px 0;font-weight:600}.al-n{font-size:13.5px;color:var(--muted)}
+/* GD37 Roads right now, GD38 webcams */
+.rd-now{border-left:5px solid #2e7d32}.rd-now.care{border-left-color:#c77700}.rd-now.bad{border-left-color:#b42318}.rd-now.none{border-left-color:var(--line)}
+.rd-v{font-size:18px;line-height:1.45;font-weight:600}.rd-s{margin:10px 0 0;color:var(--muted);font-size:14px}
+.rd-l,.rd-c{list-style:none;margin:0 0 10px;padding:0}.rd-l li{padding:8px 0;border-top:1px solid var(--line)}.rd-l li:first-child{border:0}.rd-l b,.rd-l span{display:block}.rd-l span b{display:inline}
+.rd-c li{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)}.rd-c li:first-child{border:0}.rd-c li>div:first-child{flex:1 1 170px}.rd-c b,.rd-c small{display:block}.rd-c a.gs-btn2{text-decoration:none;display:inline-flex;align-items:center}
+.rd-f{flex:1 0 100%}.rd-f iframe{display:block;width:100%;max-width:640px;aspect-ratio:4/3;border:0;border-radius:10px;background:#000}.rd-f img{display:block;width:100%;border-radius:10px}.rd-f small{margin-top:6px}
+.wc-box .rd-f iframe{aspect-ratio:16/9}.hm-key button.rd-t{padding:4px 14px}.hm-key button.rd-t[aria-pressed="true"]{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}.hm-key button.rd-t[aria-pressed="false"]{border-style:solid;color:var(--ink)}
+.gs-road{background:var(--card);border:1px solid var(--line);color:var(--ink)}.gs-road.bad{background:var(--warn-soft);color:var(--warn);border-color:transparent}
+@media print{#gsAlert,#rdBox,.wc-box{display:none!important}}

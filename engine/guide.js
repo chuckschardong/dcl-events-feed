@@ -54,10 +54,10 @@ var SG_PREVIEW_Q = '';
    for-the-season tags, Explore order, local facts, the Signature art) to a sample date in that season; events,
    weather, hours and specials stay live. Kept for this browser tab only. Client guides ignore all of it. */
 var GS_DEMO = (function(){
-  var on = !!(window.GUIDE_CONFIG && (window.GUIDE_CONFIG.sample || window.GUIDE_CONFIG.showConfigurator)), season = '';
-  if (on) try { season = sessionStorage.getItem('dclguide-demo-season') || ''; } catch (x) {}
+  var on = !!(window.GUIDE_CONFIG && (window.GUIDE_CONFIG.sample || window.GUIDE_CONFIG.showConfigurator)), season = '', alert = '';
+  if (on) try { season = sessionStorage.getItem('dclguide-demo-season') || ''; alert = sessionStorage.getItem('dclguide-demo-alert') || ''; } catch (x) {}
   if (!/^(winter|spring|summer|fall)$/.test(season)) season = '';
-  return { on: on, season: season };
+  return { on: on, season: season, alert: alert === '1' ? '1' : '' };
 })();
 if (GS_DEMO.season) SG_PREVIEW_Q = GS_DEMO.season;
 // The date the guide uses for "what's in season" ('' = today). Demo season only.
@@ -123,13 +123,13 @@ var SECTIONS = [
   { id:'outdoors',  name:'Outdoor amenities',        tier:'add',  desc:'Hot tub, deck, grills, fire pit' },
   { id:'community', name:'Community / HOA rules',    tier:'add',  desc:'Association rules and contact' },
   { id:'lake',      name:'Lake & dock access',       tier:'add',  desc:'Directions, docks, beach rules' },
-  { id:'winter',    name:'Winter travel',            tier:'add',  desc:'Snow driving, parking, road links' },
+  { id:'winter',    name:'Roads & winter travel',    tier:'add',  desc:'Live road temperatures, cameras by route, snow help' },
   { id:'pets',      name:'Pet guide',                tier:'add',  desc:'Pet rules, supplies, local vets' },
   { id:'picks',     name:"Host's personal picks",    tier:'add',  desc:'Your curated favorites, in your voice' },
   { id:'planner',   name:'Trip planner',             tier:'add',  desc:'Day-by-day plans by trip style, with call and website links', price: 49 }
 ];
 // Hover tips in the Customize panel (Chuck, Dec 21): what each section does for guests
-var SECTION_TIPS = {"welcome": "The first thing guests read: your story, where the house is and what makes it special.", "arrival": "Check-in steps, Wi-Fi with a copy-password button, parking and trash day. Can sit behind the house PIN so only guests see it.", "rules": "Quiet hours, smoking, trash and parking rules in one short list guests can scan.", "house": "Room-by-room notes: beds, heat and A/C, fireplace, TV and streaming, kitchen and laundry.", "checkout": "A tap-to-complete check-out list guests tick off on the last morning.", "local": "The live Deep Creek directory: restaurants, things to do and services sorted by drive time from the house, with open-now hours, specials and a map.", "help": "How to reach you through the booking app, plus the nearest hospital and pharmacies.", "outdoors": "Hot tub, deck, grills and fire pit: how they work and what's seasonal.", "community": "HOA or neighborhood rules and the community contact, so guests are good neighbors.", "lake": "How to reach the lake or dock, with beach and dock rules. Gate details can sit behind the PIN.", "winter": "Snow driving for your road, where to park if guests can't make the hill, and a road-conditions link.", "pets": "Dog rules, where the bowls and blankets are, and local vets from the directory.", "picks": "Your own favorites in your words. Each pick links to the live listing with today's hours.", "planner": "Ready-made day-by-day trip plans by trip style, matched to the season, with call, map and save buttons."};
+var SECTION_TIPS = {"welcome": "The first thing guests read: your story, where the house is and what makes it special.", "arrival": "Check-in steps, Wi-Fi with a copy-password button, parking and trash day. Can sit behind the house PIN so only guests see it.", "rules": "Quiet hours, smoking, trash and parking rules in one short list guests can scan.", "house": "Room-by-room notes: beds, heat and A/C, fireplace, TV and streaming, kitchen and laundry.", "checkout": "A tap-to-complete check-out list guests tick off on the last morning.", "local": "The live Deep Creek directory: restaurants, things to do and services sorted by drive time from the house, with open-now hours, specials and a map.", "help": "How to reach you through the booking app, plus the nearest hospital and pharmacies.", "outdoors": "Hot tub, deck, grills and fire pit: how they work and what's seasonal.", "community": "HOA or neighborhood rules and the community contact, so guests are good neighbors.", "lake": "How to reach the lake or dock, with beach and dock rules. Gate details can sit behind the PIN.", "winter": "Live road temperatures and state road cameras for each way in, the forecast for their drive days, local towing, and your notes on the hill and where to park. Useful all year for crashes and closures.", "pets": "Dog rules, where the bowls and blankets are, and local vets from the directory.", "picks": "Your own favorites in your words. Each pick links to the live listing with today's hours.", "planner": "Ready-made day-by-day trip plans by trip style, matched to the season, with call, map and save buttons."};
 
 /* Defaults. A guide's own GUIDE_CONFIG (set before this file loads) overrides any of these. */
 var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnProperty(k)) def[k] = own[k]; return def; })({
@@ -243,6 +243,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         if (R) localStorage.setItem(k, JSON.stringify({ from: demoISO(R[0]), to: demoISO(R[1]), src: 'demo' })); else localStorage.removeItem(k);
       } else if (kind === 'src') localStorage.setItem('dclguide-src:' + location.pathname, v);
       else if (kind === 'season') { if (v) sessionStorage.setItem('dclguide-demo-season', v); else sessionStorage.removeItem('dclguide-demo-season'); }
+      else if (kind === 'alert') { if (v) sessionStorage.setItem('dclguide-demo-alert', v); else sessionStorage.removeItem('dclguide-demo-alert'); }
       sessionStorage.setItem('dclguide-demo-open', '1');
     } catch (x) {}
     var u = new URL(location.href); u.searchParams.delete('season');   // the panel's choice wins over an old ?season= link
@@ -260,7 +261,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + row('stage', 'Stay', DEMO_STAGES, demoStage(), 'Uses dates around today, so events and weather stay real.')
       + row('src', 'Booked on', DEMO_SRC, GS_SRC, 'Airbnb, Vrbo and Not known run platform-safe mode. Direct shows the guest book and the Trip Concierge email form.')
       + row('season', 'Season', [['', 'Now', 'Use today\'s real season.']].concat(['winter','spring','summer','fall'].map(function(x){ return [x, x.charAt(0).toUpperCase() + x.slice(1), 'Show the guide as it looks in ' + x + ': in-season plans, closed-for-the-season tags and the art.']; })), GS_DEMO.season,
-            'Changes plans, closed-for-the-season tags, Explore order and the art. Events, weather and hours stay live.');
+            'Changes plans, closed-for-the-season tags, Explore order and the art. Events, weather and hours stay live.')
+      + row('alert', 'Emergency alert', [['', 'Real alerts', 'Only alerts in effect right now.'], ['1', 'Show an example', 'A made-up winter storm warning, marked as an example.']], GS_DEMO.alert, 'Every plan includes alerts.');
     var b = $('cfgBuild'); b.insertBefore(d, b.firstChild);
     d.addEventListener('click', function(e){ var x = e.target.closest('[data-demo]'); if (x && x.getAttribute('aria-pressed') !== 'true') demoSet(x.dataset.demo, x.dataset.v); });
   }
@@ -731,8 +733,24 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var last = el.lastElementChild; if (last) last.style.cssText = '';   // no line under the last one
   }
 
+  /* ---------- LIVE ALERTS, ROADS AND WEBCAMS (ROADMAP GD37 + GD38, Dec 23) ---------- engine/roads.js does the work.
+     Alerts are on every plan. The road screen is the Roads & winter travel section; guides built before Dec 23 are brought up to date here. */
+  function rdPrep(){
+    var s = document.getElementById('winter'), h = s && s.querySelector('h2');
+    if (h && /^Winter travel$/i.test(gsClean(h.textContent))) { h.textContent = 'Roads & winter travel'; s.setAttribute('data-label', 'Roads & winter'); }
+    if (s) s.querySelectorAll('a[href="https://chart.maryland.gov/"]').forEach(function(a){ if (!a.closest('#rdBox')) { var p = a.closest('p'); (p && gsClean(p.textContent) === gsClean(a.textContent) ? p : a).remove(); } });
+    var c = s && s.querySelector('.wrap > .card'); if (c && !c.querySelector('h3')) c.insertAdjacentHTML('afterbegin', '<h3>Getting to the house in snow</h3>');
+    var el = document.createElement('script'); el.src = GS_ENGINE_BASE + 'roads.js' + (window.GS_V || '');
+    el.onload = function(){
+      var r = GUIDE_CONFIG.rental || {};
+      GSRoads.start({ gi: gi, esc: gsEsc, loc: { lat: r.lat || 39.53, lng: r.lng || -79.35 }, demo: GS_DEMO.on && !!GS_DEMO.alert, chev: '<span class="gs-chev">' + gi('chevron-down', 18) + '</span>',
+        stay: gsStay, wx: function(){ return WX; }, snow: isSnow, fmt: gsFmt, avail: gsAvail, min: driveMin, listings: function(){ return (HUB.list || []).filter(function(l){ return l.status === 'open' || !l.status; }); },
+        busy: function(){ return GS.area === 'hosts'; }, changed: function(){ if (!GS.topic && GS.area === 'home') gsRenderHome(); } });
+    };
+    document.head.appendChild(el);
+  }
   function applyHub(listings){
-    HUB.list = listings; plLinks();
+    HUB.list = listings; plLinks(); if (window.GSRoads) GSRoads.draw();
     var byId = {}; listings.forEach(function(l){ byId[l.id] = l; });
     HUB.missing = []; HUB.unverified = [];
     // Trip plan stops are matched to the hub when the planner draws (closed or missing stops are skipped and reported)
@@ -1091,6 +1109,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         + d.hi + '° / ' + d.lo + '°<small>' + (d.pop ? d.pop + '% chance' : 'Dry') + '</small></div>';
     }).join('') : '<p class="tw-muted" style="grid-column:1/-1">The forecast isn\'t available right now. <a href="' + SITE + '/weather.html" target="_blank" rel="noopener">Deep Creek weather ↗</a></p>';
     var snowDays = WX ? WX.filter(isSnow) : [];
+    if (window.GSRoads) GSRoads.draw();
     if (road) road.innerHTML = snowDays.length
       ? '<div class="callout tw-road"><b>❄️ Snow in the forecast: ' + snowDays.map(function(d){ return dayShort(d.iso, WX.indexOf(d)); }).join(', ') + '.</b> Allow extra time on hills and back roads; four-wheel or all-wheel drive helps.'
         + (has('winter') ? ' <a href="#winter">Winter driving tips</a>' : '') + '</div>'
@@ -2121,6 +2140,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (id === 'planner') return TP.plans && TP.plans.length ? tpHub().slice(0, 2).map(function(p){ return p.name; }).join(' · ') + (TP.plans.length > 2 ? ' · +' + (TP.plans.length - 2) + ' more' : '') : 'Day-by-day plans with real local places';
     if (id === 'local') return 'Restaurants, things to do and services, closest first';
     if (id === 'help') return 'Emergencies, your hosts, hospital, pharmacy';
+    if (id === 'winter') return 'Live road temperatures, cameras and help if you\'re stuck';
     if (id === 'checkout') { var n2 = s.querySelectorAll('.checklist input').length, co = gsFact('check-out'); return n2 + ' quick step' + (n2 === 1 ? '' : 's') + (co ? ' · by ' + co : ''); }
     var parts = [];
     s.querySelectorAll('details > summary, .card > h3, .rule b, .pick b, .contact-row b').forEach(function(e){
@@ -2137,7 +2157,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   /* ---------- build the layout once ---------- */
   function gsInit(){
-    if (GS.ready) return; GS.ready = true;
+    if (GS.ready) return; GS.ready = true; rdPrep();
     gsApplyLink();
     var main = document.querySelector('main'); if (!main) return;
     document.body.classList.add('gs-on');
@@ -2679,8 +2699,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       right += '<div class="gs-hd"><h2>Weather</h2><a href="#thisweek" data-gs-link>Forecast ›</a></div><div class="gs-card gs-wx">'
         + WX.map(function(d, i){ var inStay = stay && d.iso >= stay.from && (!stay.to || d.iso <= stay.to); return '<div' + (inStay ? ' class="st"' : '') + '><b>' + dayShort(d.iso, i) + '</b>' + gi(GS_WX(d.code), 22) + '<span><em>' + d.hi + '°</em> / ' + d.lo + '°</span></div>'; }).join('') + '</div>';
       var sn = WX.filter(isSnow)[0];
-      if (sn) right += '<a class="gs-warn" href="#winter" data-gs-link>' + gi('snowflake', 16) + 'Snow ' + (WX.indexOf(sn) === 0 ? 'today' : dayShort(sn.iso, WX.indexOf(sn))) + ' — allow extra time on the hills</a>';
+      if (sn) right += '<a class="gs-warn" href="#' + (gsAvail('winter') ? 'winter' : 'thisweek') + '" data-gs-link>' + gi('snowflake', 16) + 'Snow ' + (WX.indexOf(sn) === 0 ? 'today' : dayShort(sn.iso, WX.indexOf(sn))) + ' — allow extra time on the hills</a>';
       right += gsSlopesLine();
+    }
+    if (gsAvail('winter') && window.GSRoads && GSRoads.short()) {   // GD37
+      right += '<a class="gs-warn gs-road ' + GSRoads.kind() + '" href="#winter" data-gs-link>' + gi('car', 16) + '<span>' + gsEsc(GSRoads.short()) + ' · Cameras ›</span></a>';
     }
     if (gsAvail('thisweek') && SKY && SKY.nights[0]) {   // Night sky (ROADMAP A34)
       var sk = SKY.nights[0], ps = (SKY.passes || []).filter(function(p){ return p.short === 'ISS' && NightSky.etISO(p.start) === sk.date && p.start > new Date(); })[0];

@@ -12721,6 +12721,96 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       }
+    },
+    {
+      "id": "svc-oak22",
+      "category": "services",
+      "name": "Buddy's Towing & Repair",
+      "status": "open",
+      "town": "Oakland",
+      "address": "19326 Garrett Hwy",
+      "phone": "301-387-6455",
+      "subcategory": "Towing & Roadside",
+      "description": "Towing and car repair on US 219, just south of the lake.",
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "lat": 39.4989395,
+      "lng": -79.3308181,
+      "tags": [
+        "Towing",
+        "24 Hours"
+      ]
+    },
+    {
+      "id": "svc-acc04",
+      "category": "services",
+      "name": "Dwayne Fratz Towing",
+      "status": "open",
+      "town": "Accident",
+      "address": "858 Accident Bittinger Rd",
+      "phone": "301-501-8760",
+      "subcategory": "Towing & Roadside",
+      "description": "Towing from Accident, north of the lake.",
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "lat": 39.6253476,
+      "lng": -79.304192,
+      "tags": [
+        "Towing",
+        "24 Hours"
+      ]
+    },
+    {
+      "id": "svc-oak23",
+      "category": "services",
+      "name": "Western Maryland Towing/Recovery",
+      "status": "open",
+      "town": "Oakland",
+      "address": "412 W Liberty St",
+      "phone": "301-616-2929",
+      "subcategory": "Towing & Roadside",
+      "description": "Towing and recovery in Oakland.",
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "lat": 39.4157738,
+      "lng": -79.4167103,
+      "tags": [
+        "Towing",
+        "24 Hours"
+      ]
+    },
+    {
+      "id": "svc-oak24",
+      "category": "services",
+      "name": "Revival Towing and Transport",
+      "status": "open",
+      "town": "Oakland",
+      "address": "3506 Garrett Hwy",
+      "phone": "301-616-2931",
+      "subcategory": "Towing & Roadside",
+      "description": "Towing south of Oakland, toward US 50.",
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "lat": 39.312904,
+      "lng": -79.4506427,
+      "tags": [
+        "Towing",
+        "24 Hours"
+      ]
+    },
+    {
+      "id": "svc-swa03",
+      "category": "services",
+      "name": "Johnston's Towing",
+      "status": "open",
+      "town": "Swanton",
+      "address": "17761 MD-135",
+      "phone": "301-616-0006",
+      "subcategory": "Towing & Roadside",
+      "description": "Towing on MD 135, east of the lake.",
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "lat": 39.494511,
+      "lng": -79.1292619,
+      "tags": [
+        "Towing",
+        "24 Hours"
+      ]
     }
   ]
 }

@@ -19,18 +19,21 @@ window.HostCorner = (function () {
     ['house.details', 'house', 'How the house works', 10, 'Topics separated by a blank line. First line of each is its heading, then Item - details.'],
     ['outdoors.lead', 'outdoors', 'Hot tub and outdoors: intro', 2], ['outdoors.items', 'outdoors', 'Hot tub and outdoors', 6, 'One per line: Title - details'],
     ['community.lead', 'community', 'Community: intro', 2], ['community.rules', 'community', 'Community rules', 5, 'One per line: Title - details'],
-    ['lake.lead', 'lake', 'Lake access: intro', 2], ['winter.text', 'winter', 'Winter notes', 5], ['pets.rules', 'pets', 'Pet rules', 5, 'One per line: Title - details'],
+    ['lake.lead', 'lake', 'Lake access: intro', 2], ['winter.text', 'winter', 'Winter notes', 5, 'How steep is the road? Is it plowed, and by whom? Do guests need 4WD? Where should they park if they can\'t get up the hill?'],
+    ['cams.items', '', 'Webcam links', 4, 'Public webcams only, like one from your HOA. One per line: Name - https://link - page. Pages: Lake, Community, Outdoors, Roads, This week.'], ['pets.rules', 'pets', 'Pet rules', 5, 'One per line: Title - details'],
     ['checkout.items', 'checkout', 'Check-out list', 6, 'One per line: Title - details']
   ];
   var P = [
     ['quick.wifi', '', 'Wi-Fi network', 0], ['quick.wifiPassword', '', 'Wi-Fi password', 0], ['arrival.steps', 'arrival', 'Check-in steps', 6, 'One per line: Title - details. Never door or lock-box codes.'],
     ['arrival.wifiNotes', 'arrival', 'Wi-Fi notes', 2], ['arrival.parking', 'arrival', 'Parking', 3], ['arrival.trash', 'arrival', 'Trash details', 3],
     ['community.contactName', 'community', 'Community contact', 0], ['community.contactPhone', 'community', 'Community phone', 0],
-    ['lake.directions', 'lake', 'Lake directions', 4], ['lake.details', 'lake', 'Lake details', 6]
+    ['lake.directions', 'lake', 'Lake directions', 4], ['lake.details', 'lake', 'Lake details', 6],
+    ['cams.own', '', 'Your own webcam', 3, 'Same format. Only guests with the house PIN see it. Point it at a view, like the lake or the road. Never show the house, doors, hot tub or people. Airbnb bans cameras indoors and asks you to list outdoor ones.']
   ];
   var KIND = { problem: 'Something is wrong', idea: 'Idea', change: 'Change request', plan: 'Guest trip plan', attention: 'From DCL' };
   var ERR = {
     signin: 'This private link no longer works. Ask us for a new one.', conflict: 'Your guide was changed somewhere else since you opened this screen. Reload the page, then make your change again.',
+    field: 'We haven\'t switched this box on yet. Your other changes will save if you clear it. Please tell us under Support.',
     readonly: 'Editing is off for this guide. Send us a change request under Support.', code: 'This looks like it has a door, gate or lock-box code. Codes never go in the guide: send them in your Airbnb or Vrbo messages.',
     toomany: 'That\'s a lot of changes in one day. Please try again tomorrow, or message us under Support.', toolong: 'That text is too long, or something is blank. Please check it and try again.'
   };
@@ -171,6 +174,7 @@ window.HostCorner = (function () {
       + row('New paragraph', 'Leave a blank line', 'A new paragraph (welcome, winter and direction boxes)')
       + row('List item', 'Trash - Bag it and latch the lid', '<b>Trash</b> with the details beside it. One item per line, with a space on each side of the dash.')
       + row('Your own icon', '🐻 Bears - Keep trash inside', 'Your emoji as the icon. Leave it out and we pick one.')
+      + row('Webcam', 'Beach cam - https://example.com/cam - Lake', 'A <b>Webcam</b> card at the bottom of that page. YouTube live, ResortCams and picture links show in the guide. Others open in a new tab.')
       + row('One of your picks', 'Rainy day - Simon Pearce - Watch the glassblowers', 'Your label, the place and why. Local places here get hours and directions by themselves, so no link is needed.')
       + row('House topic', 'Topic name, then its items on the lines below', 'A heading guests tap to open. Leave a blank line before the next topic.')
       + '</tbody></table>'
@@ -219,6 +223,11 @@ window.HostCorner = (function () {
   function preview(w, x) {
     var ta = w.querySelector('textarea'), f = ta.getAttribute('data-f'), id = f.split('.')[0], d = JSON.parse(JSON.stringify(window.GS_LIVE.data || {}));
     pane('edit').querySelectorAll('[data-f]').forEach(function (i) { var k = i.getAttribute('data-f').split('.'); d[k[0]] = d[k[0]] || {}; d[k[0]][k[1]] = i.value; });
+    if (id === 'cams') {
+      var l = window.GSRoads ? window.GSRoads.parse(ta.value) : [], n = ta.value.split('\n').filter(function (y) { return y.trim(); }).length;
+      x.innerHTML = '<div class="hc-pvh"><b>Preview</b> <small>Not saved yet</small></div>' + (l.length ? '<ul class="hc-log">' + l.map(function (c) { return '<li><b>' + esc(c.name) + '</b> · <a href="' + esc(c.url) + '" target="_blank" rel="noopener">Test the link ↗</a>' + (c.where ? ' · goes on: ' + esc(c.where) : ' · no page named, so we pick one') + '</li>'; }).join('') + '</ul>' : '')
+        + (n > l.length ? '<p class="gs-hp">' + (n - l.length) + ' line' + (n - l.length > 1 ? 's need' : ' needs') + ' a link that starts with https://</p>' : ''); return;
+    }
     var html = window.GuideBuilder.partial(d, [id], true).sections[id] || ''; if (!html) { x.innerHTML = '<p class="gs-hp">No preview for this one.</p>'; return; }
     var t = document.createElement('template'); t.innerHTML = html; var s = t.content.querySelector('.wrap');
     s.querySelectorAll('[id]').forEach(function (e) { e.removeAttribute('id'); }); s.querySelectorAll('details').forEach(function (e) { e.open = true; }); s.querySelectorAll('input,button').forEach(function (e) { e.disabled = true; });
