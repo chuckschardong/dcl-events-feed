@@ -284,7 +284,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return '<div class="cfg-nudge"><span>' + (d < 0 ? '<b>Premier costs ' + money(-d) + ' less in the first year</b> and includes every section and feature.' : d === 0 ? '<b>Premier costs the same in the first year</b> and includes every section and feature.' : '<b>For ' + money(d) + ' more in the first year,</b> Premier includes every section and feature.') + '</span><button type="button" data-plan-go="open">See Premier</button></div>';
   }
   function apply(){
-    document.body.setAttribute('data-theme', state.theme);
+    hlLoad(); document.body.setAttribute('data-theme', hlLook() ? 'home' : state.theme);
     var nav = $('navchips'); nav.innerHTML = '';
     document.querySelectorAll('[data-section]').forEach(function(el){
       // Perks come with the plan. On the sales sample too: what the Customize panel shows is exactly what a host would get (Chuck, Dec 21)
@@ -293,7 +293,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       if (on){ var a=document.createElement('a'); a.href='#'+el.id; a.textContent=el.getAttribute('data-label'); nav.appendChild(a); }
     });
     // theme buttons
-    document.querySelectorAll('.cfg-theme').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.id===state.theme ? 'true':'false'); });
+    document.querySelectorAll('.cfg-theme').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.id===state.theme && !hlLook() ? 'true':'false'); });
+    if ($('cfgTod')) { $('cfgTod').hidden = !hlLook(); $('cfgTod').querySelectorAll('[data-tod]').forEach(function(b){ b.setAttribute('aria-pressed', (b.dataset.tod === 'eve') === hlEve() ? 'true' : 'false'); }); }
     // price
     var p = price();
     var lines;
@@ -428,7 +429,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       b.setAttribute('data-tip', t.name + ': changes the colors and type across the whole guide. Everything else stays the same.');
       b.innerHTML = '<div class="sw">'+t.sw.map(function(c){return '<i style="background:'+c+'"></i>';}).join('')+'</div>'+
         '<div class="nm">'+t.name+'</div>';
-      b.addEventListener('click', function(){ state.theme=t.id; apply(); });
+      b.addEventListener('click', function(){ state.theme=t.id; if (hlLook()) state.custom = false; apply(); hlRedraw(); });
       th.appendChild(b);
     });
     var sg = document.createElement('label'); sg.className = 'cfg-sec cfg-plan cfg-sig';
@@ -438,9 +439,13 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     $('cfgSigBox').addEventListener('change', function(e){ state.signature = e.target.checked; apply(); });
     var ow = document.createElement('label'); ow.className = 'cfg-sec cfg-plan cfg-sig';
     ow.innerHTML = '<input type="checkbox" id="cfgOwnBox"><div class="t"><b>Your Home look <span class="badge add" id="ownBadge"></span></b><small>We draw a scene of your own house or view from your photos, and match the colors to it, with the same crest and weather motion. You see it first, with two rounds of changes. One time. On Essential and Live it includes the Signature look.</small></div>';
-    ow.setAttribute('data-tip', 'Made for one house, so this sample can\'t show yours. The art here is one of our ready-made themes.');
+    ow.setAttribute('data-tip', 'This sample shows the one we made for Runnin\' Down A Dream. Yours would be drawn from your own photos.');
     sg.parentNode.insertBefore(ow, sg.nextSibling);
-    $('cfgOwnBox').addEventListener('change', function(e){ state.custom = e.target.checked; apply(); });
+    $('cfgOwnBox').addEventListener('change', function(e){ state.custom = e.target.checked; apply(); hlRedraw(); });
+    var td = document.createElement('div'); td.className = 'cfg-season'; td.id = 'cfgTod'; td.hidden = true;
+    td.innerHTML = '<span>See this home by</span>' + [['day','Day'],['eve','Evening']].map(function(x){ return '<button type="button" data-tod="' + x[0] + '" data-tip="The art changes to evening at sunset by itself. This shows it now.">' + x[1] + '</button>'; }).join('');
+    ow.parentNode.insertBefore(td, ow.nextSibling);
+    td.addEventListener('click', function(e){ var b = e.target.closest('[data-tod]'); if (!b) return; SG.tod = b.dataset.tod; apply(); hlRedraw(); });
     var pv = document.createElement('div'); pv.className = 'cfg-season'; pv.id = 'cfgSeason';
     pv.innerHTML = '<span>Preview the art in</span>' + ['winter','spring','summer','fall'].map(function(x){ return '<button type="button" data-season="' + x + '" data-tip="Show the whole guide as it looks in ' + x + ': the art, in-season plans and closed-for-the-season tags.">' + x.charAt(0).toUpperCase() + x.slice(1) + '</button>'; }).join('');
     sg.parentNode.insertBefore(pv, sg.nextSibling);
@@ -2889,6 +2894,29 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (state.plan === 'kept' || state.plan === 'open') return SG_SEASONS[new Date().getMonth()];
     return SG_SEASONS.indexOf(GUIDE_CONFIG.sigSeason) !== -1 ? GUIDE_CONFIG.sigSeason : SG_SEASONS[new Date().getMonth()];
   }
+  /* Your Home look (GD41): engine/look-<id>.js holds one house's scene, colors, crest emblem and divider.
+     GUIDE_CONFIG.homeLook names the file. Until it loads, or if it can't, the guide shows its ready-made theme. */
+  function hlId(){ return String(GUIDE_CONFIG.homeLook || (GUIDE_CONFIG.sample ? 'runnin-down-a-dream' : '')).replace(/[^a-z0-9-]/g, ''); }
+  function hlLook(){ return state.custom && window.HOME_LOOKS && HOME_LOOKS[hlId()] || null; }
+  function hlLoad(){
+    var id = hlId(); if (!state.custom || !id || SG.asked) return; SG.asked = true;
+    var el = document.createElement('script'); el.src = GS_ENGINE_BASE + 'look-' + id + '.js' + (window.GS_V || '');
+    el.onload = function(){ var L = window.HOME_LOOKS && HOME_LOOKS[id]; if (!L) return; var c = document.createElement('style'); c.textContent = L.css; document.head.appendChild(c); apply(); hlRedraw(); };
+    document.head.appendChild(el);
+  }
+  // Evening from 20 minutes before sunset until 6:30 in the morning
+  function hlEve(){
+    if (showCfg && SG.tod) return SG.tod === 'eve';
+    var n = new Date(), h = n.getHours() + n.getMinutes() / 60, w = WX && WX[0], s = w && w.sunset ? new Date(w.sunset) : null;
+    if (h < 6.5) return true;
+    return s && !isNaN(s) ? n > new Date(s - 12e5) : h >= [17,17.5,19,19.5,20,20.5,20.5,20,19,18.5,17,16.5][n.getMonth()];
+  }
+  function hlRedraw(){
+    var h = document.querySelector('#gsHome .sg-art');
+    if (h && sgOn()) h.innerHTML = sgScene() + sgFx() + sgChip();
+    if (h && sgOn()) { var cr = document.querySelector('#gsHome .sg-row > .sg-crest'); if (cr) cr.outerHTML = sgCrest(96); }
+    var b = document.querySelector('.sg-band'); if (b) b.innerHTML = sgScene();
+  }
   function sgR(seed){ var x = seed; return function(){ x = (x * 9301 + 49297) % 233280; return x / 233280; }; }
   function sgRidge(y, amp, seed, w, x0){ var r = sgR(seed), d = 'M' + (x0 || 0) + ' ' + y, x = x0 || 0; w = w || 800; while (x < w) { x += 22 + r() * 34; d += ' L' + x.toFixed(0) + ' ' + (y - r() * amp).toFixed(0); } return d + ' L' + w + ' 300 L' + (x0 || 0) + ' 300Z'; }
   function sgPines(y, n, seed, col, h, w, snow, x0){
@@ -3116,7 +3144,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + '<circle cx="60" cy="60" r="57" class="sg-c-bgf"/><circle cx="60" cy="60" r="53" class="sg-c-ring" stroke-width="2"/><circle cx="60" cy="60" r="31" class="sg-c-ring" stroke-width="1.2" opacity=".7"/>'
       + '<text class="sg-c-txt" font-size="' + fs.toFixed(1) + '" font-weight="700" letter-spacing=".9"><textPath href="#' + id + 't" startOffset="50%" text-anchor="middle">' + _hesc(name) + '</textPath></text>'
       + '<text class="sg-c-txt2" font-size="' + fs2.toFixed(1) + '" font-weight="700" letter-spacing="1.2"><textPath href="#' + id + 'b" startOffset="50%" text-anchor="middle">' + _hesc(low) + '</textPath></text>'
-      + '<g transform="translate(60 60)">' + (SG_EMBLEM[state.theme] || SG_EMBLEM.lakeside) + '</g><circle cx="19" cy="60" r="1.8" class="sg-c-dot"/><circle cx="101" cy="60" r="1.8" class="sg-c-dot"/></svg>';
+      + '<g transform="translate(60 60)">' + (hlLook() ? hlLook().emblem : SG_EMBLEM[state.theme] || SG_EMBLEM.lakeside) + '</g><circle cx="19" cy="60" r="1.8" class="sg-c-dot"/><circle cx="101" cy="60" r="1.8" class="sg-c-dot"/></svg>';
   }
   /* Small decoration placed before section headings */
   function sgDivider(){
@@ -3130,6 +3158,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       maryland:'<path d="M0 14H140M190 14H330" class="sg-d-ln"/><g transform="translate(165 14)">' + [0,1,2,3,4,5,6,7].map(function(p){ return '<ellipse cx="0" cy="-6" rx="2.4" ry="4.4" transform="rotate(' + (p * 45) + ')" class="sg-d-g"/>'; }).join('') + '<circle r="3" class="sg-d-ink"/></g>',
       coastal:'<path d="M0 16q15-7 30 0t30 0t30 0t30 0t30 0M200 16q15-7 30 0t30 0t30 0t30 0" class="sg-d-ln"/><g transform="translate(165 14)"><path d="M-10 4L10 4L7 8L-7 8Z" class="sg-d-ink"/><path d="M1-10L1 3L9 3Z" class="sg-d-ac"/></g>',
       woodland:'<path d="M0 16q20-6 40 0t40 0t40 0M210 16q20-6 40 0t40 0t40 0" class="sg-d-ln"/><g class="sg-d-ac" transform="translate(150 6)"><ellipse cx="0" cy="8" rx="3" ry="4.2"/><ellipse cx="5.4" cy="3" rx="2.4" ry="3.2"/><ellipse cx="11" cy="3" rx="2.4" ry="3.2"/><ellipse cx="16" cy="8" rx="3" ry="4.2"/><ellipse cx="8" cy="12" rx="5.4" ry="4.6"/></g><g class="sg-d-ac" opacity=".6" transform="translate(176 12) scale(.7)"><ellipse cx="0" cy="8" rx="3" ry="4.2"/><ellipse cx="5.4" cy="3" rx="2.4" ry="3.2"/><ellipse cx="11" cy="3" rx="2.4" ry="3.2"/><ellipse cx="16" cy="8" rx="3" ry="4.2"/><ellipse cx="8" cy="12" rx="5.4" ry="4.6"/></g>' }[t] || '';
+    if (hlLook()) d = hlLook().divider;
     return '<div class="sg-div" aria-hidden="true"><svg viewBox="0 0 330 28" preserveAspectRatio="xMidYMid meet">' + d + '</svg></div>';
   }
   /* Weather and season motion, from today's forecast: snow, rain; otherwise fireflies (summer evenings) or falling leaves (fall) */
@@ -3154,8 +3183,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return '<span class="sg-chip">' + gi(ic, 15) + txt + '</span>';
   }
   function sgScene(){
-    var S = sgSeason(), key = state.theme + ':' + S;
-    if (!SG.cache[key]) { var fn = SG_SCENES[state.theme] || SG_SCENES.lakeside, parts = fn(S, SG_F[S]);
+    var S = sgSeason(), L = hlLook(), eve = L && hlEve(), key = (L ? 'home:' + eve : state.theme) + ':' + S;
+    if (!SG.cache[key]) { var fn = SG_SCENES[state.theme] || SG_SCENES.lakeside, parts = L ? L.scene(S, SG_F[S], { rand: sgR, grad: sgGrad, pines: sgPines, W1: W1, W2: W2 }, eve) : fn(S, SG_F[S]);
       SG.cache[key] = '<svg class="sg-base" viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + parts[0] + '</svg>'
         + '<svg class="sg-move" viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + parts[1] + '</svg>'; }
     return SG.cache[key];

@@ -340,7 +340,7 @@
     if (d.hideEventTypes) cfg.hideEventTypes = d.hideEventTypes;
     // Signature look (one-time add-on; included in Open). One-time guides keep the season they were first built in;
     // Live and Premier guides change with the seasons on their own.
-    if (d.custom) cfg.custom = true;   // Your Home look (GD40)
+    if (d.custom) { cfg.custom = true; if (d.homeLook) cfg.homeLook = d.homeLook; }   // Your Home look (GD40, GD41): homeLook = engine/look-<id>.js
     if (d.signature || d.custom || cfg.plan === 'open') {
       cfg.signature = !!d.signature;
       if (d.sample) delete d.sigSeason;   // the sales sample follows the seasons
