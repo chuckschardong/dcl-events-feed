@@ -4,7 +4,9 @@ name: Live roads
 # Runs here because this repo is public, so the run minutes are free. Writes roads.json to the "live" branch only.
 on:
   schedule:
-    - cron: "4,19,34,49 * * * *"
+    # GitHub often starts frequent timers late or skips them (Dec 23), so each run refreshes every 15 minutes for 90 minutes,
+    # and the next start takes over from it.
+    - cron: "11,41 * * * *"
   push:
     branches: [main]
     paths: ["roads/**", ".github/workflows/roads.yml"]
@@ -20,14 +22,21 @@ concurrency:
 jobs:
   roads:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
-      - name: Read the state feeds
-        run: mkdir -p /tmp/live && python3 roads/fetch_roads.py /tmp/live/roads.json
-      - name: Put it on the live branch
+      - name: Read the state feeds and put them on the live branch, every 15 minutes
+        env:
+          TOKEN: ${{ github.token }}
         run: |
-          cd /tmp/live && git init -q -b live
-          git config user.name "dcl-events-bot" && git config user.email "actions@users.noreply.github.com"
-          git add roads.json && git commit -qm "Live roads $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" live
+          mkdir -p /tmp/live && cd /tmp/live
+          git config --global user.name "dcl-events-bot" && git config --global user.email "actions@users.noreply.github.com"
+          good=0
+          for i in 1 2 3 4 5 6 7; do
+            if python3 "$GITHUB_WORKSPACE/roads/fetch_roads.py" /tmp/live/roads.json; then
+              rm -rf .git && git init -q -b live && git add roads.json && git commit -qm "Live roads $(date -u +%Y-%m-%dT%H:%MZ)"
+              git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" live && good=$((good+1)) || echo "::warning::Could not publish this time"
+            else echo "::warning::Could not read the state feeds this time"; fi
+            [ "$i" = 7 ] || sleep 900
+          done
+          [ "$good" -gt 0 ] || { echo "::error::No refresh worked in this run"; exit 1; }
