@@ -47,7 +47,7 @@
    SETTINGS: edit these to configure a client's guide
    ========================================================= */
 // All 11 color themes are included. The Signature look (painted art, crest, weather motion) is a one-time add-on; Open includes it.
-var SG_PREVIEW_Q = '';
+var SG_PREVIEW_Q = '', GS_LOOKQ = location.search;   // read before the Customize panel rewrites the address
 /* ---------- DEMO CONTROLS (ROADMAP DM2, Dec 21): sales sample only ----------
    In the Customize panel: stay stage (no stay / before arrival / check-in day / mid-stay / last day), booked on
    (Airbnb / Vrbo / direct / unknown) and season. Season moves what the guide treats as "in season" (plans, closed-
@@ -351,7 +351,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if ($('cfgOpenNote')) $('cfgOpenNote').hidden = !p.open;
     if ($('twPerk')) $('twPerk').hidden = state.plan !== 'guide';
     // keep URL shareable
-    if (showCfg) try { history.replaceState(null,'', '?theme='+state.theme+'&s='+state.sections.join(',')+'&plan='+state.plan+(state.insights?'&ins=1':'')+(state.signature?'&sig=1':'')+(state.custom?'&own=1':GUIDE_CONFIG.custom?'&own=0':'')+location.hash); } catch(e){}
+    if (showCfg) try { history.replaceState(null,'', '?theme='+state.theme+'&s='+state.sections.join(',')+'&plan='+state.plan+(state.insights?'&ins=1':'')+(state.signature?'&sig=1':'')+(state.custom?'&own=1':GUIDE_CONFIG.custom?'&own=0':'')+(state.custom && HL_Q?'&look='+hlId():'')+location.hash); } catch(e){}
     updChecklist();
     gsRefresh();
     // A plan change turns today's specials on or off in Explore and on the host's picks: redraw them
@@ -2896,7 +2896,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   /* Your Home look (GD41): engine/look-<id>.js holds one house's scene, colors, crest emblem and divider.
      GUIDE_CONFIG.homeLook names the file. Until it loads, or if it can't, the guide shows its ready-made theme. */
-  function hlId(){ return String(GUIDE_CONFIG.homeLook || (GUIDE_CONFIG.sample ? 'runnin-down-a-dream' : '')).replace(/[^a-z0-9-]/g, ''); }
+  var HL_Q = GUIDE_CONFIG.sample && new URLSearchParams(GS_LOOKQ).get('look') || '';   // sample only: &own=1&look=<name> shows another home's look for approval
+  function hlId(){ return String(HL_Q || GUIDE_CONFIG.homeLook || (GUIDE_CONFIG.sample ? 'runnin-down-a-dream' : '')).replace(/[^a-z0-9-]/g, ''); }
   function hlLook(){ return state.custom && window.HOME_LOOKS && HOME_LOOKS[hlId()] || null; }
   function hlLoad(){
     var id = hlId(); if (!state.custom || !id || SG.asked) return; SG.asked = true;
