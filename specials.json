@@ -104,33 +104,6 @@
       "lastVerified": "2026-12-22"
     },
     {
-      "id": "spc-b12e675e42",
-      "listingId": "din-oak18",
-      "venue": "3rd Street Diner",
-      "title": "Dinner Special — Tue Dec 22",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-22",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Cranberry-Orange Glazed Chicken with wild rice pilaf and roasted carrots, 4:00–8:00 PM",
-          "time": "4:00–8:00 PM",
-          "price": null,
-          "notes": "Tonight's dinner special, Dec 22, 4:00–8:00 PM. No price stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid02zwXEgjnxKXaZWieZSknwrkMtLmiHc9pV9nW4MhtP2hYWn8pPNVbXE4pWjMhDdTSkl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
-    },
-    {
       "id": "spc-ab84920414",
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
@@ -156,33 +129,6 @@
       "sourceLabel": "acesrun.com",
       "status": "active",
       "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "spc-6973c68fe0",
-      "listingId": "svc-004",
-      "venue": "Arrowhead Market",
-      "title": "Smashburger Tuesday — Dec 22",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-22",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Smashburger — starting $9.09",
-          "time": null,
-          "price": null,
-          "notes": "Smashburger Tuesday until 8:00 PM; crispy edges, gooey melted cheese, sweet caramelized onions. Starting at $9.09."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid0wG1wLWYcww6ds6mdiaaX8rKAM9fmZ2p336NAT11xMMAAKxLzMzRG7yYCnK3q6pxWl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-7db7fd07fe",
@@ -272,41 +218,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-2b23b4285d",
-      "listingId": "din-oak23",
-      "venue": "Brewery and the Beast Social House",
-      "title": "Club Sandwich Special — Dec 22",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-22",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Club Sandwich with choice of side — $15",
-          "time": null,
-          "price": null,
-          "notes": "Club Sandwich with choice of side $15."
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Soups — Basil Tomato Soup & Brisket Vegetable",
-          "time": null,
-          "price": null,
-          "notes": "Soups: Basil Tomato Soup & Brisket Vegetable. No soup price stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61590770894481/posts/pfbid02EZsn5S4zXL1yDEmHGsEYpN8hb2pYVFgQ6YryJraS2rAbqMqdj75uriZt8uPiedhEl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-ff23966612",
@@ -538,33 +449,6 @@
       "lastVerified": "2026-12-21"
     },
     {
-      "id": "spc-79f6a94bb9",
-      "listingId": "din-oak05",
-      "venue": "El Canelo Mexican Restaurant",
-      "title": "Taco Tuesday — Tue Dec 22",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-22",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Barbecue Chicken Tacos — 3 for $7.95",
-          "time": null,
-          "price": null,
-          "notes": "Shredded barbecue chicken, lettuce, cheese, sour cream, pico de gallo, fresh jalapeño. Today only per venue post Dec 22, 2026 11:04 AM. Taco Tuesday dish rotates weekly at $7.95 — this is today's verified dish; do not present standing BBQ pork entry as current."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063506295461/posts/pfbid02Whb5wtdznr7WdUz9uNS6TcoZ6LgFKoKvAAj7hhaCT5miEpmJFae7ero7H6R93Nx1l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
-    },
-    {
       "id": "spc-d6a2f7079c",
       "listingId": "din-fri04",
       "venue": "Friendsville Public House",
@@ -590,49 +474,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-19"
-    },
-    {
-      "id": "spc-7e74c5e4b5",
-      "listingId": "din-fri04",
-      "venue": "Friendsville Public House",
-      "title": "Taco Tuesday — Dec 22",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-22",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Taco Tuesday — Buffalo Chicken or Beef Tacos $10",
-          "time": null,
-          "price": null,
-          "notes": "Buffalo Chicken or Beef Tacos $10."
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Chicken or Steak Quesadilla $12",
-          "time": null,
-          "price": null,
-          "notes": "Chicken or Steak Quesadilla $12."
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Steak Taco Salad $13.50",
-          "time": null,
-          "price": null,
-          "notes": "Limited-time: seasoned steak, lettuce, tomatoes, onions, shredded cheese, choice of dressing in crispy tortilla bowl."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/groups/33324373623/permalink/10165573849848624/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-7fef2c704f",
@@ -886,33 +727,6 @@
       "condition": null,
       "sourceUrl": "https://facebook.com/100063746975146/posts/pfbid0tBtuRCDJchjT8MJr52Gx9JGSQHDY8cyq7FGSu3UkWqbFtkghGoLuZwYSpmm5oFzal/",
       "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
-    },
-    {
-      "id": "spc-c8927379f3",
-      "listingId": "act-012",
-      "venue": "High Mountain Sports",
-      "title": "Socks BOGO 50% Off Dec 22",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-22",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Socks: buy one, get one 50% off any style",
-          "time": null,
-          "price": null,
-          "notes": "Today only; sale ends at the end of the day and excludes heated socks. Brands shown in reel: FITS, Darn Tough, Smartwool."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.instagram.com/reel/DhQOkEgBjd8/",
-      "sourceLabel": "instagram.com",
       "status": "active",
       "lastVerified": "2026-12-22"
     },
@@ -1229,33 +1043,6 @@
       "lastVerified": "2026-12-22"
     },
     {
-      "id": "spc-a263e36b24",
-      "listingId": "din-grn04",
-      "venue": "Penn Alps Restaurant & Craft Shop",
-      "title": "Daily special Dec 22",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-22",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Chicken and stuffing with choice of potato — $11.99",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063508933491/posts/pfbid0MCBqdqt4tQ5rZ32HHZm9rCzwm6BkqrdZt5BmH8NcncSugzmYUpNU3E85RdRdPLK6l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
-    },
-    {
       "id": "spc-4e3be546b4",
       "listingId": "din-mch04",
       "venue": "Pine Lodge Steakhouse",
@@ -1308,33 +1095,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-5fc792f1a9",
-      "listingId": "din-mch04",
-      "venue": "Pine Lodge Steakhouse",
-      "title": "Festive Featured Cocktails — Tue Dec 22",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-22",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Mrs. Claus Margarita; Peppermint Bark Martini",
-          "time": null,
-          "price": null,
-          "notes": "Festive Featured Cocktails tonight Tue Dec 22 per venue post 1:16 PM ET (shared in Garrett County What's Happening). No price or times stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1/posts/pfbid0gpvQ94W6znn6KemyHpufGB4ZPFGJTphNW6eRHCNSYc8Z5SEBW94u8Ag1jJCLvRrXl",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-e77f76f988",
@@ -1552,41 +1312,6 @@
       "lastVerified": "2026-12-22"
     },
     {
-      "id": "spc-70bf4052ef",
-      "listingId": "din-oak15",
-      "venue": "The Casselman Bakery & Cafe",
-      "title": "Lunch Special — Tue Dec 22",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-22",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Ultimate chicken salad bagel (also on bread or wrap), served with chips or macaroni salad and a drink",
-          "time": null,
-          "price": null,
-          "notes": "No price stated."
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Soups: Maryland crab, chicken noodle, sweet cheesy chicken",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid02jfAxQeiyqGr4ynLrS25nVuJvwjkezNzhV1jfF5yLUxMjKWgLXNEheVfFj2CxCVUZl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
-    },
-    {
       "id": "spc-cf8d1fc8db",
       "listingId": "din-grn05",
       "venue": "The Casselman Inn and Restaurant",
@@ -1744,33 +1469,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-475fae46c8",
-      "listingId": "din-acc02",
-      "venue": "The Rolling Pin Bakery",
-      "title": "Weekly Special — Soup and Grilled Cheese, Week of Dec 22",
-      "kind": "daily",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-22",
-      "items": [
-        {
-          "day": "any",
-          "date": "2026-12-22",
-          "title": "Soup and a grilled cheese sandwich",
-          "time": null,
-          "price": null,
-          "notes": "Weekly special. Soup choices: Chicken Noodle and Baked Potato. No price stated; end date not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid0QyNYvbdk89PagezmybLLjoEZ9snT9qwXNfwVwjQgxLD68GpWdY4ePEo47Kzhkf4il/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
     },
     {
       "id": "spc-18d4e4d484",
