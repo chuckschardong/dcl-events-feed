@@ -56,8 +56,9 @@ var SG_PREVIEW_Q = '';
 var GS_DEMO = (function(){
   var on = !!(window.GUIDE_CONFIG && (window.GUIDE_CONFIG.sample || window.GUIDE_CONFIG.showConfigurator)), season = '', alert = '';
   if (on) try { season = sessionStorage.getItem('dclguide-demo-season') || ''; alert = sessionStorage.getItem('dclguide-demo-alert') || ''; } catch (x) {}
+  if (on) { var qa = new URLSearchParams(location.search).get('alert'); if (qa !== null) { alert = qa; try { if (/^(storm|severe|advisory)$/.test(qa)) sessionStorage.setItem('dclguide-demo-alert', qa); else sessionStorage.removeItem('dclguide-demo-alert'); } catch (x) {} } }
   if (!/^(winter|spring|summer|fall)$/.test(season)) season = '';
-  return { on: on, season: season, alert: alert === '1' ? '1' : '' };
+  return { on: on, season: season, alert: /^(storm|severe|advisory)$/.test(alert) ? alert : '' };
 })();
 if (GS_DEMO.season) SG_PREVIEW_Q = GS_DEMO.season;
 // The date the guide uses for "what's in season" ('' = today). Demo season only.
@@ -246,7 +247,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       else if (kind === 'alert') { if (v) sessionStorage.setItem('dclguide-demo-alert', v); else sessionStorage.removeItem('dclguide-demo-alert'); }
       sessionStorage.setItem('dclguide-demo-open', '1');
     } catch (x) {}
-    var u = new URL(location.href); u.searchParams.delete('season');   // the panel's choice wins over an old ?season= link
+    var u = new URL(location.href); u.searchParams.delete('season'); u.searchParams.delete('alert');   // the panel's choice wins over an old ?season= link
     location.replace(u.pathname + (u.searchParams.toString() ? '?' + u.searchParams.toString() : '') + u.hash);
   }
   function demoPanel(){
@@ -262,7 +263,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + row('src', 'Booked on', DEMO_SRC, GS_SRC, 'Airbnb, Vrbo and Not known run platform-safe mode. Direct shows the guest book and the Trip Concierge email form.')
       + row('season', 'Season', [['', 'Now', 'Use today\'s real season.']].concat(['winter','spring','summer','fall'].map(function(x){ return [x, x.charAt(0).toUpperCase() + x.slice(1), 'Show the guide as it looks in ' + x + ': in-season plans, closed-for-the-season tags and the art.']; })), GS_DEMO.season,
             'Changes plans, closed-for-the-season tags, Explore order and the art. Events, weather and hours stay live.')
-      + row('alert', 'Emergency alert', [['', 'Real alerts', 'Only alerts in effect right now.'], ['1', 'Show an example', 'A made-up winter storm warning, marked as an example.']], GS_DEMO.alert, 'Every plan includes alerts.');
+      + row('alert', 'Emergency', [['', 'Real alerts', 'Only alerts in effect right now.'], ['storm', 'Winter storm', 'Pop-up and red bar, a snow emergency, icy roads, a closed highway and snow on the drive days.'], ['severe', 'Severe weather', 'A tornado and thunderstorm warning: the pop-up and red bar.'], ['advisory', 'Minor advisory', 'A wind advisory: a small bar and no pop-up.']], GS_DEMO.alert, 'Made up, and marked as an example. The pop-up shows each time the page opens. Alerts come with every plan; live roads are the add-on.');
     var b = $('cfgBuild'); b.insertBefore(d, b.firstChild);
     d.addEventListener('click', function(e){ var x = e.target.closest('[data-demo]'); if (x && x.getAttribute('aria-pressed') !== 'true') demoSet(x.dataset.demo, x.dataset.v); });
   }
@@ -743,7 +744,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var el = document.createElement('script'); el.src = GS_ENGINE_BASE + 'roads.js' + (window.GS_V || '');
     el.onload = function(){
       var r = GUIDE_CONFIG.rental || {};
-      GSRoads.start({ gi: gi, esc: gsEsc, loc: { lat: r.lat || 39.53, lng: r.lng || -79.35 }, demo: GS_DEMO.on && !!GS_DEMO.alert, chev: '<span class="gs-chev">' + gi('chevron-down', 18) + '</span>',
+      GSRoads.start({ gi: gi, esc: gsEsc, loc: { lat: r.lat || 39.53, lng: r.lng || -79.35 }, demo: GS_DEMO.on ? GS_DEMO.alert : '', chev: '<span class="gs-chev">' + gi('chevron-down', 18) + '</span>',
         stay: gsStay, wx: function(){ return WX; }, snow: isSnow, fmt: gsFmt, avail: gsAvail, min: driveMin, listings: function(){ return (HUB.list || []).filter(function(l){ return l.status === 'open' || !l.status; }); },
         busy: function(){ return GS.area === 'hosts'; }, changed: function(){ if (!GS.topic && GS.area === 'home') gsRenderHome(); } });
     };

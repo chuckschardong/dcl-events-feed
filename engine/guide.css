@@ -1097,4 +1097,5 @@ main > section a.gs-pl,.hc-pv a{color:var(--accent);text-decoration:underline;te
 .rd-f{flex:1 0 100%}.rd-f iframe{display:block;width:100%;max-width:640px;aspect-ratio:4/3;border:0;border-radius:10px;background:#000}.rd-f img{display:block;width:100%;border-radius:10px}.rd-f small{margin-top:6px}
 .wc-box .rd-f iframe{aspect-ratio:16/9}.hm-key button.rd-t{padding:4px 14px}.hm-key button.rd-t[aria-pressed="true"]{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}.hm-key button.rd-t[aria-pressed="false"]{border-style:solid;color:var(--ink)}
 .gs-road{background:var(--card);border:1px solid var(--line);color:var(--ink)}.gs-road.bad{background:var(--warn-soft);color:var(--warn);border-color:transparent}
+.rd-ex{display:inline-block;font:700 12px Inter,system-ui,sans-serif;background:#ffe9a8;color:#4a3200;border-radius:999px;padding:3px 9px;vertical-align:middle}
 @media print{#gsAlert,#rdBox,.wc-box{display:none!important}}
