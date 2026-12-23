@@ -30,6 +30,8 @@ window.HostCorner = (function () {
     ['lake.directions', 'lake', 'Lake directions', 4], ['lake.details', 'lake', 'Lake details', 6],
     ['cams.own', '', 'Your own webcam', 3, 'Same format. Only guests with the house PIN see it. Point it at a view, like the lake or the road. Never show the house, doors, hot tub or people. Airbnb bans cameras indoors and asks you to list outdoor ones.']
   ];
+  // What a Live host edits (Chuck, Dec 23). Premier edits everything above. We change the rest for Live hosts.
+  var BASIC = ['welcome.title', 'welcome.text', 'quick.checkout', 'quick.quiet', 'quick.trash', 'house.details', 'checkout.items', 'quick.wifi', 'quick.wifiPassword', 'arrival.wifiNotes'];
   var KIND = { problem: 'Something is wrong', idea: 'Idea', change: 'Change request', plan: 'Guest trip plan', attention: 'From DCL' };
   var ERR = {
     signin: 'This private link no longer works. Ask us for a new one.', conflict: 'Your guide was changed somewhere else since you opened this screen. Reload the page, then make your change again.',
@@ -62,7 +64,7 @@ window.HostCorner = (function () {
     st = st || { edits: [], tickets: [
       { id: 2, kind: 'attention', subject: 'Phone number in your welcome message', status: 'host', at: ago(20), updated: ago(20), messages: [{ who: 'dcl', body: 'Your new welcome message includes a phone number. Airbnb asks hosts to keep contact inside the app. Could you take it out? The rest reads great.', at: ago(20) }] },
       { id: 1, kind: 'idea', subject: 'Show where to rent kayaks', status: 'done', at: ago(200), updated: ago(150), messages: [{ who: 'host', body: 'Guests keep asking about kayaks.', at: ago(200) }, { who: 'dcl', body: 'Good idea. Kayak rentals now show under Explore, closest first.', at: ago(150) }] }] };
-    return { demo: true, canEdit: X.premier(), rev: live && live.rev || 0, edits: st.edits, tickets: st.tickets };
+    return { demo: true, canEdit: X.live(), rev: live && live.rev || 0, edits: st.edits, tickets: st.tickets };
   }
   function demoKeep() { try { sessionStorage.setItem('gs-demo-host', JSON.stringify({ edits: S.edits, tickets: S.tickets })); } catch (e) {} }
   function demo(fn, a) {
@@ -174,8 +176,8 @@ window.HostCorner = (function () {
       + row('New paragraph', 'Leave a blank line', 'A new paragraph (welcome, winter and direction boxes)')
       + row('List item', 'Trash - Bag it and latch the lid', '<b>Trash</b> with the details beside it. One item per line, with a space on each side of the dash.')
       + row('Your own icon', '🐻 Bears - Keep trash inside', 'Your emoji as the icon. Leave it out and we pick one.')
-      + row('Webcam', 'Beach cam - https://example.com/cam - Lake', 'A <b>Webcam</b> card at the bottom of that page. YouTube live, ResortCams and picture links show in the guide. Others open in a new tab.')
-      + row('One of your picks', 'Rainy day - Simon Pearce - Watch the glassblowers', 'Your label, the place and why. Local places here get hours and directions by themselves, so no link is needed.')
+      + (!X.premier() ? '' : row('Webcam', 'Beach cam - https://example.com/cam - Lake', 'A <b>Webcam</b> card at the bottom of that page. YouTube live, ResortCams and picture links show in the guide. Others open in a new tab.')
+      + row('One of your picks', 'Rainy day - Simon Pearce - Watch the glassblowers', 'Your label, the place and why. Local places here get hours and directions by themselves, so no link is needed.'))
       + row('House topic', 'Topic name, then its items on the lines below', 'A heading guests tap to open. Leave a blank line before the next topic.')
       + '</tbody></table>'
       + '<p class="gs-hp"><b>Please leave out:</b> door, gate and lock-box codes; links or text that send guests somewhere else to book, pay or leave a review. We look over new web links, phone numbers and email addresses as a safety check.</p></div></details>';
@@ -240,23 +242,28 @@ window.HostCorner = (function () {
     var id = 'hcf-' + f[0].replace('.', '-');
     return '<div class="hc-l hc-fw"><label for="' + id + '">' + esc(f[2]) + '</label>' + (f[4] ? '<small>' + esc(f[4]) + '</small>' : '') + tools(f[2]) + '<textarea id="' + id + '" rows="' + f[3] + '"' + a + '>' + esc(v) + '</textarea></div>';
   }
+  // What the plan includes when we make the change. Nothing here counts for the host; hub-admin shows Chuck the tally.
+  function allowance() {
+    var L = X.limits, n = X.premier() ? L.openChanges : X.live() ? L.liveChanges : 0;
+    return n ? 'Your plan includes ' + n + ' changes a year made by us, then $' + L.change + ' each. Fixing our mistakes, safety fixes, closures, business hours, events and your first 30 days never count.' : 'Changes are $' + L.change + ' each. Fixing our mistakes never costs you.';
+  }
   function drawEdit() {
-    var L = window.GS_LIVE, el = pane('edit'), on = X.sections(), has = function (f) { return !f[1] || on.indexOf(f[1]) !== -1; };
-    if (!S.canEdit) { el.innerHTML = '<div class="gs-card hc-pad"><b>We make the changes for you</b><p class="gs-hp">Editing your guide yourself comes with Premier. On your plan, send us a change request and we\'ll do it: up to 2 a month with Live, $25 each with Essential.</p><button type="button" class="gs-btn" data-hc="ask">Request a change</button></div>'; return; }
+    var L = window.GS_LIVE, el = pane('edit'), on = X.sections(), all = X.premier(), has = function (f) { return (!f[1] || on.indexOf(f[1]) !== -1) && (all || BASIC.indexOf(f[0]) !== -1); };
+    if (!S.canEdit || !X.live()) { el.innerHTML = '<div class="gs-card hc-pad"><b>We make the changes for you</b><p class="gs-hp">' + (X.live() ? 'Editing is off for this guide right now. ' : 'Editing your guide yourself comes with Live and Premier. ') + 'Send us a change request and we\'ll do it. ' + allowance() + '</p><button type="button" class="gs-btn" data-hc="ask">Request a change</button></div>'; return; }
     if (!L || !L.data) { el.innerHTML = '<div class="gs-card hc-pad"><p class="gs-hp">This guide has no saved answers to edit yet. Send us a message under Support and we\'ll set it up.</p></div>'; return; }
     var locked = !!document.getElementById('guide-locked'), stale = L.open && L.live && L.live.locked && L.live.locked.rev > (+L.data.hostRev || 0) && !L.priv;
     var priv = !locked ? '<p class="gs-hp">Your guide has no house PIN, so Wi-Fi and check-in details aren\'t edited here. Ask us to add a PIN.</p>'
       : stale ? '<p class="gs-hp">These were saved with an older house PIN. Send us a message under Support and we\'ll sort it out.</p>'
       : L.open ? '<p class="gs-hp">Locked with your house PIN before they leave this device. We can see that you changed them, not what they say.</p>' + P.filter(has).map(function (f) { return field(f, true); }).join('')
       : '<p class="gs-hp">Unlock your guide with the house PIN on this device to change these.</p><button type="button" class="gs-btn2" data-unlock>Enter the house PIN</button>';
-    el.innerHTML = legend() + '<div class="gs-card hc-pad hc-form"><p class="gs-hp">Change what you like and save once. Guests see it the next time they open the guide. Look around the guide any time: <b>Host corner</b> in the menu brings you back. <b>Never enter door, gate or lock-box codes.</b></p>'
+    el.innerHTML = legend() + (all ? '' : '<div class="gs-card hc-pad"><b>You can change the basics yourself</b><p class="gs-hp">Your welcome, Wi-Fi, house notes and check-out list, as often as you like. For anything else, ask us. ' + allowance() + ' Premier hosts can edit everything.</p><button type="button" class="gs-btn2" data-hc="ask">Request a change</button></div>') + '<div class="gs-card hc-pad hc-form"><p class="gs-hp">Change what you like and save once. Guests see it the next time they open the guide. Look around the guide any time: <b>Host corner</b> in the menu brings you back. <b>Never enter door, gate or lock-box codes.</b></p>'
       + F.filter(has).map(function (f) { return field(f); }).join('') + '</div><h2 class="gs-h2">Private details</h2><div class="gs-card hc-pad hc-form">' + priv + '</div>'
       + '<div class="hc-save"><button type="button" class="gs-btn" data-hc="save">Save and publish</button><span class="hc-msg" role="status"></span></div>';
     if (unsaved()) el.querySelector('.hc-save .hc-msg').textContent = 'You have changes that aren\'t saved yet.';
   }
   function drawHelp() {
     var l = S.tickets.filter(function (t) { return t.status !== 'host'; });
-    pane('help').innerHTML = '<div class="gs-card hc-pad hc-form"><b>Send us a message</b><label class="hc-l">What is it?<select id="hcKind">' + ['problem', 'idea', 'change', 'plan'].map(function (k) { return '<option value="' + k + '">' + KIND[k] + '</option>'; }).join('') + '</select></label>'
+    pane('help').innerHTML = '<div class="gs-card hc-pad hc-form"><b>Send us a message</b><p class="gs-hp">' + allowance() + (X.premier() ? ' Guest trip plans: up to ' + X.limits.tripPlans + ' a month.' : '') + '</p><label class="hc-l">What is it?<select id="hcKind">' + ['problem', 'idea', 'change'].concat(X.premier() ? ['plan'] : []).map(function (k) { return '<option value="' + k + '">' + KIND[k] + '</option>'; }).join('') + '</select></label>'
       + '<label class="hc-l">Subject<input type="text" id="hcSub" maxlength="140"></label><label class="hc-l">Details<small>Please leave out guest names and contact details.</small><textarea id="hcBody" rows="4" maxlength="4000"></textarea></label>'
       + '<div class="hc-acts"><button type="button" class="gs-btn" data-hc="new">Send</button><span class="hc-msg" role="status"></span></div></div>'
       + '<h2 class="gs-h2">Your messages</h2>' + (l.length ? l.map(ticket).join('') : '<div class="gs-card hc-pad"><p class="gs-hp">None yet.</p></div>');
