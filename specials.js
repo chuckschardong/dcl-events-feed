@@ -131,6 +131,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-22"
     },
     {
+      "id": "spc-e90fa79894",
+      "listingId": "din-oak18",
+      "venue": "3rd Street Diner",
+      "title": "Homemade Meatloaf Dinner Special Dec 23",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-23",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Homemade Meatloaf dinner, 4:00-8:00 PM",
+          "time": "4:00–8:00 PM",
+          "price": null,
+          "notes": "Tonight's dinner special. No price stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid024c9yunoR8G1cfRJPLp2i1v5qKnQWBRkXSCuponVMyGHYipZ9PrXJTBrHxv3dP1Csl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-23"
+    },
+    {
       "id": "spc-ab84920414",
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
@@ -296,6 +323,84 @@ window.HUB_SPECIALS = {
       "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid0B6pdEn9AfbCRVDjGMyuNxtcBCfR6zsxkJ7URZV9GHnkF9DAMMGJS8DRSBkUNMTN6l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "spc-d1b6affbfc",
+      "listingId": "din-oak23",
+      "venue": "Brewery and the Beast Social House",
+      "title": "Today's Special Dec 23 — House Lasagna $18.50 + Beef Bulgogi",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-23",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "House Lasagna — $18.50",
+          "time": null,
+          "price": null,
+          "notes": "Today's special Wed Dec 23 per venue post in Garrett County What's Happening ~12:14 PM ET Dec 23, 2026 (noon light sweep). Beef Bulgogi also on the menu today; no Bulgogi price or time window stated. Oakland Social House, not Accident brewpub."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Beef Bulgogi also on menu today",
+          "time": null,
+          "price": null,
+          "notes": "No price stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/groups/GCHappenings/posts/29531652196443443",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "spc-b6761e2278",
+      "listingId": "din-oak14",
+      "venue": "Caddyshack Bar & Grill",
+      "title": "Christmas Weekend — Eve 11 AM-4 PM limited menu, closed Christmas Day, Sat/Sun specials",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve open 11 AM-4 PM, bar service and limited menu",
+          "time": "11 AM–4 PM",
+          "price": null,
+          "notes": "Come see Jo. Christmas Wrapping Party same hours already logged as event."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Lunch: Clam Strip Basket $14; Dinner: Surf & Turf, steak and sweet chili shrimp skewers",
+          "time": null,
+          "price": null,
+          "notes": "Drink and beer specials all weekend."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Wing specials all day; pull tabs with Oakland Charitable Fund",
+          "time": null,
+          "price": null,
+          "notes": "Drink and beer specials all weekend."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100089754998935/posts/pfbid0aHJqpHxoWAw1DyQHHUJpp373GPxZ2qPh2LFG5rH6Hv8NMmZqqiLaL4Za4oczCNAol/",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
@@ -528,6 +633,57 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-21"
+    },
+    {
+      "id": "spc-23f37d9f17",
+      "listingId": "din-mch16",
+      "venue": "Fox's Pizza Den-Deep Creek Lake",
+      "title": "Holiday Hours Dec 24-Jan 1",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve open 11 AM-9 PM",
+          "time": "11 AM–9 PM",
+          "price": null,
+          "notes": "Delivery and takeout."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Christmas Day CLOSED",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "New Year's Eve open 11 AM-9 PM",
+          "time": "11 AM–9 PM",
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "New Year's Day open 11 AM-10 PM",
+          "time": "11 AM–10 PM",
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61550852919461/posts/pfbid0LjsMFUGaq2cqeyBcJs9tuiCRCRkX4b2bGZtL6utx7sCfTxokLVZR8zhNLdLUysmgl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "spc-d6a2f7079c",
@@ -901,6 +1057,57 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-17"
     },
     {
+      "id": "spc-c9fed13ff3",
+      "listingId": "svc-swall01",
+      "venue": "Lake&Lure Country Store",
+      "title": "Adjusted Christmas Holiday Hours Dec 24-27",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve open 7:00 AM-6:00 PM",
+          "time": "7:00 AM–6:00 PM",
+          "price": null,
+          "notes": "Adjusted holiday hours."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Christmas Day CLOSED",
+          "time": null,
+          "price": null,
+          "notes": "Adjusted holiday hours."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open 10:00 AM-6:00 PM (no food)",
+          "time": "10:00 AM–6:00 PM",
+          "price": null,
+          "notes": "No food service."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Open 10:00 AM-4:00 PM (no food)",
+          "time": "10:00 AM–4:00 PM",
+          "price": null,
+          "notes": "No food service."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61576993836735/posts/pfbid02aSvAbfqhvoFS1JenT1rWPPshj232MVFxDkGhDK7aCWYPaeCQrc8qKfRJ1pzsNKRJl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-23"
+    },
+    {
       "id": "spc-f4abbbbb49",
       "listingId": "din-mch24",
       "venue": "Last Chair Bar + Bistro",
@@ -1010,10 +1217,10 @@ window.HUB_SPECIALS = {
         {
           "day": "wed",
           "date": "2026-12-23",
-          "title": "Mexican Chicken Cornbread Bake with chips and salsa — $12.99",
+          "title": "Mexican Chicken Cornbread Bake with chips and queso — $12.99",
           "time": null,
           "price": null,
-          "notes": "Wednesday lunch special, corrected Dec 23, 2026 (supersedes Pork Rib Sandwich from Dec 21 weekly flyer). Ask about soup of the day. Serving hours not stated."
+          "notes": "Wednesday lunch special, corrected Dec 23, 2026 (supersedes Pork Rib Sandwich from Dec 21 weekly flyer; chips and queso per venue post image, correcting earlier 'salsa'). Ask about soup of the day. Serving hours not stated."
         },
         {
           "day": "thu",
@@ -1035,7 +1242,7 @@ window.HUB_SPECIALS = {
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://facebook.com/100053636087926/posts/pfbid02bRNv5DQ649Sg5Z4KaZmowDhS73pdE7ngjAKTg2CkqB7bn3nWNosGJCVcmKBXKYQNl/",
+      "sourceUrl": "https://facebook.com/100053636087926/posts/pfbid0XPnCbQCXP5PoDH7jVHDhNY1URXp9JdTgw8HJrbMvzHRReXVsk8aVRpz2q7nd42yRl/",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
@@ -1551,15 +1758,15 @@ window.HUB_SPECIALS = {
           "title": "$1 Tacos & $5 Margaritas",
           "time": "4–6 PM",
           "price": null,
-          "notes": "$1 tacos all day; $5 margaritas; Happy Hour 4-6 PM."
+          "notes": "$1 tacos; $5 margaritas; Happy Hour 4-6 PM; bar and kitchen open until 10 PM."
         },
         {
           "day": "thu",
           "date": "2026-12-24",
-          "title": "Christmas Eve — $8 Build Your Own Burger from 4 PM + Music Express 5-9 PM",
+          "title": "Christmas Eve — $8 Build-Your-Own Burgers ALL DAY + karaoke 5-9 PM",
           "time": "5–9 PM",
           "price": null,
-          "notes": "Christmas Eve: Build Your Own Burger $8 starting 4 PM; Music Express karaoke 5-9 PM per flyer (formal Christmas Eve Karaoke event in log starts 5:30 PM); Happy Hour 4-6 PM."
+          "notes": "Kitchen open 12-8 PM; $8 Build-Your-Own Burgers all day; draft specials; holiday cocktails; karaoke 5-9 PM; Happy Hour 4-6 PM. Corrects Dec 21 post ($8 burger from 4 PM, kitchen close unstated)."
         },
         {
           "day": "sat",
@@ -1584,7 +1791,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://facebook.com/100063543944324/posts/pfbid0dKF9D5vRavNKrQ5bYt4ogBYbCY4CUnmY3Q3Yy1t83ch12dY15r6zKX7CGNpFdyu8l/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-22"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "spc-79e84c1dad",
@@ -1929,6 +2136,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-23"
     },
     {
+      "id": "spc-8e0e1ab96e",
+      "listingId": "din-oak10",
+      "venue": "The Rowdy Rooster Bar & Grille",
+      "title": "Wednesday Happenings Dec 23 — Fish & Chips $11.99",
+      "kind": "happy-hour",
+      "standing": false,
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-23",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "All Day Fish & Chips — $11.99",
+          "time": "4–7 PM",
+          "price": null,
+          "notes": "Wednesday Happenings flyer per venue post ~10:02 AM ET Dec 23, 2026 (noon light sweep). Flyer also shows Breakfast Burritos (price not stated) and Christmas drink specials (no prices). Happy Hour 4-7 PM and Greg Riordan 5-8 PM already logged separately."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/profile.php?id=61574083756889",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-23"
+    },
+    {
       "id": "spc-1ff7b863cc",
       "listingId": "din-oak11",
       "venue": "Tomanetti's Pizzeria and Italian Eatery",
@@ -2259,6 +2493,12 @@ window.HUB_SPECIALS = {
         "why": "Christmas"
       }
     ],
+    "din-oak14": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
     "din-oak05": [
       {
         "date": "2026-12-25",
@@ -2292,6 +2532,16 @@ window.HUB_SPECIALS = {
       }
     ],
     "din-mul02": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-oak216": [
+      {
+        "date": "2026-12-24",
+        "why": "Christmas Eve"
+      },
       {
         "date": "2026-12-25",
         "why": "Christmas Day"

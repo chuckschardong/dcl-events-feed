@@ -86,6 +86,19 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-oak14",
+      "venue": "Caddyshack Bar & Grill",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "4:00 PM",
+      "hoursText": "Bar service and limited menu",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100089754998935/posts/pfbid0aHJqpHxoWAw1DyQHHUJpp373GPxZ2qPh2LFG5rH6Hv8NMmZqqiLaL4Za4oczCNAol/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "act-dwv01",
       "venue": "Canaan Valley Resort",
       "town": "Davis",
@@ -137,6 +150,18 @@
       "date": "2026-12-24",
       "status": "closed",
       "why": "Christmas Eve",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-mch16",
+      "venue": "Fox's Pizza Den-Deep Creek Lake",
+      "town": "McHenry",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "9:00 PM",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/61550852919461/posts/pfbid0LjsMFUGaq2cqeyBcJs9tuiCRCRkX4b2bGZtL6utx7sCfTxokLVZR8zhNLdLUysmgl/",
       "verified": "2026-12-23"
     },
     {
@@ -203,6 +228,28 @@
       "note": "Feast of the Seven Fishes, $55, kids 6–12 $35; prepaid reservations only",
       "why": "Christmas Eve",
       "phone": "304-789-8325",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": "svc-swall01",
+      "venue": "Lake&Lure Country Store",
+      "town": "Swanton",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "6:00 PM",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/61576993836735/posts/pfbid02aSvAbfqhvoFS1JenT1rWPPshj232MVFxDkGhDK7aCWYPaeCQrc8qKfRJ1pzsNKRJl/",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-oak216",
+      "venue": "Little Sandy's Diner",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "closed",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100065365965334/posts/pfbid02mgFFeP5airWKc6EcX1Rc8MdEgPAgACL3FqXXMSLqHQ2H2aJvqQWtKptnDE3agnmwl/",
       "verified": "2026-12-23"
     },
     {
@@ -340,9 +387,12 @@
       "town": "McHenry",
       "date": "2026-12-24",
       "status": "open",
-      "hoursText": "evening; kitchen closing time not posted",
-      "note": "$8 Build Your Own Burger from 4 PM, Happy Hour 4–6 PM, karaoke 5–9 PM",
+      "open": "12:00 PM",
+      "close": "8:00 PM",
+      "hoursText": "Kitchen open 12-8 PM; $8 Build-Your-Own Burgers all day; karaoke 5-9 PM; Happy Hour 4-6 PM",
+      "note": "Correction: supersedes earlier Eve listing ($8 burger from 4 PM, kitchen close not stated)",
       "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063543944324/posts/pfbid02uMH4aFdBq7kR2Hgs8Cn6DjAWWSi3ppNNCfS5burmssaZHo2R5o9f2r6o8jkQdGwRl/",
       "verified": "2026-12-23"
     },
     {
@@ -498,6 +548,16 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-oak14",
+      "venue": "Caddyshack Bar & Grill",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100089754998935/posts/pfbid0aHJqpHxoWAw1DyQHHUJpp373GPxZ2qPh2LFG5rH6Hv8NMmZqqiLaL4Za4oczCNAol/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "act-dwv01",
       "venue": "Canaan Valley Resort",
       "town": "Davis",
@@ -546,6 +606,16 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-mch16",
+      "venue": "Fox's Pizza Den-Deep Creek Lake",
+      "town": "McHenry",
+      "date": "2026-12-25",
+      "status": "closed",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/61550852919461/posts/pfbid0LjsMFUGaq2cqeyBcJs9tuiCRCRkX4b2bGZtL6utx7sCfTxokLVZR8zhNLdLUysmgl/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-fri04",
       "venue": "Friendsville Public House",
       "town": "Friendsville",
@@ -588,6 +658,26 @@
       "date": "2026-12-25",
       "status": "closed",
       "why": "Christmas Day",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": "svc-swall01",
+      "venue": "Lake&Lure Country Store",
+      "town": "Swanton",
+      "date": "2026-12-25",
+      "status": "closed",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/61576993836735/posts/pfbid02aSvAbfqhvoFS1JenT1rWPPshj232MVFxDkGhDK7aCWYPaeCQrc8qKfRJ1pzsNKRJl/",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-oak216",
+      "venue": "Little Sandy's Diner",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100065365965334/posts/pfbid02mgFFeP5airWKc6EcX1Rc8MdEgPAgACL3FqXXMSLqHQ2H2aJvqQWtKptnDE3agnmwl/",
       "verified": "2026-12-23"
     },
     {
@@ -848,6 +938,19 @@
       "verified": "2026-12-22"
     },
     {
+      "listingId": "svc-swall01",
+      "venue": "Lake&Lure Country Store",
+      "town": "Swanton",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "6:00 PM",
+      "note": "No food service",
+      "why": "Christmas holiday hours",
+      "sourceUrl": "https://facebook.com/61576993836735/posts/pfbid02aSvAbfqhvoFS1JenT1rWPPshj232MVFxDkGhDK7aCWYPaeCQrc8qKfRJ1pzsNKRJl/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-oak08",
       "venue": "Pawn Run Bar + Kitchen",
       "town": "Oakland",
@@ -1003,6 +1106,19 @@
       "phone": "301-689-5001",
       "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0rtRxTv3wGmuM9nFMJkyzcngRXtvDPj88tCbs5qdtJo42YPrNvm46wzULWDxGPoPxl/",
       "verified": "2026-12-22"
+    },
+    {
+      "listingId": "svc-swall01",
+      "venue": "Lake&Lure Country Store",
+      "town": "Swanton",
+      "date": "2026-12-27",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "4:00 PM",
+      "note": "No food service",
+      "why": "Christmas holiday hours",
+      "sourceUrl": "https://facebook.com/61576993836735/posts/pfbid02aSvAbfqhvoFS1JenT1rWPPshj232MVFxDkGhDK7aCWYPaeCQrc8qKfRJ1pzsNKRJl/",
+      "verified": "2026-12-23"
     },
     {
       "listingId": "din-oak08",
@@ -1469,6 +1585,18 @@
       "verified": "2026-12-19"
     },
     {
+      "listingId": "din-mch16",
+      "venue": "Fox's Pizza Den-Deep Creek Lake",
+      "town": "McHenry",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "9:00 PM",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://facebook.com/61550852919461/posts/pfbid0LjsMFUGaq2cqeyBcJs9tuiCRCRkX4b2bGZtL6utx7sCfTxokLVZR8zhNLdLUysmgl/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-fmd01",
       "venue": "Hen House Restaurant",
       "town": "Frostburg",
@@ -1701,6 +1829,18 @@
       "phone": "301-334-2290",
       "sourceUrl": "https://www.facebook.com/flipsidesounds/posts/pfbid0eMXYDFciXgThpvAwQzDFRCDv2rZvXHfkd3vn3FqAH2QVFT5E4pvm4g2eKC3zcrRal",
       "verified": "2026-12-19"
+    },
+    {
+      "listingId": "din-mch16",
+      "venue": "Fox's Pizza Den-Deep Creek Lake",
+      "town": "McHenry",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "10:00 PM",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/61550852919461/posts/pfbid0LjsMFUGaq2cqeyBcJs9tuiCRCRkX4b2bGZtL6utx7sCfTxokLVZR8zhNLdLUysmgl/",
+      "verified": "2026-12-23"
     },
     {
       "listingId": "din-fmd01",
