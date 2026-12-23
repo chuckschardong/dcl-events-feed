@@ -1,0 +1,33 @@
+name: Live roads
+
+# Road temperatures, cameras, crashes, closures and snow emergencies for the guest guides (dcl-tourism-site GD37).
+# Runs here because this repo is public, so the run minutes are free. Writes roads.json to the "live" branch only.
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"
+  push:
+    branches: [main]
+    paths: ["roads/**", ".github/workflows/roads.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: roads
+  cancel-in-progress: true
+
+jobs:
+  roads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the state feeds
+        run: mkdir -p /tmp/live && python3 roads/fetch_roads.py /tmp/live/roads.json
+      - name: Put it on the live branch
+        run: |
+          cd /tmp/live && git init -q -b live
+          git config user.name "dcl-events-bot" && git config user.email "actions@users.noreply.github.com"
+          git add roads.json && git commit -qm "Live roads $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" live
