@@ -2,6 +2,33 @@ window.HUB_HOLIDAY = {
   "schemaVersion": 1,
   "dcl_holiday_hours": [
     {
+      "listingId": null,
+      "venue": "Tees Me T's",
+      "town": "Oakland",
+      "date": "2026-12-23",
+      "status": "open",
+      "close": "4:00 PM",
+      "hoursText": "Open until 4 PM",
+      "note": "Last chance to shop in store before Christmas; opening time not stated",
+      "why": "Christmas shopping",
+      "phone": "240-321-7872",
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid02RQ44qearBVeqbHRFeQ1DMM8MuBmX8FPKGDq7PAjkMAG4cTqCZEY3goLBQem5QM9tl/",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-oak16",
+      "venue": "The Green Room Lounge",
+      "town": "Oakland",
+      "date": "2026-12-23",
+      "status": "open",
+      "open": "5:00 PM",
+      "close": "9:00 PM",
+      "hoursText": "Open 5-9 PM",
+      "why": "Holiday hours",
+      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-fri02",
       "venue": "The Root Cafe",
       "town": "Friendsville",
@@ -259,6 +286,19 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-fri05",
+      "venue": "Secondhand Citizen",
+      "town": "Friendsville",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "4:00 PM",
+      "note": "Venue post Dec 23, 2026; Christmas Day hours not stated; no listing_id in listings.json",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/61560515401162/posts/pfbid0S7zTJhJU7BHCuxAmdiVbmftTRKW3iVeLaUoh7eELQi8dunS96DmcrTf6kALKaYPYl/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-oak30",
       "venue": "Sprinkles & Sourdough",
       "town": "Oakland",
@@ -278,6 +318,20 @@ window.HUB_HOLIDAY = {
       "open": "9:00 AM",
       "close": "5:00 PM",
       "why": "Christmas Eve",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "Tees Me T's",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "close": "12:00 PM",
+      "hoursText": "Open until noon",
+      "note": "Last chance to shop in store before Christmas; opening time and Christmas Day hours not stated",
+      "why": "Christmas Eve",
+      "phone": "240-321-7872",
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid02RQ44qearBVeqbHRFeQ1DMM8MuBmX8FPKGDq7PAjkMAG4cTqCZEY3goLBQem5QM9tl/",
       "verified": "2026-12-23"
     },
     {
@@ -301,6 +355,16 @@ window.HUB_HOLIDAY = {
       "close": "4:00 PM",
       "note": "Thursday special: brown sugar glazed ham, $13.99",
       "why": "Christmas Eve",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-oak16",
+      "venue": "The Green Room Lounge",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "closed",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
       "verified": "2026-12-23"
     },
     {
@@ -332,6 +396,19 @@ window.HUB_HOLIDAY = {
       "date": "2026-12-24",
       "status": "closed",
       "why": "Christmas Eve",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "The Travel Mug",
+      "town": "Grantsville",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "2:00 PM",
+      "note": "Holiday schedule graphic, venue post Dec 23, 2026; no listing_id in listings.json",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100082982574757/posts/pfbid04WFzi4wkReQ4v2yc4rzpjgSaZsFvoYDKYAQwVhgJinkTiQgtrzYoj2XZ5gaxMLkUl/",
       "verified": "2026-12-23"
     },
     {
@@ -612,6 +689,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-oak16",
+      "venue": "The Green Room Lounge",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Supersedes unverified Dec 25 Team Trivia listing",
+      "why": "Christmas Day",
+      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-mch05",
       "venue": "The Greene Turtle",
       "town": "McHenry",
@@ -636,6 +724,17 @@ window.HUB_HOLIDAY = {
       "date": "2026-12-25",
       "status": "closed",
       "why": "Christmas Day",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "The Travel Mug",
+      "town": "Grantsville",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Holiday schedule graphic, venue post Dec 23, 2026; no listing_id in listings.json",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100082982574757/posts/pfbid04WFzi4wkReQ4v2yc4rzpjgSaZsFvoYDKYAQwVhgJinkTiQgtrzYoj2XZ5gaxMLkUl/",
       "verified": "2026-12-23"
     },
     {
@@ -773,6 +872,33 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-fri05",
+      "venue": "Secondhand Citizen",
+      "town": "Friendsville",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "4:00 PM",
+      "note": "Venue post Dec 23, 2026; Christmas Day hours not stated; no listing_id in listings.json",
+      "why": "Day after Christmas",
+      "sourceUrl": "https://facebook.com/61560515401162/posts/pfbid0S7zTJhJU7BHCuxAmdiVbmftTRKW3iVeLaUoh7eELQi8dunS96DmcrTf6kALKaYPYl/",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-oak16",
+      "venue": "The Green Room Lounge",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "4:00 PM",
+      "close": "10:00 PM",
+      "hoursText": "Open 4-10 PM",
+      "note": "Team Trivia",
+      "why": "Holiday hours",
+      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-fri02",
       "venue": "The Root Cafe",
       "town": "Friendsville",
@@ -891,6 +1017,19 @@ window.HUB_HOLIDAY = {
       "phone": "240-442-5774",
       "sourceUrl": "https://facebook.com/100083271642701/posts/pfbid037fqbPqaNULwndncCVxLbtDkpvuUqVYN29NdLRSa4cZ4psrXnQvJBRqACKn1XPEcql/",
       "verified": "2026-12-22"
+    },
+    {
+      "listingId": "din-oak16",
+      "venue": "The Green Room Lounge",
+      "town": "Oakland",
+      "date": "2026-12-27",
+      "status": "open",
+      "open": "4:00 PM",
+      "close": "8:00 PM",
+      "hoursText": "Open 4-8 PM",
+      "why": "Holiday hours",
+      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
+      "verified": "2026-12-23"
     },
     {
       "listingId": "din-fri02",
@@ -1381,6 +1520,19 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-22"
     },
     {
+      "listingId": "din-oak16",
+      "venue": "The Green Room Lounge",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "4:00 PM",
+      "hoursText": "Open from 4 PM; close shown as 12 PM in reel",
+      "note": "Closing shown as 12 PM, likely midnight but not confirmed - flagged, do not guess",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-mch05",
       "venue": "The Greene Turtle",
       "town": "McHenry",
@@ -1419,6 +1571,19 @@ window.HUB_HOLIDAY = {
       "phone": "301-746-5111",
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02nCc4KnLXTEUZv37PeFMDrC5Zh31jBP1pwwARdQNUvXpXyQrbPGC9Hsvti7TkRkkfl&id=61550231191703",
       "verified": "2026-12-20"
+    },
+    {
+      "listingId": null,
+      "venue": "The Travel Mug",
+      "town": "Grantsville",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "4:00 PM",
+      "note": "Holiday schedule graphic, venue post Dec 23, 2026; no listing_id in listings.json",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://facebook.com/100082982574757/posts/pfbid04WFzi4wkReQ4v2yc4rzpjgSaZsFvoYDKYAQwVhgJinkTiQgtrzYoj2XZ5gaxMLkUl/",
+      "verified": "2026-12-23"
     },
     {
       "listingId": null,
@@ -1587,6 +1752,16 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-22"
     },
     {
+      "listingId": "din-oak16",
+      "venue": "The Green Room Lounge",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "closed",
+      "why": "New Year's Day",
+      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-mch05",
       "venue": "The Greene Turtle",
       "town": "McHenry",
@@ -1622,6 +1797,19 @@ window.HUB_HOLIDAY = {
       "phone": "301-746-5111",
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02nCc4KnLXTEUZv37PeFMDrC5Zh31jBP1pwwARdQNUvXpXyQrbPGC9Hsvti7TkRkkfl&id=61550231191703",
       "verified": "2026-12-20"
+    },
+    {
+      "listingId": null,
+      "venue": "The Travel Mug",
+      "town": "Grantsville",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "4:00 PM",
+      "note": "Holiday schedule graphic, venue post Dec 23, 2026; no listing_id in listings.json",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/100082982574757/posts/pfbid04WFzi4wkReQ4v2yc4rzpjgSaZsFvoYDKYAQwVhgJinkTiQgtrzYoj2XZ5gaxMLkUl/",
+      "verified": "2026-12-23"
     },
     {
       "listingId": null,
