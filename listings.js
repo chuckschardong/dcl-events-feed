@@ -6922,7 +6922,7 @@ window.HUB_DATA={
       "status": "temporarily-closed",
       "town": "Oakland",
       "address": "7084 Garrett Hwy, Oakland, MD 21550",
-      "description": "Katie’s in Grantsville Devlers Bear Creek Coffee & Creamery Country roads Casselman Creamery",
+      "description": "Ice cream shop on Garrett Highway. Closed for the season; back next year.",
       "website": "https://m.facebook.com/pages/category/Ice-Cream-Shop/Saffitickers-122294941179301/",
       "cuisines": [
         "Ice Cream"
@@ -6962,7 +6962,7 @@ window.HUB_DATA={
       "name": "Katie's Ice Cream",
       "status": "temporarily-closed",
       "town": "Grantsville",
-      "description": "Summer soft-serve and homemade ice cream stand with big portions, on Chestnut Ridge Road.",
+      "description": "Summer soft-serve and homemade ice cream stand with big portions, on Chestnut Ridge Road. Closed for the season since October 11, 2026.",
       "phone": "301-697-3058",
       "address": "2474 Chestnut Ridge Rd , Grantsville, MD 21536",
       "website": null,
