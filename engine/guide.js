@@ -2742,6 +2742,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (stay && stay.to && today && (today === stay.to || isoDate(stay.to) - isoDate(today) === 864e5)) html += gsComeBack();   // A46: last day
     if (ML_PAST.length && !ML.length) html += gsNow('star', 'Welcome back!', 'Your favorite places from last visit are in My list', '#my-list');
     else if (ML.length) html += gsNow('star', 'My list', ML.length + ' saved: ' + mlSorted().slice(0, 2).map(function(i){ return i.name; }).join(', ') + (ML.length > 2 ? '…' : ''), '#my-list');
+    html += askCard();
     var facts = [];
     document.querySelectorAll('.quick .qc').forEach(function(q){
       var l = q.querySelector('.lbl'), v = q.querySelector('.val'), c = q.querySelector('[data-copy]'); if (!l || !v) return;
@@ -2863,13 +2864,20 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsSearchRun(q){
     var res = $('gsRes'); q = String(q || '').trim().toLowerCase();
     if (!q) { res.innerHTML = '<p class="gs-hint">Try <button type="button" data-gs-try>hot tub</button> <button type="button" data-gs-try>trash</button> <button type="button" data-gs-try>Wi-Fi</button> <button type="button" data-gs-try>check-out</button> <button type="button" data-gs-try>vet</button></p>'; return; }
-    var words = q.split(/\s+/), hits = gsIndex().map(function(it){
+    res.innerHTML = gsSearchHTML(q) || '<p class="gs-hint">Nothing found for "' + gsEsc(q) + '". <a href="#get-help" data-gs-link>Ask your hosts</a></p>';
+  }
+  // Results as HTML, or '' for none. any = a whole question (Ask the Local's fallback): drop the small words, match any of the rest
+  var GS_SMALL = /^(a|an|and|any|are|at|be|can|could|do|does|for|from|get|go|good|has|have|how|i|in|is|it|me|my|near|need|now|of|on|or|our|should|some|that|the|there|this|to|today|tonight|us|want|was|we|what|when|where|which|who|why|will|with|work|would|you|your)$/;
+  function gsSearchHTML(q, any){
+    q = String(q || '').trim().toLowerCase();
+    var words = (any ? q.replace(/[^\p{L}\p{N}\s-]/gu, ' ') : q).split(/\s+/).filter(function(w){ return w && !(any && (w.length < 3 || GS_SMALL.test(w))); }); if (!words.length) return '';
+    var hits = gsIndex().map(function(it){
       var tl = it.title.toLowerCase(), hay = tl + ' ' + it.text.toLowerCase() + ' ' + (it.sec || '').toLowerCase();
-      if (!words.every(function(w){ return hay.indexOf(w) !== -1 || hay.indexOf(w.replace(/-/g, ' ')) !== -1 || hay.replace(/-/g, '').indexOf(w.replace(/-/g, '')) !== -1; })) return null;
-      return { it:it, score:(words.every(function(w){ return tl.indexOf(w) !== -1; }) ? 10 : 0) + (it.top ? 3 : 0) - it.text.length / 1000 };
-    }).filter(Boolean).sort(function(a, b){ return b.score - a.score; }).slice(0, 12);
-    if (!hits.length) { res.innerHTML = '<p class="gs-hint">Nothing found for "' + gsEsc(q) + '". <a href="#get-help" data-gs-link>Ask your hosts</a></p>'; return; }
-    res.innerHTML = hits.map(function(h){
+      var n = words.filter(function(w){ return hay.indexOf(w) !== -1 || hay.indexOf(w.replace(/-/g, ' ')) !== -1 || hay.replace(/-/g, '').indexOf(w.replace(/-/g, '')) !== -1; }).length;
+      if (any ? !n : n < words.length) return null;
+      return { it:it, score:(any ? n * 5 : 0) + (words.every(function(w){ return tl.indexOf(w) !== -1; }) ? 10 : 0) + (it.top ? 3 : 0) - it.text.length / 1000 };
+    }).filter(Boolean).sort(function(a, b){ return b.score - a.score; }).slice(0, any ? 4 : 12);
+    return hits.map(function(h){
       var it = h.it, i = it.text.toLowerCase().indexOf(words[0]), snip = it.text ? (i > 40 ? '…' + it.text.slice(i - 30, i + 90) : it.text.slice(0, 120)) : '';
       var mark = gsEsc(snip).replace(new RegExp('(' + words.map(function(w){ return w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')', 'ig'), '<mark>$1</mark>');
       return '<a href="' + gsEsc(it.route) + '" data-gs-link data-gs-close><span class="gs-bub">' + gi(it.topic === 'home' ? 'house' : (GS_ICON_OF[it.topic] || 'info'), 18) + '</span><span class="gs-rt"><b>' + gsEsc(it.title) + '</b><small>' + (it.sec && it.sec !== it.title ? '<i>' + gsEsc(it.sec) + '</i> · ' : '') + mark + '</small></span></a>';
@@ -2880,6 +2888,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsClick(e){
     var t = e.target, b;
     if ((b = t.closest('[data-gs-search]'))) { gsSearchOpen(); return; }
+    if ((b = t.closest('[data-ask]'))) { askOpen(b.getAttribute('data-ask')); return; }
     if ((b = t.closest('[data-gs-try]'))) { $('gsQ').value = b.textContent; gsSearchRun(b.textContent); return; }
     if (t.closest('.gs-search') && (t.closest('[data-gs-close]') || t === document.querySelector('.gs-search'))) { gsSearchClose(); if (!t.closest('a')) return; }
     if ((b = t.closest('[data-gs-copy]'))) { copy(b.getAttribute('data-gs-copy'), b); return; }
@@ -2911,9 +2920,72 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if ((b = t.closest('a[data-gs-link]')) && b.getAttribute('href') === location.hash) { e.preventDefault(); gsRoute(); }
   }
 
+  /* =========================================================
+     ASK THE LOCAL (ROADMAP GD47, Dec 23, 2026): AI answers from this guide and today's local data.
+     Whether a guide has it is decided in Supabase (hub-admin > Hosts), never by the page or a link. The sample shows it on
+     Premier only. engine/ask.js (the chat) loads when a guest opens it; it draws places, events and plans with askThing(),
+     from the data this phone already has, so a made-up one can't appear.
+     ========================================================= */
+  var ASK_NAME = 'Ask the Local', ASK = { on: false, asked: false };
+  function askOn(){ return ASK.on && (!GUIDE_CONFIG.sample || gsPremier()); }
+  function askCheck(){
+    var A = window.GS_HOST_API; if (ASK.asked || !A || !window.fetch) return; ASK.asked = true;
+    fetch(A.url + 'ask_on', { method: 'POST', headers: { apikey: A.key, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_guide: GS_GUIDE }) })
+      .then(function(r){ return r.ok ? r.json() : false; }).then(function(on){ ASK.on = on === true; if (!ASK.on) return; askButton(); if (GS.area === 'home' && !GS.topic) gsRenderHome(); }).catch(function(){});
+  }
+  function askButton(){
+    var b = document.querySelector('.ask-fab');
+    if (!askOn()) { if (b) b.remove(); return; }
+    if (b) return;
+    b = document.createElement('button'); b.type = 'button'; b.className = 'ask-fab'; b.setAttribute('data-ask', ''); b.innerHTML = gi('message-circle', 20) + '<span>' + ASK_NAME + '</span>'; document.body.appendChild(b);
+  }
+  function askIdeas(){   // 4 suggestions for right now; the first match wins
+    var st = gsStay(), w = WX && WX[0], R = window.GSRoads, n = window.DCLHours ? DCLHours.now().m : new Date().getHours() * 60;
+    if (st && st.to && st.to === gsToday()) return ['What do we need to do before check-out?', 'Where can we get brunch today?', 'How are the roads right now?', 'What\'s worth one last stop?'];
+    if (w && isSnow(w) || R && (R.titles().length || R.kind() === 'bad')) return ['How are the roads right now?', 'What can we do indoors today?', 'Which restaurants are open right now?', 'Where\'s the closest grocery store?'];
+    if (w && isRain(w)) return ['What can we do indoors today?', 'What\'s good for kids on a rainy day?', 'Where can we get lunch?', 'What\'s happening today?'];
+    if (GS_DEMO.tod ? GS_DEMO.tod === 'eve' : n >= 1020) return ['Where can we eat that\'s open right now?', 'Any live music tonight?', 'What\'s open after 9 tonight?', 'Will we see stars tonight?'];
+    return ['What should we do today?', 'Where\'s good for dinner with kids?', 'What\'s happening this weekend?', 'What are the house rules?'];
+  }
+  function askCard(){
+    if (!askOn()) return '';
+    return '<div class="gs-card ask-home"><button type="button" class="ask-go" data-ask=""><span class="gs-bub">' + gi('message-circle', 20) + '</span><span class="gs-rt"><b>' + ASK_NAME + '</b><small>Ask anything about the house or the lake, in any language</small></span>' + gi('chevron-right', 18) + '</button><div class="ask-ideas">'
+      + askIdeas().map(function(q){ return '<button type="button" data-ask="' + gsEsc(q) + '">' + gsEsc(q) + '</button>'; }).join('') + '</div></div>';
+  }
+  function askLive(){   // the live facts this phone already has. No names, no PIN, no address
+    var s = gsStay(), R = window.GSRoads, k = SKY && SKY.nights && SKY.nights[0], o = { src: GS_SRC, alerts: R ? R.titles().slice(0, 5) : [], roads: R ? R.say() : '', sky: k ? k.label + '. ' + k.text : '' };
+    if (s && s.from) o.stay = { from: s.from, to: s.to || '' };
+    o.wx = (WX || []).map(function(d){ return d.iso + ': high ' + d.hi + ', low ' + d.lo + (isSnow(d) ? ', snow' : isRain(d) ? ', rain' : ''); });
+    return o;
+  }
+  function askThing(it){   // one card, or '' when this phone doesn't know the id
+    var l, e, p, s, U = window.EventUtils, by = function(id){ return (HUB.list || []).filter(function(x){ return x.id === id && x.status !== 'closed' && x.status !== 'removed'; })[0]; };
+    if (it.kind === 'section') return gsAvail(it.id) ? '<a class="ask-card ask-row" href="#' + it.id + '" data-gs-link><span class="gs-bub">' + gi(GS_ICON_OF[it.id] || 'info', 18) + '</span><span class="gs-rt"><b>' + gsEsc(gsTitle(it.id)) + '</b><small>In your guide</small></span>' + gi('chevron-right', 18) + '</a>' : '';
+    if (it.kind === 'plan') return (p = tpPlan(it.id)) && gsAvail('planner') ? '<a class="ask-card ask-row" href="#planner" data-gs-link data-gs-plan="' + gsEsc(p.id) + '"><span class="gs-bub">' + gi('map', 18) + '</span><span class="gs-rt"><b>' + gsEsc(p.name) + '</b><small>' + gsEsc(p.tagline || 'Trip plan') + '</small></span>' + gi('chevron-right', 18) + '</a>' : '';
+    if (it.kind === 'event') {
+      e = evById(it.id); if (!e || !U) return '';
+      for (var i = 0, t = U.localISO(), o = null, iso; i < 15 && !o; i++) { iso = U.addDays(t, i); o = U.occurrencesOn([e], iso)[0]; }
+      if (!o) return ''; var m = evDrive(e);
+      return '<div class="ask-card"><b>' + gsEsc(e.name) + '</b><small>' + gsEsc([dayLabel(iso) + (o.time ? ', ' + shortTime(o.time) : ''), venue(e), m ? '~' + m + ' min' : ''].filter(Boolean).join(' · ')) + '</small><div class="dir-acts">' + mlBtn({ k: 'event', id: e.id, iso: iso, time: o.time || '', name: e.name, sub: venue(e), listingId: e.venueId || '' }) + '<button type="button" class="gs-btn" data-gs-ev="' + gsEsc(e.id) + '" data-iso="' + iso + '" data-time="' + gsEsc(o.time || '') + '">Details</button></div></div>';
+    }
+    if (it.kind === 'special') { s = ((window.HUB_SPECIALS || {}).dcl_specials || []).filter(function(x){ return x.id === it.id; })[0]; l = s && by(s.listingId); }
+    else if (it.kind === 'place') l = by(it.id);
+    if (!l) return '';
+    var min = driveMin(l), tx = hrsText(l), on = dirOpen(l) === true && hrsSure(l), dest = l.lat != null ? l.lat + ',' + l.lng : (l.address || l.name + ' ' + (l.town || '') + ' MD'), tk = function(a){ return ' data-gs-track="' + a + '" data-ml-lid="' + gsEsc(l.id) + '"'; };
+    return '<div class="ask-card"><b>' + gsEsc(l.name) + '</b><small>' + gsEsc([dirKind(l), l.town, min != null ? '~' + min + ' min' : '', l.sponsor && l.sponsor.tier && l.sponsor.tier !== 'free' ? 'Sponsored' : ''].filter(Boolean).join(' · ')) + '</small>'
+      + (l.status === 'temporarily-closed' ? '<small class="dir-st">Temporarily closed</small>' : tx ? '<small class="dir-st' + (on ? ' on' : '') + '">' + gsEsc(tx) + '</small>' : '') + (s ? '<small class="dir-sp">⭐ ' + gsEsc(s.title) + '</small>' : '')
+      + '<div class="dir-acts">' + mlBtn({ k: 'place', id: l.id, name: l.name }) + (l.phone ? '<a class="gs-btn" href="tel:' + gsEsc(l.phone.replace(/[^0-9+]/g, '')) + '"' + tk('call') + '>' + gi('phone', 16) + 'Call</a>' : '')
+      + '<a class="gs-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=' + encodeURIComponent(dest) + '" target="_blank" rel="noopener"' + tk('directions') + '>' + gi('map-pinned', 16) + 'Directions</a>' + (plCat(l) && gsAvail('local') ? '<button type="button" class="gs-btn2" data-gs-explore="' + gsEsc(l.id) + '" data-gs-cat="' + plCat(l) + '">More</button>' : '') + '</div></div>';
+  }
+  function askOpen(q){
+    var go = function(){ AskLocal.open({ guide: GS_GUIDE, name: ASK_NAME, esc: gsEsc, gi: gi, addr: GS_ADDR, ideas: askIdeas, live: askLive, card: askThing, search: function(t){ return gsSearchHTML(t, true); }, day: function(){ return window.DCLHours ? DCLHours.now().iso : gsToday(); } }, q); };
+    if (window.AskLocal) return go();
+    loadScript(GS_ENGINE_BASE + 'ask.js' + (window.GS_V || ''), function(ok){ if (ok && window.AskLocal) return go(); gsSearchOpen(); if (q) $('gsQ').value = q; $('gsRes').innerHTML = (q ? gsSearchHTML(q, true) : '') + '<p class="gs-hint">' + ASK_NAME + ' can\'t open right now, but you can search the guide here. In danger? <a href="tel:911">Call 911</a>.</p>'; });
+  }
+
   // Re-draw after the Customize panel, hub data, events, plans or forecast change
   function gsRefresh(){
-    gsInit(); if (!GS.ready) return;
+    gsInit(); if (!GS.ready) return; askCheck(); askButton();
     if (GS.first) { gsRoute(); return; }
     if (GS.topic && !gsAvail(GS.topic)) { location.hash = '#' + gsArea(GS.area).route; return; }
     if (!GS.topic) { if (GS.area === 'home') gsRenderHome(); else gsRenderArea(gsArea(GS.area)); }

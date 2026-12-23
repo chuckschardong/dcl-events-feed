@@ -235,5 +235,5 @@ window.GSRoads = (function () {
     draw(); load(); setInterval(load, 5 * 60000);
     document.addEventListener('visibilitychange', function () { if (!document.hidden && Date.now() - (load.at || 0) > 60000) load(); });
   }
-  return { start: start, draw: draw, short: short, kind: function () { return verdict().k; }, parse: parse };
+  return { start: start, draw: draw, short: short, titles: function () { return list.map(function (a) { return a.title + (until(a) ? ' ' + until(a) : ''); }); }, say: function () { return X ? verdict().t : ''; }, kind: function () { return verdict().k; }, parse: parse };
 })();
