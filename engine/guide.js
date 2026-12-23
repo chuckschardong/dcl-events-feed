@@ -54,11 +54,12 @@ var SG_PREVIEW_Q = '', GS_LOOKQ = location.search;   // read before the Customiz
    for-the-season tags, Explore order, local facts, the Signature art) to a sample date in that season; events,
    weather, hours and specials stay live. Kept for this browser tab only. Client guides ignore all of it. */
 var GS_DEMO = (function(){
-  var on = !!(window.GUIDE_CONFIG && (window.GUIDE_CONFIG.sample || window.GUIDE_CONFIG.showConfigurator)), season = '', alert = '';
-  if (on) try { season = sessionStorage.getItem('dclguide-demo-season') || ''; alert = sessionStorage.getItem('dclguide-demo-alert') || ''; } catch (x) {}
+  var on = !!(window.GUIDE_CONFIG && (window.GUIDE_CONFIG.sample || window.GUIDE_CONFIG.showConfigurator)), season = '', alert = '', tod = '', wx = '';
+  if (on) try { season = sessionStorage.getItem('dclguide-demo-season') || ''; alert = sessionStorage.getItem('dclguide-demo-alert') || ''; tod = sessionStorage.getItem('dclguide-demo-tod') || ''; wx = sessionStorage.getItem('dclguide-demo-wx') || ''; } catch (x) {}
+  if (on) { var qd = new URLSearchParams(location.search); tod = qd.get('time') || tod; wx = qd.get('wx') || wx; }
   if (on) { var qa = new URLSearchParams(location.search).get('alert'); if (qa !== null) { alert = qa; try { if (/^(storm|severe|advisory)$/.test(qa)) sessionStorage.setItem('dclguide-demo-alert', qa); else sessionStorage.removeItem('dclguide-demo-alert'); } catch (x) {} } }
   if (!/^(winter|spring|summer|fall)$/.test(season)) season = '';
-  return { on: on, season: season, alert: /^(storm|severe|advisory)$/.test(alert) ? alert : '' };
+  return { on: on, season: season, alert: /^(storm|severe|advisory)$/.test(alert) ? alert : '', tod: /^(day|eve)$/.test(tod) ? tod : '', wx: /^(clear|cloudy|rain|thunder|snow|fog)$/.test(wx) ? wx : '' };
 })();
 if (GS_DEMO.season) SG_PREVIEW_Q = GS_DEMO.season;
 // The date the guide uses for "what's in season" ('' = today). Demo season only.
@@ -247,12 +248,16 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         if (R) localStorage.setItem(k, JSON.stringify({ from: demoISO(R[0]), to: demoISO(R[1]), src: 'demo' })); else localStorage.removeItem(k);
       } else if (kind === 'src') localStorage.setItem('dclguide-src:' + location.pathname, v);
       else if (kind === 'season') { if (v) sessionStorage.setItem('dclguide-demo-season', v); else sessionStorage.removeItem('dclguide-demo-season'); }
+      else if (kind === 'tod' || kind === 'wx') { if (v) sessionStorage.setItem('dclguide-demo-' + kind, v); else sessionStorage.removeItem('dclguide-demo-' + kind);
+        if (kind === 'tod') { GS_DEMO.tod = v; demoTod(); hlRedraw(); var ut = new URL(location.href); if (ut.searchParams.has('time')) { ut.searchParams.delete('time'); history.replaceState(null, '', ut); } return; } }
       else if (kind === 'alert') { if (v) sessionStorage.setItem('dclguide-demo-alert', v); else sessionStorage.removeItem('dclguide-demo-alert'); }
       sessionStorage.setItem('dclguide-demo-open', '1');
     } catch (x) {}
-    var u = new URL(location.href); u.searchParams.delete('season'); u.searchParams.delete('alert');   // the panel's choice wins over an old ?season= link
+    var u = new URL(location.href); u.searchParams.delete('season'); u.searchParams.delete('alert'); u.searchParams.delete('time'); u.searchParams.delete('wx');   // the panel's choice wins over an old ?season= link
     location.replace(u.pathname + (u.searchParams.toString() ? '?' + u.searchParams.toString() : '') + u.hash);
   }
+  // Time of day changes the art in place, with no reload
+  function demoTod(){ document.querySelectorAll('[data-demo="tod"]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.v === GS_DEMO.tod ? 'true' : 'false'); }); }
   function demoPanel(){
     if (!GS_DEMO.on || $('cfgDemo')) return;
     var row = function(kind, label, opts, cur, note){
@@ -266,6 +271,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + row('src', 'Booked on', DEMO_SRC, GS_SRC, 'Airbnb, Vrbo and Not known run platform-safe mode. Direct shows the guest book and the Trip Concierge email form.')
       + row('season', 'Season', [['', 'Now', 'Use today\'s real season.']].concat(['winter','spring','summer','fall'].map(function(x){ return [x, x.charAt(0).toUpperCase() + x.slice(1), 'Show the guide as it looks in ' + x + ': in-season plans, closed-for-the-season tags and the art.']; })), GS_DEMO.season,
             'Changes plans, closed-for-the-season tags, Explore order and the art. Events, weather and hours stay live.')
+      + row('tod', 'Time of day', [['', 'Now', 'Real time: the art turns to evening at sunset by itself.'], ['day', 'Day', 'The art as guests see it in daylight.'], ['eve', 'Evening', 'The art after sunset: windows, lanterns, moon and stars.']], GS_DEMO.tod, 'Changes the art on every theme (Signature look or Your Home look).')
+      + row('wx', 'Weather', [['', 'Real', 'Today\'s real forecast.'], ['clear', 'Clear', 'A sunny day.'], ['cloudy', 'Cloudy', 'Gray skies and drifting clouds.'], ['rain', 'Rain', 'Rain on the art, and the guide leans to rainy-day ideas.'], ['thunder', 'Thunderstorm', 'Dark clouds, rain and soft lightning.'], ['snow', 'Snow', 'Falling snow and the snow driving notes.'], ['fog', 'Fog', 'Morning mist over the hills.']], GS_DEMO.wx, 'Made up for today and tomorrow, and marked as an example. The rest of the forecast stays real.')
       + row('alert', 'Emergency', [['', 'Real alerts', 'Only alerts in effect right now.'], ['storm', 'Winter storm', 'Pop-up and red bar, a snow emergency, icy roads, a closed highway and snow on the drive days.'], ['severe', 'Severe weather', 'A tornado and thunderstorm warning: the pop-up and red bar.'], ['advisory', 'Minor advisory', 'A wind advisory: a small bar and no pop-up.']], GS_DEMO.alert, 'Made up, and marked as an example. The pop-up shows each time the page opens. Alerts come with every plan; live roads are the add-on.');
     var b = $('cfgBuild'); b.insertBefore(d, b.firstChild);
     d.addEventListener('click', function(e){ var x = e.target.closest('[data-demo]'); if (x && x.getAttribute('aria-pressed') !== 'true') demoSet(x.dataset.demo, x.dataset.v); });
@@ -294,7 +301,6 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     });
     // theme buttons
     document.querySelectorAll('.cfg-theme').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.id===state.theme && !hlLook() ? 'true':'false'); });
-    if ($('cfgTod')) { $('cfgTod').hidden = !hlLook(); $('cfgTod').querySelectorAll('[data-tod]').forEach(function(b){ b.setAttribute('aria-pressed', (b.dataset.tod === 'eve') === hlEve() ? 'true' : 'false'); }); }
     // price
     var p = price();
     var lines;
@@ -328,7 +334,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       $('insBadge').className = 'badge ' + (p.open ? 'base' : 'add');
     }
     if ($('cfgSigBox')) {
-      if ($('cfgSeason')) { $('cfgSeason').hidden = !p.sigOn; $('cfgSeason').querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.season === sgSeason())); }); }
+      if ($('cfgSeason')) { $('cfgSeason').hidden = !p.sigOn; $('cfgSeason').querySelectorAll('[data-season]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.season === sgSeason())); }); }
       $('cfgSigBox').checked = p.sigOn; $('cfgSigBox').disabled = p.open || state.custom;
       $('sigBadge').textContent = p.open || state.custom ? 'Included' : '+'+money(PRICING.signature);
       $('sigBadge').className = 'badge ' + (p.open || state.custom ? 'base' : 'add');
@@ -433,7 +439,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       th.appendChild(b);
     });
     var sg = document.createElement('label'); sg.className = 'cfg-sec cfg-plan cfg-sig';
-    sg.innerHTML = '<input type="checkbox" id="cfgSigBox"><div class="t"><b>Signature look <span class="badge add" id="sigBadge"></span></b><small>Painted artwork for your theme, a crest with your property\'s name, and gentle motion that follows the real weather: snowfall on snowy days, rain, fireflies on summer nights. The art changes with the seasons on Live and Premier.</small></div>';
+    sg.innerHTML = '<input type="checkbox" id="cfgSigBox"><div class="t"><b>Signature look <span class="badge add" id="sigBadge"></span></b><small>Painted artwork for your theme, a crest with your property\'s name, and gentle motion that follows the real weather: snowfall on snowy days, rain, fireflies on summer nights. The art turns to evening at sunset, and changes with the seasons on Live and Premier.</small></div>';
     sg.setAttribute('data-tip', 'Adds painted scenery and a crest to the top of the guide, with motion that follows the real weather.');
     th.parentNode.insertBefore(sg, th.nextSibling);
     $('cfgSigBox').addEventListener('change', function(e){ state.signature = e.target.checked; apply(); });
@@ -442,14 +448,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     ow.setAttribute('data-tip', 'This sample shows the one we made for Runnin\' Down A Dream. Yours would be drawn from your own photos.');
     sg.parentNode.insertBefore(ow, sg.nextSibling);
     $('cfgOwnBox').addEventListener('change', function(e){ state.custom = e.target.checked; apply(); hlRedraw(); });
-    var td = document.createElement('div'); td.className = 'cfg-season'; td.id = 'cfgTod'; td.hidden = true;
-    td.innerHTML = '<span>See this home by</span>' + [['day','Day'],['eve','Evening']].map(function(x){ return '<button type="button" data-tod="' + x[0] + '" data-tip="The art changes to evening at sunset by itself. This shows it now.">' + x[1] + '</button>'; }).join('');
-    ow.parentNode.insertBefore(td, ow.nextSibling);
-    td.addEventListener('click', function(e){ var b = e.target.closest('[data-tod]'); if (!b) return; SG.tod = b.dataset.tod; apply(); hlRedraw(); });
     var pv = document.createElement('div'); pv.className = 'cfg-season'; pv.id = 'cfgSeason';
     pv.innerHTML = '<span>Preview the art in</span>' + ['winter','spring','summer','fall'].map(function(x){ return '<button type="button" data-season="' + x + '" data-tip="Show the whole guide as it looks in ' + x + ': the art, in-season plans and closed-for-the-season tags.">' + x.charAt(0).toUpperCase() + x.slice(1) + '</button>'; }).join('');
+    pv.insertAdjacentHTML('beforeend', '<i class="cfg-brk"></i><span>and by</span>' + [['day','Day'],['eve','Evening']].map(function(x){ return '<button type="button" data-demo="tod" data-v="' + x[0] + '" aria-pressed="' + (GS_DEMO.tod === x[0]) + '" data-tip="The art turns to evening at sunset by itself. This shows it now. Tap again for the real time.">' + x[1] + '</button>'; }).join(''));
     sg.parentNode.insertBefore(pv, sg.nextSibling);
-    pv.addEventListener('click', function(e){ var b = e.target.closest('[data-season]'); if (!b) return; if (!state.signature && state.plan !== 'open') state.signature = true; demoSet('season', SG.preview === b.dataset.season ? '' : b.dataset.season); });
+    pv.addEventListener('click', function(e){ var t = e.target.closest('[data-demo]'); if (t) { if (!sgOn()) { state.signature = true; apply(); } return demoSet('tod', GS_DEMO.tod === t.dataset.v ? '' : t.dataset.v); } var b = e.target.closest('[data-season]'); if (!b) return; if (!state.signature && state.plan !== 'open') state.signature = true; demoSet('season', SG.preview === b.dataset.season ? '' : b.dataset.season); });
     demoPanel(); ptWire();
     var pl = $('cfgPlans');
     PLANS.forEach(function(x){
@@ -1047,6 +1050,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       .then(function(j){
         var d = j.daily;
         WX = d.time.map(function(t, i){ return { iso:t, code:d.weather_code[i], hi:Math.round(d.temperature_2m_max[i]), lo:Math.round(d.temperature_2m_min[i]), pop:d.precipitation_probability_max[i] || 0, snow:d.snowfall_sum[i] || 0, sunset:(d.sunset || [])[i] || null }; });
+        if (GS_DEMO.wx) WX.slice(0, 2).forEach(function(w){ var c = { clear:[0,0,0], cloudy:[3,20,0], rain:[63,90,0], thunder:[95,95,0], snow:[75,95,5], fog:[45,10,0] }[GS_DEMO.wx]; w.code = c[0]; w.pop = c[1]; w.snow = c[2]; w.demo = true; if (c[2]) { w.hi = Math.min(w.hi, 29); w.lo = Math.min(w.lo, 18); } else if (/rain|thunder/.test(GS_DEMO.wx)) { w.hi = Math.max(w.hi, 45); w.lo = Math.max(w.lo, 36); } });
       })
       .catch(function(){ WX = null; })
       .then(renderForecast);
@@ -2712,7 +2716,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         + up.map(function(o){ var m = evDrive(o.e); return '<button type="button" class="gs-ev" data-gs-ev="' + gsEsc(o.e.id) + '" data-iso="' + o.iso + '" data-time="' + gsEsc(o.time || '') + '"><span class="tm">' + (o.now ? '<i>● NOW</i>' : (o.when !== 'Today' ? '<i class="d">' + o.when + '</i>' : '')) + gsEsc(o.time ? shortTime(o.time) : 'All day') + '</span><span class="gs-rt"><b>' + gsEsc(o.e.name) + '</b><small>' + gsEsc([venue(o.e), m ? m + ' min' : ''].filter(Boolean).join(' · ')) + '</small></span></button>'; }).join('') + '</div>';
     }
     if (gsAvail('thisweek') && WX) {
-      right += '<div class="gs-hd"><h2>Weather</h2><a href="#thisweek" data-gs-link>Forecast ›</a></div><div class="gs-card gs-wx">'
+      right += '<div class="gs-hd"><h2>Weather' + (GS_DEMO.wx ? ' <small style="font:600 12px Inter,system-ui,sans-serif;color:var(--muted)">Example for today and tomorrow</small>' : '') + '</h2><a href="#thisweek" data-gs-link>Forecast ›</a></div><div class="gs-card gs-wx">'
         + WX.map(function(d, i){ var inStay = stay && d.iso >= stay.from && (!stay.to || d.iso <= stay.to); return '<div' + (inStay ? ' class="st"' : '') + '><b>' + dayShort(d.iso, i) + '</b>' + gi(GS_WX(d.code), 22) + '<span><em>' + d.hi + '°</em> / ' + d.lo + '°</span></div>'; }).join('') + '</div>';
       var sn = WX.filter(isSnow)[0];
       if (sn) right += '<a class="gs-warn" href="#' + (gsAvail('winter') ? 'winter' : 'thisweek') + '" data-gs-link>' + gi('snowflake', 16) + 'Snow ' + (WX.indexOf(sn) === 0 ? 'today' : dayShort(sn.iso, WX.indexOf(sn))) + ' — allow extra time on the hills</a>';
@@ -2907,17 +2911,22 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   // Evening from 20 minutes before sunset until 6:30 in the morning
   function hlEve(){
-    if (showCfg && SG.tod) return SG.tod === 'eve';
+    if (GS_DEMO.tod) return GS_DEMO.tod === 'eve';
     var n = new Date(), h = n.getHours() + n.getMinutes() / 60, w = WX && WX[0], s = w && w.sunset ? new Date(w.sunset) : null;
     if (h < 6.5) return true;
     return s && !isNaN(s) ? n > new Date(s - 12e5) : h >= [17,17.5,19,19.5,20,20.5,20.5,20,19,18.5,17,16.5][n.getMonth()];
   }
+  // Draw the art again in place, fading from the old picture to the new one
   function hlRedraw(){
-    var h = document.querySelector('#gsHome .sg-art');
-    if (h && sgOn()) h.innerHTML = sgScene() + sgFx() + sgChip();
-    if (h && sgOn()) { var cr = document.querySelector('#gsHome .sg-row > .sg-crest'); if (cr) cr.outerHTML = sgCrest(96); }
-    var b = document.querySelector('.sg-band'); if (b) b.innerHTML = sgScene();
+    if (!sgOn()) return;
+    [['#gsHome .sg-art', function(){ return sgScene() + sgFx() + sgChip(); }], ['.sg-band', sgScene]].forEach(function(q){
+      var h = document.querySelector(q[0]); if (!h) return;
+      var old = document.createElement('div'); old.className = 'sg-old'; h.querySelectorAll(':scope > svg').forEach(function(x){ old.appendChild(x); });
+      h.innerHTML = q[1](); h.appendChild(old); setTimeout(function(){ old.remove(); }, 1300);
+    });
+    var cr = document.querySelector('#gsHome .sg-row > .sg-crest'); if (cr) cr.outerHTML = sgCrest(96);
   }
+  setInterval(function(){ if (sgOn() && SG.eve !== undefined && SG.eve !== hlEve()) hlRedraw(); }, 60000);   // an open guide turns to evening at sunset
   function sgR(seed){ var x = seed; return function(){ x = (x * 9301 + 49297) % 233280; return x / 233280; }; }
   function sgRidge(y, amp, seed, w, x0){ var r = sgR(seed), d = 'M' + (x0 || 0) + ' ' + y, x = x0 || 0; w = w || 800; while (x < w) { x += 22 + r() * 34; d += ' L' + x.toFixed(0) + ' ' + (y - r() * amp).toFixed(0); } return d + ' L' + w + ' 300 L' + (x0 || 0) + ' 300Z'; }
   function sgPines(y, n, seed, col, h, w, snow, x0){
@@ -2945,8 +2954,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function sgGlints(F, cx, y, n){ var r = sgR(3), m = ''; for (var i = 0; i < n; i++) { var w = 18 + r() * 44; m += '<rect class="sg-shim" style="animation-delay:' + (i * .35).toFixed(2) + 's" x="' + (cx - w / 2 + (r() - .5) * 40).toFixed(0) + '" y="' + (y + i * 8) + '" width="' + w.toFixed(0) + '" height="2" rx="1" fill="' + F.glint + '"/>'; } return m; }
 
   var SG_SCENES = {
-    lakeside: function(S, F){
-      var b = sgSky('lk', F) + '<circle cx="540" cy="126" r="22" fill="#ffd98a" opacity=".85"' + W2 + '/>'
+    lakeside: function(S, F, eve){
+      var b = sgSky('lk', F) + (eve ? '' : '<circle class="sg-orb" cx="540" cy="126" r="22" fill="#ffd98a" opacity=".85"' + W2 + '/>')
         + '<path d="' + sgRidge(150, 46, 3) + '" fill="' + F.far + '" opacity=".78"' + W1 + '/>'
         + '<path d="' + sgRidge(162, 28, 8) + '" fill="' + F.mid + '" opacity=".85"' + W1 + '/>'
         + '<g' + W2 + '>' + sgPines(176, 46, 5, F.tree, 34, 800, F.snow) + (F.bloom ? sgBlobs(150, 20, 3, [F.bloom], 5) : '') + (S === 'fall' ? sgBlobs(146, 30, 13, F.leaf, 8) : '') + '</g>'
@@ -2966,16 +2975,16 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         + '<g class="sg-glide"><path d="M0 0q8-7 16 0q8-7 16 0" fill="none" stroke="#2a2a2a" stroke-width="2.2" stroke-linecap="round" transform="translate(470 58)"/></g>';
       return [b, m];
     },
-    simple: function(S, F){
-      var ink = '#1c1c1c', ac = '#2563eb';
+    simple: function(S, F, eve){
+      var ink = eve ? '#e9edf7' : '#1c1c1c', ac = eve ? '#8fb0ff' : '#2563eb';
       var motif = { winter:'<path d="M0-12V12M-10.4-6L10.4 6M10.4-6L-10.4 6" stroke="' + ac + '" stroke-width="2" stroke-linecap="round"/>',
         spring:'<g fill="none" stroke="' + ac + '" stroke-width="2"><circle r="3"/><circle cx="0" cy="-8" r="5"/><circle cx="7.6" cy="-2.5" r="5"/><circle cx="4.7" cy="6.5" r="5"/><circle cx="-4.7" cy="6.5" r="5"/><circle cx="-7.6" cy="-2.5" r="5"/></g>',
         summer:'<g stroke="' + ac + '" stroke-width="2" stroke-linecap="round"><path d="M0-15V-10M0 10V15M-15 0H-10M10 0H15M-10.6-10.6l3.5 3.5M7.1 7.1l3.5 3.5M10.6-10.6l-3.5 3.5M-7.1 7.1l-3.5 3.5"/></g>',
         fall:'<path d="M0 12C-10 4-10-8 0-14C10-8 10 4 0 12ZM0 12V-10" fill="none" stroke="' + ac + '" stroke-width="2" stroke-linejoin="round"/>' }[S];
-      var b = '<rect width="800" height="260" fill="#ffffff"/>'
+      var b = '<rect width="800" height="260" fill="' + (eve ? '#141c30' : '#ffffff') + '"/>' + (eve ? [[60,40],[128,70],[210,36],[282,88],[404,44],[470,72],[636,52],[700,90],[752,38]].map(function(p){ return '<path d="M' + p[0] + ' ' + (p[1] - 4) + 'v8M' + (p[0] - 4) + ' ' + p[1] + 'h8" stroke="' + ink + '" stroke-width="1.2" opacity=".7"/>'; }).join('') : '')
         + '<path d="M0 182L150 120L230 150L340 80L430 150L500 112L610 168L700 132L800 170" fill="none" stroke="' + ink + '" stroke-width="2.2" stroke-linejoin="round"/>'
         + (S === 'winter' ? '<path d="M318 92L340 80L362 96M484 120L500 112L518 122" fill="none" stroke="' + ink + '" stroke-width="2.2"/>' : '')
-        + '<circle cx="560" cy="86" r="26" fill="none" stroke="' + ac + '" stroke-width="2.2"/><g transform="translate(560 86)">' + motif + '</g>'
+        + '<circle cx="560" cy="86" r="26" fill="none" stroke="' + ac + '" stroke-width="2.2"/><g transform="translate(560 86)">' + (eve ? '<path d="M5-14A15 15 0 1 0 14 6A12 12 0 0 1 5-14Z" fill="none" stroke="' + ac + '" stroke-width="2" stroke-linejoin="round"/>' : motif) + '</g>'
         + '<path d="M0 200H800" stroke="' + ink + '" stroke-width="1.6"/>';
       var m = '<path class="sg-shim" d="M330 218H470M370 230H430" stroke="' + ac + '" stroke-width="1.6" stroke-linecap="round"/>'
         + '<g class="sg-bob"><path d="M380 196L420 196L412 204L388 204Z M400 196V176L414 194" fill="none" stroke="' + ink + '" stroke-width="1.8" stroke-linejoin="round"/></g>';
@@ -2997,56 +3006,61 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         + '<rect class="sg-glow" x="352" y="188" width="20" height="16" fill="#ffe2a0"/><rect class="sg-glow" style="animation-delay:1.3s" x="428" y="188" width="20" height="16" fill="#ffe2a0"/>';
       return [b, m];
     },
-    chalet: function(S, F){
+    chalet: function(S, F, eve){
       var snowy = S === 'winter', r = sgR(21), stars = '';
       for (var i = 0; i < 80; i++) stars += '<circle' + (i % 5 ? '' : ' class="sg-twinkle" style="animation-delay:' + (r() * 4).toFixed(1) + 's"') + ' cx="' + (r() * 800).toFixed(0) + '" cy="' + (r() * 120).toFixed(0) + '" r="' + (r() * 1.1 + .3).toFixed(2) + '" fill="#fff" opacity="' + (.4 + r() * .5).toFixed(2) + '"/>';
-      var b = '<defs>' + sgGrad('chs', ['#0a1420','#1c3550','#3b6a8c']) + '<radialGradient id="chm"><stop offset="0" stop-color="#fff8e0"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/></radialGradient></defs>'
-        + '<rect width="800" height="260" fill="url(#chs)"/>' + '<circle cx="560" cy="64" r="40" fill="url(#chm)" opacity=".6"/><circle cx="560" cy="64" r="15" fill="#fbf3dc"' + W2 + '/>'
-        + '<path d="M0 190L120 120L200 150L300 92L400 60L480 132L560 98L660 150L740 116L800 150V300H0Z" fill="' + (snowy ? '#cfe0ee' : '#5c7d99') + '"' + W1 + '/>'
+      var b = '<defs>' + sgGrad('chs', eve ? ['#0a1420','#1c3550','#3b6a8c'] : snowy ? ['#7fb0dc','#bcd8ee','#eaf2f8'] : ['#6faee2','#b4d6ef','#eaf3f5']) + '<radialGradient id="chm"><stop offset="0" stop-color="#fff8e0"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/></radialGradient></defs>'
+        + '<rect width="800" height="260" fill="url(#chs)"/>' + (eve ? '<circle cx="560" cy="64" r="40" fill="url(#chm)" opacity=".6"/><circle cx="560" cy="64" r="15" fill="#fbf3dc"' + W2 + '/>' : '<g fill="#fff"' + W1 + '><ellipse cx="610" cy="58" rx="80" ry="13" opacity=".8"/><ellipse cx="180" cy="46" rx="60" ry="9" opacity=".6"/></g>')
+        + '<path d="M0 190L120 120L200 150L300 92L400 60L480 132L560 98L660 150L740 116L800 150V300H0Z" fill="' + (snowy ? (eve ? '#cfe0ee' : '#e6eff7') : eve ? '#5c7d99' : '#8ba6bb') + '"' + W1 + '/>'
         + '<path d="M300 92L330 120L318 128L360 118L400 60L430 100L418 108L480 132" fill="none" stroke="#eef4f9" stroke-width="' + (snowy ? 0 : 6) + '"' + W2 + '/>'
-        + '<path d="' + sgRidge(206, 22, 31) + '" fill="' + (snowy ? '#eaf2f8' : '#2b4a3e') + '"' + W1 + '/>'
-        + '<g' + W2 + '>' + sgPines(214, 40, 9, '#14293b', 48, 800, snowy ? '#f4f8fb' : null) + '</g>'
-        + '<g' + W2 + '><path d="M362 228L400 200L438 228Z" fill="' + (snowy ? '#eef4f9' : '#5a3d29') + '"/><rect x="368" y="226" width="64" height="32" fill="#3b2a20"/><rect x="394" y="238" width="11" height="20" fill="#22160f"/></g>'
-        + '<rect x="374" y="232" width="10" height="10" fill="#ffd38a"/><rect x="416" y="232" width="10" height="10" fill="#ffd38a"/>'
-        + '<path d="M-10 250H810V270H-10Z" fill="' + (snowy ? '#f4f8fb' : '#1f3a30') + '"' + W1 + '/>';
+        + '<path d="' + sgRidge(206, 22, 31) + '" fill="' + (snowy ? '#eaf2f8' : eve ? '#2b4a3e' : F.mid) + '"' + W1 + '/>'
+        + '<g' + W2 + '>' + sgPines(214, 40, 9, eve ? '#14293b' : F.tree, 48, 800, snowy ? '#f4f8fb' : null) + '</g>'
+        + '<g' + W2 + '><path d="M362 228L400 200L438 228Z" fill="' + (snowy ? '#eef4f9' : eve ? '#5a3d29' : '#8a4a32') + '"/><rect x="368" y="226" width="64" height="32" fill="' + (eve ? '#3b2a20' : '#7a5238') + '"/><rect x="394" y="238" width="11" height="20" fill="#22160f"/></g>'
+        + '<rect x="374" y="232" width="10" height="10" fill="' + (eve ? '#ffd38a' : '#5b7385') + '"/><rect x="416" y="232" width="10" height="10" fill="' + (eve ? '#ffd38a' : '#5b7385') + '"/>'
+        + '<path d="M-10 250H810V270H-10Z" fill="' + (snowy ? '#f4f8fb' : eve ? '#1f3a30' : F.ground) + '"' + W1 + '/>';
       var m = stars.replace(/<circle cx[^>]*\/>/g, '') + '<circle class="sg-glow" cx="379" cy="237" r="16" fill="#ffcf7a" opacity=".35" filter="url(#sg-soft)"/><circle class="sg-glow" style="animation-delay:1.2s" cx="421" cy="237" r="16" fill="#ffcf7a" opacity=".35" filter="url(#sg-soft)"/>';
       b = b.replace('<rect width="800" height="260" fill="url(#chs)"/>', '<rect width="800" height="260" fill="url(#chs)"/>' + stars.replace(/<circle class="sg-twinkle"[^>]*\/>/g, ''));
+      if (!eve) { b = b.replace(/<circle cx="[\d]+" cy="[\d]+" r="[\d.]+" fill="#fff" opacity="[\d.]+"\/>/g, ''); m = '<g class="sg-smoke"><circle cx="424" cy="196" r="4" fill="#fff" opacity=".7"/><circle cx="428" cy="184" r="5.5" fill="#fff" opacity=".5"/><circle cx="433" cy="170" r="7" fill="#fff" opacity=".35"/></g><g class="sg-drift" opacity=".6"><ellipse cx="120" cy="40" rx="44" ry="8" fill="#fff"/></g>'; }
       return [b, m];
     },
-    groove: function(S, F){
+    groove: function(S, F, eve){
       var C = { summer:['#fde6bf','#f7cf8a','#ffd166','#e9762b','#e9a924','#d9601f','#a8431a','#7a3410'],
         fall:['#f6dcb4','#eec48a','#f2b04a','#c96a24','#c9852b','#a8431a','#7a3410','#4f2410'],
         winter:['#e3efe9','#c9e2dc','#ffd166','#e9a924','#7fb6b0','#3f8f8a','#e9a924','#7a3410'],
         spring:['#fde8e4','#f7cdc6','#ffd166','#f28c6b','#f2a7bd','#e9a924','#8cc47a','#4f8a52'] }[S];
+      if (eve) C = { summer:['#2b1c4d','#3a2563','#ffb35c','#e0507a','#8a3a7c','#6a2d70','#472158','#2a143c'], fall:['#2e1a35','#432545','#ffab55','#c9502f','#8a3d3a','#6b2c34','#4a1f2a','#2c121c'], winter:['#152544','#1f365c','#ffd591','#e08a6a','#2f6278','#264c66','#1b3850','#10243a'], spring:['#33224f','#472f68','#ffc07a','#ea6f8f','#7d4a86','#5c4a7c','#3c4a68','#26324c'] }[S];
+      var stars = ''; if (eve) for (var q = 0, sr = sgR(33); q < 46; q++) stars += '<circle cx="' + (sr() * 800).toFixed(0) + '" cy="' + (sr() * 130).toFixed(0) + '" r="' + (.8 + sr() * 1.2).toFixed(1) + '" fill="#ffe9c4" opacity="' + (.5 + sr() * .5).toFixed(2) + '"/>';
       var rays = ''; for (var i = 0; i < 28; i++) { var a = i * (360 / 28) * Math.PI / 180, a2 = (i + .5) * (360 / 28) * Math.PI / 180;
         rays += '<path d="M400 168L' + (400 + Math.cos(a) * 600).toFixed(0) + ' ' + (168 + Math.sin(a) * 600).toFixed(0) + 'L' + (400 + Math.cos(a2) * 600).toFixed(0) + ' ' + (168 + Math.sin(a2) * 600).toFixed(0) + 'Z" fill="' + C[1] + '" opacity=".6"/>'; }
       var b = '<rect width="800" height="260" fill="' + C[0] + '"/>';
       var sun = '<defs><clipPath id="sgsun"><circle cx="400" cy="150" r="64"/></clipPath>' + sgGrad('sgsg', [C[2], C[3]]) + '</defs><g clip-path="url(#sgsun)"' + W2 + '><rect x="330" y="80" width="140" height="140" fill="url(#sgsg)"/>';
       for (var k = 0; k < 5; k++) sun += '<rect x="330" y="' + (160 + k * 11) + '" width="140" height="' + (3 + k * 1.4).toFixed(1) + '" fill="' + C[0] + '"/>';
       sun += '</g>';
-      var m = '<g class="sg-spin" style="transform-origin:400px 168px">' + rays + '</g>' + sun;
+      var m = '<g class="sg-spin" style="transform-origin:400px 168px">' + rays + '</g>' + stars + sun;
       [4,5,6,7].forEach(function(ci, k){ var y = 184 + k * 20, d = 'M-40 ' + y; for (var x = -40; x <= 860; x += 60) d += ' q30 ' + (k % 2 ? -14 : 14) + ' 60 0';
         m += '<g class="sg-sway" style="animation-delay:' + (k * .6) + 's;animation-duration:' + (5 + k) + 's"><path d="' + d + ' L860 300 L-40 300Z" fill="' + C[ci] + '"/></g>'; });
       return [b, m];
     },
-    modern: function(S, F){
+    modern: function(S, F, eve){
       var ac = { winter:'#3b5bdb', spring:'#2f9e44', summer:'#e03131', fall:'#e8590c' }[S];
-      var b = '<rect width="800" height="260" fill="#ffffff"/>'
-        + '<path d="M180 200L300 70L420 200Z" fill="#0d0d0d"/><path d="M340 200L470 100L600 200Z" fill="#3b5bdb"/><path d="M520 200L610 130L700 200Z" fill="#0d0d0d" opacity=".85"/>'
+      var b = '<rect width="800" height="260" fill="' + (eve ? '#10162b' : '#ffffff') + '"/>' + (eve ? [[70,60],[200,44],[250,96],[380,40],[440,70],[660,48],[720,100],[760,62]].map(function(p){ return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="2" fill="#fff" opacity=".8"/>'; }).join('') : '')
+        + '<path d="M180 200L300 70L420 200Z" fill="' + (eve ? '#33406b' : '#0d0d0d') + '"/><path d="M340 200L470 100L600 200Z" fill="#3b5bdb"/><path d="M520 200L610 130L700 200Z" fill="' + (eve ? '#26305a' : '#0d0d0d') + '" opacity=".9"/>'
         + (S === 'winter' ? '<path d="M300 70L334 107L266 107Z" fill="#fff"/><path d="M470 100L504 126L436 126Z" fill="#fff"/>' : '')
-        + '<rect x="0" y="200" width="800" height="60" fill="#0d0d0d"/>' + [0,1,2,3].map(function(i){ return '<rect x="' + (220 + i * 40) + '" y="' + (214 + i * 10) + '" width="' + (360 - i * 80) + '" height="3" fill="#fff" opacity=".7"/>'; }).join('')
+        + '<rect x="0" y="200" width="800" height="60" fill="' + (eve ? '#070a16' : '#0d0d0d') + '"/>' + [0,1,2,3].map(function(i){ return '<rect x="' + (220 + i * 40) + '" y="' + (214 + i * 10) + '" width="' + (360 - i * 80) + '" height="3" fill="#fff" opacity=".7"/>'; }).join('')
         + '<rect x="120" y="40" width="10" height="160" fill="' + ac + '"/>';
-      var m = '<g class="sg-float"><circle cx="560" cy="72" r="34" fill="' + ac + '"/></g><g class="sg-spin" style="transform-origin:560px 72px"><circle cx="560" cy="72" r="48" fill="none" stroke="#0d0d0d" stroke-width="2" stroke-dasharray="4 10"/></g>';
+      var m = '<g class="sg-float"><circle cx="560" cy="72" r="34" fill="' + (eve ? '#f4efe0' : ac) + '"/></g><g class="sg-spin" style="transform-origin:560px 72px"><circle cx="560" cy="72" r="48" fill="none" stroke="' + (eve ? '#f4efe0' : '#0d0d0d') + '" stroke-width="2" stroke-dasharray="4 10"/></g>';
       return [b, m];
     },
-    contemporary: function(S, F){
-      var C = { winter:['#f3efe9','#c9d3d6','#8fa3a8','#9c6b4a'], spring:['#faf3ec','#c7d8c2','#7f9d84','#c98b6a'], summer:['#faf1e6','#b9cfb6','#5a7865','#9c6b4a'], fall:['#f8ede2','#e2c4a3','#b47a52','#7a4a32'] }[S];
+    contemporary: function(S, F, eve){
+      var C = { winter:['#f3efe9','#c9d3d6','#8fa3a8','#9c6b4a'], spring:['#faf3ec','#c7d8c2','#7f9d84','#c98b6a'], summer:['#faf1e6','#b9cfb6','#5a7865','#9c6b4a'], fall:['#f8ede2','#e2c4a3','#b47a52','#7a4a32'] }[S], arch = '#e8c9a8', orb = C[3];
+      if (eve) { C = { winter:['#272b3d','#4a5670','#33405a','#c98a52'], spring:['#322b40','#5a5a70','#3f4a5c','#d08a62'], summer:['#2e2a40','#4a5566','#33434f','#cc8450'], fall:['#33262f','#6b4a48','#4a3238','#cc7a42'] }[S]; arch = '#ffd08a'; orb = '#f5ead2'; }
       var b = '<rect width="800" height="260" fill="' + C[0] + '"/>'
-        + '<g transform="translate(400 210)">' + [96,72,48].map(function(r, i){ return '<path d="M-' + r + ' 0A' + r + ' ' + r + ' 0 0 1 ' + r + ' 0Z" fill="' + [C[3],'#e8c9a8',C[3]][i] + '" opacity="' + [1,.9,.75][i] + '"/>'; }).join('') + '</g>'
+        + '<g transform="translate(400 210)">' + [96,72,48].map(function(r, i){ return '<path d="M-' + r + ' 0A' + r + ' ' + r + ' 0 0 1 ' + r + ' 0Z" fill="' + [C[3],arch,C[3]][i] + '" opacity="' + [1,.9,.75][i] + '"/>'; }).join('') + '</g>'
         + '<path d="M-20 214Q140 150 300 206T620 196T820 200V270H-20Z" fill="' + C[1] + '"' + W2 + '/>'
         + '<path d="M-20 236Q200 196 420 228T820 222V270H-20Z" fill="' + C[2] + '"' + W2 + '/>'
         + '<g fill="none" stroke="' + C[2] + '" stroke-width="2"><path d="M140 140V206M140 160q-12-6-16-18M140 172q12-6 16-18"/><path d="M660 150V200M660 168q-10-5-14-15M660 180q10-5 14-15"/></g>';
-      var m = '<g class="sg-float"><circle cx="540" cy="80" r="18" fill="' + C[3] + '" opacity=".85"/></g><g class="sg-float" style="animation-delay:-3s"><ellipse cx="250" cy="70" rx="40" ry="10" fill="#fff" opacity=".7"/></g>';
+      var m = '<g class="sg-float"><circle cx="540" cy="80" r="18" fill="' + orb + '" opacity=".9"/></g><g class="sg-float" style="animation-delay:-3s"><ellipse cx="250" cy="70" rx="40" ry="10" fill="#fff" opacity="' + (eve ? .12 : .7) + '"/></g>';
+      if (eve) for (var i = 0, sr = sgR(12); i < 30; i++) b += '<circle cx="' + (sr() * 800).toFixed(0) + '" cy="' + (sr() * 120).toFixed(0) + '" r="' + (.7 + sr()).toFixed(1) + '" fill="#f5ead2" opacity=".7"/>';
       return [b, m];
     },
     maryland: function(S, F){
@@ -3080,7 +3094,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         + '<g class="sg-bob" style="animation-delay:.7s"><path d="M700 214L708 190L716 214Z" fill="#cf3b2c"/><rect x="702" y="200" width="12" height="4" fill="#fff"/></g>' + grass;
       return [b, m];
     },
-    woodland: function(S, F){
+    woodland: function(S, F, eve){
       var winter = S === 'winter';
       var b = sgSky('wd', F) + '<path d="' + sgRidge(140, 34, 81) + '" fill="' + F.far + '" opacity=".75"' + W1 + '/>'
         + '<g' + W2 + '>' + sgPines(176, 18, 83, F.tree, 70, 300, F.snow) + sgBlobs(150, 14, 85, F.leaf, 20, 260, 10) + '</g>'
@@ -3164,30 +3178,69 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   /* Weather and season motion, from today's forecast: snow, rain; otherwise fireflies (summer evenings) or falling leaves (fall) */
   function sgFx(){
-    var w = WX && WX[0], m = new Date().getMonth(), h = new Date().getHours(), S = sgSeason(), r = sgR(5), out = '', i, kind = '';
+    var w = WX && WX[0], m = GS_DEMO.season ? { winter:0, spring:3, summer:6, fall:9 }[GS_DEMO.season] : new Date().getMonth(), eve = hlEve(), S = sgSeason(), r = sgR(5), out = '', i, kind = '';
     if (w && isSnow(w)) kind = 'snow'; else if (w && isRain(w)) kind = 'rain';
-    else if (S === 'summer' && m >= 5 && m <= 7 && (h >= 19 || h < 4)) kind = 'fireflies'; else if (S === 'fall' && m >= 8 && m <= 10) kind = 'leaves';
+    else if (S === 'summer' && m >= 5 && m <= 7 && eve) kind = 'fireflies'; else if (S === 'fall' && m >= 8 && m <= 10) kind = 'leaves';
     if (kind === 'snow') for (i = 0; i < 60; i++) { var sz = 1.5 + r() * 3.2; out += '<i class="sg-flake" style="left:' + (r() * 100).toFixed(1) + '%;width:' + sz.toFixed(1) + 'px;height:' + sz.toFixed(1) + 'px;opacity:' + (.55 + r() * .45).toFixed(2) + ';--dx:' + ((r() - .5) * 60).toFixed(0) + 'px;animation-duration:' + (7 + r() * 8).toFixed(1) + 's;animation-delay:-' + (r() * 14).toFixed(1) + 's"></i>'; }
     if (kind === 'rain') for (i = 0; i < 46; i++) out += '<i class="sg-drop" style="left:' + (r() * 100).toFixed(1) + '%;animation-duration:' + (.7 + r() * .5).toFixed(2) + 's;animation-delay:-' + (r() * 2).toFixed(2) + 's"></i>';
     if (kind === 'fireflies') for (i = 0; i < 16; i++) out += '<i class="sg-fly" style="left:' + (5 + r() * 90).toFixed(1) + '%;top:' + (35 + r() * 55).toFixed(1) + '%;animation-duration:' + (4 + r() * 5).toFixed(1) + 's;animation-delay:-' + (r() * 6).toFixed(1) + 's"></i>';
     if (kind === 'leaves') for (i = 0; i < 12; i++) out += '<i class="sg-leaf" style="left:' + (r() * 100).toFixed(1) + '%;background:' + ['#d9802e','#c9472a','#e0a63a'][i % 3] + ';--dx:' + ((r() - .2) * 120).toFixed(0) + 'px;animation-duration:' + (8 + r() * 7).toFixed(1) + 's;animation-delay:-' + (r() * 14).toFixed(1) + 's"></i>';
-    return out ? '<div class="sg-fx sg-fx-' + kind + '" aria-hidden="true">' + out + '</div>' : '';
+    // Gray skies, storms and fog (GD42)
+    var c = w ? w.code : 0, sky = c >= 95 ? 'storm' : (c === 45 || c === 48) ? 'fog' : (kind === 'rain' || kind === 'snow') ? 'wet' : c === 3 ? 'cloudy' : '';
+    if (sky) { var veil = '<b class="sg-veil sg-veil-' + sky + (eve ? ' sg-veil-eve' : '') + '"></b>';
+      if (sky === 'fog') veil += '<b class="sg-mist"></b><b class="sg-mist sg-mist2"></b>'; else for (i = 0; i < (sky === 'wet' ? 4 : 6); i++) veil += '<b class="sg-cloud" style="left:' + (i * 19 - 12 + r() * 8).toFixed(0) + '%;top:' + (-14 + r() * 16).toFixed(0) + '%;width:' + (30 + r() * 16).toFixed(0) + '%;animation-delay:-' + (r() * 20).toFixed(0) + 's"></b>';
+      if (sky === 'storm') veil += '<b class="sg-bolt"></b>';
+      out = veil + out; }
+    return out ? '<div class="sg-fx sg-fx-' + (kind || sky) + '" aria-hidden="true">' + out + '</div>' : '';
   }
   // One line about today on the art: snow, rain, sunset, or tonight's low
   function sgChip(){
     var w = WX && WX[0]; if (!w) return '';
     var txt, ic;
-    if (isSnow(w)) { ic = 'snowflake'; txt = 'Snow today' + (w.snow >= .5 ? ' · ' + (Math.round(w.snow * 10) / 10) + '″' : ''); }
+    if (w.demo) { ic = { clear:'sun', cloudy:'cloud', rain:'cloud-rain', thunder:'cloud-lightning', snow:'snowflake', fog:'cloud-fog' }[GS_DEMO.wx]; txt = { clear:'Clear', cloudy:'Cloudy', rain:'Rain', thunder:'Thunderstorms', snow:'Snow', fog:'Fog' }[GS_DEMO.wx] + ' (example)'; }
+    else if (isSnow(w)) { ic = 'snowflake'; txt = 'Snow today' + (w.snow >= .5 ? ' · ' + (Math.round(w.snow * 10) / 10) + '″' : ''); }
     else if (isRain(w)) { ic = 'cloud-rain'; txt = 'Rain today · ' + w.hi + '°'; }
     else if (w.sunset && new Date() < new Date(w.sunset)) { ic = 'sunset'; txt = 'Sunset ' + new Date(w.sunset).toLocaleTimeString('en-US', { hour:'numeric', minute:'2-digit' }); }
     else { ic = 'moon'; txt = 'Tonight ' + w.lo + '°'; }
     return '<span class="sg-chip">' + gi(ic, 15) + txt + '</span>';
   }
+  /* Evening (GD42): the six painted themes keep their drawing. The sky and water change color, a dusk layer goes over the land,
+     and lights go on top: moon, stars, and what would be lit at that place. The other five draw their own evening. */
+  var SG_EVE_SKY = { winter:['#33466b','#6f789c','#c9a3a8'], spring:['#3d4a74','#8a7a9c','#e0a6a4'], summer:['#36487a','#8d7299','#f0a588'], fall:['#3b3f68','#8b6787','#e8935f'] };
+  function sgEveLights(t, S){
+    var win = S === 'winter', r = sgR(44), o = '', i;
+    function glow(x, y, rad, d, c){ return '<circle class="sg-glow" style="animation-delay:' + (d || 0) + 's" cx="' + x + '" cy="' + y + '" r="' + rad + '" fill="url(#ev' + (c || 'g') + ')"/>'; }
+    function lamp(x, y, d, rad){ return glow(x, y, rad || 13, d) + '<circle cx="' + x + '" cy="' + y + '" r="1.9" fill="#fff0c0"/>'; }
+    function shore(y, xs){ return xs.map(function(x, k){ return '<rect x="' + x + '" y="' + y + '" width="2.6" height="2.6" fill="#ffd88a"/>' + glow(x + 1.3, y + 1, 7, k * .6) + '<rect class="sg-shim" style="animation-delay:' + k * .5 + 's" x="' + (x + .4) + '" y="' + (y + 13) + '" width="1.8" height="' + (10 + k % 3 * 4) + '" fill="#ffd88a" opacity=".45"/>'; }).join(''); }
+    var rg = function(id, c, a){ return '<radialGradient id="' + id + '"><stop offset="0" stop-color="' + c + '" stop-opacity="' + a + '"/><stop offset="1" stop-color="' + c + '" stop-opacity="0"/></radialGradient>'; };
+    o += '<defs>' + rg('evg', '#ffb84d', .85) + rg('evm', '#fdf4dc', .55) + rg('evr', '#ff5a45', .8) + '<linearGradient id="evd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2444" stop-opacity=".1"/><stop offset=".5" stop-color="#1b2444" stop-opacity=".28"/><stop offset=".68" stop-color="#161d38" stop-opacity="' + (win ? .42 : .56) + '"/><stop offset="1" stop-color="#121830" stop-opacity="' + (win ? .5 : .66) + '"/></linearGradient></defs><rect width="800" height="260" fill="url(#evd)"/>';
+    for (i = 0; i < 44; i++) o += '<circle' + (i % 5 ? '' : ' class="sg-twinkle" style="animation-delay:' + (r() * 4).toFixed(1) + 's"') + ' cx="' + (r() * 800).toFixed(0) + '" cy="' + (r() * 88).toFixed(0) + '" r="' + (.5 + r() * .8).toFixed(1) + '" fill="#fff" opacity="' + (.45 + r() * .5).toFixed(2) + '"/>';
+    var mx = { lakeside:540, maryland:600, coastal:470, woodland:560, rustic:560, pine:530 }[t] || 540;
+    o += '<g class="sg-orb"><circle cx="' + mx + '" cy="58" r="36" fill="url(#evm)"/><circle cx="' + mx + '" cy="58" r="13" fill="#fbf3dc"/><circle cx="' + (mx - 4) + '" cy="55" r="2.4" fill="#e9dfc2"/><circle cx="' + (mx + 4) + '" cy="62" r="1.8" fill="#e9dfc2"/></g>';
+    var flies = function(n, x0, w, y0, h){ var q = ''; if (S === 'summer' || S === 'spring') for (var k = 0; k < n; k++) q += '<circle class="sg-twinkle" style="animation-delay:' + (r() * 4).toFixed(1) + 's" cx="' + (x0 + r() * w).toFixed(0) + '" cy="' + (y0 + r() * h).toFixed(0) + '" r="1.5" fill="#fff3a0"/>'; return q; };
+    if (t === 'lakeside') o += shore(170, [214, 268, 366, 452, 604, 668]) + (win ? '' : lamp(259, 186, .4) + lamp(321, 186, 1.3) + '<g class="sg-bob">' + lamp(400, 209, .8, 10) + '</g>');
+    if (t === 'maryland') o += shore(162, [236, 330, 420, 566, 640, 712]) + '<g class="sg-bob"><circle cx="479" cy="130" r="10" fill="url(#evg)"/><circle cx="479" cy="130" r="1.8" fill="#fff0c0"/>' + [456, 468, 490, 502].map(function(x){ return '<circle cx="' + x + '" cy="214" r="1.3" fill="#ffd88a"/>'; }).join('') + '</g>' + lamp(252, 200, .6);
+    if (t === 'coastal') o += [94, 146, 198].map(function(x, k){ return lamp(x, 194, k * .8); }).join('') + shore(162, [250, 330, 610, 690]) + '<g class="sg-bob"><circle cx="380" cy="143" r="9" fill="url(#evg)"/><circle cx="380" cy="143" r="1.7" fill="#fff0c0"/></g><g class="sg-bob" style="animation-delay:1.4s"><circle cx="560" cy="162" r="8" fill="url(#evg)"/><circle cx="560" cy="162" r="1.5" fill="#fff0c0"/></g><g class="sg-bob" style="animation-delay:.7s">' + glow(708, 189, 13, 0, 'r') + '<circle cx="708" cy="189" r="2" fill="#ffb0a0"/></g>';
+    if (t === 'rustic') o += [352, 428].map(function(x, k){ return glow(x + 10, 196, 30, k * 1.3) + '<rect x="' + x + '" y="188" width="20" height="16" fill="#ffd27a"/><path d="M' + (x + 10) + ' 188v16M' + x + ' 196h20" stroke="#6b4426" stroke-width="1.4"/>'; }).join('') + lamp(399, 188, .5, 12) + flies(12, 130, 560, 200, 46);
+    if (t === 'pine') o += glow(400, 236, 44, 0) + '<path d="M370 248L400 208L430 248Z" fill="#f2a63f"/><path d="M400 208L430 248H414Z" fill="#c97a2c"/><path d="M400 214L408 248H392Z" fill="#ffe1a0"/>' + flies(14, 190, 420, 196, 54);
+    if (t === 'woodland') o += '<g transform="translate(342 247)"><path d="M-4-2h8v-9h-8zM-2.5-11h5l-1-3h-3z" fill="#3a2a1c"/><rect x="-2.8" y="-9.5" width="5.6" height="6.5" fill="#ffe1a0"/></g>' + glow(342, 240, 46, .3) + flies(16, 180, 440, 176, 66);
+    return o;
+  }
+  var SG_OWN_EVE = { simple:1, chalet:1, groove:1, modern:1, contemporary:1 };
+  // The layers of one scene: painting, moving parts, and lights on some evenings. Ids get a suffix so day and evening can cross-fade
+  function sgParts(t, S, eve, L){
+    if (!L && !SG_SCENES[t]) t = 'lakeside';
+    var F = SG_F[S], x;
+    if (L) x = L.scene(S, F, { rand: sgR, grad: sgGrad, pines: sgPines, W1: W1, W2: W2 }, eve);
+    else { if (eve && !SG_OWN_EVE[t]) { F = Object.assign({}, F, { sky: SG_EVE_SKY[S], water: S === 'winter' ? ['#8b9cc0','#5b6d94'] : ['#54628c','#1f2c4e'], glint: '#f6e8c0' }); }
+      x = SG_SCENES[t](S, F, eve); if (eve && !SG_OWN_EVE[t]) x.push(sgEveLights(t, S)); }
+    var sfx = '_' + (L ? 'h' : t) + S.charAt(0) + S.charAt(1) + (eve ? 'e' : 'd');
+    return x.map(function(h, i){ return '<svg class="' + (i ? 'sg-move' : 'sg-base') + '" viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + h.replace(/ id="([\w-]+)"/g, ' id="$1' + sfx + '"').replace(/url\(#(?!sg-)([\w-]+)\)/g, 'url(#$1' + sfx + ')') + '</svg>'; });
+  }
   function sgScene(){
-    var S = sgSeason(), L = hlLook(), eve = L && hlEve(), key = (L ? 'home:' + eve : state.theme) + ':' + S;
-    if (!SG.cache[key]) { var fn = SG_SCENES[state.theme] || SG_SCENES.lakeside, parts = L ? L.scene(S, SG_F[S], { rand: sgR, grad: sgGrad, pines: sgPines, W1: W1, W2: W2 }, eve) : fn(S, SG_F[S]);
-      SG.cache[key] = '<svg class="sg-base" viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + parts[0] + '</svg>'
-        + '<svg class="sg-move" viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + parts[1] + '</svg>'; }
+    var S = sgSeason(), L = hlLook(), eve = hlEve(), key = (L ? 'home' : state.theme) + ':' + eve + ':' + S;
+    SG.eve = eve;
+    if (!SG.cache[key]) SG.cache[key] = sgParts(state.theme, S, eve, L).join('');
     return SG.cache[key];
   }
   function sgDefs(){

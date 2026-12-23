@@ -654,11 +654,27 @@ body.sg-on::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:
 @keyframes sgRain{0%{transform:translate(0,-30px)}100%{transform:translate(-24px,330px)}}
 @keyframes sgFly{0%,100%{transform:translate(0,0);opacity:.1}30%{opacity:1}50%{transform:translate(18px,-14px);opacity:.3}75%{opacity:.95}}
 @keyframes sgLeaf{0%{transform:translate(0,-20px) rotate(0)}100%{transform:translate(var(--dx,40px),330px) rotate(540deg)}}
+.sg-old{position:absolute;inset:0;z-index:1;pointer-events:none;animation:sgOld 1.2s ease forwards}.sg-old > svg{position:absolute;inset:0;width:100%;height:100%}
+@keyframes sgOld{to{opacity:0}}
+.sg-fx b{position:absolute;display:block}
+.sg-veil{inset:0}.sg-veil-cloudy{background:linear-gradient(rgba(120,130,145,.5),rgba(120,130,145,.14))}.sg-veil-wet{background:linear-gradient(rgba(95,106,124,.42),rgba(95,106,124,.12))}
+.sg-veil-storm{background:linear-gradient(rgba(45,50,68,.72),rgba(45,50,68,.3))}.sg-veil-fog{background:linear-gradient(rgba(226,231,234,.2),rgba(226,231,234,.5))}
+.sg-veil-eve{opacity:.65}
+.sg-cloud{height:42%;border-radius:50%;background:radial-gradient(closest-side,rgba(226,230,236,.8),rgba(200,206,216,.42) 55%,transparent);animation:sgCloud 24s ease-in-out infinite alternate}
+.sg-fx-rain .sg-cloud{background:radial-gradient(closest-side,rgba(150,158,172,.85),rgba(130,138,154,.45) 55%,transparent)}
+.sg-veil-eve ~ .sg-cloud{opacity:.4}
+.sg-veil-storm ~ .sg-cloud{background:radial-gradient(closest-side,rgba(72,78,98,.95),rgba(62,68,88,.55) 55%,transparent)}
+.sg-art:has(.sg-veil) .sg-orb{opacity:.18}.sg-art:has(.sg-veil-storm) .sg-glide{display:none}
+.sg-mist{left:-30%;width:160%;top:38%;height:34%;background:radial-gradient(closest-side,rgba(245,247,248,.95),rgba(245,247,248,.5) 60%,transparent);animation:sgCloud 30s ease-in-out infinite alternate}.sg-mist2{top:62%;height:40%;animation-duration:22s;animation-direction:alternate-reverse}
+.sg-veil-eve ~ .sg-mist{opacity:.4}
+.sg-bolt{inset:0;background:radial-gradient(60% 80% at 68% 0,rgba(235,240,255,.85),transparent 70%);opacity:0;animation:sgBolt 11s ease-out 2s infinite}
+@keyframes sgCloud{from{transform:translateX(-7%)}to{transform:translateX(7%)}}
+@keyframes sgBolt{0%{opacity:0}2%{opacity:.6}9%{opacity:0}100%{opacity:0}}
 .sg-flake{border-radius:50%;background:#fff;animation:sgFall linear infinite}
 .sg-drop{width:1.5px;height:16px;background:linear-gradient(transparent,rgba(255,255,255,.85));animation:sgRain linear infinite}
 .sg-fly{top:auto;width:5px;height:5px;border-radius:50%;background:#fff6a8;box-shadow:0 0 10px 3px rgba(255,240,140,.85);animation:sgFly ease-in-out infinite}
 .sg-leaf{width:9px;height:6px;border-radius:0 80% 0 80%;animation:sgLeaf linear infinite}
-@media (prefers-reduced-motion:reduce){.sg-move *,.sg-fx i{animation:none!important}.sg-fx{display:none}}
+@media (prefers-reduced-motion:reduce){.sg-move *,.sg-fx i,.sg-fx b{animation:none!important}.sg-fx{display:none}}
 @media print{.sg-art,.sg-band,.sg-div,.sg-fx{display:none!important}body.sg-on::after{display:none}.sg-row > .sg-crest{margin-top:0}}
 .cfg-season{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:-2px 0 10px 30px;font-size:12.5px;color:#4b5563}
 .cfg-season button{border:1px solid #d6d3cd;background:#fff;border-radius:999px;padding:4px 10px;font:600 12px Inter,system-ui,sans-serif;cursor:pointer;color:#1f2933}
@@ -1099,3 +1115,5 @@ main > section a.gs-pl,.hc-pv a{color:var(--accent);text-decoration:underline;te
 .gs-road{background:var(--card);border:1px solid var(--line);color:var(--ink)}.gs-road.bad{background:var(--warn-soft);color:var(--warn);border-color:transparent}
 .rd-ex{display:inline-block;font:700 12px Inter,system-ui,sans-serif;background:#ffe9a8;color:#4a3200;border-radius:999px;padding:3px 9px;vertical-align:middle}
 @media print{#gsAlert,#rdBox,.wc-box{display:none!important}}
+
+.cfg-season .cfg-brk{flex-basis:100%;height:0}
