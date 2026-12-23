@@ -167,7 +167,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (qp && PLANS.some(function(x){return x.id===qp;})) state.plan = qp;
     if (q.get('ins') === '1') state.insights = true;
     if (q.get('season')) SG_PREVIEW_Q = q.get('season');
-    if (q.get('own') === '1') state.custom = true;
+    if (q.get('own')) state.custom = q.get('own') === '1';
     if (q.get('sig') === '1') state.signature = true; else if (q.get('sig') === '0') state.signature = false;
     if (q.get('demo') === '0') showCfg = false;
   } catch(e){}
@@ -351,7 +351,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if ($('cfgOpenNote')) $('cfgOpenNote').hidden = !p.open;
     if ($('twPerk')) $('twPerk').hidden = state.plan !== 'guide';
     // keep URL shareable
-    if (showCfg) try { history.replaceState(null,'', '?theme='+state.theme+'&s='+state.sections.join(',')+'&plan='+state.plan+(state.insights?'&ins=1':'')+(state.signature?'&sig=1':'')+(state.custom?'&own=1':'')+location.hash); } catch(e){}
+    if (showCfg) try { history.replaceState(null,'', '?theme='+state.theme+'&s='+state.sections.join(',')+'&plan='+state.plan+(state.insights?'&ins=1':'')+(state.signature?'&sig=1':'')+(state.custom?'&own=1':GUIDE_CONFIG.custom?'&own=0':'')+location.hash); } catch(e){}
     updChecklist();
     gsRefresh();
     // A plan change turns today's specials on or off in Explore and on the host's picks: redraw them
