@@ -20237,6 +20237,118 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceUrl": null,
       "sourceLabel": null
+    },
+    {
+      "id": "evt-619",
+      "type": "dated",
+      "name": "Holiday Movie Trivia & Wing Night — Wisp Resort",
+      "description": "Holiday Movie Trivia & Wing Night at Hearth & Hops, Wisp Resort, Wednesday, December 23, 2026, 6:00-8:00 PM. 50% off wings, $2.99 Yuengling/draft beers, $6.99 call-brand cocktails, and holiday-themed drinks. Winner takes home a $30 Hearth & Hops food gift card.",
+      "category": "Food & Drink",
+      "location": "Wisp Resort, 296 Marsh Hill Rd",
+      "address": null,
+      "town": "McHenry, MD",
+      "website": "https://www.facebook.com/events/1775636797465027/",
+      "phone": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "6:00 PM",
+          "notes": "CORRECTION superseding Holiday Movie Trivia at Hearth & Hops in inbox/2026-12-21-2032.json: Wisp formal event shared into DCL Events Dec 22, 2026; created duplicate group event 1158090173596496 deleted at Chuck's direction. Formal: https://www.facebook.com/events/1775636797465027/ Wed Dec 23, 2026 6:00-8:00 PM. 50% off wings, $2.99 Yuengling/draft beers, $6.99 call-brand cocktails, holiday-themed drinks; winner $30 Hearth & Hops food gift card."
+        }
+      ],
+      "tags": [
+        "trivia",
+        "wisp",
+        "food-and-drink"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
+    },
+    {
+      "id": "evt-620",
+      "type": "dated",
+      "name": "Greg Riordan @ The Rowdy Rooster",
+      "description": "Greg Riordan at The Rowdy Rooster Bar & Grille, Wednesday, December 23, 2026 at 5:00 PM. Final show of the year, last in area until May 2027.",
+      "category": "Music",
+      "location": "The Rowdy Rooster Bar & Grille, 17869 Garrett Hwy, Ste A, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1126997000336515/",
+      "phone": null,
+      "lat": 39.4847999,
+      "lng": -79.3501714,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "5:00 PM",
+          "notes": "Final show of the year, last in area until May 2027. Formal event shared into DCL Events; Interested marked as Deep Creek Lake Tourism Page."
+        }
+      ],
+      "tags": [
+        "live music",
+        "Greg Riordan",
+        "Rowdy Rooster"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak10"
+    },
+    {
+      "id": "evt-621",
+      "type": "dated",
+      "name": "Phil Green at The Rowdy Rooster",
+      "description": "Live music with Phil Green at The Rowdy Rooster Bar & Grille. Happy Hour 11:00 AM–2:00 PM.",
+      "category": "Music",
+      "location": "The Rowdy Rooster Bar & Grille, 17869 Garrett Hwy, Ste A, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1169303542662197/",
+      "phone": null,
+      "lat": 39.4847999,
+      "lng": -79.3501714,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "time": "1:00 PM – 4:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak10"
     }
   ]
 };
