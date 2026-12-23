@@ -1070,14 +1070,16 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function dayShort(iso, i){ return i === 0 ? 'Today' : isoDate(iso).toLocaleDateString('en-US', { weekday:'short' }); }
   function dayLong(iso){ return isoDate(iso).toLocaleDateString('en-US', { weekday:'long', month:'short', day:'numeric' }); }
 
+  var LAKE = {};   // GD48: { js, data, wind }
   function loadForecast(){
     var loc = GUIDE_CONFIG.rental || { lat: 39.529, lng: -79.381 };   // the lake, when the rental's location isn't set
     var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + loc.lat + '&longitude=' + loc.lng
-      + '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,snowfall_sum,sunset'
+      + '&current=wind_speed_10m,wind_gusts_10m&wind_speed_unit=mph&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,snowfall_sum,sunset'
       + '&temperature_unit=fahrenheit&precipitation_unit=inch&timezone=America%2FNew_York&forecast_days=5';
     fetch(url).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function(j){
-        var d = j.daily;
+        var d = j.daily, cw = j.current;
+        if (cw && cw.wind_speed_10m != null) { LAKE.wind = { mph: Math.round(cw.wind_speed_10m), gust: Math.round(cw.wind_gusts_10m || 0) }; gsLakeDraw(); }
         WX = d.time.map(function(t, i){ return { iso:t, code:d.weather_code[i], hi:Math.round(d.temperature_2m_max[i]), lo:Math.round(d.temperature_2m_min[i]), pop:d.precipitation_probability_max[i] || 0, snow:d.snowfall_sum[i] || 0, sunset:(d.sunset || [])[i] || null }; });
         if (GS_DEMO.wx) WX.slice(0, 2).forEach(function(w){ var c = { clear:[0,0,0], cloudy:[3,20,0], rain:[63,90,0], thunder:[95,95,0], snow:[75,95,5], fog:[45,10,0] }[GS_DEMO.wx]; w.code = c[0]; w.pop = c[1]; w.snow = c[2]; w.demo = true; if (c[2]) { w.hi = Math.min(w.hi, 29); w.lo = Math.min(w.lo, 18); } else if (/rain|thunder/.test(GS_DEMO.wx)) { w.hi = Math.max(w.hi, 45); w.lo = Math.max(w.lo, 36); } });
       })
@@ -1208,15 +1210,44 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   /* ---------- LAKE & RIVER (ROADMAP A52) ----------
      Live lake level + water temperature (USGS gauge) and the next Upper Yough whitewater release, in the
      "This week at the lake" forecast card under the road / slopes notes. js/lake.js from the free feed. Fails quietly. */
+  /* GD48 (Chuck, Dec 23): the same card also opens the guide's own lake section, with wind in the boating months. December to
+     March an ice warning shows on every plan: in the lake section, or in Help when a guide has no lake section. The Hub gets one line. */
   function loadLake(){
-    if (!$('twRoad')) return;
-    function go(){ window.DCLLake.load().then(function(s){
-      var h = window.DCLLake.card(s.lake, s.ww, { cams: !!window.DCLLake.camsHTML }); if (!h) return;   // A59: lake cams in the guide's lake card
-      var box = $('twLake'), after = $('twSlopes') || $('twRoad');
-      if (!box) { box = document.createElement('div'); box.id = 'twLake'; after.parentNode.insertBefore(box, after.nextSibling); }
-      box.innerHTML = h;
-    }); }
-    if (window.DCLLake) go(); else loadSiteJs('lake.js', function(ok){ if (ok && window.DCLLake) go(); });
+    var ok2 = function(){ LAKE.js = true; gsLakeDraw(); gsData(); };
+    if (window.DCLLake) ok2(); else loadSiteJs('lake.js', function(ok){ if (ok && window.DCLLake) ok2(); });
+  }
+  function gsLakeNow(){ var iso = gsSeasonISO(); return iso ? isoDate(iso) : new Date(); }
+  // What the card shows: live readings, or labeled example numbers when the sample is set to another season
+  function gsLakeInfo(){
+    var iso = gsSeasonISO(), d = LAKE.data || {};
+    if (iso && gsLakeNow().getMonth() !== new Date().getMonth()) return { example: true, lake: { tempF: { winter: 36, spring: 50, summer: 76, fall: 58 }[GS_DEMO.season] }, ww: null, wind: { mph: 7, gust: 11 } };
+    return { lake: d.lake, ww: d.ww, wind: LAKE.wind };
+  }
+  function gsLakeSpot(){ return gsAvail('lake') ? 'lake' : 'help'; }
+  function gsLakeDraw(){
+    var K = window.DCLLake; if (!LAKE.js || !K || !K.iceHTML) return;
+    var x = gsLakeInfo(), live = gsAvail('thisweek');
+    if (live && !LAKE.asked) { LAKE.asked = true; K.load().then(function(s){ LAKE.data = s; gsData(); }); }   // readings only where the plan shows them
+    var now = gsLakeNow(), o = { cams: true, wind: x.wind, now: now, example: x.example };
+    var html = live && (LAKE.data || x.example) ? K.card(x.lake, x.ww, o) : '', ice = K.season(now) === 'ice' ? K.iceHTML() : '';
+    var tw = $('twLake'), after = $('twSlopes') || $('twRoad');
+    if (!tw && after) { tw = document.createElement('div'); tw.id = 'twLake'; after.parentNode.insertBefore(tw, after.nextSibling); }
+    gsLakePut(tw, html);
+    ['lake', 'help'].forEach(function(id){
+      var sec = document.getElementById(id), w = sec && sec.querySelector('.wrap'); if (!w) return;
+      var b = $('gsLk-' + id);
+      if (!b) { b = document.createElement('div'); b.id = 'gsLk-' + id; b.className = 'gs-lk'; var ref = w.querySelector('.lead') || w.querySelector('h2'); if (id === 'lake') w.insertBefore(b, ref ? ref.nextSibling : w.firstChild); }
+      if (id === 'help') { var up = w.querySelector('.gs-lines') || w.querySelector('.callout') || w.querySelector('h2'); if (up && up.nextSibling !== b) up.parentNode.insertBefore(b, up.nextSibling); }   // right under 911 and the crisis lines
+      gsLakePut(b, id === gsLakeSpot() ? ice + (id === 'lake' ? html : '') : '');
+    });
+  }
+  function gsLakePut(el, html){ if (el && el._h !== html) { el._h = html; el.innerHTML = html; } }   // redraw only what changed, so webcams don't reload
+  function gsLakeLine(){
+    var K = window.DCLLake; if (!LAKE.js || !K || !K.line) return '';
+    var ice = K.season(gsLakeNow()) === 'ice', x = gsLakeInfo(); if (!ice && !gsAvail('thisweek')) return '';
+    var t = K.line({ lake: x.lake, wind: x.wind, now: gsLakeNow() }); if (!t) return '';
+    var to = ice || gsAvail('lake') ? gsLakeSpot() : 'thisweek';
+    return '<a class="gs-warn' + (ice ? '' : ' gs-slopes') + '" href="#' + to + '" data-gs-link>' + gi(ice ? 'triangle-alert' : 'waves', 16) + '<span>' + gsEsc((x.example && !ice ? 'Example. ' : '') + t) + ' ›</span></a>';
   }
   function gsSlopesLine(){
     if (!SLOPES || !window.DCLSlopes || !gsAvail('thisweek')) return '';
@@ -2764,6 +2795,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       if (sn) right += '<a class="gs-warn" href="#' + (gsAvail('winter') ? 'winter' : 'thisweek') + '" data-gs-link>' + gi('snowflake', 16) + 'Snow ' + (WX.indexOf(sn) === 0 ? 'today' : dayShort(sn.iso, WX.indexOf(sn))) + ' — allow extra time on the hills</a>';
       right += gsSlopesLine();
     }
+    gsLakeDraw(); right += gsLakeLine();   // GD48
     if (gsAvail('winter') && window.GSRoads && GSRoads.short()) {   // GD37
       right += '<a class="gs-warn gs-road ' + GSRoads.kind() + '" href="#winter" data-gs-link>' + gi('car', 16) + '<span>' + gsEsc(GSRoads.short()) + ' · Cameras ›</span></a>';
     }

@@ -8,6 +8,9 @@
  *
  *   DCLLake.load()                → Promise<{ lake, ww }>   (each part null if it couldn't be loaded)
  *   DCLLake.card(lake, ww, opts)  → compact card HTML (guides, Weather page); opts.cams adds the lake webcams
+ *   DCLLake.season(now)           → 'ice' (December–March) or 'water'
+ *   DCLLake.iceHTML()             → ice safety card, Maryland DNR's advice (nobody measures the ice, so no reading is ever shown)
+ *   DCLLake.line({ lake, wind, now }) → one plain-text line for the season (guide Hub, website home page)
  *   DCLLake.camsHTML()            → the two lake webcams (still + live player), ROADMAP A59
  *   DCLLake.releasesHTML(ww)      → the season list with "add to calendar" (Weather page)
  *   DCLLake.upcoming(ww, now, n)  → next n releases (one running now counts)
@@ -112,6 +115,33 @@
   }, true);
   setInterval(function () { document.querySelectorAll('.lk-cam img').forEach(function (i) { i.src = i.src.replace(/\?t=\d+$/, '') + '?t=' + stamp(); }); }, 3e5);
 
+  // ── Season line and ice safety (GD48, 2026-12-23) ──
+  // Sources: Maryland DNR, "Marylanders should practice ice safety awareness" (Jan 23, 2026) and its Deep Creek Lake ice
+  // guide. DNR does not measure ice thickness, so never add a reading or say the ice is safe. Phones: DNR's park page.
+  var DNR_ICE = 'https://news.maryland.gov/dnr/2026/01/23/marylanders-should-practice-ice-safety-awareness-as-temperatures-drop/';
+  function season(now) { var m = (now || new Date()).getMonth(); return m === 11 || m < 3 ? 'ice' : 'water'; }
+  function iceHTML() {
+    addStyles();
+    return '<div class="lk-card lk-ice"><div class="lk-h">❄️ Before you step on the ice</div>'
+      + '<p><b>No ice is guaranteed safe.</b> Stay off unless you have measured at least 4 inches of clear, solid ice.</p>'
+      + '<ul><li>Nobody checks it for you: the state does not measure ice thickness.</li>'
+      + '<li>Warm springs and air bubbles make weak spots in Deep Creek Lake, and snow can hide them.</li>'
+      + '<li>Never go out alone. Measure in several places.</li>'
+      + '<li><b>Someone fell through? Call <a href="tel:911">911</a>.</b> Don\'t go out after them alone.</li></ul>'
+      + '<p class="lk-src">Questions: Deep Creek Lake State Park <a href="tel:3013875563">301-387-5563</a> or the Discovery Center <a href="tel:3013877067">301-387-7067</a>. Source: <a href="' + DNR_ICE + '" target="_blank" rel="noopener">Maryland DNR ↗</a></p></div>';
+  }
+  // wind: { mph, gust } from the forecast the page already loads
+  function windWord(v) { return v.mph >= 20 || v.gust >= 25 ? 'rough: skip kayaks and paddleboards' : v.mph >= 10 ? 'choppy on open water' : 'light'; }
+  function tempWord(t) { return t < 50 ? 'dangerously cold if you fall in' : t < 60 ? 'too cold to swim comfortably' : t < 70 ? 'brisk' : 'good for swimming'; }
+  function line(o) {
+    o = o || {};
+    if (season(o.now) === 'ice') return 'Lake ice is never guaranteed safe. Read this first';
+    var p = [];
+    if (o.lake && o.lake.tempF != null) p.push('water ' + o.lake.tempF + '°F');
+    if (o.wind && o.wind.mph != null) p.push('wind ' + o.wind.mph + ' mph, ' + windWord(o.wind));
+    return p.length ? 'On the lake: ' + p.join(' · ') : '';
+  }
+
   function card(lake, ww, opts) {
     opts = opts || {};
     addStyles();
@@ -121,11 +151,12 @@
       rows.push('<div class="lk-stat"><span>Lake level</span><b>' + lake.levelFt.toFixed(1) + ' ft</b><small>' + (below > 0.05 ? below.toFixed(1) + ' ft below full pool' : 'at full pool')
         + (ch != null && Math.abs(ch) >= 0.1 ? ' · ' + (ch > 0 ? '▲ up ' : '▼ down ') + Math.abs(ch).toFixed(1) + ' ft this week' : '') + '</small></div>');
     }
-    if (lake && lake.tempF != null) rows.push('<div class="lk-stat"><span>Water</span><b>' + lake.tempF + '°F</b><small>' + (lake.tempF < 60 ? 'too cold to swim comfortably' : lake.tempF < 70 ? 'brisk' : 'good for swimming') + '</small></div>');
+    if (lake && lake.tempF != null) rows.push('<div class="lk-stat"><span>Water</span><b>' + lake.tempF + '°F</b><small>' + tempWord(lake.tempF) + '</small></div>');
+    if (opts.wind && opts.wind.mph != null && season(opts.now) === 'water') rows.push('<div class="lk-stat"><span>Wind</span><b>' + opts.wind.mph + ' mph</b><small>' + (opts.wind.gust > opts.wind.mph ? 'gusts ' + opts.wind.gust + ' · ' : '') + windWord(opts.wind) + '</small></div>');
     var rel = releaseLine(ww, opts.now);
     if (!rows.length && !rel && !opts.cams) return '';
     return '<div class="lk-card">'
-      + (opts.title === false ? '' : '<div class="lk-h">🌊 Lake &amp; river</div>')
+      + (opts.title === false ? '' : '<div class="lk-h">🌊 Lake &amp; river' + (opts.example ? ' <small>Example</small>' : '') + '</div>')
       + (rows.length ? '<div class="lk-stats">' + rows.join('') + '</div>' : '')
       + (rel ? '<p class="lk-rel">' + rel + '</p>' : '')
       + (opts.cams ? camsHTML() : '')
@@ -185,7 +216,8 @@
     if (styled) return; styled = true;
     var st = document.createElement('style');
     st.textContent = '.lk-card{border:1px solid #cfe3ea;border-radius:12px;padding:.75rem .9rem;background:#f5fafb;color:inherit;margin-top:.6rem}'
-      + '.lk-h{font-weight:700;margin-bottom:.4rem}'
+      + '.lk-h{font-weight:700;margin-bottom:.4rem}.lk-h small{font-weight:600;font-size:.75rem;opacity:.75}'
+      + '.lk-ice{background:#fff8ec;border-color:#ecc98a}.lk-ice p{margin:.2rem 0 .45rem}.lk-ice ul{margin:0 0 .5rem;padding-left:1.15rem}.lk-ice li{margin:.25rem 0;list-style:disc}.lk-ice a{font-weight:700}'
       + '.lk-cams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin-top:.65rem}'
       + '.lk-cam{position:relative;display:block;padding:0;border:0;border-radius:10px;overflow:hidden;cursor:pointer;background:#cfe0ee;aspect-ratio:16/9;font:inherit}'
       + '.lk-cam img{display:block;width:100%;height:100%;object-fit:cover}'
@@ -216,5 +248,5 @@
     document.head.appendChild(st);
   }
 
-  w.DCLLake = { load: load, card: card, camsHTML: camsHTML, openCam: openCam, CAMS: CAMS, releasesHTML: releasesHTML, upcoming: upcoming, releaseLine: releaseLine, ics: ics, FULL_POOL: FULL_POOL, SAFE_WATERS: SAFE_WATERS };
+  w.DCLLake = { load: load, card: card, camsHTML: camsHTML, openCam: openCam, CAMS: CAMS, releasesHTML: releasesHTML, upcoming: upcoming, releaseLine: releaseLine, ics: ics, FULL_POOL: FULL_POOL, SAFE_WATERS: SAFE_WATERS, season: season, line: line, windWord: windWord, iceHTML: iceHTML };
 })(window);
