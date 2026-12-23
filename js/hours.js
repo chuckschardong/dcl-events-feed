@@ -136,18 +136,19 @@
   }
   const allDay = x => x && x[0] === 0 && x[1] === 1440;
 
-  function status(h, n, season) {
+  function status(h, n, season, conf) {   // conf(iso): true when that day's hours were posted by the place
+    const hday = iso => conf && conf(iso) ? null : holiday(iso);
     n = n || now();
     if (season && inSeason(season, n.iso) === false) { const r = reopens(season, n.iso); return { open: false, seasonal: true, next: r ? 'for the season · back ' + r : 'for the season' }; }
     if (!h) return null;
     const { d, m } = n;
     const prev = h[(d + 6) % 7].find(x => x[1] > 1440 && m < x[1] - 1440);
-    if (prev) return { open: true, closes: prev[1] - 1440, left: prev[1] - 1440 - m, hol: holiday(addDays(n.iso, -1)) };
+    if (prev) return { open: true, closes: prev[1] - 1440, left: prev[1] - 1440 - m, hol: hday(addDays(n.iso, -1)) };
     const cur = h[d].find(x => m >= x[0] && m < x[1]);
-    if (cur) return { open: true, closes: cur[1], left: cur[1] - m, hol: allDay(cur) ? null : holiday(n.iso) };
+    if (cur) return { open: true, closes: cur[1], left: cur[1] - m, hol: allDay(cur) ? null : hday(n.iso) };
     const later = h[d].find(x => x[0] > m);
-    if (later) return { open: false, next: 'today ' + fmt(later[0]), hol: holiday(n.iso) };
-    for (let i = 1; i <= 7; i++) { const dd = (d + i) % 7; if (h[dd].length) return { open: false, next: (i === 1 ? 'tomorrow ' : DAYN[dd].slice(0, 3) + ' ') + fmt(h[dd][0][0]), hol: holiday(addDays(n.iso, i)) }; }
+    if (later) return { open: false, next: 'today ' + fmt(later[0]), hol: hday(n.iso) };
+    for (let i = 1; i <= 7; i++) { const dd = (d + i) % 7; if (h[dd].length) return { open: false, next: (i === 1 ? 'tomorrow ' : DAYN[dd].slice(0, 3) + ' ') + fmt(h[dd][0][0]), hol: hday(addDays(n.iso, i)) }; }
     return { open: false, next: null };
   }
   // open some time between 5 PM and 10 PM today, and not already closed for the night
@@ -170,11 +171,85 @@
     const r = h[n.d]; return r.length ? r.map(x => fmt(x[0]) + ' – ' + fmt(x[1])).join(', ') : 'Closed today';
   }
   function statusText(h, n, season) {                  // one short phrase for a card
-    const s = status(h, n, season); if (!s) return '';
+    return textFor(status(h, n, season));
+  }
+  function textFor(s) {
+    if (!s) return '';
+    if (s.txt) return s.txt;
+    if (s.closedToday) return 'Closed today' + (s.why ? ' · ' + s.why : '') + (s.next && !s.hol ? ' · opens ' + s.next : '');
     if (s.hol) return s.hol + ': call first · usually ' + (s.open ? 'open until ' + fmt(s.closes) : 'opens ' + s.next);
-    if (s.open) return s.left <= 60 ? 'Closes soon · ' + fmt(s.closes) : 'Open now · until ' + fmt(s.closes);
+    if (s.open) return s.left <= 60 ? 'Closes soon · ' + fmt(s.closes) : 'Open now · until ' + fmt(s.closes) + (s.day ? ' (' + s.day + ' hours)' : '');
     return 'Closed' + (s.next ? (s.seasonal ? ' ' : ' · opens ') + s.next : '');
   }
 
-  root.DCLHours = { holiday, parse, now, fmt, status, tonight, tomorrowMorning, inSeason, reopens, todayText, statusText, DAYN };
+  // ── Posted holiday and special hours (ROADMAP GD44) ──
+  // From the holiday-hours feed (window.HUB_HOLIDAY, one row per place per date) and "CLOSED" days in the specials feed.
+  const mins = t => { const x = /^(\d{1,2}):(\d\d) ([AP])M$/.exec(t || ''); return x ? (+x[1] % 12 + (x[3] === 'P' ? 12 : 0)) * 60 + +x[2] : null; };
+  const hrows = () => (root.HUB_HOLIDAY && root.HUB_HOLIDAY.dcl_holiday_hours) || [];
+  function special(id, iso) {
+    if (!id) return null;
+    const r = hrows().find(x => x.listingId === id && x.date === iso); if (r) return r;
+    const c = ((root.HUB_SPECIALS && root.HUB_SPECIALS.closedDays) || {})[id], y = c && c.find(x => x.date === iso);
+    return y ? { status: 'closed', date: iso, why: y.why || '' } : null;
+  }
+  function label(r) {                                   // "7 AM – 2 PM", "until 4 PM", "closed", "pickup only, until noon"
+    if (r.status === 'closed') return 'closed';
+    const a = mins(r.open), b = mins(r.close);
+    const t = r.hoursText || (a != null && b != null ? fmt(a) + ' – ' + fmt(b) : b != null ? 'until ' + fmt(b) : a != null ? 'from ' + fmt(a) : 'open, hours not posted');
+    return (r.status === 'pickup' ? 'pickup only, ' : '') + t;
+  }
+  const dayName = r => r.why || holiday(r.date) || '';
+  function week(id, h, n) {                             // the usual week with the posted days put in
+    n = n || now(); if (!id) return h;
+    let w = null;
+    for (const i of [0, 1, 2, 3, 4, 5, -1]) {
+      const r = special(id, addDays(n.iso, i)); if (!r) continue;
+      w = w || (h ? h.slice() : [[], [], [], [], [], [], []]);
+      const a = mins(r.open); let b = mins(r.close); if (a != null && b != null && b <= a) b += 1440;
+      w[(n.d + i + 7) % 7] = r.status === 'open' && a != null && b != null ? [[a, b]] : [];
+    }
+    return w || h;
+  }
+  function statusOf(id, h, n, season) {
+    n = n || now();
+    const t = special(id, n.iso);
+    if (!t && !h) return null;
+    if (t && t.status !== 'closed' && !(t.status === 'open' && mins(t.open) != null && mins(t.close) != null)) {
+      const b = mins(t.close);
+      if (b == null || n.m < b) return { open: null, txt: (dayName(t) || 'Today') + ': ' + label(t) };
+    }
+    const s = status(week(id, h, n), n, t ? null : season, iso => !!special(id, iso));
+    if (!s) return s;
+    if (t && t.status === 'closed' && !s.open) { s.closedToday = true; s.why = dayName(t); }
+    else if (t && s.open) s.day = dayName(t);
+    return s;
+  }
+  const statusTextOf = (id, h, n, season) => textFor(statusOf(id, h, n, season));
+  function upcoming(id, n, days) {                      // posted days from today on: [{ date, name, text, note }]
+    n = n || now(); const out = [];
+    for (let i = 0; i <= (days == null ? 7 : days); i++) { const iso = addDays(n.iso, i), r = special(id, iso); if (r) out.push({ date: iso, name: dayName(r) || new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }), text: label(r), note: r.note || '' }); }
+    return out;
+  }
+  // Holidays in the next days that places have posted hours for: [{ iso, name }]
+  function holidaysAhead(n, days) {
+    n = n || now(); const out = [];
+    for (let i = 0; i <= (days == null ? 7 : days); i++) { const iso = addDays(n.iso, i), name = holiday(iso); if (name && hrows().some(r => r.date === iso)) out.push({ iso, name }); }
+    return out;
+  }
+  // The FAQ answer, written from the same rows, so the FAQ and the cards can never disagree
+  function holidayFaq(n) {
+    const hs = holidaysAhead(n, 7); if (!hs.length) return null;
+    const names = hs.map(x => x.name), long = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
+    const place = r => r.venue.replace(/ — /g, ', ') + (r.town ? ' (' + r.town + ')' : '');
+    const line = r => '- ' + place(r) + (r.listingId ? ' @' + r.listingId : '') + ' — ' + label(r) + (r.note ? '. ' + r.note : '') + (r.phone ? ' · ' + r.phone : '');
+    const answer = hs.map(x => {
+      const rows = hrows().filter(r => r.date === x.iso), by = s => rows.filter(r => r.status === s), t = x.name + ', ' + long(x.iso);
+      return [by('open').length ? '## ' + t + ': open\n' + by('open').map(line).join('\n') : '', by('pickup').length ? '## ' + t + ': pickup only\n' + by('pickup').map(line).join('\n') : '',
+        by('closed').length ? '## ' + t + ': closed\n- These places posted that they are closed: ' + by('closed').map(place).join(', ') + '.' : ''].filter(Boolean).join('\n');
+    }).join('\n') + '\n- Only places that posted their hours are listed. Hours can still change, so call before you drive.';
+    const verified = hrows().map(r => r.verified || '').sort().pop() || '';
+    return { id: 'holiday-hours', cat: 'Dining', q: 'What\u2019s open on ' + (names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0]) + '?', tags: ['seasonal'], reviewed: verified.slice(0, 7), featured: .5, answer };
+  }
+
+  root.DCLHours = { special, statusOf, statusTextOf, week, upcoming, holidaysAhead, holidayFaq, dayLabel: label, holiday, parse, now, fmt, status, tonight, tomorrowMorning, inSeason, reopens, todayText, statusText, DAYN };
 })(typeof window !== 'undefined' ? window : globalThis);

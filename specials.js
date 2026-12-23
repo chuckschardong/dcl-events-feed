@@ -839,33 +839,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-5a23000295",
-      "listingId": "din-mch03",
-      "venue": "Mountain State Brewing Co. in Thomas",
-      "title": "Wing Night + Holiday Closures Dec 22–25",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Wing Night — open 5–9 PM",
-          "time": "5–9 PM",
-          "price": null,
-          "notes": "Wing Night tonight, open 5–9 PM. No price/deal stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02TYE1er5Vu3SXPSw5udz4kQmQAq2Hs41u1JYF85pLu4qJpVgBCF6fnoKokw9VWZTEl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
-    },
-    {
       "id": "spc-4572ce8a5c",
       "listingId": "din-mul04",
       "venue": "Mt Top Convenience",
@@ -1869,20 +1842,6 @@ window.HUB_SPECIALS = {
       }
     ],
     "din-mul02": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
-    "din-mch03": [
-      {
-        "date": "2026-12-23",
-        "why": "private party"
-      },
-      {
-        "date": "2026-12-24",
-        "why": "Christmas Eve"
-      },
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
