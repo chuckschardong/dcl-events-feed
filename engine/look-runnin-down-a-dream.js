@@ -8,7 +8,7 @@
   css: '[data-theme="home"]{--primary:#5a2540;--hero1:#5a2540;--hero2:#7c3a5c;--hero3:#a3562f;--accent:#a04e26;--accent-soft:#f7e7dc;--gold:#dc9a2e;--gold-soft:#fcf1da;--gold-ink:#7d5210;'
     + '--bg:#f7f3ee;--card:#fffdfa;--ink:#2b2730;--muted:#665f6b;--line:#e6dcd6;--nav-bg:rgba(247,243,238,.94);--chip-bg:#fffdfa;--btn-bg:#5a2540;--btn-ink:#fff;--head-font:Fraunces,Georgia,serif;--radius:14px}',
   emblem: '<path d="M-19-1L-14-12H14L19-1Z" class="sg-c-ink"/><rect x="-17" y="-17" width="5" height="22" class="sg-c-gold"/><rect x="-15" y="0" width="30" height="9" class="sg-c-ac"/><path d="M-8 2h5v7h-5zM3 2h5v7h-5z" class="sg-c-bgf"/><path d="M-19 10H19M-16 10v6M-5 10v6M5 10v6M16 10v6" class="sg-c-ln"/>',
-  divider: '<path d="M0 6Q55 26 110 8T220 8T330 6" class="sg-d-ln"/>' + [[22,14],[55,17],[88,13],[132,4],[165,2],[198,5],[242,13],[275,14],[308,9]].map(function(p){ return '<circle cx="' + p[0] + '" cy="' + (p[1] + 4) + '" r="3.6" class="sg-d-g" style="stroke:none;fill:var(--gold)"/>'; }).join(''),
+  divider: '<path d="M0 4Q55 24 110 4Q165 24 220 4Q275 24 330 4" class="sg-d-ln"/>' + [[22, 14], [55, 18], [88, 14], [132, 14], [165, 18], [198, 14], [242, 14], [275, 18], [308, 14]].map(function(p){ return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="3.6" class="sg-d-g" style="stroke:none;fill:var(--gold)"/>'; }).join(''),
   scene: function(S, F, T, eve){
     var win = S === 'winter', fall = S === 'fall', r = T.rand(12), i, b = '', m = '';
     var P = eve ? { sky: ['#4f6484','#8a86a0','#d9a5a0','#f3cdb0'], hill: win ? '#5d6c86' : '#34443f', hill2: win ? '#74839b' : '#2a3833', trees: win ? ['#6f7f97','#8593a8'] : fall ? ['#6b4a34','#7d4a30','#54472f'] : ['#2f4038','#3a4d3e','#273630'],

@@ -728,7 +728,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var H = window.DCLHours, hp = H.parse(l.hours), shut = hrsClosed(l), st = shut ? null : H.status(hp, H.now(), l.seasonalDates), tx = hrsText(l);
       var all = !shut && hp && hp.every(function(d){ return d.length === 1 && d[0][0] === 0 && d[0][1] === 1440; });
       if (all) html += '<div style="font-size:.85em;margin-top:3px;color:#2e7d32;font-weight:600">Open 24 hours</div>';
-      else if (tx) html += '<div style="font-size:.85em;margin-top:3px;color:' + (st && st.open ? '#2e7d32' : 'var(--muted)') + ';font-weight:' + (st && st.open ? 600 : 400) + '">' + _hesc(tx) + (shut || st && st.open ? '' : ' · today ' + _hesc(H.todayText(hp))) + '</div>';
+      else if (tx) html += '<div style="font-size:.85em;margin-top:3px;color:' + (st && st.open && !st.hol ? '#2e7d32' : 'var(--muted)') + ';font-weight:' + (st && st.open ? 600 : 400) + '">' + _hesc(tx) + (shut || st && st.open ? '' : ' · today ' + _hesc(H.todayText(hp))) + '</div>';
     } else if (l.hours) {
       // Format pipe-separated hours into a compact display
       var today = new Date().toLocaleDateString('en-US',{weekday:'long'});
@@ -1423,7 +1423,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function pickLive(l){
     var H = window.DCLHours, tmp = l.status === 'temporarily-closed', off = gsSeasonOff(l), op = dirOpen(l), sp = dirSpecials(l), m = driveMin(l);
     var tx = hrsText(l);
-    var st = tmp ? '<span class="pl-st off">Temporarily closed</span>' : off && !/season/i.test(tx) ? '<span class="pl-st off">Closed for the season · ' + _hesc(off) + '</span>' : tx ? '<span class="pl-st' + (op ? ' on' : op === false ? ' off' : '') + '">' + _hesc(tx) + '</span>' : '';
+    var st = tmp ? '<span class="pl-st off">Temporarily closed</span>' : off && !/season/i.test(tx) ? '<span class="pl-st off">Closed for the season · ' + _hesc(off) + '</span>' : tx ? '<span class="pl-st' + (op && !hrsSure(l) ? '' : op ? ' on' : op === false ? ' off' : '') + '">' + _hesc(tx) + '</span>' : '';
     var dest = l.lat != null ? l.lat + ',' + l.lng : (l.address || l.name + ' ' + (l.town || '') + ' MD');
     var tk = function(a){ return ' data-gs-track="' + a + '" data-ml-lid="' + _hesc(l.id) + '"'; };
     var cat = { dining: 'dining', activities: 'activities', attractions: 'sights', services: 'services' }[l.category];
@@ -1546,6 +1546,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return c ? 'Closed today' + (c.why ? ' · ' + c.why : '') : H.statusText(H.parse(l.hours), H.now(), l.seasonalDates);
   }
   function dirOpen(l){ if (!l.hours || !window.DCLHours) return null; if (hrsClosed(l)) return false; var H = DCLHours, st = H.status(H.parse(l.hours), H.now(), l.seasonalDates); return st ? !!st.open : null; }
+  // Holiday hours (Dec 23): the hours shown are the usual ones, so say so. js/hours.js knows the days
+  function gsHoliday(){ return window.DCLHours && DCLHours.holiday ? DCLHours.holiday(DCLHours.now().iso) : null; }
+  function hrsSure(l){ if (!l.hours || !window.DCLHours) return true; var s = DCLHours.status(DCLHours.parse(l.hours), DCLHours.now(), l.seasonalDates); return !(s && s.hol); }
   function dirSpecials(l){
     if (!SPC || !window.DCLSpecials || !gsLive()) return [];
     if (!dirSpecials._m || dirSpecials._d !== DCLSpecials.today().date) { dirSpecials._d = DCLSpecials.today().date; dirSpecials._m = DCLSpecials.byListing(dirSpecials._d, { locals: false }); }
@@ -1573,7 +1576,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var meta = [dirKind(l), l.town, min != null ? '~' + min + ' min' : ''].filter(Boolean).map(_hesc).join(' · ');
     var h = '<div class="dir-item' + (isOpen ? ' open' : '') + '" data-dir-id="' + _hesc(l.id) + '">'
       + '<button type="button" class="dir-head" aria-expanded="' + isOpen + '" data-dir-toggle="' + _hesc(l.id) + '"><span class="dir-t"><b>' + _hesc(l.name) + '</b><small>' + meta + '</small>'
-      + (tmp ? '<small class="dir-st">Temporarily closed</small>' : off && !/season/i.test(tx) ? '<small class="dir-st">Closed for the season · ' + _hesc(off) + '</small>' : tx ? '<small class="dir-st' + (op ? ' on' : '') + '">' + _hesc(tx) + '</small>' : '')
+      + (tmp ? '<small class="dir-st">Temporarily closed</small>' : off && !/season/i.test(tx) ? '<small class="dir-st">Closed for the season · ' + _hesc(off) + '</small>' : tx ? '<small class="dir-st' + (op && hrsSure(l) ? ' on' : '') + '">' + _hesc(tx) + '</small>' : '')
       + (!off && !tmp && gsOutdoor(l) && DIR.cat !== 'dining' ? '<small class="dir-wx">Outdoors · weather permitting</small>' : '')
       + (sp.length ? '<small class="dir-sp">⭐ Special today: ' + _hesc(sp[0].title.length > 70 ? sp[0].title.slice(0, 68) + '…' : sp[0].title) + '</small>' : '')
       + '</span>' + gi('chevron-right', 18) + '</button>';
@@ -1620,6 +1623,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       .map(function(x){ return x.l; });
     var n = list.length, words = C.words || C.word + 's';
     $('dirCount').textContent = n ? n + ' ' + (n === 1 ? C.word : words) + (GUIDE_CONFIG.rental ? ', closest to the house first' : ', closest to the lake first') : '';
+    var hol = gsHoliday(), hb = $('dirHol'); if (hol && !hb) $('dirCount').insertAdjacentHTML('beforebegin', '<p class="dir-hol" id="dirHol" role="note"><b>It\'s ' + _hesc(hol) + '.</b> Many places close early or all day. The hours here are the usual ones, so call before you drive.</p>'); else if (!hol && hb) hb.remove();
     $('dirList').innerHTML = n ? list.slice(0, DIR.shown).map(dirRow).join('')
       : '<p class="dir-none">Nothing matches. ' + (Object.keys(DIR.on).some(function(k){ return DIR.on[k]; }) || q ? '<button type="button" class="dir-clear" data-dir-clear>Clear the filters</button>' : '') + '</p>';
     var more = $('dirMore'); more.hidden = n <= DIR.shown; more.textContent = 'Show more (' + (n - DIR.shown) + ')';
