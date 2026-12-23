@@ -4,8 +4,8 @@ name: Live roads
 # Runs here because this repo is public, so the run minutes are free. Writes roads.json to the "live" branch only.
 on:
   schedule:
-    # GitHub often starts frequent timers late or skips them (Dec 23), so each run refreshes every 15 minutes for 90 minutes,
-    # and the next start takes over from it.
+    # GitHub never started this timer in its first hours (Dec 23), so it is only a backup. Each run refreshes every 15 minutes
+    # for 90 minutes, then starts the next run itself (last step). To stop it all: Actions > Live roads > ... > Disable workflow.
     - cron: "11,41 * * * *"
   push:
     branches: [main]
@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # to start the next run
 
 concurrency:
   group: roads
@@ -32,11 +33,17 @@ jobs:
           mkdir -p /tmp/live && cd /tmp/live
           git config --global user.name "dcl-events-bot" && git config --global user.email "actions@users.noreply.github.com"
           good=0
-          for i in 1 2 3 4 5 6 7; do
+          TURNS=7; [ "$GITHUB_EVENT_NAME" = push ] && TURNS=1   # a code change refreshes once, then hands over
+          for i in $(seq $TURNS); do
             if python3 "$GITHUB_WORKSPACE/roads/fetch_roads.py" /tmp/live/roads.json; then
               rm -rf .git && git init -q -b live && git add roads.json && git commit -qm "Live roads $(date -u +%Y-%m-%dT%H:%MZ)"
               git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" live && good=$((good+1)) || echo "::warning::Could not publish this time"
             else echo "::warning::Could not read the state feeds this time"; fi
-            [ "$i" = 7 ] || sleep 900
+            [ "$i" = "$TURNS" ] || sleep 900
           done
           [ "$good" -gt 0 ] || { echo "::error::No refresh worked in this run"; exit 1; }
+      - name: Start the next run
+        if: success() || failure()   # not when a newer run replaced this one
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: for t in 1 2 3; do gh workflow run roads.yml --repo "$GITHUB_REPOSITORY" --ref main && exit 0; sleep 30; done; exit 1
