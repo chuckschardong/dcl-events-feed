@@ -3,7 +3,7 @@
  *   AskLocal.emergencyOf(q) -> null | '911' | '988' | 'poison'    checked on the phone before anything is sent
  *   AskLocal.open(X, q)     the chat; q = a question to ask right away, or ''. X = what guide.js hands over (askOpen)
  *
- * The answer comes from the Supabase function "ask-local" (tools/supabase/ask-local). When it can't answer, for any reason,
+ * The answer comes from the Supabase function "hyper-service" (a name Supabase made up; the code is tools/supabase/ask-local). When it can't answer, for any reason,
  * the guest gets the guide's own search results. The chat is kept in this browser tab only; nothing typed is stored by us.
  */
 (function (root, make) { var A = make(); if (typeof module === 'object' && module.exports) module.exports = A; else root.AskLocal = A; })(typeof self !== 'undefined' ? self : this, function () {
@@ -53,7 +53,7 @@
   }
 
   // ── The chat ──
-  var URL_ = 'https://prqwjhvltzlsohkvjqqy.supabase.co/functions/v1/ask-local', NOTICE = 'AI answers from this guide. Hours can change, so call before you drive.';
+  var URL_ = 'https://prqwjhvltzlsohkvjqqy.supabase.co/functions/v1/hyper-service', NOTICE = 'AI answers from this guide. Hours can change, so call before you drive.';
   var X = null, box = null, busy = false, turns = [], mem = null, run = 0;
   function $(c) { return box.querySelector(c); }
   function key() { return 'gs-ask:' + X.guide; }
