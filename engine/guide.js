@@ -91,7 +91,7 @@ document.documentElement.setAttribute('data-gs-src', GS_SRC);
 
 // Plan ids stay guide / kept / open in every saved guide, link and report. Hosts see Essential, Live and Premier (Chuck, Dec 22).
 // Live's setup includes any liveAddons add-on sections (the dearest ones picked).
-var PRICING = { base: 199, liveSetup: 299, liveAddons: 2, addonSection: 29, signature: 69, keptCurrent: 19, openSetup: 449, openMonthly: 29, insights: 9 };
+var PRICING = { base: 199, liveSetup: 299, liveAddons: 2, addonSection: 29, signature: 69, custom: 149, customPremier: 99, keptCurrent: 19, openSetup: 449, openMonthly: 29, insights: 9 };
 
 var PLANS = [
   { id:'guide', name:'Essential', trail:'Basecamp',  desc:'Everything about your house, built once, with the local directory beside it. Later changes are $25 each.' },
@@ -152,7 +152,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
    ENGINE (no need to edit below)
    ========================================================= */
 (function(){
-  var state = { theme: GUIDE_CONFIG.theme, sections: GUIDE_CONFIG.sections.slice(), plan: GUIDE_CONFIG.plan || 'guide', insights: !!GUIDE_CONFIG.insights, concierge: !!GUIDE_CONFIG.concierge, signature: !!GUIDE_CONFIG.signature };
+  var state = { theme: GUIDE_CONFIG.theme, sections: GUIDE_CONFIG.sections.slice(), plan: GUIDE_CONFIG.plan || 'guide', insights: !!GUIDE_CONFIG.insights, concierge: !!GUIDE_CONFIG.concierge, signature: !!GUIDE_CONFIG.signature, custom: !!GUIDE_CONFIG.custom };
   var showCfg = GUIDE_CONFIG.showConfigurator;
 
   // URL overrides: ?theme=rustic&s=welcome,house,pets
@@ -167,6 +167,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (qp && PLANS.some(function(x){return x.id===qp;})) state.plan = qp;
     if (q.get('ins') === '1') state.insights = true;
     if (q.get('season')) SG_PREVIEW_Q = q.get('season');
+    if (q.get('own') === '1') state.custom = true;
     if (q.get('sig') === '1') state.signature = true; else if (q.get('sig') === '0') state.signature = false;
     if (q.get('demo') === '0') showCfg = false;
   } catch(e){}
@@ -180,7 +181,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var adds = SECTIONS.filter(function(s){ return s.tier==='add' && has(s.id); });
     var addCost = adds.reduce(function(t,s){ return t + (s.price || PRICING.addonSection); }, 0);
     var open = state.plan === 'open';
-    var sigCost = (!open && state.signature) ? PRICING.signature : 0, sigOn = open || state.signature;
+    // GD40: a look drawn from the host's own home. Essential and Live get the Signature look with it; Premier already has it
+    var ownCost = state.custom ? (open ? PRICING.customPremier : PRICING.custom) : 0;
+    var sigCost = (!open && state.signature && !state.custom) ? PRICING.signature : 0, sigOn = open || state.signature || state.custom;
     var insOn = open || state.insights;
     var planMo = open ? PRICING.openMonthly : (state.plan === 'kept' ? PRICING.keptCurrent : 0);
     var insMo = (!open && state.insights) ? PRICING.insights : 0;
@@ -188,9 +191,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var plan = PLANS.filter(function(x){return x.id===state.plan;})[0], live = state.plan === 'kept';
     var free = live ? adds.map(function(x){ return x.price || PRICING.addonSection; }).sort(function(a, b){ return b - a; }).slice(0, PRICING.liveAddons) : [];
     var base = live ? PRICING.liveSetup : PRICING.base; addCost -= free.reduce(function(t, x){ return t + x; }, 0);
-    return { base:base, live:live, free:free.length, theme:t, adds:adds, sigCost:sigCost, sigOn:sigOn, addCost:addCost, open:open, plan:plan, insOn:insOn,
+    return { ownCost:ownCost, base:base, live:live, free:free.length, theme:t, adds:adds, sigCost:sigCost, sigOn:sigOn, addCost:addCost, open:open, plan:plan, insOn:insOn,
              planMo:planMo, insMo:insMo, conOn:conOn, conMo:conMo, monthly: planMo + insMo + conMo,
-             total: open ? PRICING.openSetup : base + addCost + sigCost };
+             total: (open ? PRICING.openSetup : base + addCost + sigCost) + ownCost };
   }
 
   /* DM2 demo controls (Dec 21). Each change is saved, then the page reloads with the panel open, so every part of
@@ -277,8 +280,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   // One honest line under the price: what Premier would cost instead, over the first year
   function planNudge(p){
     if (p.open) return '';
-    var d = PRICING.openSetup + 12 * PRICING.openMonthly - p.total - 12 * p.monthly; if (d > 300) return '';
-    return '<div class="cfg-nudge"><span>' + (d < 0 ? '<b>Premier costs ' + money(-d) + ' less in the first year</b> and includes everything.' : d === 0 ? '<b>Premier costs the same in the first year</b> and includes everything.' : '<b>For ' + money(d) + ' more in the first year,</b> Premier includes everything.') + '</span><button type="button" data-plan-go="open">See Premier</button></div>';
+    var d = PRICING.openSetup + (state.custom ? PRICING.customPremier : 0) + 12 * PRICING.openMonthly - p.total - 12 * p.monthly; if (d > 300) return '';
+    return '<div class="cfg-nudge"><span>' + (d < 0 ? '<b>Premier costs ' + money(-d) + ' less in the first year</b> and includes every section and feature.' : d === 0 ? '<b>Premier costs the same in the first year</b> and includes every section and feature.' : '<b>For ' + money(d) + ' more in the first year,</b> Premier includes every section and feature.') + '</span><button type="button" data-plan-go="open">See Premier</button></div>';
   }
   function apply(){
     document.body.setAttribute('data-theme', state.theme);
@@ -303,6 +306,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       if (xa > 0) lines += '<div class="cfg-line"><span>'+xa+(p.live ? ' more' : '')+' add-on section'+(xa>1?'s':'')+'</span><span>'+money(p.addCost)+'</span></div>';
       if (p.sigCost) lines += '<div class="cfg-line"><span>Signature look: '+p.theme.name+'</span><span>'+money(p.sigCost)+'</span></div>';
     }
+    if (p.ownCost) lines += '<div class="cfg-line"><span>Your Home look'+(p.open ? '' : ' (with the Signature look)')+'</span><span>'+money(p.ownCost)+'</span></div>';
     if (p.planMo) lines += '<div class="cfg-line"><span>'+p.plan.name+' plan, monthly</span><span>'+money(p.planMo)+'/mo</span></div>';
     if (p.insMo) lines += '<div class="cfg-line"><span>Guest Insights, monthly</span><span>'+money(p.insMo)+'/mo</span></div>';
     if (p.open) lines += '<div class="cfg-line"><span>Signature look</span><span>Included</span></div>';
@@ -324,9 +328,10 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     if ($('cfgSigBox')) {
       if ($('cfgSeason')) { $('cfgSeason').hidden = !p.sigOn; $('cfgSeason').querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.season === sgSeason())); }); }
-      $('cfgSigBox').checked = p.sigOn; $('cfgSigBox').disabled = p.open;
-      $('sigBadge').textContent = p.open ? 'Included' : '+'+money(PRICING.signature);
-      $('sigBadge').className = 'badge ' + (p.open ? 'base' : 'add');
+      $('cfgSigBox').checked = p.sigOn; $('cfgSigBox').disabled = p.open || state.custom;
+      $('sigBadge').textContent = p.open || state.custom ? 'Included' : '+'+money(PRICING.signature);
+      $('sigBadge').className = 'badge ' + (p.open || state.custom ? 'base' : 'add');
+      $('cfgOwnBox').checked = state.custom; $('ownBadge').textContent = '+' + money(p.open ? PRICING.customPremier : PRICING.custom);
     }
     if ($('cfgConBox')) {
       $('cfgConBox').checked = p.conOn; $('cfgConBox').disabled = true;
@@ -345,7 +350,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if ($('cfgOpenNote')) $('cfgOpenNote').hidden = !p.open;
     if ($('twPerk')) $('twPerk').hidden = state.plan !== 'guide';
     // keep URL shareable
-    if (showCfg) try { history.replaceState(null,'', '?theme='+state.theme+'&s='+state.sections.join(',')+'&plan='+state.plan+(state.insights?'&ins=1':'')+(state.signature?'&sig=1':'')+location.hash); } catch(e){}
+    if (showCfg) try { history.replaceState(null,'', '?theme='+state.theme+'&s='+state.sections.join(',')+'&plan='+state.plan+(state.insights?'&ins=1':'')+(state.signature?'&sig=1':'')+(state.custom?'&own=1':'')+location.hash); } catch(e){}
     updChecklist();
     gsRefresh();
     // A plan change turns today's specials on or off in Explore and on the host's picks: redraw them
@@ -408,7 +413,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       ['In every guide'], [SECTIONS.filter(function(x){ return x.tier === 'base'; }).length + ' core sections, every theme, print and QR card', Y, Y, Y], ['Guest links and support', Y, Y, Y],
       ['New every day'], ['This Week at the Lake: events and forecast', N, Y, Y], ['Today\'s specials', N, Y, Y], ['Daily Today at the lake reel', N, Y, Y],
       ['Fill more nights'], ['Your next 90 days, with text to post', N, N, Y], ['Monthly email: what to do next', N, N, Y], ['Airbnb and Vrbo listing text', N, N, Y], ['Guest Insights: what guests use', P(PRICING.insights, 1), P(PRICING.insights, 1), Y],
-      ['Wow your guests'], ['Tonight\'s Sky planetarium, named after your house', N, N, Y], ['Signature look', P(PRICING.signature), P(PRICING.signature), Y], ['Trip Concierge: custom plans for your guests', N, N, Y],
+      ['Wow your guests'], ['Tonight\'s Sky planetarium, named after your house', N, N, Y], ['Signature look', P(PRICING.signature), P(PRICING.signature), Y], ['Your Home look: art and colors from your own house', P(PRICING.custom), P(PRICING.custom), P(PRICING.customPremier)], ['Trip Concierge: custom plans for your guests', N, N, Y],
       [ad.length + ' add-on sections', C('+' + money(PRICING.addonSection) + ' each' + (pl ? ', ' + pl.name.toLowerCase() + ' ' + money(pl.price) : '')), C('Any ' + PRICING.liveAddons + ' included, then +' + money(PRICING.addonSection)), 'All ' + ad.length],
       ['Changes'], ['Edit your guide yourself', N, N, Y], ['Changes we make for you', '$25 each', '2 a month', 'Unlimited']];
     var at = ['guide', 'kept', 'open'].indexOf(state.plan) + 1;
@@ -431,6 +436,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     sg.setAttribute('data-tip', 'Adds painted scenery and a crest to the top of the guide, with motion that follows the real weather.');
     th.parentNode.insertBefore(sg, th.nextSibling);
     $('cfgSigBox').addEventListener('change', function(e){ state.signature = e.target.checked; apply(); });
+    var ow = document.createElement('label'); ow.className = 'cfg-sec cfg-plan cfg-sig';
+    ow.innerHTML = '<input type="checkbox" id="cfgOwnBox"><div class="t"><b>Your Home look <span class="badge add" id="ownBadge"></span></b><small>We draw a scene of your own house or view from your photos, and match the colors to it, with the same crest and weather motion. You see it first, with two rounds of changes. One time. On Essential and Live it includes the Signature look.</small></div>';
+    ow.setAttribute('data-tip', 'Made for one house, so this sample can\'t show yours. The art here is one of our ready-made themes.');
+    sg.parentNode.insertBefore(ow, sg.nextSibling);
+    $('cfgOwnBox').addEventListener('change', function(e){ state.custom = e.target.checked; apply(); });
     var pv = document.createElement('div'); pv.className = 'cfg-season'; pv.id = 'cfgSeason';
     pv.innerHTML = '<span>Preview the art in</span>' + ['winter','spring','summer','fall'].map(function(x){ return '<button type="button" data-season="' + x + '" data-tip="Show the whole guide as it looks in ' + x + ': the art, in-season plans and closed-for-the-season tags.">' + x.charAt(0).toUpperCase() + x.slice(1) + '</button>'; }).join('');
     sg.parentNode.insertBefore(pv, sg.nextSibling);
@@ -510,7 +520,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var p = price();
       var secs = SECTIONS.filter(function(s){return has(s.id);}).map(function(s){return s.name;});
       return {
-        theme: p.theme.name + (p.sigOn ? ' + Signature look' : ''),
+        theme: p.theme.name + (p.sigOn ? ' + Signature look' : '') + (p.ownCost ? ' + Your Home look' : ''),
         sections: secs.join(', '),
         plan: p.plan.name,
         insights: p.open ? 'Included' : (state.insights ? 'Yes' : 'No'),
@@ -518,7 +528,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
         monthly: p.monthly ? money(p.monthly) + '/mo' : 'None',
         estimate: money(p.total) + ' one-time' + (p.monthly ? ' + ' + money(p.monthly) + '/mo' : ''),
         link: location.href,
-        text: 'Theme: '+p.theme.name+(p.sigOn?' + Signature look':'')+'\nSections: '+secs.join(', ')+
+        text: 'Theme: '+p.theme.name+(p.sigOn?' + Signature look':'')+(p.ownCost?' + Your Home look':'')+'\nSections: '+secs.join(', ')+
               '\nPlan: '+p.plan.name+(p.insOn ? ' · Guest Insights' : '')+(p.conOn ? ' · Trip Concierge' : '')+
               '\nEstimate: '+money(p.total)+' one-time'+(p.monthly ? ' + '+money(p.monthly)+'/month' : '')
       };
@@ -2873,7 +2883,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      ========================================================= */
   var SG_SEASONS = ['winter','winter','spring','spring','spring','summer','summer','summer','fall','fall','fall','winter'];
   var SG = { cache: {}, preview: SG_PREVIEW_Q };
-  function sgOn(){ return !!(state.signature || state.plan === 'open'); }
+  function sgOn(){ return !!(state.signature || state.custom || state.plan === 'open'); }
   function sgSeason(){
     if (showCfg && SG_SEASONS.indexOf(SG.preview) !== -1) return SG.preview;   // sample only: the Customize panel's season preview
     if (state.plan === 'kept' || state.plan === 'open') return SG_SEASONS[new Date().getMonth()];

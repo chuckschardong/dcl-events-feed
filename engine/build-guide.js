@@ -340,7 +340,8 @@
     if (d.hideEventTypes) cfg.hideEventTypes = d.hideEventTypes;
     // Signature look (one-time add-on; included in Open). One-time guides keep the season they were first built in;
     // Live and Premier guides change with the seasons on their own.
-    if (d.signature || cfg.plan === 'open') {
+    if (d.custom) cfg.custom = true;   // Your Home look (GD40)
+    if (d.signature || d.custom || cfg.plan === 'open') {
       cfg.signature = !!d.signature;
       if (d.sample) delete d.sigSeason;   // the sales sample follows the seasons
       else d.sigSeason = d.sigSeason || ['winter','winter','spring','spring','spring','summer','summer','summer','fall','fall','fall','winter'][new Date().getMonth()];
