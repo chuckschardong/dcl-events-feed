@@ -195,7 +195,7 @@
   function label(r) {                                   // "7 AM – 2 PM", "until 4 PM", "closed", "pickup only, until noon"
     if (r.status === 'closed') return 'closed';
     const a = mins(r.open), b = mins(r.close);
-    const t = r.hoursText || (a != null && b != null ? fmt(a) + ' – ' + fmt(b) : b != null ? 'until ' + fmt(b) : a != null ? 'from ' + fmt(a) : 'open, hours not posted');
+    const t = r.hoursText || (a === 0 && (b === 0 || b === 1439) ? 'open 24 hours' : a != null && b != null ? fmt(a) + ' – ' + fmt(b) : b != null ? 'until ' + fmt(b) : a != null ? 'from ' + fmt(a) : 'open, hours not posted');
     return (r.status === 'pickup' ? 'pickup only, ' : '') + t;
   }
   const dayName = r => r.why || holiday(r.date) || '';
@@ -236,6 +236,9 @@
     for (let i = 0; i <= (days == null ? 7 : days); i++) { const iso = addDays(n.iso, i), name = holiday(iso); if (name && hrows().some(r => r.date === iso)) out.push({ iso, name }); }
     return out;
   }
+  // Chains go after the local places, so a long list of fast food never buries them
+  const CHAIN = /mcdonald|burger king|wendy.?s\b|taco bell|arby|\bkfc\b|subway|sheetz|dairy queen|pizza hut|domino.?s|little caesar|papa john|denny.?s|perkins|bob evans|ledo pizza|starbucks|dunkin|walmart|\baldi\b|food lion|shop .?n.? save|save a lot|\bcvs\b|walgreens|rite aid|dollar (general|tree)|family dollar|lowe.?s\b|tractor supply|royal farms|7-eleven|\bpilot (travel|flying)|\bihop\b|cinnabon|stop .?n.? save/i;
+  const isChain = v => CHAIN.test(String(v || ''));
   // The FAQ answer, written from the same rows, so the FAQ and the cards can never disagree
   function holidayFaq(n) {
     const hs = holidaysAhead(n, 7); if (!hs.length) return null;
@@ -243,13 +246,13 @@
     const place = r => r.venue.replace(/ — /g, ', ') + (r.town ? ' (' + r.town + ')' : '');
     const line = r => '- ' + place(r) + (r.listingId ? ' @' + r.listingId : '') + ' — ' + label(r) + (r.note ? '. ' + r.note : '') + (r.phone ? ' · ' + r.phone : '');
     const answer = hs.map(x => {
-      const rows = hrows().filter(r => r.date === x.iso), by = s => rows.filter(r => r.status === s), t = x.name + ', ' + long(x.iso);
-      return [by('open').length ? '## ' + t + ': open\n' + by('open').map(line).join('\n') : '', by('pickup').length ? '## ' + t + ': pickup only\n' + by('pickup').map(line).join('\n') : '',
-        by('closed').length ? '## ' + t + ': closed\n- These places posted that they are closed: ' + by('closed').map(place).join(', ') + '.' : ''].filter(Boolean).join('\n');
+      const rows = hrows().filter(r => r.date === x.iso), by = (s, c) => rows.filter(r => r.status === s && isChain(r.venue) === !!c), t = x.name + ', ' + long(x.iso);
+      return [by('open').length ? '## ' + t + ': open\n' + by('open').map(line).join('\n') : '', by('open', 1).length ? '## Also open: chains\n' + by('open', 1).map(line).join('\n') : '', by('pickup').concat(by('pickup', 1)).length ? '## ' + t + ': pickup only\n' + by('pickup').concat(by('pickup', 1)).map(line).join('\n') : '',
+        by('closed').length ? '## ' + t + ': closed\n- These places posted that they are closed: ' + by('closed').map(place).join(', ') + '.' : '', by('closed', 1).length ? (by('closed').length ? '' : '## ' + t + ': closed\n') + '- Chains closed: ' + by('closed', 1).map(place).join(', ') + '.' : ''].filter(Boolean).join('\n');
     }).join('\n') + '\n- Only places that posted their hours are listed. Hours can still change, so call before you drive.';
     const verified = hrows().map(r => r.verified || '').sort().pop() || '';
     return { id: 'holiday-hours', cat: 'Dining', q: 'What\u2019s open on ' + (names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0]) + '?', tags: ['seasonal'], reviewed: verified.slice(0, 7), featured: .5, answer };
   }
 
-  root.DCLHours = { special, statusOf, statusTextOf, week, upcoming, holidaysAhead, holidayFaq, dayLabel: label, holiday, parse, now, fmt, status, tonight, tomorrowMorning, inSeason, reopens, todayText, statusText, DAYN };
+  root.DCLHours = { special, statusOf, statusTextOf, week, upcoming, holidaysAhead, holidayFaq, isChain, dayLabel: label, holiday, parse, now, fmt, status, tonight, tomorrowMorning, inSeason, reopens, todayText, statusText, DAYN };
 })(typeof window !== 'undefined' ? window : globalThis);
