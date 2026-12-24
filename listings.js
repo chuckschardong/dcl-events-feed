@@ -4520,7 +4520,7 @@ window.HUB_DATA={
       "category": "dining",
       "name": "Fox's Pizza Den-Deep Creek Lake",
       "status": "open",
-      "town": "McHenry",
+      "town": "Oakland",
       "address": "19567 Garrett Highway Oakland, MD 21550",
       "phone": "240-442-5590",
       "website": "https://www.foxspizza.com/store/maryland/deep-creek-md/",
@@ -13016,6 +13016,186 @@ window.HUB_DATA={
         "wheelchairParking": true,
         "wheelchairRestroom": true
       }
+    },
+    {
+      "id": "svc-mch17",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "Hook, Line & Lake",
+      "status": "open",
+      "town": "McHenry",
+      "address": "24586 Garrett Hwy, McHenry, MD 21541",
+      "phone": "240-359-4665",
+      "facebook": "https://www.facebook.com/61582218190491",
+      "description": "Fishing gear, rods and reels, outdoor apparel, sunglasses and gift certificates.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "hours": "Monday: 7:00 AM – 5:00 PM | Tuesday: 7:00 AM – 5:00 PM | Wednesday: 7:00 AM – 5:00 PM | Thursday: 7:00 AM – 5:00 PM | Friday: 7:00 AM – 5:00 PM | Saturday: 7:00 AM – 5:00 PM | Sunday: 7:00 AM – 5:00 PM",
+      "googleBusiness": "https://maps.google.com/?cid=12519946614607878938",
+      "lat": 39.5630014,
+      "lng": -79.3565001,
+      "tags": [],
+      "indoor": true
+    },
+    {
+      "id": "svc-mch18",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "Deep Creek Apparel Co.",
+      "status": "open",
+      "town": "McHenry",
+      "address": "75 Fort Dr, McHenry, MD 21541",
+      "phone": "301-501-8580",
+      "facebook": "https://www.facebook.com/100027128006587",
+      "description": "Deep Creek shirts, sweatshirts and hats, with custom designs.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "hours": "Monday: 10:00 AM – 6:00 PM | Tuesday: Closed | Wednesday: 10:00 AM – 6:00 PM | Thursday: 10:00 AM – 6:00 PM | Friday: 10:00 AM – 6:00 PM | Saturday: 10:00 AM – 6:00 PM | Sunday: 10:00 AM – 3:00 PM",
+      "googleBusiness": "https://maps.google.com/?cid=9637451401651238843",
+      "lat": 39.5494405,
+      "lng": -79.3514018,
+      "tags": [],
+      "indoor": true
+    },
+    {
+      "id": "svc-mch19",
+      "category": "services",
+      "subcategory": "Hardware & Home",
+      "name": "Halian Landscapes & Mosser Meadow Nurseries",
+      "status": "open",
+      "town": "McHenry",
+      "address": "1721 Mosser Rd, McHenry, MD 21541",
+      "phone": "301-387-3220",
+      "facebook": "https://www.facebook.com/100054569434910",
+      "description": "Garden center and nursery with plants and trees, plus landscaping.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "hours": "Monday: 8:00 AM – 5:00 PM | Tuesday: 8:00 AM – 5:00 PM | Wednesday: 8:00 AM – 5:00 PM | Thursday: 8:00 AM – 5:00 PM | Friday: 8:00 AM – 5:00 PM | Saturday: 9:00 AM – 4:00 PM | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=9162685262312781077",
+      "lat": 39.5609681,
+      "lng": -79.3238576,
+      "tags": [],
+      "indoor": false
+    },
+    {
+      "id": "svc-fri06",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "Secondhand Citizen",
+      "status": "open",
+      "town": "Friendsville",
+      "address": "2150 Friendsville Rd, Suite 2, Friendsville, MD 21531",
+      "phone": "240-321-3850",
+      "facebook": "https://www.facebook.com/61560515401162",
+      "description": "Vintage and secondhand clothing.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "hours": "Monday: Closed | Tuesday: Closed | Wednesday: Closed | Thursday: 10:00 AM – 4:00 PM | Friday: 12:00 PM – 6:00 PM | Saturday: 10:00 AM – 4:00 PM | Sunday: 12:00 PM – 4:00 PM",
+      "googleBusiness": "https://maps.google.com/?cid=9703345062010037938",
+      "lat": 39.594973,
+      "lng": -79.3832919,
+      "tags": [],
+      "indoor": true
+    },
+    {
+      "id": "svc-fri07",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "Herbal Earth Apothecary & Gardens",
+      "status": "open",
+      "town": "Friendsville",
+      "address": "253 Maple St, Friendsville, MD 21531",
+      "phone": "301-387-1519",
+      "facebook": "https://www.facebook.com/100064800018270",
+      "description": "Herbal shop with teas, dried herbs and body care products, plus grab-and-go food, coffee and flatbread pizza.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "hours": "Monday: 3:00 PM – 6:00 PM | Tuesday: Closed | Wednesday: Closed | Thursday: 9:00 AM – 4:00 PM | Friday: 9:00 AM – 4:00 PM | Saturday: 10:00 AM – 2:00 PM | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=15353542740640324224",
+      "lat": 39.6632805,
+      "lng": -79.4044691,
+      "tags": [],
+      "indoor": true
+    },
+    {
+      "id": "svc-oak26",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "Tees Me T's",
+      "status": "open",
+      "town": "Oakland",
+      "address": "130 Tanglewood Dr, Oakland, MD 21550",
+      "phone": "240-321-7872",
+      "website": "https://teesmets.com",
+      "facebook": "https://www.facebook.com/100064083879839",
+      "description": "Custom T-shirts, hoodies, hats, mugs and other printed items.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "hours": "Monday: 8:00 AM – 4:00 PM | Tuesday: 8:00 AM – 4:00 PM | Wednesday: 8:00 AM – 4:00 PM | Thursday: 8:00 AM – 4:00 PM | Friday: 8:00 AM – 4:00 PM | Saturday: Closed | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=1174432241823833679",
+      "lat": 39.41825,
+      "lng": -79.439958,
+      "tags": [],
+      "indoor": true
+    },
+    {
+      "id": "din-oak218",
+      "category": "dining",
+      "subcategory": "Fast Food",
+      "name": "Taco Bell",
+      "status": "open",
+      "town": "Oakland",
+      "address": "13010 Garrett Hwy, Oakland, MD 21550",
+      "phone": "301-334-5842",
+      "website": "https://locations.tacobell.com/md/oakland/13010-garrett-highway.html",
+      "description": "Fast-food tacos, burritos, bowls and nachos.",
+      "businessType": "chain",
+      "sponsor": {
+        "tier": "free"
+      },
+      "googleBusiness": "https://maps.google.com/?cid=1411706672998752865",
+      "lat": 39.4244639,
+      "lng": -79.3933401,
+      "tags": [],
+      "indoor": true,
+      "type": "Restaurant",
+      "priceLevel": "$"
+    },
+    {
+      "id": "din-con01",
+      "category": "dining",
+      "subcategory": "Brewery & Taproom",
+      "name": "Trailhead Brewing Company (Confluence)",
+      "status": "open",
+      "town": "Confluence, PA",
+      "address": "606 Logan Pl, Confluence, PA 15424",
+      "phone": "814-896-4021",
+      "website": "https://drinktrailhead.com",
+      "facebook": "https://www.facebook.com/TrailheadBrewingCompany",
+      "description": "Craft brewery taproom in Confluence, Pennsylvania.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "hours": "Monday: Closed | Tuesday: Closed | Wednesday: Closed | Thursday: Closed | Friday: 12:00 PM – 10:00 PM | Saturday: 12:00 PM – 10:00 PM | Sunday: 12:00 PM – 7:00 PM",
+      "googleBusiness": "https://maps.google.com/?cid=30649995516018984",
+      "lat": 39.8115789,
+      "lng": -79.358787,
+      "tags": [],
+      "indoor": true,
+      "type": "Brewery / Bar"
     }
   ]
 };

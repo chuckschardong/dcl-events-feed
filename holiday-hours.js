@@ -2,7 +2,7 @@ window.HUB_HOLIDAY = {
   "schemaVersion": 1,
   "dcl_holiday_hours": [
     {
-      "listingId": null,
+      "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
       "date": "2026-12-23",
@@ -186,7 +186,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-mch18",
       "venue": "Deep Creek Apparel Co.",
       "town": "McHenry",
       "date": "2026-12-24",
@@ -294,7 +294,7 @@ window.HUB_HOLIDAY = {
     {
       "listingId": "din-mch16",
       "venue": "Fox's Pizza Den-Deep Creek Lake",
-      "town": "McHenry",
+      "town": "Oakland",
       "date": "2026-12-24",
       "status": "open",
       "open": "11:00 AM",
@@ -349,7 +349,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-mch19",
       "venue": "Halian Landscapes & Mosser Meadow Nurseries",
       "town": "McHenry",
       "date": "2026-12-24",
@@ -408,7 +408,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-fri07",
       "venue": "Herbal Earth Apothecary & Gardens",
       "town": "Friendsville",
       "date": "2026-12-24",
@@ -461,7 +461,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-mch17",
       "venue": "Hook, Line & Lake INC.",
       "town": "McHenry",
       "date": "2026-12-24",
@@ -684,7 +684,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
-      "listingId": null,
+      "listingId": "svc-fri06",
       "venue": "Secondhand Citizen",
       "town": "Friendsville",
       "date": "2026-12-24",
@@ -734,7 +734,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "din-oak218",
       "venue": "Taco Bell",
       "town": "Oakland",
       "date": "2026-12-24",
@@ -759,7 +759,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
-      "listingId": null,
+      "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
       "date": "2026-12-24",
@@ -934,7 +934,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
-      "listingId": null,
+      "listingId": "din-con01",
       "venue": "Trailhead Brewing Company",
       "town": "Confluence",
       "date": "2026-12-24",
@@ -1198,7 +1198,7 @@ window.HUB_HOLIDAY = {
     {
       "listingId": "din-mch16",
       "venue": "Fox's Pizza Den-Deep Creek Lake",
-      "town": "McHenry",
+      "town": "Oakland",
       "date": "2026-12-25",
       "status": "closed",
       "why": "Christmas Day",
@@ -1247,7 +1247,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-mch19",
       "venue": "Halian Landscapes & Mosser Meadow Nurseries",
       "town": "McHenry",
       "date": "2026-12-25",
@@ -1290,7 +1290,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-fri07",
       "venue": "Herbal Earth Apothecary & Gardens",
       "town": "Friendsville",
       "date": "2026-12-25",
@@ -1540,7 +1540,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
-      "listingId": null,
+      "listingId": "din-oak218",
       "venue": "Taco Bell",
       "town": "Oakland",
       "date": "2026-12-25",
@@ -1561,7 +1561,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
-      "listingId": null,
+      "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
       "date": "2026-12-25",
@@ -1708,7 +1708,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
-      "listingId": null,
+      "listingId": "din-con01",
       "venue": "Trailhead Brewing Company",
       "town": "Confluence",
       "date": "2026-12-25",
@@ -1937,7 +1937,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-mch19",
       "venue": "Halian Landscapes & Mosser Meadow Nurseries",
       "town": "McHenry",
       "date": "2026-12-26",
@@ -1973,7 +1973,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-fri07",
       "venue": "Herbal Earth Apothecary & Gardens",
       "town": "Friendsville",
       "date": "2026-12-26",
@@ -2131,7 +2131,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
-      "listingId": null,
+      "listingId": "svc-fri06",
       "venue": "Secondhand Citizen",
       "town": "Friendsville",
       "date": "2026-12-26",
@@ -2144,7 +2144,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
-      "listingId": null,
+      "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
       "date": "2026-12-26",
@@ -2225,7 +2225,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
-      "listingId": null,
+      "listingId": "din-con01",
       "venue": "Trailhead Brewing Company",
       "town": "Confluence",
       "date": "2026-12-26",
@@ -2349,7 +2349,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-22"
     },
     {
-      "listingId": null,
+      "listingId": "svc-fri07",
       "venue": "Herbal Earth Apothecary & Gardens",
       "town": "Friendsville",
       "date": "2026-12-27",
@@ -2425,7 +2425,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
       "date": "2026-12-27",
@@ -2494,7 +2494,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
-      "listingId": null,
+      "listingId": "din-con01",
       "venue": "Trailhead Brewing Company",
       "town": "Confluence",
       "date": "2026-12-27",
@@ -2591,7 +2591,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
-      "listingId": null,
+      "listingId": "svc-fri07",
       "venue": "Herbal Earth Apothecary & Gardens",
       "town": "Friendsville",
       "date": "2026-12-28",
@@ -2631,7 +2631,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-22"
     },
     {
-      "listingId": null,
+      "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
       "date": "2026-12-28",
@@ -2791,7 +2791,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-22"
     },
     {
-      "listingId": null,
+      "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
       "date": "2026-12-29",
@@ -2939,7 +2939,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-22"
     },
     {
-      "listingId": null,
+      "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
       "date": "2026-12-30",
@@ -3155,7 +3155,7 @@ window.HUB_HOLIDAY = {
     {
       "listingId": "din-mch16",
       "venue": "Fox's Pizza Den-Deep Creek Lake",
-      "town": "McHenry",
+      "town": "Oakland",
       "date": "2026-12-31",
       "status": "open",
       "open": "11:00 AM",
@@ -3277,7 +3277,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
       "date": "2026-12-31",
@@ -3561,7 +3561,7 @@ window.HUB_HOLIDAY = {
     {
       "listingId": "din-mch16",
       "venue": "Fox's Pizza Den-Deep Creek Lake",
-      "town": "McHenry",
+      "town": "Oakland",
       "date": "2027-01-01",
       "status": "open",
       "open": "11:00 AM",
@@ -3668,7 +3668,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
       "date": "2027-01-01",
@@ -3975,7 +3975,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
       "date": "2027-01-04",

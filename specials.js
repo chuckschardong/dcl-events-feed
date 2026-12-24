@@ -3088,6 +3088,270 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-59d1ab96fa",
+      "listingId": "svc-oak26",
+      "venue": "Tees Me T's",
+      "title": "Last Chance to Shop In Store — Dec 23-24",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-24",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Last-chance Christmas shopping in store — open until 4 PM",
+          "time": null,
+          "price": null,
+          "notes": "Last chance to shop in store before Christmas. Open until 4 PM Dec 23. Opening time not stated."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Last-chance Christmas shopping in store — open until noon",
+          "time": null,
+          "price": null,
+          "notes": "Last chance to shop in store before Christmas. Open until noon Dec 24. Opening time and Christmas Day hours not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid02RQ44qearBVeqbHRFeQ1DMM8MuBmX8FPKGDq7PAjkMAG4cTqCZEY3goLBQem5QM9tl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "spc-9ef0bb0796",
+      "listingId": "din-con01",
+      "venue": "Trailhead Brewing Company",
+      "title": "Christmas Holiday Hours Dec 24-27",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve open 2-10 PM",
+          "time": "2–10 PM",
+          "price": null,
+          "notes": "Confluence Tap Room only."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Christmas Day CLOSED",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open 12-10 PM",
+          "time": "12–10 PM",
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Open 12-7 PM",
+          "time": "12–7 PM",
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100078883956279/posts/pfbid0ouSeyMq8R7mzLphDMeAjLAEyGuaon95cX4GtQH3PV2Nhss4Dw6XBikKXc3vRCtuSl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "spc-695ad93546",
+      "listingId": "svc-mch18",
+      "venue": "Deep Creek Apparel Co.",
+      "title": "Christmas Eve Hours Dec 24 — 10 AM-2 PM",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-24",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve open 10 AM-2 PM",
+          "time": "10 AM–2 PM",
+          "price": null,
+          "notes": "Christmas Eve hours 10 AM-2 PM per venue graphic (OCR); last-minute shoppers. Christmas Day hours not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100027128006587/posts/pfbid02UPUnAik4GuGZ4EBoPxWSMXXkWUbvmyAW1foB4CuYbrANAgra2WF6xmetDzt1DpZrl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "spc-5a3a8893a6",
+      "listingId": "svc-mch19",
+      "venue": "Halian Landscapes & Mosser Meadow Nurseries",
+      "title": "Holiday Hours Dec 24-26 — closing 2 PM Eve, closed Day + Dec 26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve — closing at 2 PM",
+          "time": null,
+          "price": null,
+          "notes": "Closing at 2 PM Christmas Eve; opening time not stated in post, none invented."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100054569434910/posts/pfbid0bhsVDWYRMGzuQVmLPpGYxx5BFGDUfn5uSWTAQxNsNCrzJyziZQdijxNMABxo9YGzl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "spc-1161c68bc8",
+      "listingId": "svc-oak26",
+      "venue": "Tees Me T's",
+      "title": "Holiday Break — Closed Dec 25-Jan 1, Reopening Jan 4 8 AM",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-25",
+      "validTo": "2027-01-04",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2027-01-04",
+          "title": "Reopening 8 AM after holiday break",
+          "time": null,
+          "price": null,
+          "notes": "Reopening after holiday break at 8 AM; closing time not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "spc-c339b2ee09",
+      "listingId": "svc-mch17",
+      "venue": "Hook, Line & Lake INC.",
+      "title": "Christmas Eve Open 7 AM-5 PM — Last-Minute Shopping",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-24",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Open 7 AM-5 PM — Christmas Eve last-minute shopping",
+          "time": "7 AM–5 PM",
+          "price": null,
+          "notes": "Christmas Eve open 7 AM-5 PM for last-minute shopping; gift certificates, outdoor apparel, sunglasses, rods, reels and fishing gear. Christmas Day hours not stated, none invented."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61582218190491/posts/pfbid0kwSMvdQHuu3Y7t9AYWiFpcbMMEmTsAQZc8vUyUyzDwH8NnA2GdpeEWVEup5WAhtAl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "spc-c80c3a499d",
+      "listingId": "svc-fri07",
+      "venue": "Herbal Earth Apothecary & Gardens",
+      "title": "Closed Dec 24-27 for holiday break, reopen Dec 28 noon-6 PM",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-28",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Reopen 12 noon-6 PM",
+          "time": null,
+          "price": null,
+          "notes": "Reopens Monday, December 28, 12 noon-6 PM per venue post."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100064800018270/posts/pfbid0JYCiBnd9QN8kZdvzQXMkbZ2MVdks2tkDEPMDmuabE64EutDHJpsTrKkrqDWjzyK8l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "spc-a2caf11660",
+      "listingId": "svc-fri06",
+      "venue": "Secondhand Citizen",
+      "title": "Holiday Sale + Bonus Hours - Dec 23, 24 & 26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Holiday sale: $20 coats, $10 sportscoats and blazers",
+          "time": "10 AM–4 PM",
+          "price": null,
+          "notes": "Bonus hours 10 AM-4 PM. Excludes furs and top shelf."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Holiday sale: $20 coats, $10 sportscoats and blazers (excludes furs and top shelf)",
+          "time": "10 AM–4 PM",
+          "price": null,
+          "notes": "Open 10 AM-4 PM Christmas Eve. Christmas Day hours not stated."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Holiday sale: $20 coats, $10 sportscoats and blazers (excludes furs and top shelf)",
+          "time": "10 AM–4 PM",
+          "price": null,
+          "notes": "Open 10 AM-4 PM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61560515401162/posts/pfbid0S7zTJhJU7BHCuxAmdiVbmftTRKW3iVeLaUoh7eELQi8dunS96DmcrTf6kALKaYPYl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-23"
     }
   ],
   "closedDays": {
@@ -3289,6 +3553,60 @@ window.HUB_SPECIALS = {
       {
         "date": "2026-12-24",
         "why": "Christmas Eve"
+      },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "svc-mch19": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      },
+      {
+        "date": "2026-12-26",
+        "why": "Sat Dec 26"
+      }
+    ],
+    "svc-oak26": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day / holiday break"
+      },
+      {
+        "date": "2026-12-26",
+        "why": "Holiday break / holiday break"
+      },
+      {
+        "date": "2026-12-27",
+        "why": "Holiday break / holiday break"
+      },
+      {
+        "date": "2026-12-28",
+        "why": "Holiday break / holiday break"
+      },
+      {
+        "date": "2026-12-29",
+        "why": "Holiday break / holiday break"
+      },
+      {
+        "date": "2026-12-30",
+        "why": "Holiday break / holiday break"
+      },
+      {
+        "date": "2026-12-31",
+        "why": "New Year's Eve / holiday break"
+      },
+      {
+        "date": "2027-01-01",
+        "why": "New Year's Day / holiday break"
+      }
+    ],
+    "svc-fri07": [
+      {
+        "date": "2026-12-24",
+        "why": "Christmas Eve / holiday break"
       },
       {
         "date": "2026-12-25",
