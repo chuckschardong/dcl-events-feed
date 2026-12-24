@@ -12826,6 +12826,14 @@ window.HUB_DATA={
       "businessType": "local",
       "sponsor": {
         "tier": "free"
+      },
+      "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 10:00 AM – 6:00 PM | Thursday: 10:00 AM – 6:00 PM | Friday: 10:00 AM – 6:00 PM | Saturday: 10:00 AM – 6:00 PM | Sunday: 10:00 AM – 3:00 PM",
+      "googleBusiness": "https://maps.google.com/?cid=10847403652426363973",
+      "lat": 39.5505849,
+      "lng": -79.35078229999999,
+      "ratings": {
+        "google": 5,
+        "googleCount": 11
       }
     },
     {
@@ -12841,6 +12849,18 @@ window.HUB_DATA={
       "description": "Nurseries & gardening",
       "sponsor": {
         "tier": "free"
+      },
+      "hours": "Monday: 8:00 AM – 5:00 PM | Tuesday: 8:00 AM – 5:00 PM | Wednesday: 8:00 AM – 5:00 PM | Thursday: 8:00 AM – 5:00 PM | Friday: 8:00 AM – 5:00 PM | Saturday: 8:00 AM – 3:00 PM | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=14908803937228334866",
+      "lat": 39.4206466,
+      "lng": -79.3996124,
+      "ratings": {
+        "google": 4.6,
+        "googleCount": 94
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
       }
     },
     {
@@ -12854,6 +12874,19 @@ window.HUB_DATA={
       "description": "Thrift store",
       "sponsor": {
         "tier": "free"
+      },
+      "phone": "(301) 895-3156",
+      "hours": "Monday: 10:00 AM – 4:00 PM | Tuesday: 10:00 AM – 4:00 PM | Wednesday: 10:00 AM – 4:00 PM | Thursday: 10:00 AM – 4:00 PM | Friday: 10:00 AM – 4:00 PM | Saturday: 10:00 AM – 2:00 PM | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=12007672118354191474",
+      "lat": 39.6956558,
+      "lng": -79.1523742,
+      "ratings": {
+        "google": 4.7,
+        "googleCount": 74
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
       }
     },
     {
@@ -12867,6 +12900,35 @@ window.HUB_DATA={
       "description": "Coffee & tea",
       "sponsor": {
         "tier": "free"
+      },
+      "phone": "(301) 895-8067",
+      "website": "https://www.facebook.com/thetravelmugmd/",
+      "hours": "Monday: 7:00 AM – 4:00 PM | Tuesday: 7:00 AM – 4:00 PM | Wednesday: 7:00 AM – 4:00 PM | Thursday: 7:00 AM – 4:00 PM | Friday: 7:00 AM – 4:00 PM | Saturday: 7:00 AM – 4:00 PM | Sunday: Closed",
+      "cuisines": [
+        "Coffee",
+        "Ice Cream"
+      ],
+      "features": {
+        "outdoorSeating": true,
+        "liveMusic": true,
+        "diningOptions": [
+          "dine-in",
+          "takeout"
+        ]
+      },
+      "priceLevel": "$",
+      "googleBusiness": "https://maps.google.com/?cid=8960583550145004275",
+      "lat": 39.6979137,
+      "lng": -79.15743270000002,
+      "ratings": {
+        "google": 4.9,
+        "googleCount": 169
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true,
+        "wheelchairSeating": true
       }
     },
     {
@@ -12881,6 +12943,32 @@ window.HUB_DATA={
       "description": "BBQ",
       "sponsor": {
         "tier": "free"
+      },
+      "website": "https://www.facebook.com/Rolling-Racks-BBQ-1794880470638934/",
+      "hours": "Monday: 10:00 AM – 2:00 PM | Tuesday: Closed | Wednesday: 10:00 AM – 2:00 PM | Thursday: Closed | Friday: 10:00 AM – 7:00 PM | Saturday: 11:00 AM – 4:00 PM | Sunday: 11:00 AM – 3:00 PM",
+      "cuisines": [
+        "BBQ"
+      ],
+      "features": {
+        "outdoorSeating": true,
+        "diningOptions": [
+          "dine-in",
+          "takeout"
+        ]
+      },
+      "priceLevel": "$",
+      "googleBusiness": "https://maps.google.com/?cid=13993060599870227364",
+      "lat": 39.4116333,
+      "lng": -79.40439339999999,
+      "ratings": {
+        "google": 4.5,
+        "googleCount": 30
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true,
+        "wheelchairSeating": true
       }
     },
     {
@@ -12894,6 +12982,39 @@ window.HUB_DATA={
       "description": "Pizza",
       "sponsor": {
         "tier": "free"
+      },
+      "phone": "(301) 387-3360",
+      "website": "https://www.msbcdeepcreek.com/",
+      "hours": "Monday: 12:00 – 9:00 PM | Tuesday: 12:00 – 9:00 PM | Wednesday: 12:00 – 9:00 PM | Thursday: 12:00 – 10:00 PM | Friday: 12:00 – 10:00 PM | Saturday: 12:00 – 10:00 PM | Sunday: 12:00 – 10:00 PM",
+      "cuisines": [
+        "Pub",
+        "Bar",
+        "American"
+      ],
+      "features": {
+        "outdoorSeating": true,
+        "liveMusic": true,
+        "dogFriendly": true,
+        "servesBeer": true,
+        "servesWine": true,
+        "servesCocktails": true,
+        "diningOptions": [
+          "dine-in",
+          "takeout"
+        ]
+      },
+      "priceLevel": "$$",
+      "googleBusiness": "https://maps.google.com/?cid=9666090756410578491",
+      "lat": 39.5644479,
+      "lng": -79.3813426,
+      "ratings": {
+        "google": 4.4,
+        "googleCount": 1546
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
       }
     }
   ]
