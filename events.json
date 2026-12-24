@@ -21655,6 +21655,43 @@
       },
       "status": "active",
       "lastVerified": null
+    },
+    {
+      "id": "evt-668",
+      "type": "dated",
+      "name": "Jason Shaw at Mountain State Brewing Co. in Deep Creek Lake",
+      "description": "Live music with Jason Shaw at Mountain State Brewing Co. in Deep Creek Lake, McHenry — Friday, January 15, 2027, 6:00–9:00 PM. No price stated in source post.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Mountain State Brewing Co. in Deep Creek Lake — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: Deep Creek Times Facebook post Dec 23, 2026 https://facebook.com/100063648154706/posts/pfbid02bi66Wh9omkZmoBxrZak49C87deakG1ZjNF3Yvt59h17yiS9ucfQsYbcH3v78DNAvl/",
+      "category": "Music",
+      "location": "Mountain State Brewing Co. in Deep Creek Lake, 6690 Sang Run Rd",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1712166827018378/",
+      "phone": null,
+      "lat": 39.5644479,
+      "lng": -79.3813426,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": "Live music. No price stated."
+        }
+      ],
+      "tags": [
+        "live music",
+        "Mountain State Brewing Co. in Deep Creek Lake"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch03"
     }
   ]
 }
