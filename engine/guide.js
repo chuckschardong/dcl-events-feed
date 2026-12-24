@@ -2618,7 +2618,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   var GS_STAY_KEY = 'dclguide-stay:' + location.pathname;
   function gsRead(){ try { return JSON.parse(localStorage.getItem(GS_STAY_KEY) || 'null'); } catch (x) { return null; } }
   function gsWrite(o){ try { if (o) localStorage.setItem(GS_STAY_KEY, JSON.stringify(o)); else localStorage.removeItem(GS_STAY_KEY); } catch (x) {} GS.mem = o; }
-  function gsToday(){ return window.EventUtils ? window.EventUtils.localISO() : new Date().toISOString().slice(0, 10); }
+  function gsToday(){ return window.EventUtils ? window.EventUtils.localISO() : new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }); }
   function gsParseDate(v){
     v = String(v || '').trim(); var m, y, mo, d;
     if ((m = v.match(/^(\d{4})-?(\d{1,2})-?(\d{1,2})$/))) { y = +m[1]; mo = +m[2]; d = +m[3]; }
