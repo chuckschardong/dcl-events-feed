@@ -2527,6 +2527,41 @@
       "lastVerified": "2026-12-24"
     },
     {
+      "id": "spc-e17a0f245d",
+      "listingId": "din-grn02",
+      "venue": "The Mountain Grape Tavern",
+      "title": "Christmas Eve Bagel Feature + Weekend Cheesecake — Dec 24, 2026",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-24",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Housemade Everything Asiago Bagel with smoked salmon — in restaurant, or carry-out kit at Maple & Vine Market for Christmas morning",
+          "time": null,
+          "price": null,
+          "notes": "Both open until 4 PM Christmas Eve. No price stated."
+        },
+        {
+          "day": "any",
+          "date": null,
+          "title": "Mint Cookies & Cream Cheesecake — weekend dessert feature",
+          "time": null,
+          "price": null,
+          "notes": "No price or exact dates stated in venue post Dec 23, 2026."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/mountaingrapetavern/posts/pfbid02ZEofi2abbN6vabPnr1knXyqGcjiMkiMpvqEdjuqgZZwMaAFewBBjq4QhnneKBARAl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
       "id": "spc-173ecdd9b0",
       "listingId": "din-acc02",
       "venue": "The Rolling Pin Bakery",

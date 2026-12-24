@@ -254,8 +254,11 @@
       "status": "open",
       "open": "12:00 PM",
       "close": "8:00 PM",
+      "note": "Reservations: 301-387-0525",
       "why": "Christmas Eve",
-      "verified": "2026-12-23"
+      "phone": "301-387-0525",
+      "sourceUrl": "https://facebook.com/100063836040464/posts/pfbid02usrgdUEHT7nAS45sA9X7BjB8hAm3w3fHgu29w1G6v5C619WvUbm93FMXB2Lu42jVl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak05",
@@ -437,9 +440,11 @@
       "status": "open",
       "open": "12:00 PM",
       "close": "4:00 PM",
-      "note": "$10 bonus gift card per $50 in gift cards; 10% off merch and 4-packs",
+      "hoursText": "Open 12–4 PM; discounts on merch and 4-packs, bonus gift card deal",
+      "note": "Venue post Dec 24, 11:15 AM ET confirms Eve 12–4 PM with merch/4-pack discounts and bonus gift card deal; amounts already logged Dec 22 as 10% off merch and 4-packs, $10 bonus per $50 gift cards.",
       "why": "Christmas Eve",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://facebook.com/100063746975146/posts/pfbid02C9sRdKRDsVT6FzVSWCED6Miaxj6MNkSHet9LP8AQxMrRTvwPS4uVQJ1zDQYDpf5zl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak22",
@@ -838,6 +843,19 @@
       "verified": "2026-12-24"
     },
     {
+      "listingId": null,
+      "venue": "The Hot Tub Store",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "close": "12:00 PM",
+      "hoursText": "Closes at noon; opening not stated",
+      "note": "Venue post Dec 24, 11:04 AM ET: closing at noon Christmas Eve.",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063628868534/posts/pfbid0BDV5tr6ip5ubuXF81Fc1B6R46LZDrFkePKK6t1CTVmU921HTWRutfybu8WsnoFVql/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-grn02",
       "venue": "The Mountain Grape Tavern",
       "town": "Grantsville",
@@ -1146,7 +1164,9 @@
       "date": "2026-12-25",
       "status": "closed",
       "why": "Christmas Day",
-      "verified": "2026-12-23"
+      "phone": "301-387-0525",
+      "sourceUrl": "https://facebook.com/100063836040464/posts/pfbid02usrgdUEHT7nAS45sA9X7BjB8hAm3w3fHgu29w1G6v5C619WvUbm93FMXB2Lu42jVl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak05",
@@ -1286,8 +1306,10 @@
       "town": "Terra Alta",
       "date": "2026-12-25",
       "status": "closed",
+      "note": "Closed Christmas Day per venue holiday-week post Dec 22.",
       "why": "Christmas Day",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://facebook.com/100063746975146/posts/pfbid02C9sRdKRDsVT6FzVSWCED6Miaxj6MNkSHet9LP8AQxMrRTvwPS4uVQJ1zDQYDpf5zl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak22",
@@ -1599,6 +1621,17 @@
       "status": "closed",
       "why": "Christmas Day",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "The Hot Tub Store",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Closed; reopening Monday Dec 28 per venue post.",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063628868534/posts/pfbid0BDV5tr6ip5ubuXF81Fc1B6R46LZDrFkePKK6t1CTVmU921HTWRutfybu8WsnoFVql/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-grn02",
@@ -1951,6 +1984,20 @@
       "verified": "2026-12-24"
     },
     {
+      "listingId": "din-mul02",
+      "venue": "High Ground Brewing",
+      "town": "Terra Alta",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "12:00 PM",
+      "close": "9:00 PM",
+      "hoursText": "Open 12–9 PM",
+      "note": "Per venue holiday-week post Dec 22.",
+      "why": "Day after Christmas",
+      "sourceUrl": "https://facebook.com/100063746975146/posts/pfbid02C9sRdKRDsVT6FzVSWCED6Miaxj6MNkSHet9LP8AQxMrRTvwPS4uVQJ1zDQYDpf5zl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak22",
       "venue": "Honi Honi Bar",
       "town": "Oakland",
@@ -2134,6 +2181,17 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": null,
+      "venue": "The Hot Tub Store",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "closed",
+      "note": "Closed; reopening Monday Dec 28 per venue post.",
+      "why": "Holiday closure",
+      "sourceUrl": "https://facebook.com/100063628868534/posts/pfbid0BDV5tr6ip5ubuXF81Fc1B6R46LZDrFkePKK6t1CTVmU921HTWRutfybu8WsnoFVql/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-acc02",
       "venue": "The Rolling Pin Bakery",
       "town": "Accident",
@@ -2302,6 +2360,20 @@
       "verified": "2026-12-24"
     },
     {
+      "listingId": "din-mul02",
+      "venue": "High Ground Brewing",
+      "town": "Terra Alta",
+      "date": "2026-12-27",
+      "status": "open",
+      "open": "1:00 PM",
+      "close": "6:00 PM",
+      "hoursText": "Open 1–6 PM",
+      "note": "Per venue holiday-week post Dec 22.",
+      "why": "Holiday week",
+      "sourceUrl": "https://facebook.com/100063746975146/posts/pfbid02C9sRdKRDsVT6FzVSWCED6Miaxj6MNkSHet9LP8AQxMrRTvwPS4uVQJ1zDQYDpf5zl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "svc-swall01",
       "venue": "Lake&Lure Country Store",
       "town": "Swanton",
@@ -2376,6 +2448,17 @@
       "why": "Holiday hours",
       "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "The Hot Tub Store",
+      "town": "Oakland",
+      "date": "2026-12-27",
+      "status": "closed",
+      "note": "Closed; reopening Monday Dec 28 per venue post.",
+      "why": "Holiday closure",
+      "sourceUrl": "https://facebook.com/100063628868534/posts/pfbid0BDV5tr6ip5ubuXF81Fc1B6R46LZDrFkePKK6t1CTVmU921HTWRutfybu8WsnoFVql/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-acc02",
@@ -2557,6 +2640,19 @@
       "why": "Holiday break",
       "phone": "240-321-7872",
       "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "The Hot Tub Store",
+      "town": "Oakland",
+      "date": "2026-12-28",
+      "status": "open",
+      "open": "8:30 AM",
+      "hoursText": "Reopens 8:30 AM; closing not stated",
+      "note": "Venue post Dec 24: re-open Monday Dec 28 at 8:30 AM.",
+      "why": "Reopening after Christmas",
+      "sourceUrl": "https://facebook.com/100063628868534/posts/pfbid0BDV5tr6ip5ubuXF81Fc1B6R46LZDrFkePKK6t1CTVmU921HTWRutfybu8WsnoFVql/",
       "verified": "2026-12-24"
     },
     {
