@@ -69,6 +69,20 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "10:30 AM",
+      "close": "8:00 PM",
+      "hoursText": "Cheeseburger Thursday serving 10:30 AM-8 PM",
+      "note": "Christmas Eve cheeseburger serving hours only; market opening time and Christmas Day hours not stated in post",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid0j2GAEK5iqJCwTVn2epiZ26vBTKSCxZvtJqG6UHW31nFfTzstQfEtue6GSZijrsa3l/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mch26",
       "venue": "Black Hawk Coffee + Kitchen",
       "town": "McHenry",
@@ -174,17 +188,27 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": "svc-mch13",
-      "venue": "Deep Creek Fitness",
+      "listingId": null,
+      "venue": "Deep Creek Apparel Co.",
       "town": "McHenry",
       "date": "2026-12-24",
       "status": "open",
-      "open": "8:00 AM",
-      "close": "12:00 PM",
-      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
-      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
+      "open": "10:00 AM",
+      "close": "2:00 PM",
       "why": "Christmas Eve",
-      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "sourceUrl": "https://facebook.com/100027128006587/posts/pfbid02UPUnAik4GuGZ4EBoPxWSMXXkWUbvmyAW1foB4CuYbrANAgra2WF6xmetDzt1DpZrl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "act-018",
+      "venue": "Deep Creek Funzone",
+      "town": "McHenry",
+      "date": "2026-12-24",
+      "status": "closed",
+      "note": "Closed Christmas Eve and Christmas Day; reopens Sat Dec 26, 11 AM-9 PM",
+      "why": "Christmas Eve",
+      "phone": "301-387-0059",
+      "sourceUrl": "https://facebook.com/100063615188318/posts/pfbid0bjBXFBEpKwye6yUQEt5bM33ahkUcasLBpf1QX2bU1S9xtmg53yFwKxrjh3YedCmDl/",
       "verified": "2026-12-24"
     },
     {
@@ -197,6 +221,18 @@ window.HUB_HOLIDAY = {
       "why": "Christmas Eve",
       "sourceUrl": "https://www.facebook.com/deepcreekpottery/posts/pfbid0316au9rWwreWPL27uMrKqRkzPZMrW9mB8RwjK2hVKZfCbHmQzuoV4GvAapUdhnrRVl",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-mch11",
+      "venue": "Deep Creek UNO",
+      "town": "McHenry",
+      "date": "2026-12-24",
+      "status": "open",
+      "close": "5:00 PM",
+      "note": "Closing at 5 PM Christmas Eve; lunch or early dinner. Opening time and Christmas Day hours not stated, do not guess.",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063641875492/posts/pfbid02F8e7DwQgYskbRmV9JwauKU2C6AAGW2VAQSYAmQSYufxtKt6tmQttphoCGQNvkDskl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak03",
@@ -312,6 +348,31 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": null,
+      "venue": "Halian Landscapes & Mosser Meadow Nurseries",
+      "town": "McHenry",
+      "date": "2026-12-24",
+      "status": "open",
+      "close": "2:00 PM",
+      "note": "Closing at 2 PM; opening time not stated in post, do not guess",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100054569434910/posts/pfbid0bhsVDWYRMGzuQVmLPpGYxx5BFGDUfn5uSWTAQxNsNCrzJyziZQdijxNMABxo9YGzl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-016",
+      "venue": "HART for Animals, Inc.",
+      "town": "Accident",
+      "date": "2026-12-24",
+      "status": "open",
+      "close": "2:00 PM",
+      "hoursText": "Closing early at 2:00 PM",
+      "note": "Closing early Christmas Eve; opening time and Christmas Day hours not stated in post",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100048677538253/posts/pfbid037SdFpFp3VptuUGBjEZeGrFoNVUQd1PYRcALd3Dsxhji9HrUB6HsRi233kG6wEYBal/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-fri01",
       "venue": "Harvest House",
       "town": "Friendsville",
@@ -327,20 +388,48 @@ window.HUB_HOLIDAY = {
       "date": "2026-12-24",
       "status": "pickup",
       "close": "12:00 PM",
-      "note": "Bakery pickup and last-minute items; the cafe is closed",
+      "hoursText": "Open until noon",
+      "note": "Bakery pickup/last-minute items until noon, cafe closed; opening time not stated",
       "why": "Christmas Eve",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://facebook.com/reel/1768954547993929/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-fmd01",
       "venue": "Hen House Restaurant",
       "town": "Frostburg",
       "date": "2026-12-24",
-      "status": "open",
-      "open": "7:00 AM",
-      "close": "2:00 PM",
+      "status": "closed",
+      "note": "Correction: closed Christmas Eve per venue post Dec 22 1:29 PM and official site holiday schedule; earlier Eve 7 AM-2 PM was a different Hen House",
       "why": "Christmas Eve",
-      "verified": "2026-12-23"
+      "phone": "301-689-5001",
+      "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0rtRxTv3wGmuM9nFMJkyzcngRXtvDPj88tCbs5qdtJo42YPrNvm46wzULWDxGPoPxl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "Herbal Earth Apothecary & Gardens",
+      "town": "Friendsville",
+      "date": "2026-12-24",
+      "status": "closed",
+      "note": "Closed today; holiday break Dec 24-27",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100064800018270/posts/pfbid0JYCiBnd9QN8kZdvzQXMkbZ2MVdks2tkDEPMDmuabE64EutDHJpsTrKkrqDWjzyK8l/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak28",
+      "venue": "Hey Sugar by Mullenax Bakery",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "2:00 PM",
+      "hoursText": "Open 10 AM-2 PM Christmas Eve (custom-order pickups)",
+      "note": "Christmas Day hours not stated in post",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063905411285/posts/pfbid02ggWgVwQbbifAbW7xMejbgUHcxUUmn6Mgbkk9AumYHLgkGkMJd63PEMDxgMUoBb34l/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-mul02",
@@ -353,6 +442,34 @@ window.HUB_HOLIDAY = {
       "note": "$10 bonus gift card per $50 in gift cards; 10% off merch and 4-packs",
       "why": "Christmas Eve",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-oak22",
+      "venue": "Honi Honi Bar",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "12:00 PM",
+      "close": "5:00 PM",
+      "hoursText": "Open 12–5 PM",
+      "note": "Venue holiday-hours post Dec 24, 9:35 AM ET: Christmas Eve open 12 to 5 PM. Supersedes prior FAQ note that Eve hours were not stated.",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100064406545195/posts/pfbid02HQtooNPkogFV9AhgF6vnfHo9m7838f8bu9XkCXWnnHxQUysBXSPVayqo5NEQNwYjl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-mch13",
+      "venue": "Hook, Line & Lake INC.",
+      "town": "McHenry",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "5:00 PM",
+      "hoursText": "Open 7 AM-5 PM",
+      "note": "Christmas Eve last-minute shopping; gift certificates, outdoor apparel, sunglasses, fishing gear. Christmas Day hours not stated",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/61582218190491/posts/pfbid0kwSMvdQHuu3Y7t9AYWiFpcbMMEmTsAQZc8vUyUyzDwH8NnA2GdpeEWVEup5WAhtAl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak07",
@@ -508,6 +625,50 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": "svc-acc02",
+      "venue": "Ruth Enlow Library – Accident",
+      "town": "Accident",
+      "date": "2026-12-24",
+      "status": "closed",
+      "note": "All branches closed Christmas Eve",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-fri03",
+      "venue": "Ruth Enlow Library – Friendsville",
+      "town": "Friendsville",
+      "date": "2026-12-24",
+      "status": "closed",
+      "note": "All branches closed Christmas Eve",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-grn02",
+      "venue": "Ruth Enlow Library – Grantsville",
+      "town": "Grantsville",
+      "date": "2026-12-24",
+      "status": "closed",
+      "note": "All branches closed Christmas Eve",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-oak05",
+      "venue": "Ruth Enlow Library – Oakland",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "closed",
+      "note": "All branches closed Christmas Eve",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mul01",
       "venue": "Screech Owl Brewing",
       "town": "Bruceton Mills",
@@ -609,6 +770,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "act-ind01",
+      "venue": "The Alley",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "closed",
+      "note": "Closed for the holidays",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063747271881/posts/pfbid02SAW75NQDsM2jwKFznB2BcbPjft2sAfVRCVqtWjZBKMsBvM9uebUZ9uQQiafYKhfml/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mch07",
       "venue": "The Black Bear Tavern & Restaurant",
       "town": "McHenry",
@@ -656,6 +828,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "svc-grn08",
+      "venue": "The Highland Thrift Shop",
+      "town": "Grantsville",
+      "date": "2026-12-24",
+      "status": "open",
+      "close": "2:00 PM",
+      "note": "Closing at 2 PM Christmas Eve; opening time not stated, do not guess. Christmas Day hours not stated. No site listing found in listings.json Dec 24.",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100057440709572/posts/pfbid02SZyxNwfmU78LPMAhnHBpe5DXRTwQKjLUWcqkoT1D7QymMMfjUghEXtC48EhWK2rVl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-grn02",
       "venue": "The Mountain Grape Tavern",
       "town": "Grantsville",
@@ -687,6 +871,20 @@ window.HUB_HOLIDAY = {
       "status": "closed",
       "why": "Christmas Eve",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-oak10",
+      "venue": "The Rowdy Rooster Bar & Grille",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "9:00 AM",
+      "close": "8:00 PM",
+      "hoursText": "Booze Barn take-home shop open 9 AM-8 PM",
+      "note": "Rooster's Booze Barn Christmas Eve 9 AM-8 PM, 10% off select wines, specialty brews on sale; restaurant 11 AM-8 PM kitchen til 7 separately logged",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/61574083756889/posts/pfbid08LPkmXiSZxJ7eMJCLdnLTqWDYADEZEGWNscx4wchRMU4kDswcGtuqvRRCTxuS4MCl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": null,
@@ -741,6 +939,19 @@ window.HUB_HOLIDAY = {
       "why": "Christmas Eve",
       "phone": "240-488-4920",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "svc-oak17",
+      "venue": "Walmart Pharmacy",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "close": "5:00 PM",
+      "hoursText": "Pharmacy closes 5:00 PM",
+      "note": "Walmart Oakland venue post Dec 24, 9:58 AM ET: pharmacy closes at five Christmas Eve; opening time not stated. Store closes 6:00 PM Eve per Walmart company page, sent earlier Dec 24.",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100064183351157/posts/pfbid02iz5PfoSxzXhomWbLYnbDHEnTWkHU5VVrhJEGJnmu2M8pJmq8VEZGZ7vdkwC4C3tgl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "svc-006",
@@ -894,6 +1105,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": "act-018",
+      "venue": "Deep Creek Funzone",
+      "town": "McHenry",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Closed Christmas Eve and Christmas Day; reopens Sat Dec 26, 11 AM-9 PM",
+      "why": "Christmas Day",
+      "phone": "301-387-0059",
+      "sourceUrl": "https://facebook.com/100063615188318/posts/pfbid0bjBXFBEpKwye6yUQEt5bM33ahkUcasLBpf1QX2bU1S9xtmg53yFwKxrjh3YedCmDl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "att-fri02",
       "venue": "Deep Creek Pottery",
       "town": "Friendsville",
@@ -1006,6 +1229,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": null,
+      "venue": "Halian Landscapes & Mosser Meadow Nurseries",
+      "town": "McHenry",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Closed Christmas Day",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100054569434910/posts/pfbid0bhsVDWYRMGzuQVmLPpGYxx5BFGDUfn5uSWTAQxNsNCrzJyziZQdijxNMABxo9YGzl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-fri01",
       "venue": "Harvest House",
       "town": "Friendsville",
@@ -1015,13 +1249,38 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-oakheid",
+      "venue": "Heidi's Bakery & Cafe",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Closed for the season until March 2027; exact reopening date not stated",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/reel/1768954547993929/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-fmd01",
       "venue": "Hen House Restaurant",
       "town": "Frostburg",
       "date": "2026-12-25",
       "status": "closed",
+      "note": "Closed Christmas Day per venue post Dec 22 1:29 PM and official site holiday schedule",
       "why": "Christmas Day",
-      "verified": "2026-12-23"
+      "phone": "301-689-5001",
+      "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0rtRxTv3wGmuM9nFMJkyzcngRXtvDPj88tCbs5qdtJo42YPrNvm46wzULWDxGPoPxl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "Herbal Earth Apothecary & Gardens",
+      "town": "Friendsville",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Holiday break Dec 24-27",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100064800018270/posts/pfbid0JYCiBnd9QN8kZdvzQXMkbZ2MVdks2tkDEPMDmuabE64EutDHJpsTrKkrqDWjzyK8l/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-mul02",
@@ -1038,8 +1297,10 @@ window.HUB_HOLIDAY = {
       "town": "Oakland",
       "date": "2026-12-25",
       "status": "closed",
+      "note": "Closed Christmas Day per venue post Dec 24.",
       "why": "Christmas Day",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://facebook.com/100064406545195/posts/pfbid02HQtooNPkogFV9AhgF6vnfHo9m7838f8bu9XkCXWnnHxQUysBXSPVayqo5NEQNwYjl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak07",
@@ -1172,6 +1433,50 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": "svc-acc02",
+      "venue": "Ruth Enlow Library – Accident",
+      "town": "Accident",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "All branches closed Christmas Day",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-fri03",
+      "venue": "Ruth Enlow Library – Friendsville",
+      "town": "Friendsville",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "All branches closed Christmas Day",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-grn02",
+      "venue": "Ruth Enlow Library – Grantsville",
+      "town": "Grantsville",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "All branches closed Christmas Day",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-oak05",
+      "venue": "Ruth Enlow Library – Oakland",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "All branches closed Christmas Day",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mul01",
       "venue": "Screech Owl Brewing",
       "town": "Bruceton Mills",
@@ -1234,6 +1539,29 @@ window.HUB_HOLIDAY = {
       "status": "closed",
       "why": "Christmas Day",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "Tees Me T's",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Holiday break; reopening Jan 4 at 8 AM; Jan 2-3 not listed in graphic",
+      "why": "Christmas Day",
+      "phone": "240-321-7872",
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "act-ind01",
+      "venue": "The Alley",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Closed for the holidays",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063747271881/posts/pfbid02SAW75NQDsM2jwKFznB2BcbPjft2sAfVRCVqtWjZBKMsBvM9uebUZ9uQQiafYKhfml/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-mch07",
@@ -1306,6 +1634,20 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-oak10",
+      "venue": "The Rowdy Rooster Bar & Grille",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "open",
+      "open": "5:00 PM",
+      "close": "10:00 PM",
+      "hoursText": "Open 5-10 PM, limited menu until 9 PM",
+      "note": "Christmas Day open 5-10 PM, limited menu until 9 PM",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/groups/33324373623/permalink/10165584532393624/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": null,
       "venue": "The Travel Mug",
       "town": "Grantsville",
@@ -1349,9 +1691,9 @@ window.HUB_HOLIDAY = {
       "town": "Oakland",
       "date": "2026-12-25",
       "status": "closed",
-      "note": "Inside Walmart store, which Walmart says is closed Christmas Day; pharmacy counter hours for other dates not confirmed",
+      "note": "Walmart Oakland venue post Dec 24: pharmacy closed Christmas Day. Resends Day row with venue source, newest wins.",
       "why": "Christmas Day",
-      "sourceUrl": "https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours",
+      "sourceUrl": "https://facebook.com/100064183351157/posts/pfbid02iz5PfoSxzXhomWbLYnbDHEnTWkHU5VVrhJEGJnmu2M8pJmq8VEZGZ7vdkwC4C3tgl/",
       "verified": "2026-12-24"
     },
     {
@@ -1363,6 +1705,20 @@ window.HUB_HOLIDAY = {
       "note": "Walmart company holiday 2026 page: stores are closed Christmas Day",
       "why": "Christmas Day",
       "sourceUrl": "https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak206",
+      "venue": "206 Alder Bistro and Bar",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "5:00 PM",
+      "note": "Back Saturday Dec 26 10 AM-5 PM after Christmas Day closure; venue post Dec 24, 5:50 AM ET. Christmas Eve 10 AM-3 PM Locals Day 15% off entire check and closed Christmas Day already tracked in FAQ/specials log.",
+      "why": "Day after Christmas",
+      "phone": "301-334-3266",
+      "sourceUrl": "https://facebook.com/100092632871585/posts/pfbid02BjquQjNodYk3cZ4UCxN9Q8GFLqQoE2Y9ts2TSzToM4qbJi7dJ7miFzonEkYzhU1bl/",
       "verified": "2026-12-24"
     },
     {
@@ -1550,17 +1906,64 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": null,
+      "venue": "Halian Landscapes & Mosser Meadow Nurseries",
+      "town": "McHenry",
+      "date": "2026-12-26",
+      "status": "closed",
+      "note": "Closed Saturday, December 26",
+      "why": "Christmas weekend",
+      "sourceUrl": "https://facebook.com/100054569434910/posts/pfbid0bhsVDWYRMGzuQVmLPpGYxx5BFGDUfn5uSWTAQxNsNCrzJyziZQdijxNMABxo9YGzl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oakheid",
+      "venue": "Heidi's Bakery & Cafe",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "closed",
+      "note": "Closed for the season until March 2027; exact reopening date not stated",
+      "why": "Seasonal closure",
+      "sourceUrl": "https://facebook.com/reel/1768954547993929/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-fmd01",
       "venue": "Hen House Restaurant",
       "town": "Frostburg",
       "date": "2026-12-26",
       "status": "open",
-      "open": "7:00 AM",
-      "note": "Reopen Dec 26 at 7 AM per Dec 22, 2:11 PM post; closing time not stated",
+      "open": "12:00 PM",
+      "close": "9:00 PM",
+      "note": "Correction: reopen Dec 26 noon-9 PM per venue post Dec 22 1:29 PM and official site; supersedes Dec 26 7 AM row",
       "why": "Holiday week",
       "phone": "301-689-5001",
-      "sourceUrl": "https://www.facebook.com/henhousefrostburg",
-      "verified": "2026-12-22"
+      "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0rtRxTv3wGmuM9nFMJkyzcngRXtvDPj88tCbs5qdtJo42YPrNvm46wzULWDxGPoPxl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "Herbal Earth Apothecary & Gardens",
+      "town": "Friendsville",
+      "date": "2026-12-26",
+      "status": "closed",
+      "note": "Holiday break Dec 24-27",
+      "why": "Holiday break",
+      "sourceUrl": "https://facebook.com/100064800018270/posts/pfbid0JYCiBnd9QN8kZdvzQXMkbZ2MVdks2tkDEPMDmuabE64EutDHJpsTrKkrqDWjzyK8l/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak22",
+      "venue": "Honi Honi Bar",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "12:00 PM",
+      "hoursText": "Open at 12 PM; closing not stated",
+      "note": "Back Saturday Dec 26 at 12 PM; closing time not stated, none invented.",
+      "why": "Day after Christmas",
+      "sourceUrl": "https://facebook.com/100064406545195/posts/pfbid02HQtooNPkogFV9AhgF6vnfHo9m7838f8bu9XkCXWnnHxQUysBXSPVayqo5NEQNwYjl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak07",
@@ -1625,6 +2028,54 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": "svc-acc02",
+      "venue": "Ruth Enlow Library – Accident",
+      "town": "Accident",
+      "date": "2026-12-26",
+      "status": "open",
+      "hoursText": "Regular hours",
+      "note": "Reopens at regular hours; branch times not stated in source",
+      "why": "Reopen after Christmas",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-fri03",
+      "venue": "Ruth Enlow Library – Friendsville",
+      "town": "Friendsville",
+      "date": "2026-12-26",
+      "status": "open",
+      "hoursText": "Regular hours",
+      "note": "Reopens at regular hours; branch times not stated in source",
+      "why": "Reopen after Christmas",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-grn02",
+      "venue": "Ruth Enlow Library – Grantsville",
+      "town": "Grantsville",
+      "date": "2026-12-26",
+      "status": "open",
+      "hoursText": "Regular hours",
+      "note": "Reopens at regular hours; branch times not stated in source",
+      "why": "Reopen after Christmas",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-oak05",
+      "venue": "Ruth Enlow Library – Oakland",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "open",
+      "hoursText": "Regular hours",
+      "note": "Reopens at regular hours; branch times not stated in source",
+      "why": "Reopen after Christmas",
+      "sourceUrl": "https://facebook.com/100063648154706/posts/pfbid02ijLGzSZPfPJHsRApxsbvyrHxggizkqZ3WqywZkdmE4iQDcYBRYK1BWBtTNrNTF8yl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mul01",
       "venue": "Screech Owl Brewing",
       "town": "Bruceton Mills",
@@ -1646,6 +2097,29 @@ window.HUB_HOLIDAY = {
       "why": "Day after Christmas",
       "sourceUrl": "https://facebook.com/61560515401162/posts/pfbid0S7zTJhJU7BHCuxAmdiVbmftTRKW3iVeLaUoh7eELQi8dunS96DmcrTf6kALKaYPYl/",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "Tees Me T's",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "closed",
+      "note": "Holiday break; reopening Jan 4 at 8 AM; Jan 2-3 not listed in graphic",
+      "why": "Holiday break",
+      "phone": "240-321-7872",
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "act-ind01",
+      "venue": "The Alley",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "open",
+      "note": "Back open Saturday, December 26; hours not stated in post, do not guess",
+      "why": "Christmas weekend",
+      "sourceUrl": "https://facebook.com/100063747271881/posts/pfbid02SAW75NQDsM2jwKFznB2BcbPjft2sAfVRCVqtWjZBKMsBvM9uebUZ9uQQiafYKhfml/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak16",
@@ -1819,6 +2293,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-22"
     },
     {
+      "listingId": null,
+      "venue": "Herbal Earth Apothecary & Gardens",
+      "town": "Friendsville",
+      "date": "2026-12-27",
+      "status": "closed",
+      "note": "Holiday break Dec 24-27",
+      "why": "Holiday break",
+      "sourceUrl": "https://facebook.com/100064800018270/posts/pfbid0JYCiBnd9QN8kZdvzQXMkbZ2MVdks2tkDEPMDmuabE64EutDHJpsTrKkrqDWjzyK8l/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "svc-swall01",
       "venue": "Lake&Lure Country Store",
       "town": "Swanton",
@@ -1867,6 +2352,18 @@ window.HUB_HOLIDAY = {
       "note": "Open Sunday Dec 27; hours not stated, do not guess",
       "why": "Christmas weekend",
       "sourceUrl": "https://facebook.com/100063701792404/posts/pfbid02S8RkoX4WELEFJQwLW7eBVvs96peHtgqqgESjx1zoKjQz9rcEJ7qrjUdijkAT8X1Cl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "Tees Me T's",
+      "town": "Oakland",
+      "date": "2026-12-27",
+      "status": "closed",
+      "note": "Holiday break; reopening Jan 4 at 8 AM; Jan 2-3 not listed in graphic",
+      "why": "Holiday break",
+      "phone": "240-321-7872",
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
       "verified": "2026-12-24"
     },
     {
@@ -2014,6 +2511,20 @@ window.HUB_HOLIDAY = {
     },
     {
       "listingId": null,
+      "venue": "Herbal Earth Apothecary & Gardens",
+      "town": "Friendsville",
+      "date": "2026-12-28",
+      "status": "open",
+      "open": "12:00 PM",
+      "close": "6:00 PM",
+      "hoursText": "12 noon-6 PM",
+      "note": "Reopens Monday, December 28",
+      "why": "Reopening after holiday break",
+      "sourceUrl": "https://facebook.com/100064800018270/posts/pfbid0JYCiBnd9QN8kZdvzQXMkbZ2MVdks2tkDEPMDmuabE64EutDHJpsTrKkrqDWjzyK8l/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
       "venue": "Mountain State Brewing Co. in Thomas",
       "town": "Thomas",
       "date": "2026-12-28",
@@ -2037,6 +2548,18 @@ window.HUB_HOLIDAY = {
       "phone": "240-442-5774",
       "sourceUrl": "https://facebook.com/100083271642701/posts/pfbid037fqbPqaNULwndncCVxLbtDkpvuUqVYN29NdLRSa4cZ4psrXnQvJBRqACKn1XPEcql/",
       "verified": "2026-12-22"
+    },
+    {
+      "listingId": null,
+      "venue": "Tees Me T's",
+      "town": "Oakland",
+      "date": "2026-12-28",
+      "status": "closed",
+      "note": "Holiday break; reopening Jan 4 at 8 AM; Jan 2-3 not listed in graphic",
+      "why": "Holiday break",
+      "phone": "240-321-7872",
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-acc02",
@@ -2172,6 +2695,18 @@ window.HUB_HOLIDAY = {
       "phone": "240-442-5774",
       "sourceUrl": "https://facebook.com/100083271642701/posts/pfbid037fqbPqaNULwndncCVxLbtDkpvuUqVYN29NdLRSa4cZ4psrXnQvJBRqACKn1XPEcql/",
       "verified": "2026-12-22"
+    },
+    {
+      "listingId": null,
+      "venue": "Tees Me T's",
+      "town": "Oakland",
+      "date": "2026-12-29",
+      "status": "closed",
+      "note": "Holiday break; reopening Jan 4 at 8 AM; Jan 2-3 not listed in graphic",
+      "why": "Holiday break",
+      "phone": "240-321-7872",
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-acc02",
@@ -2308,6 +2843,18 @@ window.HUB_HOLIDAY = {
       "phone": "240-442-5774",
       "sourceUrl": "https://facebook.com/100083271642701/posts/pfbid037fqbPqaNULwndncCVxLbtDkpvuUqVYN29NdLRSa4cZ4psrXnQvJBRqACKn1XPEcql/",
       "verified": "2026-12-22"
+    },
+    {
+      "listingId": null,
+      "venue": "Tees Me T's",
+      "town": "Oakland",
+      "date": "2026-12-30",
+      "status": "closed",
+      "note": "Holiday break; reopening Jan 4 at 8 AM; Jan 2-3 not listed in graphic",
+      "why": "Holiday break",
+      "phone": "240-321-7872",
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-acc02",
@@ -2524,6 +3071,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-oakheid",
+      "venue": "Heidi's Bakery & Cafe",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "closed",
+      "note": "Closed for the season until March 2027; exact reopening date not stated",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://facebook.com/reel/1768954547993929/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-fmd01",
       "venue": "Hen House Restaurant",
       "town": "Frostburg",
@@ -2535,6 +3093,19 @@ window.HUB_HOLIDAY = {
       "phone": "301-689-5001",
       "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0rtRxTv3wGmuM9nFMJkyzcngRXtvDPj88tCbs5qdtJo42YPrNvm46wzULWDxGPoPxl/",
       "verified": "2026-12-22"
+    },
+    {
+      "listingId": "din-oak22",
+      "venue": "Honi Honi Bar",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "12:00 PM",
+      "hoursText": "Open at 12 PM; closing not stated",
+      "note": "NYE open at 12 PM per venue holiday-hours graphic; closing time not stated, none invented.",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://facebook.com/100064406545195/posts/pfbid02HQtooNPkogFV9AhgF6vnfHo9m7838f8bu9XkCXWnnHxQUysBXSPVayqo5NEQNwYjl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "att-oak04",
@@ -2609,6 +3180,18 @@ window.HUB_HOLIDAY = {
       "note": "Sheetz company statement: all locations open 24/7, 365 days a year; hours_text wording corrected",
       "why": "New Year's Eve",
       "sourceUrl": "https://sheetz.com/newsroom/article/sheetz-announces-expansion-of-midwest-footprint-with-indiana-entry",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "Tees Me T's",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "closed",
+      "note": "Holiday break; reopening Jan 4 at 8 AM; Jan 2-3 not listed in graphic",
+      "why": "New Year's Eve",
+      "phone": "240-321-7872",
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
       "verified": "2026-12-24"
     },
     {
@@ -2894,6 +3477,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-oakheid",
+      "venue": "Heidi's Bakery & Cafe",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "closed",
+      "note": "Closed for the season until March 2027; exact reopening date not stated",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/reel/1768954547993929/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-fmd01",
       "venue": "Hen House Restaurant",
       "town": "Frostburg",
@@ -2977,6 +3571,18 @@ window.HUB_HOLIDAY = {
       "note": "Sheetz company statement: all locations open 24/7, 365 days a year; hours_text wording corrected",
       "why": "New Year's Day",
       "sourceUrl": "https://sheetz.com/newsroom/article/sheetz-announces-expansion-of-midwest-footprint-with-indiana-entry",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "Tees Me T's",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "closed",
+      "note": "Holiday break; reopening Jan 4 at 8 AM; Jan 2-3 not listed in graphic",
+      "why": "New Year's Day",
+      "phone": "240-321-7872",
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
       "verified": "2026-12-24"
     },
     {
@@ -3272,6 +3878,20 @@ window.HUB_HOLIDAY = {
       "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
       "why": "Holiday closure Dec 24-Jan 11",
       "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "Tees Me T's",
+      "town": "Oakland",
+      "date": "2027-01-04",
+      "status": "open",
+      "open": "8:00 AM",
+      "hoursText": "Reopening 8 AM",
+      "note": "Reopening after holiday break; closing time not stated",
+      "why": "Reopening after holiday break",
+      "phone": "240-321-7872",
+      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
       "verified": "2026-12-24"
     },
     {

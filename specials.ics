@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:spc-1f0d2fda7b-0-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:3rd Street Diner: Meatloaf
@@ -38,7 +38,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-1f0d2fda7b-1-20261222@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:3rd Street Diner: Pot pie
@@ -50,7 +50,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-1f0d2fda7b-2-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:3rd Street Diner: Maple pork
@@ -62,7 +62,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-1f0d2fda7b-3-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:3rd Street Diner: Roast beef
@@ -74,7 +74,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-1f0d2fda7b-4-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:3rd Street Diner: Ham
@@ -86,7 +86,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-1f0d2fda7b-5-20261227@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:3rd Street Diner: Baked steak
@@ -98,7 +98,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7d07d6a697-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:3rd Street Diner: Christmas Eve — closing at 2 PM
@@ -112,7 +112,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7d07d6a697-1-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T200000
 SUMMARY:3rd Street Diner: Open 8 AM-8 PM
@@ -124,7 +124,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-ab84920414-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261223T160000
 DTEND;TZID=America/New_York:20261223T203000
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T235959Z
@@ -140,8 +140,23 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mchaces
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-6239489170-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261224T103000
+DTEND;TZID=America/New_York:20261224T200000
+SUMMARY:Arrowhead Market: Cheeseburger Thursday
+LOCATION:Arrowhead Market\, 19746 Garrett Highway\, Oakland\, MD 21550
+DESCRIPTION:Christmas Eve Cheeseburger Thursday serving 10:30 AM-8:00 PM\; 
+ venue mentions extra cheese and a side of fries. Price not stated in post\
+ , none invented. Christmas Day hours not stated.\n\nTime: 10:30 AM–8:00 
+ PM\nDetails: https://deepcreeklake-tourism.netlify.app/services.html#svc-0
+ 04
+URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-004
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-d99bdd492d-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T070000
 DTEND;TZID=America/New_York:20261224T140000
 SUMMARY:Black Hawk Coffee + Kitchen: Open 7 AM-2 PM — Christmas Eve
@@ -154,7 +169,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-d99bdd492d-1-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T160000
 SUMMARY:Black Hawk Coffee + Kitchen: Open 7 AM-4 PM
@@ -167,7 +182,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-d99bdd492d-2-20261231@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261231T070000
 DTEND;TZID=America/New_York:20261231T140000
 SUMMARY:Black Hawk Coffee + Kitchen: Open 7 AM-2 PM — New Year's Eve
@@ -180,7 +195,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-d99bdd492d-3-20270101@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20270101T080000
 DTEND;TZID=America/New_York:20270101T140000
 SUMMARY:Black Hawk Coffee + Kitchen: Open 8 AM-2 PM — New Year's Day
@@ -193,7 +208,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-badbf53b99-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T070000
 DTEND;TZID=America/New_York:20261224T140000
 SUMMARY:Black Hawk Coffee Company: Open 7 AM-2 PM — Christmas Eve
@@ -205,7 +220,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-badbf53b99-1-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T160000
 SUMMARY:Black Hawk Coffee Company: Open 7 AM-4 PM
@@ -217,7 +232,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-badbf53b99-2-20261231@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261231T070000
 DTEND;TZID=America/New_York:20261231T140000
 SUMMARY:Black Hawk Coffee Company: Open 7 AM-2 PM — New Year's Eve
@@ -229,7 +244,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7db7fd07fe-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270324T235959Z
@@ -244,7 +259,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-53eb99051d-0-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Brenda's Pizzeria: Pizza Monday today\, then holiday break
@@ -259,7 +274,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-53eb99051d-1-20270104@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Brenda's Pizzeria: Pizza Monday returns
@@ -271,7 +286,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-9851312e4e-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T235959Z
@@ -284,7 +299,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-62ea734e3f-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T110000
 DTEND;TZID=America/New_York:20261224T160000
 SUMMARY:Brewery and the Beast: Open 11 AM-4 PM — Christmas Eve
@@ -296,7 +311,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-62ea734e3f-1-20261225@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Brewery and the Beast: Christmas Day CLOSED
@@ -307,8 +322,96 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-6d727235f4-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261224T110000
+DTEND;TZID=America/New_York:20261224T160000
+SUMMARY:Brewery and the Beast: Girl Lunch — $19
+LOCATION:Brewery and the Beast\, 418 South Main St. Accident\, MD 21520
+DESCRIPTION:Lunch portion Caesar or Garden Salad and Truffle Parm Fries on 
+ the side with a Sugar Cookie Martini\, $19. Christmas Eve Dec 24\; open 11
+  AM-4 PM (hours already logged\; closed Christmas Day).\n\nTime: 11 AM–4
+  PM\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.html#d
+ in-acc04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-6d727235f4-1-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Brewery and the Beast: 25% off apps today
+LOCATION:Brewery and the Beast\, 418 South Main St. Accident\, MD 21520
+DESCRIPTION:25% off apps Christmas Eve Dec 24 (also the standing Thursday a
+ pps deal already logged).\n\nDetails: https://deepcreeklake-tourism.netlif
+ y.app/restaurants.html#din-acc04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-acc04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-e54f48d457-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261224T110000
+DTEND;TZID=America/New_York:20261224T160000
+SUMMARY:Brewery and the Beast Social House: Open 11 AM-4 PM — Christmas E
+ ve
+LOCATION:Brewery and the Beast Social House\, 215C E Alder St\, Oakland\, M
+ D 21550
+DESCRIPTION:Regular hours all other days. Oakland Social House\, not Accide
+ nt brewpub.\n\nTime: 11 AM–4 PM\nDetails: https://deepcreeklake-tourism.
+ netlify.app/restaurants.html#din-oak23
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak23
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-e54f48d457-1-20261225@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Brewery and the Beast Social House: Christmas Day CLOSED
+LOCATION:Brewery and the Beast Social House\, 215C E Alder St\, Oakland\, M
+ D 21550
+DESCRIPTION:Regular hours all other days.\n\nDetails: https://deepcreeklake
+ -tourism.netlify.app/restaurants.html#din-oak23
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak23
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-642c10cd26-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261224T110000
+DTEND;TZID=America/New_York:20261224T160000
+SUMMARY:Brewery and the Beast Social House: Tomato Basil Soup and Grilled C
+ heese — Christmas Eve\, open 11 AM-4 PM
+LOCATION:Brewery and the Beast Social House\, 215C E Alder St\, Oakland\, M
+ D 21550
+DESCRIPTION:Tomato Basil Soup and Grilled Cheese today\, Christmas Eve. Ope
+ n 11 AM-4 PM Dec 24 (hours already logged from Dec 23 venue post\; closed 
+ Christmas Day). No price stated.\n\nTime: 11 AM–4 PM\nDetails: https://d
+ eepcreeklake-tourism.netlify.app/restaurants.html#din-oak23
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak23
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-afd407a573-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261224T100000
+DTEND;TZID=America/New_York:20261224T160000
+SUMMARY:Busy Bee Flea Market: Open until 2 PM — Christmas Eve last-minute
+  shopping
+LOCATION:Busy Bee Flea Market\, 17869 Garrett Hwy\, Oakland
+DESCRIPTION:Christmas Eve open until 2:00 PM for last-minute shopping\; new
+  arrivals in today per venue post Dec 24\, 9:41 AM ET. Opening time for Ch
+ ristmas Eve not stated (regular Monday-Thursday hours listed 10 AM-4 PM). 
+ Christmas Day hours not stated\, none invented.\n\nTime: 10 AM–4 PM\nDet
+ ails: https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-b6761e2278-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T110000
 DTEND;TZID=America/New_York:20261224T160000
 SUMMARY:Caddyshack Bar & Grill: Christmas Eve open 11 AM-4 PM\, bar service
@@ -322,7 +425,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-b6761e2278-1-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Caddyshack Bar & Grill: Lunch: Clam Strip Basket $14\; Dinner: Surf
@@ -335,7 +438,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-b6761e2278-2-20261227@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Caddyshack Bar & Grill: Wing specials all day\; pull tabs with Oakl
@@ -348,7 +451,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-aa31abfd65-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T080000
 DTEND;TZID=America/New_York:20261224T120000
 SUMMARY:Deep Creek Fitness: Staffed hours 8 AM-12 PM (Dec 24-Jan 3) — Chr
@@ -362,7 +465,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-aa31abfd65-1-20261225@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261225T080000
 DTEND;TZID=America/New_York:20261225T110000
 SUMMARY:Deep Creek Fitness: Staffed hours 8 AM-11 AM — Christmas Day
@@ -375,7 +478,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-aa31abfd65-2-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T080000
 DTEND;TZID=America/New_York:20261226T120000
 SUMMARY:Deep Creek Fitness: Staffed hours 8 AM-12 PM through Jan 3
@@ -388,7 +491,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-ff23966612-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270324T235959Z
@@ -403,7 +506,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-2c319cf981-0-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T170000
 SUMMARY:Deep Creek Pottery: Open 10 AM-5 PM
@@ -415,7 +518,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-2c319cf981-1-20261227@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T170000
 SUMMARY:Deep Creek Pottery: Open 10 AM-5 PM
@@ -427,7 +530,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7df89afee3-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T235959Z
@@ -442,8 +545,22 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mch11
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-f1e4337839-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Deep Creek UNO: Christmas Eve — closing at 5 PM
+LOCATION:Deep Creek UNO\, 20294 Garrett Hwy\, McHenry
+DESCRIPTION:Closing at 5:00 PM Christmas Eve\; stop by for lunch or an earl
+ y dinner. Opening time and Christmas Day hours not stated in this post\; n
+ one invented.\n\nDetails: https://deepcreeklake-tourism.netlify.app/restau
+ rants.html#din-mch11
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mch11
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-d42e57de26-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T235959Z
@@ -458,7 +575,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-cc990c95ec-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T235959Z
@@ -472,7 +589,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-85e7b969c0-0-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:El Canelo Mexican Restaurant: Loaded Guacamole — $4.95
@@ -484,7 +601,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-85e7b969c0-1-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:El Canelo Mexican Restaurant: Loaded Taco Bowl — $14.25
@@ -497,7 +614,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-85e7b969c0-2-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:El Canelo Mexican Restaurant: Plato Navideño — $13.95
@@ -511,7 +628,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-85e7b969c0-3-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:El Canelo Mexican Restaurant: Wildberry Frozen Margarita — $4.95
@@ -523,7 +640,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-85e7b969c0-4-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:El Canelo Mexican Restaurant: Margarita Monday: Lime Rocks/Frozen M
@@ -536,7 +653,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-85e7b969c0-5-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T110000
 DTEND;TZID=America/New_York:20261224T170000
 SUMMARY:El Canelo Mexican Restaurant: Christmas Eve open 11 AM-5 PM
@@ -548,7 +665,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-23f37d9f17-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T110000
 DTEND;TZID=America/New_York:20261224T210000
 SUMMARY:Fox's Pizza Den-Deep Creek Lake: Christmas Eve open 11 AM-9 PM
@@ -561,7 +678,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-23f37d9f17-1-20261225@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Fox's Pizza Den-Deep Creek Lake: Christmas Day CLOSED
@@ -574,7 +691,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-23f37d9f17-2-20261231@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261231T110000
 DTEND;TZID=America/New_York:20261231T210000
 SUMMARY:Fox's Pizza Den-Deep Creek Lake: New Year's Eve open 11 AM-9 PM
@@ -587,7 +704,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-23f37d9f17-3-20270101@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20270101T110000
 DTEND;TZID=America/New_York:20270101T220000
 SUMMARY:Fox's Pizza Den-Deep Creek Lake: New Year's Day open 11 AM-10 PM
@@ -600,7 +717,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-d6a2f7079c-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T235959Z
@@ -616,7 +733,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7fef2c704f-0-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Friendsville Public House: Grilled Chicken Salad
@@ -629,7 +746,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7fef2c704f-1-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Friendsville Public House: Burger & Fries
@@ -643,7 +760,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7fef2c704f-2-20261227@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Friendsville Public House: Spaghetti & Meatballs
@@ -656,7 +773,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-6446d107c3-0-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Friendsville Public House: Whipped Sweet Heat Burger — $14
@@ -670,7 +787,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-6446d107c3-1-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Friendsville Public House: Country Fried Chicken — Christmas Eve\
@@ -685,7 +802,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-6446d107c3-2-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Friendsville Public House: Chicken Chesapeake
@@ -697,8 +814,23 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri04
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-a8e5f31a8a-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Friendsville Public House: Country Fried Chicken Dinner — $15 —
+  Christmas Eve\, open until 4 PM
+LOCATION:Friendsville Public House\, 246 Maple St\, Friendsville\, MD 21531
+DESCRIPTION:Country Fried Chicken Dinner $15 with mashed potatoes\, creamy 
+ white gravy and green beans. Closing 4 PM Christmas Eve\; no wings today (
+ normally Wing Thursday). Opening time not stated.\n\nDetails: https://deep
+ creeklake-tourism.netlify.app/restaurants.html#din-fri04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fri04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-6d2ec3f570-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:GC CARC: Christmas Eve CLOSED
@@ -710,7 +842,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-6d2ec3f570-1-20261225@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:GC CARC: Christmas Day CLOSED
@@ -721,8 +853,36 @@ URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-mch06
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-d02c747ed3-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Green Acres Flower Basket: Free poinsettia to anyone who comes in 
+ — Christmas Eve\, open til 2 PM
+LOCATION:Green Acres Flower Basket\, 12619 Garrett Hwy\, Oakland\, MD
+DESCRIPTION:Last-minute gifts in store. While poinsettias last (a few left 
+ over\, per reel). No purchase stated as required.\n\nDetails: https://deep
+ creeklake-tourism.netlify.app/services.html#svc-oak25
+URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-oak25
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-d58f43a1ba-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:HART for Animals\, Inc.: Closing early 2:00 PM — Christmas Eve
+LOCATION:HART for Animals\, Inc.\, 1265 Bumble Bee Rd\, Accident\, MD 21520
+DESCRIPTION:Closing early at 2:00 PM Christmas Eve per venue post Dec 24\, 
+ 10:00 AM ET. Opening time and Christmas Day hours not stated\, none invent
+ ed.\n\nDetails: https://deepcreeklake-tourism.netlify.app/services.html#sv
+ c-016
+URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-016
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-26d541f3c4-0-20261222@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261222T160000
 DTEND;TZID=America/New_York:20261222T210000
 SUMMARY:Harvest House: Christmas-week dinner hours
@@ -734,7 +894,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-26d541f3c4-1-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T220000
 SUMMARY:Harvest House: Christmas Eve Eve Party 6-10 PM
@@ -748,7 +908,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-26d541f3c4-2-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T150000
 SUMMARY:Harvest House: Pajama Brunch — 10% off in pajamas
@@ -761,7 +921,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-26d541f3c4-3-20261227@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T150000
 SUMMARY:Harvest House: Sunday brunch
@@ -773,7 +933,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-1a7049a4ae-0-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Heidi's Bakery & Cafe: Soup of the day: creamy chicken tortellini (
@@ -790,7 +950,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-1a7049a4ae-1-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Heidi's Bakery & Cafe: Christmas Eve pickup until noon\, cafe close
@@ -805,8 +965,24 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oakheid
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-c7e9fc0d76-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Heidi's Bakery & Cafe: Christmas Eve open until noon\, then seasona
+ l closure
+LOCATION:Heidi's Bakery & Cafe\, 2249 Blue Ribbon Rd\, Oakland\, MD 21550\,
+  USA
+DESCRIPTION:Open until noon Christmas Eve for bakery pickup/last-minute ite
+ ms\; cafe closed per earlier venue post. Opening time not stated in this r
+ eel\, none invented.\n\nDetails: https://deepcreeklake-tourism.netlify.app
+ /restaurants.html#din-oakheid
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oakheid
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-944015f365-0-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Hen House Restaurant: Open noon–9 PM
@@ -818,7 +994,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-944015f365-1-20261227@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Hen House Restaurant: Open noon–7 PM
@@ -830,7 +1006,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-944015f365-2-20261231@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261231T170000
 DTEND;TZID=America/New_York:20261231T210000
 SUMMARY:Hen House Restaurant: Open 5–9 PM — New Year's Eve
@@ -843,7 +1019,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-944015f365-3-20270101@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T210000
 SUMMARY:Hen House Restaurant: Open 5–9 PM — New Year's Day
@@ -856,7 +1032,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-944015f365-4-20270102@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Hen House Restaurant: Open noon–9 PM
@@ -868,7 +1044,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-944015f365-5-20270103@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Hen House Restaurant: Open noon–7 PM
@@ -879,8 +1055,22 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-fmd01
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-34995297db-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261224T100000
+DTEND;TZID=America/New_York:20261224T140000
+SUMMARY:Hey Sugar by Mullenax Bakery: Christmas Eve open 10 AM-2 PM
+LOCATION:Hey Sugar by Mullenax Bakery\, 255 N. 3rd St. Oakland MD 21550
+DESCRIPTION:Open Christmas Eve 10 AM-2 PM for custom-order pickups and swee
+ t treats. Christmas Day hours not stated in post\, none invented.\n\nTime:
+  10 AM–2 PM\nDetails: https://deepcreeklake-tourism.netlify.app/restaura
+ nts.html#din-oak28
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak28
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-9ca8ec3231-0-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261223T160000
 DTEND;TZID=America/New_York:20261223T200000
 SUMMARY:High Ground Brewing: Christmas Eve EVE Townie Night — 10% off ent
@@ -896,7 +1086,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-9ca8ec3231-1-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T120000
 DTEND;TZID=America/New_York:20261224T160000
 SUMMARY:High Ground Brewing: Christmas Eve open 12–4 PM — gift-card bon
@@ -911,7 +1101,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-9ca8ec3231-2-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T120000
 DTEND;TZID=America/New_York:20261226T210000
 SUMMARY:High Ground Brewing: Open 12–9 PM
@@ -923,7 +1113,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-9ca8ec3231-3-20261227@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261227T130000
 DTEND;TZID=America/New_York:20261227T180000
 SUMMARY:High Ground Brewing: Open 1–6 PM
@@ -934,8 +1124,47 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul02
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-bf02cdefde-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261224T120000
+DTEND;TZID=America/New_York:20261224T170000
+SUMMARY:Honi Honi Bar: Christmas Eve open 12–5 PM
+LOCATION:Honi Honi Bar\, 19745 Garrett Hwy\, Oakland\, MD 21550
+DESCRIPTION:Christmas Eve open 12:00–5:00 PM per venue holiday-hours post
+  Dec 24\, 9:35 AM ET.\n\nTime: 12–5 PM\nDetails: https://deepcreeklake-t
+ ourism.netlify.app/restaurants.html#din-oak22
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak22
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-bf02cdefde-1-20261226@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Honi Honi Bar: Reopens Saturday at 12 PM
+LOCATION:Honi Honi Bar\, 19745 Garrett Hwy\, Oakland\, MD 21550
+DESCRIPTION:Back Saturday Dec 26 at 12:00 PM\; closing time not stated\, no
+ ne invented.\n\nDetails: https://deepcreeklake-tourism.netlify.app/restaur
+ ants.html#din-oak22
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak22
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-bf02cdefde-2-20261231@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Honi Honi Bar: New Year's Eve open at 12 PM
+LOCATION:Honi Honi Bar\, 19745 Garrett Hwy\, Oakland\, MD 21550
+DESCRIPTION:NYE open at 12:00 PM per venue holiday-hours graphic\; closing 
+ time not stated\, none invented.\n\nDetails: https://deepcreeklake-tourism
+ .netlify.app/restaurants.html#din-oak22
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak22
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-52943124cf-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:JG's Pub: Christmas Eve CLOSED
@@ -947,7 +1176,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-52943124cf-1-20261225@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:JG's Pub: Christmas Day CLOSED
@@ -959,7 +1188,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-52943124cf-2-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:JG's Pub: Open 4 PM — Barbecued Baby Back Ribs\, Mac and Cheese\,
@@ -971,23 +1200,8 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak07
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
-UID:spc-e869e7af0b-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Lake&Lure Country Store: Buy one\, get one free — sale extended u
- ntil December 24
-LOCATION:Lake&Lure Country Store\, 2205 Glendale Rd\, Swanton\, MD 21561\, 
- USA
-DESCRIPTION:Posted Tue Dec 15\, 2026 12:47 PM ET. No item exclusions\, pric
- es\, or locals-only flag stated in post.\n\nDetails: https://deepcreeklake
- -tourism.netlify.app/services.html#svc-swall01
-URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-swall01
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
 UID:spc-c9fed13ff3-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T070000
 DTEND;TZID=America/New_York:20261224T180000
 SUMMARY:Lake&Lure Country Store: Christmas Eve open 7:00 AM-6:00 PM
@@ -1000,7 +1214,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-c9fed13ff3-1-20261225@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Lake&Lure Country Store: Christmas Day CLOSED
@@ -1013,7 +1227,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-c9fed13ff3-2-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T180000
 SUMMARY:Lake&Lure Country Store: Open 10:00 AM-6:00 PM (no food)
@@ -1026,7 +1240,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-c9fed13ff3-3-20261227@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T160000
 SUMMARY:Lake&Lure Country Store: Open 10:00 AM-4:00 PM (no food)
@@ -1038,8 +1252,25 @@ URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-swall01
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-4d2ad95f79-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Lake&Lure Country Store: BOGO: t-shirts $20 (two for $20)\, sweatsh
+ irts two for $40\, crew sweatshirts $30 buy-one-get-one-free
+LOCATION:Lake&Lure Country Store\, 2205 Glendale Rd\, Swanton\, MD 21561\, 
+ USA
+DESCRIPTION:Reel Dec 23 states BOGO still going on\, no end date in reel\; 
+ prior Dec 15 post said extended through Dec 24. Prices differ from Dec 12 
+ BOGO entry (crew $33/pair\, hoodies $40/pair) — reel prices recorded as 
+ stated.\n\nDetails: https://deepcreeklake-tourism.netlify.app/services.htm
+ l#svc-swall01
+URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-swall01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-f4abbbbb49-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261222T120000
 DTEND;TZID=America/New_York:20261222T200000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T235959Z
@@ -1053,7 +1284,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-fbf2d82394-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T140000
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270324T235959Z
@@ -1067,7 +1298,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-4572ce8a5c-0-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Mt Top Convenience: BLT on focaccia with chips
@@ -1079,7 +1310,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-4572ce8a5c-1-20261222@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Mt Top Convenience: Pork Rib Sandwich\, mac & cheese and slaw — $
@@ -1094,7 +1325,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-4572ce8a5c-2-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Mt Top Convenience: Mexican Chicken Cornbread Bake with chips and q
@@ -1110,7 +1341,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-4572ce8a5c-3-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Mt Top Convenience: Meatball Sub or Grilled Cheese and Soup
@@ -1122,7 +1353,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-4572ce8a5c-4-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Mt Top Convenience: Mountain Morning Roll
@@ -1134,116 +1365,63 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul04
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
-UID:spc-81752aed35-0-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
-DTSTART;TZID=America/New_York:20261221T160000
-DTEND;TZID=America/New_York:20261221T210000
-SUMMARY:Pawn Run Bar + Kitchen: Open 4–9 PM
+UID:spc-fc202e72a4-0-20261227@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Mt Top Convenience: Pepperoni balls for New Year's Eve — orders s
+ hipped Monday\, December 28
+LOCATION:Mt Top Convenience\, 16105 Appalachian Hwy\, Thomas\, WV 26292
+DESCRIPTION:No price stated in post\; none invented. Shipping only as writt
+ en\; no pickup option stated.\n\nDetails: https://deepcreeklake-tourism.ne
+ tlify.app/restaurants.html#din-mul04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-680524bb62-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Mt Top Convenience: Meatball Sub or Grilled Cheese & Soup — $8.99
+LOCATION:Mt Top Convenience\, 16105 Appalachian Hwy\, Thomas\, WV 26292
+DESCRIPTION:Thursday (Christmas Eve) lunch special. Ask about soup of the d
+ ay (variety not named). Serving hours not stated\, none invented. Price co
+ rrection: Dec 21 weekly entry (inbox/specials-2026-12-21-0655.json) had no
+  price\; venue post Dec 24\, 2026\, 9:00 AM ET states $8.99.\n\nDetails: h
+ ttps://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul04
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mul04
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-a5e68340f9-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261224T120000
+DTEND;TZID=America/New_York:20261224T200000
+SUMMARY:Pawn Run Bar + Kitchen: Open 12-8 PM — Christmas Eve (correction)
 LOCATION:Pawn Run Bar + Kitchen\, 485 Boy Scout Rd\, Oakland
-DESCRIPTION:Holiday hours.\n\nTime: 4–9 PM\nDetails: https://deepcreeklak
- e-tourism.netlify.app/restaurants.html#din-oak08
+DESCRIPTION:Supersedes logged Eve 4-9 PM. Final days of holiday menu Dec 23
+ -24\; no dish names or prices stated.\n\nTime: 12–8 PM\nDetails: https:/
+ /deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
 URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
-UID:spc-81752aed35-1-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
-DTSTART;TZID=America/New_York:20261223T160000
-DTEND;TZID=America/New_York:20261223T210000
-SUMMARY:Pawn Run Bar + Kitchen: Open 4–9 PM
+UID:spc-a5e68340f9-1-20261231@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261231T120000
+DTEND;TZID=America/New_York:20261231T200000
+SUMMARY:Pawn Run Bar + Kitchen: Open 12-8 PM — New Year's Eve (correction
+ )
 LOCATION:Pawn Run Bar + Kitchen\, 485 Boy Scout Rd\, Oakland
-DESCRIPTION:Holiday hours.\n\nTime: 4–9 PM\nDetails: https://deepcreeklak
- e-tourism.netlify.app/restaurants.html#din-oak08
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-81752aed35-2-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
-DTSTART;TZID=America/New_York:20261224T160000
-DTEND;TZID=America/New_York:20261224T210000
-SUMMARY:Pawn Run Bar + Kitchen: Open 4–9 PM — Christmas Eve
-LOCATION:Pawn Run Bar + Kitchen\, 485 Boy Scout Rd\, Oakland
-DESCRIPTION:Christmas Eve open 4–9 PM.\n\nTime: 4–9 PM\nDetails: https:
- //deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-81752aed35-3-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
-DTSTART;TZID=America/New_York:20261226T160000
-DTEND;TZID=America/New_York:20261226T220000
-SUMMARY:Pawn Run Bar + Kitchen: Open 4–10 PM
-LOCATION:Pawn Run Bar + Kitchen\, 485 Boy Scout Rd\, Oakland
-DESCRIPTION:Holiday hours.\n\nTime: 4–10 PM\nDetails: https://deepcreekla
- ke-tourism.netlify.app/restaurants.html#din-oak08
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-81752aed35-4-20261227@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
-DTSTART;TZID=America/New_York:20261227T160000
-DTEND;TZID=America/New_York:20261227T220000
-SUMMARY:Pawn Run Bar + Kitchen: Open 4–10 PM
-LOCATION:Pawn Run Bar + Kitchen\, 485 Boy Scout Rd\, Oakland
-DESCRIPTION:Holiday hours.\n\nTime: 4–10 PM\nDetails: https://deepcreekla
- ke-tourism.netlify.app/restaurants.html#din-oak08
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-81752aed35-5-20261228@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
-DTSTART;TZID=America/New_York:20261228T160000
-DTEND;TZID=America/New_York:20261228T210000
-SUMMARY:Pawn Run Bar + Kitchen: Open 4–9 PM
-LOCATION:Pawn Run Bar + Kitchen\, 485 Boy Scout Rd\, Oakland
-DESCRIPTION:Holiday hours.\n\nTime: 4–9 PM\nDetails: https://deepcreeklak
- e-tourism.netlify.app/restaurants.html#din-oak08
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-81752aed35-6-20261229@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
-DTSTART;TZID=America/New_York:20261229T160000
-DTEND;TZID=America/New_York:20261229T210000
-SUMMARY:Pawn Run Bar + Kitchen: Open 4–9 PM
-LOCATION:Pawn Run Bar + Kitchen\, 485 Boy Scout Rd\, Oakland
-DESCRIPTION:Holiday hours.\n\nTime: 4–9 PM\nDetails: https://deepcreeklak
- e-tourism.netlify.app/restaurants.html#din-oak08
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-81752aed35-7-20261230@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
-DTSTART;TZID=America/New_York:20261230T160000
-DTEND;TZID=America/New_York:20261230T210000
-SUMMARY:Pawn Run Bar + Kitchen: Open 4–9 PM
-LOCATION:Pawn Run Bar + Kitchen\, 485 Boy Scout Rd\, Oakland
-DESCRIPTION:Holiday hours.\n\nTime: 4–9 PM\nDetails: https://deepcreeklak
- e-tourism.netlify.app/restaurants.html#din-oak08
-URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
-CATEGORIES:Specials
-END:VEVENT
-BEGIN:VEVENT
-UID:spc-81752aed35-8-20261231@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
-DTSTART;TZID=America/New_York:20261231T160000
-DTEND;TZID=America/New_York:20270101T000000
-SUMMARY:Pawn Run Bar + Kitchen: Open 4 PM–12 AM — New Year's Eve
-LOCATION:Pawn Run Bar + Kitchen\, 485 Boy Scout Rd\, Oakland
-DESCRIPTION:New Year's Eve open 4 PM–12 AM.\n\nTime: 4 PM–12 AM\nDetail
+DESCRIPTION:Supersedes logged NYE 4 PM-midnight.\n\nTime: 12–8 PM\nDetail
  s: https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
 URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak08
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-4e3be546b4-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261222T160000
 DTEND;TZID=America/New_York:20261222T210000
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T235959Z
@@ -1257,7 +1435,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-0d42ba422d-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T235959Z
@@ -1271,7 +1449,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-684fe3cf71-0-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Play Out Loud: 2027 Family Membership $225/year\, $25 off through D
@@ -1288,7 +1466,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-e77f76f988-0-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Schoolhouse Earth: 80% OFF all clearance
@@ -1302,7 +1480,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-e77f76f988-1-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Schoolhouse Earth: 80% OFF all clearance
@@ -1316,7 +1494,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-e77f76f988-2-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Schoolhouse Earth: 80% OFF all clearance
@@ -1330,7 +1508,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-e77f76f988-3-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Schoolhouse Earth: 80% OFF all clearance
@@ -1344,7 +1522,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-436ef0f060-0-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Screech Owl Brewing: Jameson's famous Smoked Ribs with Fried Potato
@@ -1358,7 +1536,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-436ef0f060-1-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Screech Owl Brewing: Zuppa Toscana soup
@@ -1371,7 +1549,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-b9a990e788-0-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Screech Owl Brewing: Order-ahead baking: Grandmother's Desserts\, S
@@ -1386,7 +1564,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-b9a990e788-1-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Screech Owl Brewing: Christmas Eve catering pickup / beer to go unt
@@ -1402,7 +1580,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-a2caf11660-0-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261223T100000
 DTEND;TZID=America/New_York:20261223T160000
 SUMMARY:Secondhand Citizen: Holiday sale: $20 coats\, $10 sportscoats and b
@@ -1417,7 +1595,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-a2caf11660-1-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T100000
 DTEND;TZID=America/New_York:20261224T160000
 SUMMARY:Secondhand Citizen: Holiday sale: $20 coats\, $10 sportscoats and b
@@ -1432,7 +1610,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-a2caf11660-2-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T160000
 SUMMARY:Secondhand Citizen: Holiday sale: $20 coats\, $10 sportscoats and b
@@ -1446,7 +1624,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-37bd5a2cf5-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T235959Z
@@ -1461,7 +1639,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-37bd5a2cf5-1@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T235959Z
@@ -1478,7 +1656,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-5ad004a88c-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T083000
 DTEND;TZID=America/New_York:20261224T150000
 SUMMARY:Sprinkles & Sourdough: Open Christmas Eve 8:30 AM-3 PM\; plenty of 
@@ -1496,7 +1674,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-857553cb18-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T235959Z
@@ -1510,8 +1688,21 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-dwv01
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-d9f9e211ea-0-20261226@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:The Alley: Back open
+LOCATION:The Alley\, 499 Oakland Dr\, Oakland\, MD 21550
+DESCRIPTION:Back open Saturday\, December 26\; hours not stated in post\, n
+ one invented.\n\nDetails: https://deepcreeklake-tourism.netlify.app/activi
+ ties.html#act-ind01
+URL:https://deepcreeklake-tourism.netlify.app/activities.html#act-ind01
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-7b25116a5c-0-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261221T160000
 DTEND;TZID=America/New_York:20261221T180000
 SUMMARY:The Black Bear Tavern & Restaurant: Wings & Yuengs — $5 half doze
@@ -1525,7 +1716,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7b25116a5c-1-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261223T160000
 DTEND;TZID=America/New_York:20261223T180000
 SUMMARY:The Black Bear Tavern & Restaurant: $1 Tacos & $5 Margaritas
@@ -1538,7 +1729,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7b25116a5c-2-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T170000
 DTEND;TZID=America/New_York:20261224T210000
 SUMMARY:The Black Bear Tavern & Restaurant: Christmas Eve — $8 Build-Your
@@ -1554,7 +1745,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7b25116a5c-3-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T180000
 DTEND;TZID=America/New_York:20261226T210000
 SUMMARY:The Black Bear Tavern & Restaurant: Denise Krystal-Baldwin 6-9 PM +
@@ -1569,7 +1760,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-7b25116a5c-4-20261227@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:The Black Bear Tavern & Restaurant: Game Day food & drinks
@@ -1581,7 +1772,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-2bd7afa931-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:The Casselman Bakery & Cafe: Turkey cranberry wrap\, macaroni salad
@@ -1594,7 +1785,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-cf8d1fc8db-0-20261221@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:The Casselman Inn and Restaurant: Apple Butter BBQ Mac-n-Cheese Bow
@@ -1607,7 +1798,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-cf8d1fc8db-1-20261222@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:The Casselman Inn and Restaurant: Honey Mustard Chicken Wrap — $9
@@ -1620,7 +1811,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-cf8d1fc8db-2-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:The Casselman Inn and Restaurant: AYCE hot soup and salad bar — $
@@ -1634,7 +1825,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-cf8d1fc8db-3-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:The Casselman Inn and Restaurant: Brown Sugar Glazed Ham — $13.99
@@ -1647,7 +1838,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-f74909a505-0-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T210000
 SUMMARY:The Green Room Lounge: Open 5-9 PM
@@ -1660,7 +1851,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-f74909a505-1-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T220000
 SUMMARY:The Green Room Lounge: Open 4-10 PM\, Team Trivia
@@ -1672,7 +1863,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-f74909a505-2-20261227@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T200000
 SUMMARY:The Green Room Lounge: Open 4-8 PM
@@ -1684,7 +1875,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-f74909a505-3-20261231@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261231T160000
 DTEND;TZID=America/New_York:20270101T120000
 SUMMARY:The Green Room Lounge: Open from 4 PM\; close shown as 12 PM (flagg
@@ -1699,7 +1890,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-3437ce9c45-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T235959Z
@@ -1712,8 +1903,23 @@ URL:https://deepcreeklake-tourism.netlify.app/activities.html#act-mch03
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-ff6f0aeb69-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:The Highland Thrift Shop: Christmas items fill-a-bag $1.50\; large 
+ Christmas items 75% off\; Christmas clothing 5 cents\; closing at 2 PM
+LOCATION:The Highland Thrift Shop\, 116 Main St\, Grantsville\, MD 21536
+DESCRIPTION:Closing at 2 PM today\; opening time not stated. Prices lowered
+  from Dec 23 post: fill-a-bag was $2.50\, Christmas clothing was 10 cents.
+  Christmas Day hours not stated.\n\nDetails: https://deepcreeklake-tourism
+ .netlify.app/services.html#svc-grn08
+URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-grn08
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-e4d5353ed9-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T235959Z
@@ -1731,7 +1937,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-9fbc561ea9-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270324T235959Z
@@ -1747,7 +1953,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-31e7cf9cbf-0-20261224@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261224T110000
 DTEND;TZID=America/New_York:20261224T160000
 SUMMARY:The Mountain Grape Tavern: Open 11 AM-4 PM — Christmas Eve
@@ -1759,7 +1965,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-31e7cf9cbf-1-20261225@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:The Mountain Grape Tavern: Christmas Day CLOSED
@@ -1771,7 +1977,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-173ecdd9b0-0-20270112@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:The Rolling Pin Bakery: Reopens 7:00 AM
@@ -1783,7 +1989,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-829291eb36-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270324T235959Z
@@ -1799,7 +2005,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-829291eb36-1@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270324T235959Z
@@ -1813,7 +2019,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-6094ac438c-0-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261223T160000
 DTEND;TZID=America/New_York:20261223T190000
 SUMMARY:The Rowdy Rooster Bar & Grille: Happy Hour 4–7 PM
@@ -1825,7 +2031,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-6094ac438c-1-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T110000
 DTEND;TZID=America/New_York:20261226T140000
 SUMMARY:The Rowdy Rooster Bar & Grille: Happy Hour 11 AM–2 PM
@@ -1836,8 +2042,65 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-c9823a9d34-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261224T110000
+DTEND;TZID=America/New_York:20261224T200000
+SUMMARY:The Rowdy Rooster Bar & Grille: Open 11 AM-8 PM — Christmas Eve
+LOCATION:The Rowdy Rooster Bar & Grille\, 17869 Garrett Hwy\, Oakland
+DESCRIPTION:Christmas Eve open 11 AM-8 PM.\n\nTime: 11 AM–8 PM\nDetails: 
+ https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-c9823a9d34-1-20261225@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261225T170000
+DTEND;TZID=America/New_York:20261225T220000
+SUMMARY:The Rowdy Rooster Bar & Grille: Open 5-10 PM — Christmas Day\, li
+ mited menu until 9 PM
+LOCATION:The Rowdy Rooster Bar & Grille\, 17869 Garrett Hwy\, Oakland
+DESCRIPTION:Christmas Day open 5-10 PM\, limited menu until 9 PM.\n\nTime: 
+ 5–10 PM\nDetails: https://deepcreeklake-tourism.netlify.app/restaurants.
+ html#din-oak10
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-05e11ac8bb-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261224T110000
+DTEND;TZID=America/New_York:20261224T200000
+SUMMARY:The Rowdy Rooster Bar & Grille: Christmas Eve Chicken Parm $12.99 +
+  Happy Hour all day\, kitchen closes 7 PM
+LOCATION:The Rowdy Rooster Bar & Grille\, 17869 Garrett Hwy\, Oakland
+DESCRIPTION:Christmas Eve open 11 AM-8 PM\, kitchen closes 7 PM. All-day sp
+ ecial: Chicken Parm with fries or over pasta / Chicken Parm Sub $12.99. Ha
+ ppy Hour all day.\n\nTime: 11 AM–8 PM\nDetails: https://deepcreeklake-to
+ urism.netlify.app/restaurants.html#din-oak10
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-90c72b44f9-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;TZID=America/New_York:20261224T090000
+DTEND;TZID=America/New_York:20261224T200000
+SUMMARY:The Rowdy Rooster Bar & Grille: Booze Barn Eve 9 AM-8 PM\, 10% off 
+ select wines
+LOCATION:The Rowdy Rooster Bar & Grille\, 17869 Garrett Hwy\, Oakland
+DESCRIPTION:Rooster's Booze Barn (take-home shop) Christmas Eve hours 9 AM-
+ 8 PM. Christmas Eve special: 10% off select wines\; specialty brews on sal
+ e\; egg nog available. Christmas Day hours not stated\, none invented.\n\n
+ Time: 9 AM–8 PM\nDetails: https://deepcreeklake-tourism.netlify.app/rest
+ aurants.html#din-oak10
+URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-oak10
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-1ff7b863cc-0-20261222@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Tomanetti's Pizzeria and Italian Eatery: Baked Ziti
@@ -1849,7 +2112,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-1ff7b863cc-1-20261223@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Tomanetti's Pizzeria and Italian Eatery: Lasagna
@@ -1861,7 +2124,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-1ff7b863cc-2-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Tomanetti's Pizzeria and Italian Eatery: Lasagna
@@ -1873,7 +2136,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-c3f2232e1b-0-20261226@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261226T070000
 DTEND;TZID=America/New_York:20261226T180000
 SUMMARY:Traders Coffee House: Open 7 AM-6 PM Dec 26-Jan 2
@@ -1886,7 +2149,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-b949395ebc-0-20261217@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Trout's House Seafood: Christmas Cash: spend $100 earn $10\, $200 e
@@ -1900,7 +2163,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-bd737a4e7b-0-20261222@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T170000
 SUMMARY:Trout's House Seafood: Holiday orders open Tue-Thu Dec 22-24 — cr
@@ -1918,7 +2181,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-bd737a4e7b-1-20261222@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T170000
 SUMMARY:Trout's House Seafood: Holiday orders open Tue-Thu Dec 22-24 — cr
@@ -1936,7 +2199,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-bd737a4e7b-2-20261222@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T170000
 SUMMARY:Trout's House Seafood: Holiday orders open Tue-Thu Dec 22-24 — cr
@@ -1954,7 +2217,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-bd737a4e7b-4@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA;UNTIL=20270324T235959Z
@@ -1968,8 +2231,36 @@ URL:https://deepcreeklake-tourism.netlify.app/restaurants.html#din-mchtrou
 CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
+UID:spc-a2d8ce24e2-0-20261224@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Walmart Pharmacy — Oakland: Pharmacy closes 5:00 PM Christmas Eve
+LOCATION:Walmart Pharmacy — Oakland\, 13164 Garrett Hwy
+DESCRIPTION:Walmart Oakland pharmacy counter closes at 5:00 PM Thu Dec 24 C
+ hristmas Eve per venue post Dec 24\, 9:58 AM ET. Opening time not stated. 
+ Store itself closes 6:00 PM Eve per Walmart company holiday page\, already
+  sent in holiday-hours JSON Dec 24.\n\nDetails: https://deepcreeklake-tour
+ ism.netlify.app/services.html#svc-oak17
+URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-oak17
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
+UID:spc-a2d8ce24e2-1-20261225@deepcreeklake-tourism
+DTSTAMP:20261224T160704Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Walmart Pharmacy — Oakland: Pharmacy closed Christmas Day
+LOCATION:Walmart Pharmacy — Oakland\, 13164 Garrett Hwy
+DESCRIPTION:Walmart Oakland pharmacy closed Fri Dec 25 Christmas Day per ve
+ nue post Dec 24.\n\nDetails: https://deepcreeklake-tourism.netlify.app/ser
+ vices.html#svc-oak17
+URL:https://deepcreeklake-tourism.netlify.app/services.html#svc-oak17
+CATEGORIES:Specials
+END:VEVENT
+BEGIN:VEVENT
 UID:spc-a64471dd12-0@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 RRULE:FREQ=WEEKLY;BYDAY=TU;UNTIL=20270324T235959Z
@@ -1982,7 +2273,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-a64471dd12-1@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 RRULE:FREQ=WEEKLY;BYDAY=WE;UNTIL=20270324T235959Z
@@ -1995,7 +2286,7 @@ CATEGORIES:Specials
 END:VEVENT
 BEGIN:VEVENT
 UID:spc-a64471dd12-2@deepcreeklake-tourism
-DTSTAMP:20261224T144151Z
+DTSTAMP:20261224T160704Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270324T235959Z
