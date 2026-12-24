@@ -74,10 +74,8 @@
       "town": "Oakland",
       "date": "2026-12-24",
       "status": "open",
-      "open": "10:30 AM",
-      "close": "8:00 PM",
-      "hoursText": "Cheeseburger Thursday serving 10:30 AM-8 PM",
-      "note": "Christmas Eve cheeseburger serving hours only; market opening time and Christmas Day hours not stated in post",
+      "hoursText": "Open; cheeseburgers served 10:30 AM-8 PM",
+      "note": "Store opening and closing times for Christmas Eve were not posted",
       "why": "Christmas Eve",
       "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid0j2GAEK5iqJCwTVn2epiZ26vBTKSCxZvtJqG6UHW31nFfTzstQfEtue6GSZijrsa3l/",
       "verified": "2026-12-24"
@@ -458,7 +456,7 @@
       "verified": "2026-12-24"
     },
     {
-      "listingId": "svc-mch13",
+      "listingId": null,
       "venue": "Hook, Line & Lake INC.",
       "town": "McHenry",
       "date": "2026-12-24",
@@ -681,7 +679,7 @@
       "verified": "2026-12-23"
     },
     {
-      "listingId": "din-fri05",
+      "listingId": null,
       "venue": "Secondhand Citizen",
       "town": "Friendsville",
       "date": "2026-12-24",
@@ -878,10 +876,10 @@
       "town": "Oakland",
       "date": "2026-12-24",
       "status": "open",
-      "open": "9:00 AM",
+      "open": "11:00 AM",
       "close": "8:00 PM",
-      "hoursText": "Booze Barn take-home shop open 9 AM-8 PM",
-      "note": "Rooster's Booze Barn Christmas Eve 9 AM-8 PM, 10% off select wines, specialty brews on sale; restaurant 11 AM-8 PM kitchen til 7 separately logged",
+      "hoursText": "Open 11 AM-8 PM, kitchen closes 7 PM",
+      "note": "Rooster's Booze Barn take-home shop is open 9 AM-8 PM",
       "why": "Christmas Eve",
       "sourceUrl": "https://facebook.com/61574083756889/posts/pfbid08LPkmXiSZxJ7eMJCLdnLTqWDYADEZEGWNscx4wchRMU4kDswcGtuqvRRCTxuS4MCl/",
       "verified": "2026-12-24"
@@ -2086,7 +2084,7 @@
       "verified": "2026-12-23"
     },
     {
-      "listingId": "din-fri05",
+      "listingId": null,
       "venue": "Secondhand Citizen",
       "town": "Friendsville",
       "date": "2026-12-26",

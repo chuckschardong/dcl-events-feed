@@ -508,33 +508,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-24"
     },
     {
-      "id": "spc-afd407a573",
-      "listingId": "din-oak10",
-      "venue": "Busy Bee Flea Market",
-      "title": "Christmas Eve Open Until 2 PM — Last-Minute Shopping",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Open until 2 PM — Christmas Eve last-minute shopping",
-          "time": "10 AM–4 PM",
-          "price": null,
-          "notes": "Christmas Eve open until 2:00 PM for last-minute shopping; new arrivals in today per venue post Dec 24, 9:41 AM ET. Opening time for Christmas Eve not stated (regular Monday-Thursday hours listed 10 AM-4 PM). Christmas Day hours not stated, none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100076077285343/posts/pfbid02GzRx3yLErMABqXn8u2d5wYxoAJDAYUxzNyvgBRrWhsriogrjuroaJEJn7TJQoLHxl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-b6761e2278",
       "listingId": "din-oak14",
       "venue": "Caddyshack Bar & Grill",
@@ -2067,49 +2040,6 @@ window.HUB_SPECIALS = {
       "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://facebook.com/100063519254996/posts/pfbid02tzaMkm7krKbRboQURp851ShkvHKbvHRPRuhXpS7CxwxByxAcZHAGARMPWmQzsAxl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "spc-a2caf11660",
-      "listingId": "din-fri05",
-      "venue": "Secondhand Citizen",
-      "title": "Holiday Sale + Bonus Hours - Dec 23, 24 & 26",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-26",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Holiday sale: $20 coats, $10 sportscoats and blazers",
-          "time": "10 AM–4 PM",
-          "price": null,
-          "notes": "Bonus hours 10 AM-4 PM. Excludes furs and top shelf."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Holiday sale: $20 coats, $10 sportscoats and blazers (excludes furs and top shelf)",
-          "time": "10 AM–4 PM",
-          "price": null,
-          "notes": "Open 10 AM-4 PM Christmas Eve. Christmas Day hours not stated."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Holiday sale: $20 coats, $10 sportscoats and blazers (excludes furs and top shelf)",
-          "time": "10 AM–4 PM",
-          "price": null,
-          "notes": "Open 10 AM-4 PM."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61560515401162/posts/pfbid0S7zTJhJU7BHCuxAmdiVbmftTRKW3iVeLaUoh7eELQi8dunS96DmcrTf6kALKaYPYl/",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
