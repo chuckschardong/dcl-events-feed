@@ -21552,6 +21552,109 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak22"
+    },
+    {
+      "id": "evt-665",
+      "type": "dated",
+      "name": "Yarn Tales at George's Creek Library",
+      "description": "A yarn-related storytelling program at George's Creek Library in Lonaconing.",
+      "category": "Family & Kids",
+      "location": "George's Creek Library, Lonaconing, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "time": "5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "library",
+        "storytelling",
+        "crafts",
+        "Lonaconing"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-666",
+      "type": "dated",
+      "name": "Mike Whitehead Live at The Greene Turtle (Deep Creek)",
+      "description": "A live music performance by Mike Whitehead at The Greene Turtle at Deep Creek.",
+      "category": "Music",
+      "location": "The Greene Turtle, Deep Creek, McHenry, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "Deep Creek Lake",
+        "McHenry"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
+    },
+    {
+      "id": "evt-667",
+      "type": "dated",
+      "name": "Wednesday Word Play at George's Creek Library",
+      "description": "A word game program at George's Creek Library in Lonaconing.",
+      "category": "Family & Kids",
+      "location": "George's Creek Library, Lonaconing, MD",
+      "address": null,
+      "town": "Deep Creek Lake",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "time": "2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "library",
+        "games",
+        "Lonaconing"
+      ],
+      "seasons": [],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null
     }
   ]
 };
