@@ -66,6 +66,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": null,
+      "venue": "Blackwater Falls State Park Sled Run",
+      "town": "Davis",
+      "date": "2026-12-24",
+      "status": "closed",
+      "note": "WV State Parks: will not open Dec 23, targeted opening Dec 25 1 PM session; Dec 23-24 reservations contacted",
+      "why": "Christmas Eve - sled run opening postponed",
+      "sourceUrl": "https://wvstateparks.com/deal/announcement-sled-run-opening-update/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
       "town": "Oakland",
@@ -82,8 +93,11 @@ window.HUB_HOLIDAY = {
       "status": "open",
       "open": "11:00 AM",
       "close": "4:00 PM",
+      "hoursText": "Regular hours all other days",
+      "note": "Venue post Dec 23, 8:54 PM ET; Accident brewpub, not Oakland Social House",
       "why": "Christmas Eve",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid0E17daKpy8582LjZJe5uXKAyqAMj1PCoRAgmjn5t6aiEak2NFcNnLpCown3qtWNqil/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak14",
@@ -100,14 +114,38 @@ window.HUB_HOLIDAY = {
     },
     {
       "listingId": "act-dwv01",
-      "venue": "Canaan Valley Resort",
+      "venue": "Canaan Valley Resort Ski Area",
       "town": "Davis",
       "date": "2026-12-24",
+      "status": "closed",
+      "note": "Resort dining/buffets separate; ski area reopens Dec 26",
+      "why": "Christmas Eve - ski area closed Dec 21-25",
+      "sourceUrl": "https://www.canaanresort.com/winter-activities/mountain-rules-and-stats",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "town": "McHenry",
+      "date": "2026-12-24",
       "status": "open",
-      "hoursText": "buffet 5–9 PM",
-      "note": "Christmas Eve Buffet: adults $42, kids 6–12 $18, 5 and under free with an adult; reservations",
+      "open": "8:00 AM",
+      "close": "12:00 PM",
+      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
+      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
       "why": "Christmas Eve",
-      "phone": "304-866-2205",
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "att-fri02",
+      "venue": "Deep Creek Pottery",
+      "town": "Friendsville",
+      "date": "2026-12-24",
+      "status": "closed",
+      "note": "Holiday shop hours Dec 21-27 per venue flyer",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://www.facebook.com/deepcreekpottery/posts/pfbid0316au9rWwreWPL27uMrKqRkzPZMrW9mB8RwjK2hVKZfCbHmQzuoV4GvAapUdhnrRVl",
       "verified": "2026-12-23"
     },
     {
@@ -176,6 +214,28 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "act-oak02",
+      "venue": "Garrett 8 Cinemas",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "hoursText": "Open Christmas Eve; holiday showtimes posted by venue",
+      "note": "Venue post Dec 23: open Christmas Eve and Christmas; exact Eve showtimes in flyer",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://www.facebook.com/garrett8cinemas/posts/pfbid0oTfndXiKKZiigohJisF89NWhktLUjtDLb8nw68QtGFH8UoVcWZDJKg9SjieKmC9Ll",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-mch06",
+      "venue": "GC CARC",
+      "town": "McHenry",
+      "date": "2026-12-24",
+      "status": "closed",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063551891769/posts/pfbid0G7kwuA2yXD8EqKATUMa7rnyQSNHH92C5m7vYRUFG3C9ZekQXH8KNgGGbrEfNmkBjl/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-fri01",
       "venue": "Harvest House",
       "town": "Friendsville",
@@ -219,6 +279,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-oak07",
+      "venue": "JG's Pub",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "closed",
+      "note": "Venue post Dec 23",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100083165898778/posts/pfbid0HbVHQFW4Hq2N6CJi6Mzc6gp9ocaZGY3Uznbdrs4ZJkhS3mFf7A9cYm9FzEzZtoUAl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": null,
       "venue": "La Tavola at Alpine Lake",
       "town": "Terra Alta",
@@ -251,6 +322,20 @@ window.HUB_HOLIDAY = {
       "why": "Christmas Eve",
       "sourceUrl": "https://facebook.com/100065365965334/posts/pfbid02mgFFeP5airWKc6EcX1Rc8MdEgPAgACL3FqXXMSLqHQ2H2aJvqQWtKptnDE3agnmwl/",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "Maple & Vine Market",
+      "town": "Grantsville",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "4:00 PM",
+      "hoursText": "Open for last-minute gifts",
+      "note": "Named in Mountain Grape Tavern post Dec 23; Christmas Day hours not stated",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/61574549902817/posts/pfbid0CAXVPkr2sWkyusmNSKrS1winULGAm87EEBGEtVpezBsCiSiMJBvaL9aKAaTN3cebl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-acc01",
@@ -346,6 +431,19 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": null,
+      "venue": "Shorthorns Tavern & Grill",
+      "town": "Terra Alta",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "6:00 PM",
+      "note": "Venue post Dec 23 in Garrett County What's Happening group",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/groups/GCHappenings/permalink/29536131975995465/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak30",
       "venue": "Sprinkles & Sourdough",
       "town": "Oakland",
@@ -436,8 +534,10 @@ window.HUB_HOLIDAY = {
       "status": "open",
       "open": "11:00 AM",
       "close": "4:00 PM",
+      "note": "Venue post Dec 23",
       "why": "Christmas Eve",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://facebook.com/61574549902817/posts/pfbid0CAXVPkr2sWkyusmNSKrS1winULGAm87EEBGEtVpezBsCiSiMJBvaL9aKAaTN3cebl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-fri02",
@@ -530,6 +630,19 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": null,
+      "venue": "Blackwater Falls State Park Sled Run",
+      "town": "Davis",
+      "date": "2026-12-25",
+      "status": "open",
+      "open": "1:00 PM",
+      "hoursText": "Targeted opening beginning 1:00 PM session, weather permitting; sessions 1-3, 4-6, 7-9 PM ",
+      "note": "Targeted, weather permitting - not guaranteed",
+      "why": "Christmas Day",
+      "sourceUrl": "https://wvstateparks.com/deal/announcement-sled-run-opening-update/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
       "town": "Oakland",
@@ -544,8 +657,10 @@ window.HUB_HOLIDAY = {
       "town": "Accident",
       "date": "2026-12-25",
       "status": "closed",
+      "note": "Venue post Dec 23, 8:54 PM ET; Accident brewpub, not Oakland Social House",
       "why": "Christmas Day",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid0E17daKpy8582LjZJe5uXKAyqAMj1PCoRAgmjn5t6aiEak2NFcNnLpCown3qtWNqil/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak14",
@@ -559,14 +674,38 @@ window.HUB_HOLIDAY = {
     },
     {
       "listingId": "act-dwv01",
-      "venue": "Canaan Valley Resort",
+      "venue": "Canaan Valley Resort Ski Area",
       "town": "Davis",
       "date": "2026-12-25",
+      "status": "closed",
+      "note": "Christmas Day buffet at resort still verified in FAQ; skiing closed",
+      "why": "Christmas Day - ski area closed Dec 21-25",
+      "sourceUrl": "https://www.canaanresort.com/winter-activities/mountain-rules-and-stats",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "town": "McHenry",
+      "date": "2026-12-25",
       "status": "open",
-      "hoursText": "seatings at 12, 2, 4 and 6 PM",
-      "note": "Christmas Day Buffet: adults $48, kids 6–12 $20, 5 and under free with an adult; reservations",
+      "open": "8:00 AM",
+      "close": "11:00 AM",
+      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
+      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
       "why": "Christmas Day",
-      "phone": "304-866-2205",
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "att-fri02",
+      "venue": "Deep Creek Pottery",
+      "town": "Friendsville",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Holiday shop hours Dec 21-27 per venue flyer",
+      "why": "Christmas Day",
+      "sourceUrl": "https://www.facebook.com/deepcreekpottery/posts/pfbid0316au9rWwreWPL27uMrKqRkzPZMrW9mB8RwjK2hVKZfCbHmQzuoV4GvAapUdhnrRVl",
       "verified": "2026-12-23"
     },
     {
@@ -625,6 +764,28 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "act-oak02",
+      "venue": "Garrett 8 Cinemas",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "open",
+      "hoursText": "Open Christmas Day; Dec 25-31 showtimes posted by venue",
+      "note": "Venue post Dec 23",
+      "why": "Christmas Day",
+      "sourceUrl": "https://www.facebook.com/garrett8cinemas/posts/pfbid0oTfndXiKKZiigohJisF89NWhktLUjtDLb8nw68QtGFH8UoVcWZDJKg9SjieKmC9Ll",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-mch06",
+      "venue": "GC CARC",
+      "town": "McHenry",
+      "date": "2026-12-25",
+      "status": "closed",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063551891769/posts/pfbid0G7kwuA2yXD8EqKATUMa7rnyQSNHH92C5m7vYRUFG3C9ZekQXH8KNgGGbrEfNmkBjl/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-fri01",
       "venue": "Harvest House",
       "town": "Friendsville",
@@ -659,6 +820,17 @@ window.HUB_HOLIDAY = {
       "status": "closed",
       "why": "Christmas Day",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-oak07",
+      "venue": "JG's Pub",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Venue post Dec 23",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100083165898778/posts/pfbid0HbVHQFW4Hq2N6CJi6Mzc6gp9ocaZGY3Uznbdrs4ZJkhS3mFf7A9cYm9FzEzZtoUAl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "svc-swall01",
@@ -743,6 +915,19 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": null,
+      "venue": "Shorthorns Tavern & Grill",
+      "town": "Terra Alta",
+      "date": "2026-12-25",
+      "status": "open",
+      "open": "6:00 PM",
+      "hoursText": "6 PM til ?? — Karaoke Night",
+      "note": "Closing time not stated; do not guess",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/groups/GCHappenings/permalink/29536131975995465/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak30",
       "venue": "Sprinkles & Sourdough",
       "town": "Oakland",
@@ -804,8 +989,10 @@ window.HUB_HOLIDAY = {
       "town": "Grantsville",
       "date": "2026-12-25",
       "status": "closed",
+      "note": "Venue post Dec 23",
       "why": "Christmas Day",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://facebook.com/61574549902817/posts/pfbid0CAXVPkr2sWkyusmNSKrS1winULGAm87EEBGEtVpezBsCiSiMJBvaL9aKAaTN3cebl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-fri02",
@@ -869,6 +1056,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
+      "listingId": null,
+      "venue": "Blackwater Falls State Park Sled Run",
+      "town": "Davis",
+      "date": "2026-12-26",
+      "status": "open",
+      "hoursText": "Sessions 10 AM-noon, 1-3, 4-6, 7-9 PM Sat, weather permitting",
+      "note": "Thu-Sun through Mar 7 2027",
+      "why": "Holiday week",
+      "sourceUrl": "https://wvstateparks.com/parks/blackwater-falls-state-park/activities/sled-run/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
       "town": "Oakland",
@@ -883,6 +1082,34 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
+      "listingId": "act-dwv01",
+      "venue": "Canaan Valley Resort Ski Area",
+      "town": "Davis",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "8:30 AM",
+      "close": "4:00 PM",
+      "hoursText": "Reopens Sat Dec 26; Sat-Sun 8:30 AM-4 PM",
+      "note": "Official reopening",
+      "why": "Holiday week",
+      "sourceUrl": "https://www.canaanresort.com/winter-activities/mountain-rules-and-stats",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "town": "McHenry",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "12:00 PM",
+      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
+      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
+      "why": "Holiday hours Dec 24-Jan 3",
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "act-018",
       "venue": "Deep Creek Funzone",
       "town": "McHenry",
@@ -895,6 +1122,19 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-0059",
       "sourceUrl": "https://www.facebook.com/deepcreekfunzone1",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "att-fri02",
+      "venue": "Deep Creek Pottery",
+      "town": "Friendsville",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "5:00 PM",
+      "note": "Holiday shop hours Dec 21-27 per venue flyer",
+      "why": "Holiday shop hours",
+      "sourceUrl": "https://www.facebook.com/deepcreekpottery/posts/pfbid0316au9rWwreWPL27uMrKqRkzPZMrW9mB8RwjK2hVKZfCbHmQzuoV4GvAapUdhnrRVl",
+      "verified": "2026-12-23"
     },
     {
       "listingId": "din-oak04",
@@ -938,6 +1178,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-22"
     },
     {
+      "listingId": "din-oak07",
+      "venue": "JG's Pub",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "4:00 PM",
+      "note": "Open 4 PM; barbecued baby back ribs, mac and cheese, coleslaw and a biscuit; close not stated",
+      "why": "Day after Christmas",
+      "sourceUrl": "https://facebook.com/100083165898778/posts/pfbid0HbVHQFW4Hq2N6CJi6Mzc6gp9ocaZGY3Uznbdrs4ZJkhS3mFf7A9cYm9FzEzZtoUAl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "svc-swall01",
       "venue": "Lake&Lure Country Store",
       "town": "Swanton",
@@ -948,6 +1200,18 @@ window.HUB_HOLIDAY = {
       "note": "No food service",
       "why": "Christmas holiday hours",
       "sourceUrl": "https://facebook.com/61576993836735/posts/pfbid02aSvAbfqhvoFS1JenT1rWPPshj232MVFxDkGhDK7aCWYPaeCQrc8qKfRJ1pzsNKRJl/",
+      "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "town": "Thomas",
+      "date": "2026-12-26",
+      "status": "open",
+      "hoursText": "Regular hours (times not stated)",
+      "note": "Regular hours Dec 26-Jan 2 per venue post",
+      "why": "Christmas/New Year hours",
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02Evr1t3u2HcXqJtx6yB2dUoK8QAbQ5f5voj5uZ2Sni7DJCfo7Sqmr6s6Yc9WSuyxXl/",
       "verified": "2026-12-23"
     },
     {
@@ -1024,6 +1288,19 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": null,
+      "venue": "Trailhead Brewing Company",
+      "town": "Confluence",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "12:00 PM",
+      "close": "10:00 PM",
+      "note": "Confluence Tap Room",
+      "why": "Christmas weekend",
+      "sourceUrl": "https://facebook.com/100078883956279/posts/pfbid0ouSeyMq8R7mzLphDMeAjLAEyGuaon95cX4GtQH3PV2Nhss4Dw6XBikKXc3vRCtuSl/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
       "town": "McHenry",
@@ -1052,6 +1329,20 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "town": "McHenry",
+      "date": "2026-12-27",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "12:00 PM",
+      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
+      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
+      "why": "Holiday hours Dec 24-Jan 3",
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "act-018",
       "venue": "Deep Creek Funzone",
       "town": "McHenry",
@@ -1064,6 +1355,19 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-0059",
       "sourceUrl": "https://www.facebook.com/deepcreekfunzone1",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "att-fri02",
+      "venue": "Deep Creek Pottery",
+      "town": "Friendsville",
+      "date": "2026-12-27",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "5:00 PM",
+      "note": "Holiday shop hours Dec 21-27 per venue flyer",
+      "why": "Holiday shop hours",
+      "sourceUrl": "https://www.facebook.com/deepcreekpottery/posts/pfbid0316au9rWwreWPL27uMrKqRkzPZMrW9mB8RwjK2hVKZfCbHmQzuoV4GvAapUdhnrRVl",
+      "verified": "2026-12-23"
     },
     {
       "listingId": "din-oak04",
@@ -1121,6 +1425,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": null,
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "town": "Thomas",
+      "date": "2026-12-27",
+      "status": "open",
+      "hoursText": "Regular hours (times not stated)",
+      "note": "Regular hours Dec 26-Jan 2 per venue post",
+      "why": "Christmas/New Year hours",
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02Evr1t3u2HcXqJtx6yB2dUoK8QAbQ5f5voj5uZ2Sni7DJCfo7Sqmr6s6Yc9WSuyxXl/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-oak08",
       "venue": "Pawn Run Bar + Kitchen",
       "town": "Oakland",
@@ -1170,6 +1486,19 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": null,
+      "venue": "Trailhead Brewing Company",
+      "town": "Confluence",
+      "date": "2026-12-27",
+      "status": "open",
+      "open": "12:00 PM",
+      "close": "7:00 PM",
+      "note": "Confluence Tap Room",
+      "why": "Christmas weekend",
+      "sourceUrl": "https://facebook.com/100078883956279/posts/pfbid0ouSeyMq8R7mzLphDMeAjLAEyGuaon95cX4GtQH3PV2Nhss4Dw6XBikKXc3vRCtuSl/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
       "town": "McHenry",
@@ -1196,6 +1525,20 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-1007",
       "sourceUrl": "https://www.facebook.com/brendaspizzeria/posts/pfbid0td1k2aANJSbEnnRtVqPCWrWiZxoWvNNDxnTAQkk6HrQLsTc7HjSL38DtVd83bUEdl",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "town": "McHenry",
+      "date": "2026-12-28",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "12:00 PM",
+      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
+      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
+      "why": "Holiday hours Dec 24-Jan 3",
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "act-018",
@@ -1238,6 +1581,18 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-6408",
       "sourceUrl": "https://www.facebook.com/firewaterkitchen/posts/pfbid02Duep6VusbHhgka9WDzAUdbxDFocuVDVV3wzEfFyKSujHUehi6gt5gKn94mRKwM64l",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": null,
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "town": "Thomas",
+      "date": "2026-12-28",
+      "status": "open",
+      "hoursText": "Regular hours (times not stated)",
+      "note": "Regular hours Dec 26-Jan 2 per venue post",
+      "why": "Christmas/New Year hours",
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02Evr1t3u2HcXqJtx6yB2dUoK8QAbQ5f5voj5uZ2Sni7DJCfo7Sqmr6s6Yc9WSuyxXl/",
+      "verified": "2026-12-23"
     },
     {
       "listingId": "din-oak08",
@@ -1296,6 +1651,20 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "town": "McHenry",
+      "date": "2026-12-29",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "12:00 PM",
+      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
+      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
+      "why": "Holiday hours Dec 24-Jan 3",
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "act-018",
       "venue": "Deep Creek Funzone",
       "town": "McHenry",
@@ -1336,6 +1705,18 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-6408",
       "sourceUrl": "https://www.facebook.com/firewaterkitchen/posts/pfbid02Duep6VusbHhgka9WDzAUdbxDFocuVDVV3wzEfFyKSujHUehi6gt5gKn94mRKwM64l",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": null,
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "town": "Thomas",
+      "date": "2026-12-29",
+      "status": "open",
+      "hoursText": "Regular hours (times not stated)",
+      "note": "Regular hours Dec 26-Jan 2 per venue post",
+      "why": "Christmas/New Year hours",
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02Evr1t3u2HcXqJtx6yB2dUoK8QAbQ5f5voj5uZ2Sni7DJCfo7Sqmr6s6Yc9WSuyxXl/",
+      "verified": "2026-12-23"
     },
     {
       "listingId": "din-oak08",
@@ -1394,6 +1775,20 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "town": "McHenry",
+      "date": "2026-12-30",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "12:00 PM",
+      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
+      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
+      "why": "Holiday hours Dec 24-Jan 3",
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "act-018",
       "venue": "Deep Creek Funzone",
       "town": "McHenry",
@@ -1434,6 +1829,19 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-6408",
       "sourceUrl": "https://www.facebook.com/firewaterkitchen/posts/pfbid02Duep6VusbHhgka9WDzAUdbxDFocuVDVV3wzEfFyKSujHUehi6gt5gKn94mRKwM64l",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": null,
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "town": "Thomas",
+      "date": "2026-12-30",
+      "status": "open",
+      "open": "5:00 PM",
+      "close": "9:00 PM",
+      "note": "Normally closed Wednesdays; open Dec 30 5-9 PM",
+      "why": "Christmas/New Year hours",
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02Evr1t3u2HcXqJtx6yB2dUoK8QAbQ5f5voj5uZ2Sni7DJCfo7Sqmr6s6Yc9WSuyxXl/",
+      "verified": "2026-12-23"
     },
     {
       "listingId": "din-oak08",
@@ -1516,6 +1924,20 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-1007",
       "sourceUrl": "https://www.facebook.com/brendaspizzeria/posts/pfbid0td1k2aANJSbEnnRtVqPCWrWiZxoWvNNDxnTAQkk6HrQLsTc7HjSL38DtVd83bUEdl",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "town": "McHenry",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "12:00 PM",
+      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
+      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "act-018",
@@ -1633,6 +2055,18 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-3360",
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02qvx76W7APjNqkYCfeUzi9Mk5tfQcNsZKQd5pru4464QqnQM2QXzFEiNHNKQuASXUl&id=100085044258139",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": null,
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "town": "Thomas",
+      "date": "2026-12-31",
+      "status": "open",
+      "hoursText": "Regular hours (times not stated)",
+      "note": "Regular hours Dec 26-Jan 2 per venue post",
+      "why": "Christmas/New Year hours",
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02Evr1t3u2HcXqJtx6yB2dUoK8QAbQ5f5voj5uZ2Sni7DJCfo7Sqmr6s6Yc9WSuyxXl/",
+      "verified": "2026-12-23"
     },
     {
       "listingId": "din-oak08",
@@ -1768,6 +2202,20 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "town": "McHenry",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "12:00 PM",
+      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
+      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "act-018",
       "venue": "Deep Creek Funzone",
       "town": "McHenry",
@@ -1879,6 +2327,18 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-3360",
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02qvx76W7APjNqkYCfeUzi9Mk5tfQcNsZKQd5pru4464QqnQM2QXzFEiNHNKQuASXUl&id=100085044258139",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": null,
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "town": "Thomas",
+      "date": "2027-01-01",
+      "status": "open",
+      "hoursText": "Regular hours (times not stated)",
+      "note": "Regular hours Dec 26-Jan 2 per venue post",
+      "why": "Christmas/New Year hours",
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02Evr1t3u2HcXqJtx6yB2dUoK8QAbQ5f5voj5uZ2Sni7DJCfo7Sqmr6s6Yc9WSuyxXl/",
+      "verified": "2026-12-23"
     },
     {
       "listingId": "din-oak08",
@@ -2004,6 +2464,20 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "town": "McHenry",
+      "date": "2027-01-02",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "12:00 PM",
+      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
+      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
+      "why": "Holiday hours Dec 24-Jan 3",
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "act-018",
       "venue": "Deep Creek Funzone",
       "town": "McHenry",
@@ -2046,6 +2520,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-22"
     },
     {
+      "listingId": null,
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "town": "Thomas",
+      "date": "2027-01-02",
+      "status": "open",
+      "hoursText": "Regular hours (times not stated)",
+      "note": "Regular hours Dec 26-Jan 2 per venue post",
+      "why": "Christmas/New Year hours",
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02Evr1t3u2HcXqJtx6yB2dUoK8QAbQ5f5voj5uZ2Sni7DJCfo7Sqmr6s6Yc9WSuyxXl/",
+      "verified": "2026-12-23"
+    },
+    {
       "listingId": "din-fri02",
       "venue": "The Root Cafe",
       "town": "Friendsville",
@@ -2072,6 +2558,20 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-9246",
       "sourceUrl": "https://facebook.com/100050330210453/posts/pfbid0DtftZ8fAWUDMebh4JCY4e5SWo1fLdwdRMwCdLivuPn6z33Drd7Zvcw24huDauozcl/",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "town": "McHenry",
+      "date": "2027-01-03",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "12:00 PM",
+      "hoursText": "Staffed hours; 24-hour access available with multi-day pass purchases",
+      "note": "Venue post Dec 23; staffed hours, post does not specify McHenry vs Oakland location",
+      "why": "Holiday hours Dec 24-Jan 3",
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "act-018",

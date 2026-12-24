@@ -37,33 +37,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-22"
     },
     {
-      "id": "spc-8efd70f2e6",
-      "listingId": "din-oak206",
-      "venue": "206 Alder Bistro and Bar",
-      "title": "Christmas Eve Eve Beer Special — Dec 23",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-23",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "25% off first bottle or can of beer with an entree",
-          "time": "10 AM–3 PM",
-          "price": null,
-          "notes": "Open 10 AM-3 PM today, Wed Dec 23, 2026. Brunch available. No other prices stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100092632871585/posts/pfbid024msiypyMkWQiWT23imZELLrsSrrhkip9rFWjsH1WZAGjJMA1vtJrHWN5UcXGekLvl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
-    },
-    {
       "id": "spc-1f0d2fda7b",
       "listingId": "din-oak18",
       "venue": "3rd Street Diner",
@@ -131,33 +104,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-22"
     },
     {
-      "id": "spc-e90fa79894",
-      "listingId": "din-oak18",
-      "venue": "3rd Street Diner",
-      "title": "Homemade Meatloaf Dinner Special Dec 23",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-23",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Homemade Meatloaf dinner, 4:00-8:00 PM",
-          "time": "4:00–8:00 PM",
-          "price": null,
-          "notes": "Tonight's dinner special. No price stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid024c9yunoR8G1cfRJPLp2i1v5qKnQWBRkXSCuponVMyGHYipZ9PrXJTBrHxv3dP1Csl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
-    },
-    {
       "id": "spc-ab84920414",
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
@@ -183,33 +129,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "acesrun.com",
       "status": "active",
       "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "spc-c85070030a",
-      "listingId": "svc-004",
-      "venue": "Arrowhead Market",
-      "title": "Chicken Sandwich Wednesday — Dec 23",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-23",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Chicken sandwich with fresh cut fries — starting at $9.09",
-          "time": null,
-          "price": null,
-          "notes": "Chicken Sandwich Wednesday per venue post Dec 23, 2026, 10:00 AM ET. Serving hours and varieties not stated in this post; none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid02SK29VwdYSb1rgQfGfKeASR1CQefpvfjHr7PqiLd3p4dLTry8ndpTuVw2Xn985oi8l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
     },
     {
       "id": "spc-7db7fd07fe",
@@ -301,66 +220,39 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-953b9c8167",
+      "id": "spc-62ea734e3f",
       "listingId": "din-acc04",
       "venue": "Brewery and the Beast",
-      "title": "$.99 Wing Wednesday — Dec 23",
+      "title": "Holiday Hours Dec 24-25",
       "kind": "weekly",
       "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-23",
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-25",
       "items": [
         {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "$.99 wings",
-          "time": null,
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Open 11 AM-4 PM — Christmas Eve",
+          "time": "11 AM–4 PM",
           "price": null,
-          "notes": "Wing Wednesday per venue post Dec 23, 2026, 11:22 AM ET; pair with craft beers on tap made exclusively in Garrett County. Serving hours not stated. Accident brewpub, not Oakland Social House."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid0B6pdEn9AfbCRVDjGMyuNxtcBCfR6zsxkJ7URZV9GHnkF9DAMMGJS8DRSBkUNMTN6l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "spc-d1b6affbfc",
-      "listingId": "din-oak23",
-      "venue": "Brewery and the Beast Social House",
-      "title": "Today's Special Dec 23 — House Lasagna $18.50 + Beef Bulgogi",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-23",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "House Lasagna — $18.50",
-          "time": null,
-          "price": null,
-          "notes": "Today's special Wed Dec 23 per venue post in Garrett County What's Happening ~12:14 PM ET Dec 23, 2026 (noon light sweep). Beef Bulgogi also on the menu today; no Bulgogi price or time window stated. Oakland Social House, not Accident brewpub."
+          "notes": "Regular hours all other days."
         },
         {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Beef Bulgogi also on menu today",
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Christmas Day CLOSED",
           "time": null,
           "price": null,
-          "notes": "No price stated."
+          "notes": "Regular hours all other days."
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://www.facebook.com/groups/GCHappenings/posts/29531652196443443",
+      "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid0E17daKpy8582LjZJe5uXKAyqAMj1PCoRAgmjn5t6aiEak2NFcNnLpCown3qtWNqil/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-23"
+      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-b6761e2278",
@@ -404,6 +296,49 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "spc-aa31abfd65",
+      "listingId": "svc-mch13",
+      "venue": "Deep Creek Fitness",
+      "title": "Holiday Hours Dec 24-Jan 3",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2027-01-03",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Staffed hours 8 AM-12 PM (Dec 24-Jan 3) — Christmas Eve",
+          "time": "8 AM–12 PM",
+          "price": null,
+          "notes": "24-hour access available with multi-day pass purchases."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Staffed hours 8 AM-11 AM — Christmas Day",
+          "time": "8 AM–11 AM",
+          "price": null,
+          "notes": "24-hour access available with multi-day pass purchases."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Staffed hours 8 AM-12 PM through Jan 3",
+          "time": "8 AM–12 PM",
+          "price": null,
+          "notes": "24-hour access available with multi-day pass purchases."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-ff23966612",
@@ -458,6 +393,41 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-2c319cf981",
+      "listingId": "att-fri02",
+      "venue": "Deep Creek Pottery",
+      "title": "Holiday Shop Hours Dec 21-27",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open 10 AM-5 PM",
+          "time": "10 AM–5 PM",
+          "price": null,
+          "notes": "Holiday shop hours."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Open 10 AM-5 PM",
+          "time": "10 AM–5 PM",
+          "price": null,
+          "notes": "Holiday shop hours."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/deepcreekpottery/posts/pfbid0316au9rWwreWPL27uMrKqRkzPZMrW9mB8RwjK2hVKZfCbHmQzuoV4GvAapUdhnrRVl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-7df89afee3",
@@ -799,6 +769,41 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-23"
     },
     {
+      "id": "spc-6d2ec3f570",
+      "listingId": "svc-mch06",
+      "venue": "GC CARC",
+      "title": "Holiday Hours Dec 24-25",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-25",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve CLOSED",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Christmas Day CLOSED",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063551891769/posts/pfbid0G7kwuA2yXD8EqKATUMa7rnyQSNHH92C5m7vYRUFG3C9ZekQXH8KNgGGbrEfNmkBjl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
       "id": "spc-26d541f3c4",
       "listingId": "din-fri01",
       "venue": "Harvest House",
@@ -1003,31 +1008,47 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-22"
     },
     {
-      "id": "spc-5976550ae1",
-      "listingId": "act-012",
-      "venue": "High Mountain Sports",
-      "title": "CamelBak BOGO 50% Off Dec 23",
+      "id": "spc-52943124cf",
+      "listingId": "din-oak07",
+      "venue": "JG's Pub",
+      "title": "Holiday Hours Dec 24-26",
       "kind": "weekly",
       "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-23",
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-26",
       "items": [
         {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "CamelBak products: buy one, get one 50% off",
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve CLOSED",
           "time": null,
           "price": null,
-          "notes": "Today's Special per venue reel Dec 23, 2026, 9:20 AM ET. No end time, exclusions, address or phone stated."
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Christmas Day CLOSED",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open 4 PM — Barbecued Baby Back Ribs, Mac and Cheese, Coleslaw and a Biscuit",
+          "time": null,
+          "price": null,
+          "notes": "No price stated; closing time not stated."
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://www.facebook.com/reel/2500143930791413/",
+      "sourceUrl": "https://facebook.com/100083165898778/posts/pfbid0HbVHQFW4Hq2N6CJi6Mzc6gp9ocaZGY3Uznbdrs4ZJkhS3mFf7A9cYm9FzEzZtoUAl/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-23"
+      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-e869e7af0b",
@@ -1366,33 +1387,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-22"
     },
     {
-      "id": "spc-daf6ac0de7",
-      "listingId": "din-grn04",
-      "venue": "Penn Alps Restaurant & Craft Shop",
-      "title": "Daily special Dec 23",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-23",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Chicken cutlet, mashed potatoes & white gravy — $11.99",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063508933491/posts/pfbid0VV9eNs1j76cdGm7jH3okHtwC4bMNmXzhMeWVRkTwV7uGi45DrQBuCS5PnCHBEi7xl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
-    },
-    {
       "id": "spc-4e3be546b4",
       "listingId": "din-mch04",
       "venue": "Pine Lodge Steakhouse",
@@ -1673,33 +1667,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-02df9a414b",
-      "listingId": "din-oak30",
-      "venue": "Sprinkles & Sourdough",
-      "title": "Wednesday Board + Aprons 20% Off — Dec 23",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-23",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Aprons 20% off; fresh bread + cookies Dec 23",
-          "time": null,
-          "price": null,
-          "notes": "Opening 8:30 AM Dec 23 with fresh bread and cookies; last-minute gifts in shop. Board (partially legible in photo): double chocolate cranberry walnut $15, Maryland Girl $15, pepperoni mozzarella $15, pumpkin cinnamon $12; sweets include sea salt brown butter chocolate chip cookies and Santa's Cookie Crush (prices not legible, not stated)."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61576334886388/posts/pfbid02z3yW15ZL8N5TbJvohDXJf3uyrLt5wvzG98Uo1USEoHREE8wwFBCWZiMiMkoVVwqRl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
-    },
-    {
       "id": "spc-857553cb18",
       "listingId": "din-dwv01",
       "venue": "Stumptown Ales",
@@ -1789,41 +1756,6 @@ window.HUB_SPECIALS = {
       "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://facebook.com/100063543944324/posts/pfbid0dKF9D5vRavNKrQ5bYt4ogBYbCY4CUnmY3Q3Yy1t83ch12dY15r6zKX7CGNpFdyu8l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "spc-79e84c1dad",
-      "listingId": "din-oak15",
-      "venue": "The Casselman Bakery & Cafe",
-      "title": "Lunch Special — Wed Dec 23",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-23",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Loaded baked potato with choice of side salad or 1/2 soup, slice of pie, and drink",
-          "time": null,
-          "price": null,
-          "notes": "No price stated."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Soups: Maryland crab, chicken noodle, sausage and potato",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid02oVCQX9NztTeqeWrD5MrAsP45bwdnuEJW3DC3TRLdyHyNxJsF3YtbMUwycUmxfcHVl/",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
@@ -2039,6 +1971,41 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-31e7cf9cbf",
+      "listingId": "din-grn02",
+      "venue": "The Mountain Grape Tavern",
+      "title": "Holiday Hours Dec 24-25",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-25",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Open 11 AM-4 PM — Christmas Eve",
+          "time": "11 AM–4 PM",
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Christmas Day CLOSED",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61574549902817/posts/pfbid0CAXVPkr2sWkyusmNSKrS1winULGAm87EEBGEtVpezBsCiSiMJBvaL9aKAaTN3cebl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
       "id": "spc-18d4e4d484",
       "listingId": "din-oak10",
       "venue": "The Rowdy Rooster Bar & Grille",
@@ -2125,33 +2092,6 @@ window.HUB_SPECIALS = {
           "time": "11 AM–2 PM",
           "price": null,
           "notes": "No specific drinks or prices stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/profile.php?id=61574083756889",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "spc-8e0e1ab96e",
-      "listingId": "din-oak10",
-      "venue": "The Rowdy Rooster Bar & Grille",
-      "title": "Wednesday Happenings Dec 23 — Fish & Chips $11.99",
-      "kind": "happy-hour",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-23",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "All Day Fish & Chips — $11.99",
-          "time": "4–7 PM",
-          "price": null,
-          "notes": "Wednesday Happenings flyer per venue post ~10:02 AM ET Dec 23, 2026 (noon light sweep). Flyer also shows Breakfast Burritos (price not stated) and Christmas drink specials (no prices). Happy Hour 4-7 PM and Greg Riordan 5-8 PM already logged separately."
         }
       ],
       "priceList": null,
@@ -2441,49 +2381,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-efd10ceac1",
-      "listingId": "lod-spc02",
-      "venue": "Wisp Resort",
-      "title": "Holiday Movie Trivia Night Specials Dec 23 — Hearth & Hops",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-23",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "50% off wings",
-          "time": null,
-          "price": null,
-          "notes": "Holiday Movie Trivia night at Hearth & Hops, 6:00 PM. Winner takes home a $30 Hearth & Hops food gift card."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "$2.99 Yuengling beers and draft beers",
-          "time": null,
-          "price": null,
-          "notes": "Holiday Movie Trivia night at Hearth & Hops, 6:00 PM."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "$6.99 call-brand cocktails",
-          "time": null,
-          "price": null,
-          "notes": "Plus holiday-themed drinks (no price stated)."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/reel/2416668299079466/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
     }
   ],
   "closedDays": {
@@ -2494,6 +2391,16 @@ window.HUB_SPECIALS = {
       }
     ],
     "din-oak14": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "att-fri02": [
+      {
+        "date": "2026-12-24",
+        "why": "Christmas Eve"
+      },
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
