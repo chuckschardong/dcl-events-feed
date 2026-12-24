@@ -543,17 +543,6 @@
       "verified": "2026-12-23"
     },
     {
-      "listingId": "din-mch03",
-      "venue": "Mountain State Brewing Co.",
-      "town": "Deep Creek Lake",
-      "date": "2026-12-24",
-      "status": "open",
-      "open": "12:00 PM",
-      "close": "9:00 PM",
-      "why": "Christmas Eve",
-      "verified": "2026-12-23"
-    },
-    {
       "listingId": null,
       "venue": "Mountain State Brewing Co.",
       "town": "Thomas",
@@ -561,6 +550,20 @@
       "status": "closed",
       "why": "Christmas Eve",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-mch03",
+      "venue": "Mountain State Brewing Co. in Deep Creek Lake",
+      "town": "McHenry",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "12:00 PM",
+      "close": "9:00 PM",
+      "note": "Beer, cocktails, apps, salads, sandwiches and pizza; Christmas Day hours not stated in this post",
+      "why": "Christmas Eve",
+      "phone": "301-387-3360",
+      "sourceUrl": "https://facebook.com/100085044258139/posts/pfbid02uuw2uKa169iiAiqdkakC2jVqdUvG2JQ5CmAC1NtPxBRgZbNo2HJiGuwfvhQBDWTfl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-mul04",
@@ -853,6 +856,18 @@
       "note": "Venue post Dec 24, 11:04 AM ET: closing at noon Christmas Eve.",
       "why": "Christmas Eve",
       "sourceUrl": "https://facebook.com/100063628868534/posts/pfbid0BDV5tr6ip5ubuXF81Fc1B6R46LZDrFkePKK6t1CTVmU921HTWRutfybu8WsnoFVql/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "The Main Street Pub",
+      "town": "Frostburg",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "5:00 PM",
+      "note": "Open tonight from 5 PM; closing time and Christmas Day hours not stated in venue post",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/reel/2884698808590175/",
       "verified": "2026-12-24"
     },
     {
@@ -3165,6 +3180,18 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-fri04",
+      "venue": "Friendsville Public House",
+      "town": "Friendsville",
+      "date": "2026-12-31",
+      "status": "open",
+      "hoursText": "New Year's Eve Surf & Turf dinner special $40; serving hours not stated; no Wing Thursday",
+      "note": "Open for NYE dinner special; hours not stated in venue post",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://facebook.com/groups/33324373623/permalink/10165588144983624/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oakheid",
       "venue": "Heidi's Bakery & Cafe",
       "town": "Oakland",
@@ -3569,6 +3596,17 @@
       "why": "New Year's Day",
       "sourceUrl": "https://facebook.com/61550852919461/posts/pfbid0LjsMFUGaq2cqeyBcJs9tuiCRCRkX4b2bGZtL6utx7sCfTxokLVZR8zhNLdLUysmgl/",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-fri04",
+      "venue": "Friendsville Public House",
+      "town": "Friendsville",
+      "date": "2027-01-01",
+      "status": "closed",
+      "note": "Closed New Year's Day",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/groups/33324373623/permalink/10165588144983624/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oakheid",
