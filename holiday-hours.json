@@ -48,6 +48,18 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-oak18",
+      "venue": "3rd Street Diner",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "close": "2:00 PM",
+      "note": "Closing at 2 PM; opening time not stated, do not guess. Corrects FAQ hours-not-stated listing; roast beef special already logged.",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid0ZnUeC2MQFVgNjTTxStdoAz6isiAPi3C7gfdSrXCohW8hi5ytRQtXkScVDs1kJNs6l/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
       "town": "McHenry",
@@ -55,6 +67,32 @@
       "status": "closed",
       "why": "Christmas Eve",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-mch26",
+      "venue": "Black Hawk Coffee + Kitchen",
+      "town": "McHenry",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "2:00 PM",
+      "note": "Venue post Dec 24, 6:36 AM ET; Deep Creek Lake location, separate from Oakland; normal hours otherwise",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/61575974117388/posts/pfbid02ssmRGoJkkrJae2jL9oUBVfbJ7grm1Yuf61HkctouzX2x3F3PtQPpyvesRq3iUT4Hl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak213",
+      "venue": "Black Hawk Coffee Company",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "2:00 PM",
+      "note": "Venue post Dec 24, 6:35 AM ET; Oakland location; normal hours otherwise",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100092709127921/posts/pfbid0WGufmnFJ6L96q4XFrPSpZ7Xgtut2ShybbzFoEUFwdWChWkbApe1NYS6Sax911K5Vl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak215",
@@ -124,6 +162,18 @@
       "verified": "2026-12-24"
     },
     {
+      "listingId": "din-oak15",
+      "venue": "Casselman Bakery & Cafe",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "close": "3:00 PM",
+      "hoursText": "Open until 3:00 PM; opening time not stated",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid02K7jDoYnh9CMD9DsvudvoAEmiJEsmFqfRRcAmxvwYdcywpLaQY85NqeNqPBHFekkzl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "svc-mch13",
       "venue": "Deep Creek Fitness",
       "town": "McHenry",
@@ -147,6 +197,20 @@
       "why": "Christmas Eve",
       "sourceUrl": "https://www.facebook.com/deepcreekpottery/posts/pfbid0316au9rWwreWPL27uMrKqRkzPZMrW9mB8RwjK2hVKZfCbHmQzuoV4GvAapUdhnrRVl",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-oak03",
+      "venue": "Denny's",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "6:00 AM",
+      "close": "1:00 AM",
+      "hoursText": "6:00 AM-1:00 AM",
+      "note": "Denny's Oakland store page: restaurants open 365 days a year even on Christmas Day and New Year's Day; listed hours 6 AM-1 AM daily",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://locations.dennys.com/md/oakland/246460",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak04",
@@ -234,6 +298,18 @@
       "why": "Christmas Eve",
       "sourceUrl": "https://facebook.com/100063551891769/posts/pfbid0G7kwuA2yXD8EqKATUMa7rnyQSNHH92C5m7vYRUFG3C9ZekQXH8KNgGGbrEfNmkBjl/",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "Green Acres Flower Basket",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "2:00 PM",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063737582317/posts/pfbid02H5tfC74yGjhK4GwFgauSSttMMyqiPUJPvJaFLPccdRhpy6sCqXze9Wjtrmjs8Wk4l/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-fri01",
@@ -399,11 +475,37 @@
     },
     {
       "listingId": null,
+      "venue": "Pilot Travel Center",
+      "town": "Grantsville",
+      "date": "2026-12-24",
+      "status": "open",
+      "hoursText": "open 24 hours",
+      "note": "Pilot company statement: quick-serve restaurants open 24/7, around the clock seven days a week; hours_text wording corrected",
+      "why": "Christmas Eve",
+      "phone": "301-895-4543",
+      "sourceUrl": "https://newsroom.pilotcompany.com/ready-when-you-are-pilot-launches-247-restaurants-and-mobile-ordering/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
       "venue": "Rolling Racks BBQ",
       "date": "2026-12-24",
       "status": "closed",
       "why": "Christmas Eve",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "Rolling Racks BBQ",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "2:00 PM",
+      "note": "Chicken Pot Pie, Seafood Baked Potato, full BBQ menu; corrects earlier closed-Eve listing",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063701792404/posts/pfbid02S8RkoX4WELEFJQwLW7eBVvs96peHtgqqgESjx1zoKjQz9rcEJ7qrjUdijkAT8X1Cl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-mul01",
@@ -431,6 +533,18 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "svc-010",
+      "venue": "Sheetz",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "hoursText": "open 24 hours",
+      "note": "Sheetz company statement: all locations open 24/7, 365 days a year; hours_text wording corrected",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://sheetz.com/newsroom/article/sheetz-announces-expansion-of-midwest-footprint-with-indiana-entry",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": null,
       "venue": "Shorthorns Tavern & Grill",
       "town": "Terra Alta",
@@ -452,7 +566,22 @@
       "open": "8:30 AM",
       "close": "3:00 PM",
       "why": "Christmas Eve",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://facebook.com/61576334886388/posts/pfbid02WrKtsowGaXZ782oqjGY9sTCSebXNsPEcEpfTuJf3pb8b1piYcVTrCZKXqqPYDQLZl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "Taco Bell",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "open": "9:00 AM",
+      "close": "7:00 PM",
+      "note": "Taco Bell Oakland store page hours: Thu 9 AM-7 PM, no Friday hours listed",
+      "why": "Christmas Eve",
+      "phone": "301-334-5842",
+      "sourceUrl": "https://locations.tacobell.com/md/oakland/13010-garrett-highway.html",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-mul03",
@@ -501,9 +630,9 @@
       "status": "open",
       "open": "7:00 AM",
       "close": "4:00 PM",
-      "note": "Thursday special: brown sugar glazed ham, $13.99",
       "why": "Christmas Eve",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://facebook.com/100063505242517/posts/pfbid0hPuNcjiF3X6HJR7vSP4rsFPd5SHouQr58Wbuwd3XCU2aJ113ymPg6cm4xE9kjeynl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak16",
@@ -537,6 +666,17 @@
       "note": "Venue post Dec 23",
       "why": "Christmas Eve",
       "sourceUrl": "https://facebook.com/61574549902817/posts/pfbid0CAXVPkr2sWkyusmNSKrS1winULGAm87EEBGEtVpezBsCiSiMJBvaL9aKAaTN3cebl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2026-12-24",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
       "verified": "2026-12-24"
     },
     {
@@ -603,6 +743,19 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "svc-006",
+      "venue": "Walmart Supercenter",
+      "town": "Oakland",
+      "date": "2026-12-24",
+      "status": "open",
+      "close": "6:00 PM",
+      "hoursText": "Closes 6:00 PM",
+      "note": "Walmart company holiday 2026 page: U.S. stores close 6 p.m. Christmas Eve",
+      "why": "Christmas Eve",
+      "sourceUrl": "https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak206",
       "venue": "206 Alder Bistro & Bar",
       "town": "Oakland",
@@ -612,6 +765,17 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-oak18",
+      "venue": "3rd Street Diner",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Closed Christmas Day",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid0ZnUeC2MQFVgNjTTxStdoAz6isiAPi3C7gfdSrXCohW8hi5ytRQtXkScVDs1kJNs6l/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
       "town": "McHenry",
@@ -619,6 +783,28 @@
       "status": "closed",
       "why": "Christmas Day",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-mch26",
+      "venue": "Black Hawk Coffee + Kitchen",
+      "town": "McHenry",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:36 AM ET; Deep Creek Lake location, separate from Oakland; normal hours otherwise",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/61575974117388/posts/pfbid02ssmRGoJkkrJae2jL9oUBVfbJ7grm1Yuf61HkctouzX2x3F3PtQPpyvesRq3iUT4Hl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak213",
+      "venue": "Black Hawk Coffee Company",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:35 AM ET; Oakland location; normal hours otherwise",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100092709127921/posts/pfbid0WGufmnFJ6L96q4XFrPSpZ7Xgtut2ShybbzFoEUFwdWChWkbApe1NYS6Sax911K5Vl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak215",
@@ -684,6 +870,16 @@
       "verified": "2026-12-24"
     },
     {
+      "listingId": "din-oak15",
+      "venue": "Casselman Bakery & Cafe",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid02K7jDoYnh9CMD9DsvudvoAEmiJEsmFqfRRcAmxvwYdcywpLaQY85NqeNqPBHFekkzl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "svc-mch13",
       "venue": "Deep Creek Fitness",
       "town": "McHenry",
@@ -707,6 +903,20 @@
       "why": "Christmas Day",
       "sourceUrl": "https://www.facebook.com/deepcreekpottery/posts/pfbid0316au9rWwreWPL27uMrKqRkzPZMrW9mB8RwjK2hVKZfCbHmQzuoV4GvAapUdhnrRVl",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-oak03",
+      "venue": "Denny's",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "open",
+      "open": "6:00 AM",
+      "close": "1:00 AM",
+      "hoursText": "6:00 AM-1:00 AM",
+      "note": "Denny's Oakland store page: restaurants open 365 days a year even on Christmas Day and New Year's Day; listed hours 6 AM-1 AM daily",
+      "why": "Christmas Day",
+      "sourceUrl": "https://locations.dennys.com/md/oakland/246460",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak04",
@@ -786,6 +996,16 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": null,
+      "venue": "Green Acres Flower Basket",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063737582317/posts/pfbid05DkusNpogqTzwcQ44AoYdA9hLtQgE8dF4KW1tR8ZG25dv1oA48NPMKwMgdjveysJl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-fri01",
       "venue": "Harvest House",
       "town": "Friendsville",
@@ -843,6 +1063,17 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-mch02",
+      "venue": "Ledo Pizza",
+      "town": "McHenry",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Ledo Deep Creek Lake store page this week's hours: Friday Closed",
+      "why": "Christmas Day",
+      "sourceUrl": "https://ledopizza.com/store/md-deep-creek-lake/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak216",
       "venue": "Little Sandy's Diner",
       "town": "Oakland",
@@ -898,12 +1129,47 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-mch12",
+      "venue": "Perkins",
+      "town": "McHenry",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Perkins McHenry store page: Fri Closed",
+      "why": "Christmas Day",
+      "sourceUrl": "https://perkinsrestaurants.com/locations/md/mc-henry/perkins-family-restaurant-2576-53370873",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "Pilot Travel Center",
+      "town": "Grantsville",
+      "date": "2026-12-25",
+      "status": "open",
+      "hoursText": "open 24 hours",
+      "note": "Pilot company statement: quick-serve restaurants open 24/7, around the clock seven days a week; hours_text wording corrected",
+      "why": "Christmas Day",
+      "phone": "301-895-4543",
+      "sourceUrl": "https://newsroom.pilotcompany.com/ready-when-you-are-pilot-launches-247-restaurants-and-mobile-ordering/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": null,
       "venue": "Rolling Racks BBQ",
       "date": "2026-12-25",
       "status": "closed",
       "why": "Christmas Day",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "Rolling Racks BBQ",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Closed Christmas Day",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063701792404/posts/pfbid02S8RkoX4WELEFJQwLW7eBVvs96peHtgqqgESjx1zoKjQz9rcEJ7qrjUdijkAT8X1Cl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-mul01",
@@ -913,6 +1179,18 @@
       "status": "closed",
       "why": "Christmas Day",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "svc-010",
+      "venue": "Sheetz",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "open",
+      "hoursText": "open 24 hours",
+      "note": "Sheetz company statement: all locations open 24/7, 365 days a year; hours_text wording corrected",
+      "why": "Christmas Day",
+      "sourceUrl": "https://sheetz.com/newsroom/article/sheetz-announces-expansion-of-midwest-footprint-with-indiana-entry",
+      "verified": "2026-12-24"
     },
     {
       "listingId": null,
@@ -935,6 +1213,18 @@
       "status": "closed",
       "why": "Christmas Day",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": null,
+      "venue": "Taco Bell",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Taco Bell Oakland store page: no Friday (Dec 25) hours listed",
+      "why": "Christmas Day",
+      "phone": "301-334-5842",
+      "sourceUrl": "https://locations.tacobell.com/md/oakland/13010-garrett-highway.html",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-mul03",
@@ -961,7 +1251,8 @@
       "date": "2026-12-25",
       "status": "closed",
       "why": "Christmas Day",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://facebook.com/100063505242517/posts/pfbid0hPuNcjiF3X6HJR7vSP4rsFPd5SHouQr58Wbuwd3XCU2aJ113ymPg6cm4xE9kjeynl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak16",
@@ -992,6 +1283,17 @@
       "note": "Venue post Dec 23",
       "why": "Christmas Day",
       "sourceUrl": "https://facebook.com/61574549902817/posts/pfbid0CAXVPkr2sWkyusmNSKrS1winULGAm87EEBGEtVpezBsCiSiMJBvaL9aKAaTN3cebl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
       "verified": "2026-12-24"
     },
     {
@@ -1042,6 +1344,41 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "svc-oak17",
+      "venue": "Walmart Pharmacy",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Inside Walmart store, which Walmart says is closed Christmas Day; pharmacy counter hours for other dates not confirmed",
+      "why": "Christmas Day",
+      "sourceUrl": "https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-006",
+      "venue": "Walmart Supercenter",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "note": "Walmart company holiday 2026 page: stores are closed Christmas Day",
+      "why": "Christmas Day",
+      "sourceUrl": "https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak18",
+      "venue": "3rd Street Diner",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "8:00 PM",
+      "note": "Back to regular diner hours 8 AM-8 PM",
+      "why": "Christmas weekend",
+      "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid0ZnUeC2MQFVgNjTTxStdoAz6isiAPi3C7gfdSrXCohW8hi5ytRQtXkScVDs1kJNs6l/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
       "town": "McHenry",
@@ -1054,6 +1391,32 @@
       "phone": "301-387-6688",
       "sourceUrl": "https://www.facebook.com/acesrun/posts/pfbid02Eeu8FX9XPVaR1KL8T1ZLYPmSeZig1UQyW9TuLF5CsU2CwZZMZBf5EsKfcZgBUzcDl",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "din-mch26",
+      "venue": "Black Hawk Coffee + Kitchen",
+      "town": "McHenry",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "4:00 PM",
+      "note": "Venue post Dec 24, 6:36 AM ET; Deep Creek Lake location, separate from Oakland; normal hours otherwise",
+      "why": "Day after Christmas",
+      "sourceUrl": "https://facebook.com/61575974117388/posts/pfbid02ssmRGoJkkrJae2jL9oUBVfbJ7grm1Yuf61HkctouzX2x3F3PtQPpyvesRq3iUT4Hl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak213",
+      "venue": "Black Hawk Coffee Company",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "4:00 PM",
+      "note": "Venue post Dec 24, 6:35 AM ET; Oakland location; normal hours otherwise",
+      "why": "Day after Christmas",
+      "sourceUrl": "https://facebook.com/100092709127921/posts/pfbid0WGufmnFJ6L96q4XFrPSpZ7Xgtut2ShybbzFoEUFwdWChWkbApe1NYS6Sax911K5Vl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": null,
@@ -1093,6 +1456,16 @@
       "note": "Official reopening",
       "why": "Holiday week",
       "sourceUrl": "https://www.canaanresort.com/winter-activities/mountain-rules-and-stats",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak15",
+      "venue": "Casselman Bakery & Cafe",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "closed",
+      "why": "Holiday closure",
+      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid02K7jDoYnh9CMD9DsvudvoAEmiJEsmFqfRRcAmxvwYdcywpLaQY85NqeNqPBHFekkzl/",
       "verified": "2026-12-24"
     },
     {
@@ -1165,6 +1538,18 @@
       "verified": "2026-12-21"
     },
     {
+      "listingId": null,
+      "venue": "Green Acres Flower Basket",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "3:00 PM",
+      "why": "Day after Christmas",
+      "sourceUrl": "https://facebook.com/100063737582317/posts/pfbid05DkusNpogqTzwcQ44AoYdA9hLtQgE8dF4KW1tR8ZG25dv1oA48NPMKwMgdjveysJl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-fmd01",
       "venue": "Hen House Restaurant",
       "town": "Frostburg",
@@ -1229,6 +1614,17 @@
       "verified": "2026-12-22"
     },
     {
+      "listingId": null,
+      "venue": "Rolling Racks BBQ",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "closed",
+      "note": "Closed Saturday Dec 26",
+      "why": "Christmas weekend",
+      "sourceUrl": "https://facebook.com/100063701792404/posts/pfbid02S8RkoX4WELEFJQwLW7eBVvs96peHtgqqgESjx1zoKjQz9rcEJ7qrjUdijkAT8X1Cl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mul01",
       "venue": "Screech Owl Brewing",
       "town": "Bruceton Mills",
@@ -1264,6 +1660,17 @@
       "why": "Holiday hours",
       "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2026-12-26",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-fri02",
@@ -1451,6 +1858,18 @@
       "verified": "2026-12-22"
     },
     {
+      "listingId": null,
+      "venue": "Rolling Racks BBQ",
+      "town": "Oakland",
+      "date": "2026-12-27",
+      "status": "open",
+      "hoursText": "Open Sun Dec 27, hours not stated",
+      "note": "Open Sunday Dec 27; hours not stated, do not guess",
+      "why": "Christmas weekend",
+      "sourceUrl": "https://facebook.com/100063701792404/posts/pfbid02S8RkoX4WELEFJQwLW7eBVvs96peHtgqqgESjx1zoKjQz9rcEJ7qrjUdijkAT8X1Cl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak16",
       "venue": "The Green Room Lounge",
       "town": "Oakland",
@@ -1462,6 +1881,17 @@
       "why": "Holiday hours",
       "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2026-12-27",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-fri02",
@@ -1609,6 +2039,17 @@
       "verified": "2026-12-22"
     },
     {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2026-12-28",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak21",
       "venue": "Traders Coffee House",
       "town": "Oakland",
@@ -1731,6 +2172,17 @@
       "phone": "240-442-5774",
       "sourceUrl": "https://facebook.com/100083271642701/posts/pfbid037fqbPqaNULwndncCVxLbtDkpvuUqVYN29NdLRSa4cZ4psrXnQvJBRqACKn1XPEcql/",
       "verified": "2026-12-22"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2026-12-29",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak21",
@@ -1858,6 +2310,17 @@
       "verified": "2026-12-22"
     },
     {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2026-12-30",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-fri02",
       "venue": "The Root Cafe",
       "town": "Friendsville",
@@ -1891,11 +2354,13 @@
       "town": "Oakland",
       "date": "2026-12-31",
       "status": "open",
-      "note": "Locals Day, 15% off for locals; hours not stated",
+      "open": "10:00 AM",
+      "close": "3:00 PM",
+      "note": "Locals Day, 15% off entire check; brunch, bloodies & mimosas; venue post Dec 24, 5:34 AM ET",
       "why": "New Year's Eve",
       "phone": "301-334-3266",
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid08ct7qC81PqKMfKu6sdJL9Tu74Za68kfEP7AkHu8Ehak4xXxcZwrNLSqHxLxrs73kl&id=100092632871585",
-      "verified": "2026-12-21"
+      "sourceUrl": "https://facebook.com/groups/deepcreeklake/permalink/10165739107322287/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-mchaces",
@@ -1910,6 +2375,32 @@
       "phone": "301-387-6688",
       "sourceUrl": "https://www.facebook.com/acesrun/posts/pfbid02Eeu8FX9XPVaR1KL8T1ZLYPmSeZig1UQyW9TuLF5CsU2CwZZMZBf5EsKfcZgBUzcDl",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "din-mch26",
+      "venue": "Black Hawk Coffee + Kitchen",
+      "town": "McHenry",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "2:00 PM",
+      "note": "Venue post Dec 24, 6:36 AM ET; Deep Creek Lake location, separate from Oakland; normal hours otherwise",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://facebook.com/61575974117388/posts/pfbid02ssmRGoJkkrJae2jL9oUBVfbJ7grm1Yuf61HkctouzX2x3F3PtQPpyvesRq3iUT4Hl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak213",
+      "venue": "Black Hawk Coffee Company",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "2:00 PM",
+      "note": "Venue post Dec 24, 6:35 AM ET; Oakland location; normal hours otherwise",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://facebook.com/100092709127921/posts/pfbid0WGufmnFJ6L96q4XFrPSpZ7Xgtut2ShybbzFoEUFwdWChWkbApe1NYS6Sax911K5Vl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak12",
@@ -1952,6 +2443,20 @@
       "phone": "301-387-0059",
       "sourceUrl": "https://www.facebook.com/deepcreekfunzone1",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "din-oak03",
+      "venue": "Denny's",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "6:00 AM",
+      "close": "1:00 AM",
+      "hoursText": "6:00 AM-1:00 AM",
+      "note": "Denny's Oakland store page: restaurants open 365 days a year even on Christmas Day and New Year's Day; listed hours 6 AM-1 AM daily",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://locations.dennys.com/md/oakland/246460",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak04",
@@ -2082,6 +2587,31 @@
       "verified": "2026-12-22"
     },
     {
+      "listingId": null,
+      "venue": "Pilot Travel Center",
+      "town": "Grantsville",
+      "date": "2026-12-31",
+      "status": "open",
+      "hoursText": "open 24 hours",
+      "note": "Pilot company statement: quick-serve restaurants open 24/7, around the clock seven days a week; hours_text wording corrected",
+      "why": "New Year's Eve",
+      "phone": "301-895-4543",
+      "sourceUrl": "https://newsroom.pilotcompany.com/ready-when-you-are-pilot-launches-247-restaurants-and-mobile-ordering/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-010",
+      "venue": "Sheetz",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "hoursText": "open 24 hours",
+      "note": "Sheetz company statement: all locations open 24/7, 365 days a year; hours_text wording corrected",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://sheetz.com/newsroom/article/sheetz-announces-expansion-of-midwest-footprint-with-indiana-entry",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak16",
       "venue": "The Green Room Lounge",
       "town": "Oakland",
@@ -2120,6 +2650,17 @@
       "phone": "240-284-0516",
       "sourceUrl": "https://www.facebook.com/mountaingrapetavern/posts/pfbid0fGvjVEvbwij5d1EafmhzeFfLZZSjganHnASYvuR2sUtbYzjmquDMbvES2PUuCMhQl",
       "verified": "2026-12-13"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2026-12-31",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-fri02",
@@ -2174,6 +2715,30 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "svc-006",
+      "venue": "Walmart Supercenter",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "hoursText": "Regular hours",
+      "note": "Walmart company holiday 2026 page: stores open and close at regular hours",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak206",
+      "venue": "206 Alder Bistro and Bar",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "closed",
+      "note": "Closed New Year's Day; venue post Dec 24, 5:34 AM ET",
+      "why": "New Year's Day",
+      "phone": "301-334-3266",
+      "sourceUrl": "https://facebook.com/groups/deepcreeklake/permalink/10165739107322287/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
       "town": "McHenry",
@@ -2186,6 +2751,30 @@
       "phone": "301-387-6688",
       "sourceUrl": "https://www.facebook.com/acesrun/posts/pfbid02Eeu8FX9XPVaR1KL8T1ZLYPmSeZig1UQyW9TuLF5CsU2CwZZMZBf5EsKfcZgBUzcDl",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "din-mch26",
+      "venue": "Black Hawk Coffee + Kitchen",
+      "town": "McHenry",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "2:00 PM",
+      "note": "Venue post Dec 24, 6:36 AM ET; Deep Creek Lake location, separate from Oakland; normal hours otherwise",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/61575974117388/posts/pfbid02ssmRGoJkkrJae2jL9oUBVfbJ7grm1Yuf61HkctouzX2x3F3PtQPpyvesRq3iUT4Hl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak213",
+      "venue": "Black Hawk Coffee Company",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:35 AM ET; Oakland location; normal hours otherwise",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/100092709127921/posts/pfbid0WGufmnFJ6L96q4XFrPSpZ7Xgtut2ShybbzFoEUFwdWChWkbApe1NYS6Sax911K5Vl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak12",
@@ -2228,6 +2817,20 @@
       "phone": "301-387-0059",
       "sourceUrl": "https://www.facebook.com/deepcreekfunzone1",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "din-oak03",
+      "venue": "Denny's",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "6:00 AM",
+      "close": "1:00 AM",
+      "hoursText": "6:00 AM-1:00 AM",
+      "note": "Denny's Oakland store page: restaurants open 365 days a year even on Christmas Day and New Year's Day; listed hours 6 AM-1 AM daily",
+      "why": "New Year's Day",
+      "sourceUrl": "https://locations.dennys.com/md/oakland/246460",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak04",
@@ -2352,6 +2955,31 @@
       "verified": "2026-12-22"
     },
     {
+      "listingId": null,
+      "venue": "Pilot Travel Center",
+      "town": "Grantsville",
+      "date": "2027-01-01",
+      "status": "open",
+      "hoursText": "open 24 hours",
+      "note": "Pilot company statement: quick-serve restaurants open 24/7, around the clock seven days a week; hours_text wording corrected",
+      "why": "New Year's Day",
+      "phone": "301-895-4543",
+      "sourceUrl": "https://newsroom.pilotcompany.com/ready-when-you-are-pilot-launches-247-restaurants-and-mobile-ordering/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "svc-010",
+      "venue": "Sheetz",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "open",
+      "hoursText": "open 24 hours",
+      "note": "Sheetz company statement: all locations open 24/7, 365 days a year; hours_text wording corrected",
+      "why": "New Year's Day",
+      "sourceUrl": "https://sheetz.com/newsroom/article/sheetz-announces-expansion-of-midwest-footprint-with-indiana-entry",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-oak16",
       "venue": "The Green Room Lounge",
       "town": "Oakland",
@@ -2386,6 +3014,17 @@
       "phone": "240-284-0516",
       "sourceUrl": "https://www.facebook.com/events/2187790468512766/",
       "verified": "2026-12-13"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-01",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-fri02",
@@ -2434,6 +3073,18 @@
       "phone": "301-387-9246",
       "sourceUrl": "https://facebook.com/100050330210453/posts/pfbid0DtftZ8fAWUDMebh4JCY4e5SWo1fLdwdRMwCdLivuPn6z33Drd7Zvcw24huDauozcl/",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "svc-006",
+      "venue": "Walmart Supercenter",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "open",
+      "hoursText": "Regular hours",
+      "note": "Walmart company holiday 2026 page: stores open and close at regular hours",
+      "why": "New Year's Day",
+      "sourceUrl": "https://corporate.walmart.com/askwalmart/what-are-walmarts-holiday-2026-store-hours",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-mchaces",
@@ -2532,6 +3183,17 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-02",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-fri02",
       "venue": "The Root Cafe",
       "town": "Friendsville",
@@ -2600,6 +3262,118 @@
       "phone": "301-689-5001",
       "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0rtRxTv3wGmuM9nFMJkyzcngRXtvDPj88tCbs5qdtJo42YPrNvm46wzULWDxGPoPxl/",
       "verified": "2026-12-22"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-03",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-04",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-05",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-06",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-07",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-08",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-09",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-10",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-11",
+      "status": "closed",
+      "note": "Venue post Dec 24, 6:41 AM ET; closed Dec 24-Jan 11, reopen Jan 12 7:00 AM",
+      "why": "Holiday closure Dec 24-Jan 11",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "town": "Accident",
+      "date": "2027-01-12",
+      "status": "open",
+      "open": "7:00 AM",
+      "hoursText": "Reopens 7:00 AM; closing time not stated",
+      "note": "Venue post Dec 24, 6:41 AM ET",
+      "why": "Reopening after holiday closure",
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
+      "verified": "2026-12-24"
     }
   ]
 }

@@ -9,7 +9,7 @@ window.HUB_SPECIALS = {
       "kind": "locals",
       "standing": false,
       "validFrom": "2026-12-24",
-      "validTo": "2026-12-31",
+      "validTo": "2027-01-01",
       "items": [
         {
           "day": "thu",
@@ -23,18 +23,18 @@ window.HUB_SPECIALS = {
           "day": "thu",
           "date": "2026-12-31",
           "title": "Locals Day — 15% off for locals",
-          "time": null,
+          "time": "10 AM–3 PM",
           "price": null,
-          "notes": "Locals Day; 15% off for locals."
+          "notes": "Locals Day; 15% off entire check for locals. New Year's Eve open 10 AM-3 PM. Brunch, bloodies & mimosas."
         }
       ],
       "priceList": null,
       "audience": "locals",
       "condition": null,
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid08ct7qC81PqKMfKu6sdJL9Tu74Za68kfEP7AkHu8Ehak4xXxcZwrNLSqHxLxrs73kl&id=100092632871585",
+      "sourceUrl": "https://facebook.com/groups/deepcreeklake/permalink/10165739107322287/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-22"
+      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-1f0d2fda7b",
@@ -104,6 +104,41 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-22"
     },
     {
+      "id": "spc-7d07d6a697",
+      "listingId": "din-oak18",
+      "venue": "3rd Street Diner",
+      "title": "Holiday Hours Dec 24-26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve — closing at 2 PM",
+          "time": null,
+          "price": null,
+          "notes": "Closing at 2:00 PM Christmas Eve; opening time not stated in this post. Roast beef special already logged in weekly specials Dec 21-27."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open 8 AM-8 PM",
+          "time": "8 AM–8 PM",
+          "price": null,
+          "notes": "Back to regular diner hours."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid0ZnUeC2MQFVgNjTTxStdoAz6isiAPi3C7gfdSrXCohW8hi5ytRQtXkScVDs1kJNs6l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
       "id": "spc-ab84920414",
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
@@ -129,6 +164,100 @@ window.HUB_SPECIALS = {
       "sourceLabel": "acesrun.com",
       "status": "active",
       "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "spc-d99bdd492d",
+      "listingId": "din-mch26",
+      "venue": "Black Hawk Coffee + Kitchen",
+      "title": "Holiday Hours Dec 24-Jan 1 — Deep Creek Lake location",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Open 7 AM-2 PM — Christmas Eve",
+          "time": "7 AM–2 PM",
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open 7 AM-4 PM",
+          "time": "7 AM–4 PM",
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Open 7 AM-2 PM — New Year's Eve",
+          "time": "7 AM–2 PM",
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Open 8 AM-2 PM — New Year's Day",
+          "time": "8 AM–2 PM",
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61575974117388/posts/pfbid02ssmRGoJkkrJae2jL9oUBVfbJ7grm1Yuf61HkctouzX2x3F3PtQPpyvesRq3iUT4Hl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "spc-badbf53b99",
+      "listingId": "din-oak213",
+      "venue": "Black Hawk Coffee Company",
+      "title": "Holiday Hours Dec 24-Jan 1",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Open 7 AM-2 PM — Christmas Eve",
+          "time": "7 AM–2 PM",
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open 7 AM-4 PM",
+          "time": "7 AM–4 PM",
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Open 7 AM-2 PM — New Year's Eve",
+          "time": "7 AM–2 PM",
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100092709127921/posts/pfbid0WGufmnFJ6L96q4XFrPSpZ7Xgtut2ShybbzFoEUFwdWChWkbApe1NYS6Sax911K5Vl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-7db7fd07fe",
@@ -1667,6 +1796,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-5ad004a88c",
+      "listingId": "din-oak30",
+      "venue": "Sprinkles & Sourdough",
+      "title": "Christmas Eve Bread + Cookies — Dec 24",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-24",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Open Christmas Eve 8:30 AM-3 PM; plenty of Rustic and Cranberry Walnut bread, other varieties limited; tons of cookies including new Holiday Party sourdough cookie with holiday M&M's, sprinkles and ch",
+          "time": "8:30 AM–3 PM",
+          "price": null,
+          "notes": "No prices stated in post. Christmas Day hours not stated in this post; FAQ already lists Eve 8:30 AM-3 PM and closed Christmas Day."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61576334886388/posts/pfbid02WrKtsowGaXZ782oqjGY9sTCSebXNsPEcEpfTuJf3pb8b1piYcVTrCZKXqqPYDQLZl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
       "id": "spc-857553cb18",
       "listingId": "din-dwv01",
       "venue": "Stumptown Ales",
@@ -1759,6 +1915,33 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "spc-2bd7afa931",
+      "listingId": "din-oak15",
+      "venue": "The Casselman Bakery & Cafe",
+      "title": "Lunch Special + Holiday Closure Dec 24-26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Turkey cranberry wrap, macaroni salad, and drink; soups: chicken noodle, sausage and potato",
+          "time": null,
+          "price": null,
+          "notes": "Open until 3:00 PM. No price stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid02K7jDoYnh9CMD9DsvudvoAEmiJEsmFqfRRcAmxvwYdcywpLaQY85NqeNqPBHFekkzl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-cf8d1fc8db",
@@ -2001,6 +2184,33 @@ window.HUB_SPECIALS = {
       "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://facebook.com/61574549902817/posts/pfbid0CAXVPkr2sWkyusmNSKrS1winULGAm87EEBGEtVpezBsCiSiMJBvaL9aKAaTN3cebl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "spc-173ecdd9b0",
+      "listingId": "din-acc02",
+      "venue": "The Rolling Pin Bakery",
+      "title": "Holiday Closure Dec 24-Jan 11, Reopen Jan 12",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2027-01-12",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2027-01-12",
+          "title": "Reopens 7:00 AM",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
@@ -2384,10 +2594,32 @@ window.HUB_SPECIALS = {
     }
   ],
   "closedDays": {
+    "din-oak206": [
+      {
+        "date": "2027-01-01",
+        "why": "New Year's Day"
+      }
+    ],
     "din-oak18": [
       {
         "date": "2026-12-25",
         "why": "Christmas"
+      }
+    ],
+    "din-mch26": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-oak213": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      },
+      {
+        "date": "2027-01-01",
+        "why": "New Year's Day"
       }
     ],
     "din-oak14": [
@@ -2478,6 +2710,16 @@ window.HUB_SPECIALS = {
         "why": "Christmas Day"
       }
     ],
+    "din-oak15": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      },
+      {
+        "date": "2026-12-26",
+        "why": ""
+      }
+    ],
     "din-grn05": [
       {
         "date": "2026-12-25",
@@ -2496,6 +2738,16 @@ window.HUB_SPECIALS = {
       {
         "date": "2027-01-01",
         "why": ""
+      }
+    ],
+    "din-acc02": [
+      {
+        "date": "2026-12-24",
+        "why": "Dec 24, 2026-Jan 11, 2027 — Christmas Eve through Jan 11"
+      },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
       }
     ],
     "din-oak11": [
