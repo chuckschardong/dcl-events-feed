@@ -12811,6 +12811,90 @@
         "Towing",
         "24 Hours"
       ]
+    },
+    {
+      "id": "svc-mch16",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "Cashmere Clothing Co",
+      "status": "open",
+      "town": "McHenry",
+      "address": "1550 Fort Dr, Ste H, McHenry, MD 21541",
+      "phone": "240-321-3334",
+      "website": "https://cashmereclothingco.net",
+      "description": "Women's clothing",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      }
+    },
+    {
+      "id": "svc-oak25",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "Green Acres Flower Basket",
+      "status": "open",
+      "town": "Oakland",
+      "address": "12619 Garrett Hwy, Oakland, MD",
+      "phone": "301-334-3855",
+      "website": "https://www.greenacresflowerbasket.com",
+      "description": "Nurseries & gardening",
+      "sponsor": {
+        "tier": "free"
+      }
+    },
+    {
+      "id": "svc-grn08",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "The Highland Thrift Shop",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "116 Main St, Grantsville, MD 21536",
+      "description": "Thrift store",
+      "sponsor": {
+        "tier": "free"
+      }
+    },
+    {
+      "id": "din-grn08",
+      "category": "dining",
+      "name": "The Travel Mug",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "168 Miller St, Grantsville, MD",
+      "facebook": "www.facebook.com/thetravelmugmd",
+      "description": "Coffee & tea",
+      "sponsor": {
+        "tier": "free"
+      }
+    },
+    {
+      "id": "din-oak217",
+      "category": "dining",
+      "subcategory": "Barbecue",
+      "name": "Rolling Racks BBQ",
+      "status": "open",
+      "town": "Oakland",
+      "address": "111 N 3rd St, Oakland, MD 21550",
+      "phone": "240-321-9540",
+      "description": "BBQ",
+      "sponsor": {
+        "tier": "free"
+      }
+    },
+    {
+      "id": "din-tw11103",
+      "category": "dining",
+      "subcategory": "Pizza & Italian",
+      "name": "Mountain State Brewing Co. in Thomas",
+      "status": "open",
+      "town": "Thomas",
+      "address": "19 Nelson Rd, Thomas, WV 26292",
+      "description": "Pizza",
+      "sponsor": {
+        "tier": "free"
+      }
     }
   ]
 }
