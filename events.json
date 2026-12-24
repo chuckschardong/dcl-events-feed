@@ -20349,6 +20349,1209 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak10"
+    },
+    {
+      "id": "evt-622",
+      "type": "dated",
+      "name": "Sound Bath Meditation - Unwind & Resonate",
+      "description": "Sound Bath Meditation - Unwind & Resonate at Oakland Community Center, Sunday, January 31, 2027, 1:30-2:45 PM. A restful gathering of cacao ceremony and sound bath meditation - crystal singing bowls, crystal harp, drums, chimes, rain and ocean sounds, and live voice. No experience needed. Bring a yoga mat and anything that helps you get comfortable; arrive a few minutes early to settle in.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by the event organizer - they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "Oakland Community Center, 14 North 8th Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2930209987365225/",
+      "phone": null,
+      "lat": 39.408428099999995,
+      "lng": -79.39946739999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "time": "1:30 PM",
+          "notes": "1:30-2:45 PM"
+        }
+      ],
+      "tags": [
+        "community",
+        "sound bath",
+        "meditation",
+        "wellness"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak06"
+    },
+    {
+      "id": "evt-623",
+      "type": "dated",
+      "name": "Cool Schools Dunk",
+      "description": "Cool Schools Dunk, Thursday, February 18, 2027, 11 AM-2 PM at 19741 Garrett Hwy, Oakland. Garrett County Public Schools Unified Champion Schools students plunge to benefit Special Olympics Maryland / Garrett County.",
+      "category": "Community",
+      "location": "19741 Garrett Hwy, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1630874895462373/",
+      "phone": null,
+      "lat": 39.5037346,
+      "lng": -79.3274002,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-18",
+          "time": "11:00 AM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "fundraiser",
+        "special olympics",
+        "deep creek dunk"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-oak02"
+    },
+    {
+      "id": "evt-624",
+      "type": "dated",
+      "name": "Super Dunk",
+      "description": "Super Dunk, Friday, February 19, 2027, 10 AM-9 PM at 19741 Garrett Hwy, Oakland. Twelve plunges through the day benefiting Special Olympics Maryland.",
+      "category": "Community",
+      "location": "19741 Garrett Hwy, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1644614106942358/",
+      "phone": null,
+      "lat": 39.5037346,
+      "lng": -79.3274002,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-19",
+          "time": "10:00 AM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "fundraiser",
+        "special olympics",
+        "deep creek dunk"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-oak02"
+    },
+    {
+      "id": "evt-625",
+      "type": "dated",
+      "name": "Deep Creek Dunk",
+      "description": "2027 MSP/NRP Deep Creek Dunk, Saturday, February 20, 2027, 11 AM-3 PM at 19741 Garrett Hwy, Oakland (registration tent in UNO Pizzeria and Grill parking lot). Registration closes 1:30 PM, dunk begins 2 PM; minimum fundraising $100. Benefits Special Olympics Maryland / Garrett County.",
+      "category": "Community",
+      "location": "19741 Garrett Hwy, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1050036677439937/",
+      "phone": null,
+      "lat": 39.5037346,
+      "lng": -79.3274002,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-20",
+          "time": "11:00 AM – 3:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "fundraiser",
+        "special olympics",
+        "deep creek dunk"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-oak02"
+    },
+    {
+      "id": "evt-626",
+      "type": "dated",
+      "name": "Woodbine",
+      "description": "Appalachian folk band Woodbine plays Christmas night at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647093729051677/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-25",
+          "time": "8:30 PM",
+          "notes": "$15"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-627",
+      "type": "dated",
+      "name": "Jayce Turley",
+      "description": "Free afternoon concert with Jayce Turley at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647095149051535/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-628",
+      "type": "dated",
+      "name": "John Inghram Band",
+      "description": "John Inghram Band live at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647096442384739/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "time": "8:30 PM",
+          "notes": "$15"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-630",
+      "type": "dated",
+      "name": "Rebecca Porter",
+      "description": "Rebecca Porter live at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647098972384486/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "time": "8:00 PM",
+          "notes": "$20"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-631",
+      "type": "dated",
+      "name": "June Star",
+      "description": "Dave Hadley with June Star, free afternoon show at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647100522384331/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        },
+        {
+          "date": "2027-01-01",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-632",
+      "type": "dated",
+      "name": "Empire Strikes Brass",
+      "description": "Empire Strikes Brass, second night of their New Year's stand at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647104782383905/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "9:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-01",
+          "time": "8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-636",
+      "type": "dated",
+      "name": "Magnolia Boulevard",
+      "description": "Magnolia Boulevard live at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647106925717024/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-638",
+      "type": "dated",
+      "name": "The Dirty Grass Players",
+      "description": "The Dirty Grass Players live at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647109905716726/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "time": "8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-639",
+      "type": "dated",
+      "name": "Caleb Stine",
+      "description": "Free afternoon show with Caleb Stine at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647111612383222/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-640",
+      "type": "dated",
+      "name": "Pressing Strings",
+      "description": "Pressing Strings live at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647113249049725/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-642",
+      "type": "dated",
+      "name": "Local Music Showcase",
+      "description": "ArtSpring and Cottrill's House present the Local Music Showcase at The Purple Fiddle in Thomas, WV, with Worthless Curtis, Chaga Tea Project, Hambone Wilson and The Cooley Gang, plus the annual raffle.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647116385716078/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "time": "6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-643",
+      "type": "dated",
+      "name": "Mike Oregano",
+      "description": "Free afternoon show with Mike Oregano at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647118322382551/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-16",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        },
+        {
+          "date": "2027-01-18",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-644",
+      "type": "dated",
+      "name": "Buffalo Wabs & The Price Hill Hustle",
+      "description": "Buffalo Wabs & The Price Hill Hustle, second night at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647123172382066/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-16",
+          "time": "8:30 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-17",
+          "time": "8:00 PM",
+          "notes": "$25"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-648",
+      "type": "dated",
+      "name": "Oliver Wood",
+      "description": "Oliver Wood with JP Ruggieri live at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647126645715052/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-21",
+          "time": "8:00 PM",
+          "notes": "$25"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-649",
+      "type": "dated",
+      "name": "Dangermuffin",
+      "description": "Dangermuffin, second night at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647131955714521/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-22",
+          "time": "8:30 PM",
+          "notes": "$35"
+        },
+        {
+          "date": "2027-01-23",
+          "time": "8:30 PM",
+          "notes": "$35"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-650",
+      "type": "dated",
+      "name": "Brent Funkhouser",
+      "description": "Free afternoon show with Brent Funkhouser at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647130262381357/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-23",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-653",
+      "type": "dated",
+      "name": "The Off Set",
+      "description": "The Off Set live at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647135729047477/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-28",
+          "time": "8:00 PM",
+          "notes": "$15"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-654",
+      "type": "dated",
+      "name": "The David Mayfield Parade",
+      "description": "The David Mayfield Parade live at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647137679047282/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-29",
+          "time": "8:30 PM",
+          "notes": "$25"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-655",
+      "type": "dated",
+      "name": "Gilbert Lee & the Ghost on the Radio",
+      "description": "Free afternoon show with Gilbert Lee & the Ghost on the Radio at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647139492380434/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-30",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-656",
+      "type": "dated",
+      "name": "Cruz Contreras and The Black Lillies",
+      "description": "Cruz Contreras and The Black Lillies live at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://facebook.com/groups/dclevents/permalink/2647142295713487/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-30",
+          "time": "8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-658",
+      "type": "dated",
+      "name": "Full Moon Hike — New Germany State Park",
+      "description": "Full Moon Hike at New Germany State Park — Wednesday, December 23, 2026 at 6:00 PM. Meet at the Lake House and hike the Lake Trail and other trails throughout the park. Moderate hike; trails may be icy or muddy, wear sturdy footwear and dress warmly. Bring a flashlight or headlamp.",
+      "category": "Outdoors & Nature",
+      "location": "New Germany State Park Lake House, 403 McAndrews Hill Rd, Grantsville, MD 21536",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1206481308513689/",
+      "phone": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "6:00 PM",
+          "notes": "Meet at the Lake House. Moderate hike, trails may be icy or muddy; sturdy footwear, dress warmly, bring flashlight/headlamp. No price stated."
+        }
+      ],
+      "tags": [
+        "hike",
+        "full moon",
+        "outdoors"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-010"
+    },
+    {
+      "type": "dated",
+      "name": "Live Music with Nick Savage at Mountain State Brewing Co in Deep Creek Lake",
+      "description": "Nick Savage performs live at Mountain State Brewing Co. in McHenry on Saturday, December 26 from 6:00 PM to 9:00 PM.",
+      "category": "Music",
+      "location": "Mountain State Brewing Co. (Deep Creek Lake)",
+      "address": "Mountain State Brewing Co. (Deep Creek Lake), 6690 Sang Run Rd, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/live-music-with-nick-savage-at-mountain-state-brewing-co-in-deep-creek-lake/",
+      "phone": null,
+      "lat": 39.5644479,
+      "lng": -79.3813426,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Entertainment"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-659",
+      "sourceUrl": "https://deepcreektimes.com/event/live-music-with-nick-savage-at-mountain-state-brewing-co-in-deep-creek-lake/",
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-mch03"
+    },
+    {
+      "id": "evt-660",
+      "type": "dated",
+      "name": "2nd Annual New Year's Eve Party — The Rowdy Rooster",
+      "description": "2nd Annual New Year's Eve Party at The Rowdy Rooster Bar & Grille — Thursday, December 31, 2026. Pickin' Empty Pockets 2:00-5:00 PM, Cramer & Noll 9:00 PM-Midnight, giveaways every 30 minutes starting 6:00 PM, grand prize basket at midnight. Sponsored by Lohr's & Wentz. No cover stated in venue post.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by The Rowdy Rooster Bar & Grille — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: The Rowdy Rooster Bar & Grille Facebook post Dec 23, 2026 https://www.facebook.com/permalink.php?story_fbid=pfbid02gHaTEudixdyoGzM7nqXv5mJvo3ATEd19z3LDjxgtTpskJiV2CCAFqmSEeSX9hWDhl&id=61574083756889",
+      "category": "Music",
+      "location": "The Rowdy Rooster Bar & Grille, 17869 Garrett Hwy Ste A, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1183544470750992/",
+      "phone": null,
+      "lat": 39.4847999,
+      "lng": -79.3501714,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "notes": "Pickin' Empty Pockets 2-5 PM; Cramer & Noll 9 PM-midnight; giveaways every 30 min from 6 PM; grand prize basket midnight; no cover stated",
+          "time": "2:00 PM – 12:00 AM"
+        }
+      ],
+      "tags": [
+        "new year's eve",
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak10"
+    },
+    {
+      "id": "evt-661",
+      "type": "dated",
+      "name": "Candlelight Service — Calvary Tabernacle",
+      "description": "Candlelight Service at Calvary Tabernacle Accident Campus — Wednesday, December 23, 2026 at 7:30 PM. Celebrate the birth of our Savior by candlelight; bring your family and invite a friend.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Calvary Tabernacle Accident Campus — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: Calvary Tabernacle Accident Campus Facebook post Dec 23, 2026 https://www.facebook.com/CalvaryTabernacleUPCI/posts/pfbid0w2NDMeUzao6iSrpzojoiw4PeDk2WjgSfHxUDtm5J42zyTdT9LyVUsjS2SzBwrJSSl",
+      "category": "Sports & Fitness",
+      "location": "Calvary Tabernacle Accident Campus, 27893 Garrett Hwy, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/1727147955493022/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "time": "19:30",
+          "notes": "no end time stated"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-662",
+      "type": "dated",
+      "name": "Christmas Day Board Games — Canaan Valley Resort",
+      "description": "Christmas Day Board Games at Canaan Valley Resort — Friday, December 25, 2026, 11:00 AM–4:00 PM in the Pine Room. Gather your crew, grab a seat by the fire, and enjoy the holiday magic. No price stated in venue post.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: Canaan Valley Resort Facebook post Dec 23, 2026 https://www.facebook.com/canaanvalleyresort/posts/pfbid0wt4GXrtSzLc3LXik99X7iSZ3P5QVYbMrHc5HER7CQQn2pZpAJyjXeXpXYyNsUyUGl",
+      "category": "Holiday",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road, Davis, WV",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/4205924363044706/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-25",
+          "time": "11:00",
+          "notes": "ends 16:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-663",
+      "type": "dated",
+      "name": "Christmas Day Family Movie Night — Canaan Valley Resort",
+      "description": "Christmas Day Family Movie Night at Canaan Valley Resort — Friday, December 25, 2026, 6:00–8:00 PM in the Pine Room, featuring National Lampoon's Christmas Vacation. No price stated in venue post.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: Canaan Valley Resort Facebook post Dec 23, 2026 https://www.facebook.com/canaanvalleyresort/posts/pfbid0wt4GXrtSzLc3LXik99X7iSZ3P5QVYbMrHc5HER7CQQn2pZpAJyjXeXpXYyNsUyUGl",
+      "category": "Holiday",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road, Davis, WV",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/8707050609599574/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-25",
+          "time": "18:00",
+          "notes": "ends 20:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-664",
+      "type": "dated",
+      "name": "Partners in Crime at Honi Honi Bar",
+      "description": "Partners in Crime, an acoustic duo playing all your favorite tunes, unplugged, at Honi-Honi Bar — Friday, January 8, 2027, 8:00–11:00 PM. No price stated in source post.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: Deep Creek Times Facebook post Dec 23, 2026 https://facebook.com/100063648154706/posts/pfbid0FPPFwHZKUQ7cRWn6yLEy2qtbxYXVgXgxb7oQDLsWfSiGcsox3AtkRibnE7jsewXhl/",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1990555565239532/",
+      "phone": null,
+      "lat": 39.504602,
+      "lng": -79.324923,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "time": "8:00 PM – 11:00 PM",
+          "notes": "Acoustic duo, unplugged favorites. No price stated."
+        }
+      ],
+      "tags": [
+        "live music",
+        "Honi Honi Bar"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     }
   ]
 }
