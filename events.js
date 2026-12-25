@@ -21910,6 +21910,279 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "att-010"
+    },
+    {
+      "id": "evt-674",
+      "type": "dated",
+      "name": "Christmas Day Karaoke Night — Shorthorns Tavern & Grill",
+      "description": "Christmas Day Karaoke Night at Shorthorns Tavern & Grill, Friday, December 25, 2026, 6:00 PM. End time not stated — the venue's Christmas schedule lists \"6pm til ??\".\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Shorthorns Tavern & Grill — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\nSource: https://facebook.com/groups/33324373623/permalink/10165584657248624/",
+      "category": "Music",
+      "location": "Shorthorns Tavern & Grill, 402 E State Ave",
+      "address": null,
+      "town": "Terra Alta",
+      "website": "https://www.facebook.com/events/2045561919691383/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-25",
+          "time": "6:00 PM",
+          "notes": "Karaoke Night. End time not stated — venue lists 6 PM til ??. No price stated."
+        }
+      ],
+      "tags": [
+        "karaoke",
+        "live music",
+        "Shorthorns Tavern & Grill",
+        "Christmas Day"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-675",
+      "type": "dated",
+      "name": "Mads Tolling & The Mads Men — Playing the 60s",
+      "description": "Two-time Grammy Award-winning Danish jazz violinist Mads Tolling & The Mads Men present “Playing the 60s,” with fresh takes on 1960s classics including “Mission Impossible” and “Georgia on My Mind.”\n\nFriday, April 2, 2027 at 7:30 PM at the Performing Arts Center at Garrett College. Presented by StageWEST Arts Collective. Individual ticketing available after January 1, 2027.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is presented by StageWEST Arts Collective — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://artsandentertainment.org/mads-tolling-the-mads-men/",
+      "category": "Music",
+      "location": "Performing Arts Center at Garrett College, 362 Bumble Bee Road",
+      "address": null,
+      "town": "McHenry, MD",
+      "website": "https://www.facebook.com/events/1204394342089877/",
+      "phone": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-04-02",
+          "time": "7:30 PM",
+          "notes": "Presented by StageWEST Arts Collective. Individual ticketing available after January 1, 2027; price and end time not stated."
+        }
+      ],
+      "tags": [
+        "live music",
+        "jazz",
+        "Mads Tolling",
+        "StageWEST",
+        "Performing Arts Center at Garrett College"
+      ],
+      "seasons": [
+        "Spring"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-mch01"
+    },
+    {
+      "id": "evt-676",
+      "type": "dated",
+      "name": "Buffalo Rome — \"Love the One You're With\"",
+      "description": "Buffalo Rome performs \"Love the One You're With,\" celebrating the music of Joni Mitchell, Crosby, Stills, Nash & Young, The Mamas and the Papas, and more — the Laurel Canyon sound.\n\nFriday, June 4, 2027 at 7:30 PM at the Performing Arts Center at Garrett College. Presented by StageWEST Arts Collective. Individual tickets available after January 1, 2027.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is presented by StageWEST Arts Collective — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://artsandentertainment.org/buffalo-rome/",
+      "category": "Music",
+      "location": "Performing Arts Center at Garrett College, 362 Bumble Bee Road",
+      "address": null,
+      "town": "McHenry, MD",
+      "website": "https://www.facebook.com/events/2906245366443763/",
+      "phone": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-06-04",
+          "notes": "Presented by StageWEST Arts Collective. Individual tickets available after January 1, 2027; price and end time not stated.",
+          "time": "7:30 PM"
+        }
+      ],
+      "tags": [
+        "live music",
+        "Buffalo Rome",
+        "StageWEST",
+        "Performing Arts Center at Garrett College"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-mch01"
+    },
+    {
+      "id": "evt-677",
+      "type": "dated",
+      "name": "Santino & Co. at Honi-Honi Bar",
+      "description": "International singer-songwriter Santino Tomasetti live at Honi Honi Bar; touring the U.S. since 2016, he has performed at Walt Disney Concert Hall and shared the stage with Country Music Hall of Famer Jimmy Fortune.\n\nFriday, January 29, 2027, 8:00–11:00 PM at Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi-Honi Bar — they run the event and set the details. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://deepcreektimes.com/event/santino-co-at-honi-honi-bar/",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy",
+      "address": null,
+      "town": "Oakland, MD",
+      "website": "https://www.facebook.com/events/2717640345333229/",
+      "phone": null,
+      "lat": 39.504602,
+      "lng": -79.324923,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-29",
+          "notes": "Santino Tomasetti live, 8:00–11:00 PM per source listing; price not stated.",
+          "time": "8:00 PM"
+        }
+      ],
+      "tags": [
+        "live music",
+        "Santino Tomasetti",
+        "Honi Honi Bar"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
+    },
+    {
+      "id": "evt-678",
+      "type": "dated",
+      "name": "The Science Wizard — Jason Lindsey",
+      "description": "Join \"Mr. Science\" Jason Lindsey for The Science Wizard, an interactive show with experiments for all ages.\n\nMonday, March 22, 2027 at 7:30 PM at the Performing Arts Center at Garrett College. Presented by StageWEST Arts Collective. Individual tickets available after January 1, 2027.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is presented by StageWEST Arts Collective — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://artsandentertainment.org/the-science-wizard/",
+      "category": "Community",
+      "location": "Performing Arts Center at Garrett College, 362 Bumble Bee Road",
+      "address": null,
+      "town": "McHenry, MD",
+      "website": "https://www.facebook.com/events/1743031747416059/",
+      "phone": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-03-22",
+          "notes": "Presented by StageWEST Arts Collective. Individual tickets available after January 1, 2027; price and end time not stated.",
+          "time": "7:30 PM"
+        }
+      ],
+      "tags": [
+        "science",
+        "family",
+        "Jason Lindsey",
+        "StageWEST",
+        "Performing Arts Center at Garrett College"
+      ],
+      "seasons": [
+        "Spring"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-mch01"
+    },
+    {
+      "id": "evt-679",
+      "type": "dated",
+      "name": "Comedian Joe Zimmerman",
+      "description": "Comedian Joe Zimmerman, seen on The Tonight Show and Conan, performs live at the Performing Arts Center at Garrett College.\n\nSaturday, June 12, 2027 at 7:30 PM at the Performing Arts Center at Garrett College. Presented by StageWEST Arts Collective. Individual tickets available after January 1, 2027.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is presented by StageWEST Arts Collective — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://artsandentertainment.org/comedian-joe-zimmerman/",
+      "category": "Community",
+      "location": "Performing Arts Center at Garrett College, 362 Bumble Bee Road",
+      "address": null,
+      "town": "McHenry, MD",
+      "website": "https://www.facebook.com/events/1169010336051198/",
+      "phone": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-06-12",
+          "notes": "Presented by StageWEST Arts Collective. Individual tickets available after January 1, 2027; price and end time not stated.",
+          "time": "7:30 PM"
+        }
+      ],
+      "tags": [
+        "comedy",
+        "Joe Zimmerman",
+        "StageWEST",
+        "Performing Arts Center at Garrett College"
+      ],
+      "seasons": [
+        "Summer"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-mch01"
+    },
+    {
+      "id": "evt-680",
+      "type": "dated",
+      "name": "Patagonia Winds",
+      "description": "StageWEST presents Patagonia Winds at the Performing Arts Center at Garrett College. The wind quintet brings together Argentine folk traditions and chamber music, from folk arrangements and original works to tangos. Individual tickets available after January 1, 2027. More info: https://artsandentertainment.org/patagonia-winds/",
+      "category": "Music",
+      "location": "Performing Arts Center at Garrett College, 362 Bumble Bee Road",
+      "address": null,
+      "town": "McHenry, MD",
+      "website": "https://www.facebook.com/events/1206249735174622/",
+      "phone": null,
+      "lat": 39.5615242,
+      "lng": -79.3418949,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-10-01",
+          "time": "7:30 PM",
+          "notes": "StageWEST Arts Collective at Performing Arts Center at Garrett College; individual tickets after Jan 1, 2027; price/end time not stated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "StageWEST",
+        "wind quintet",
+        "chamber music"
+      ],
+      "seasons": [
+        "Fall"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-mch01"
     }
   ]
 };
