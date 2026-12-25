@@ -1007,7 +1007,6 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var b = e.target.closest && e.target.closest('.tp-rchip'); if (!b) return;
     e.stopPropagation(); tp.route = +b.getAttribute('data-route'); tpRender();
     var c = $('tpCheckout'); if (c && c.scrollIntoView) c.scrollIntoView({ block:'nearest' });
-    if (window.gtag) gtag('event', 'guide_checkout_route', { route: tp.route });
   }, true);
   function tpFreeDay(i, dd){
     var links = [];
@@ -1263,8 +1262,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      Guests save events, specials and places (☆ Save) into "My list" (#my-list): grouped by day, with one
      button to put every dated item in their calendar and one to share the list. The list stays on this phone
      (localStorage, per guide). gsTrack() is the one place guide actions are counted: it posts to our own
-     guide-stats database (GA2, Supabase). Guides no longer load Google Analytics (Dec 16); the gtag call below
-     only fires if a page still has it. Add ?nostats to a guide link to test without counting. No names, emails or stay details are ever sent: only guide, action, item kind and item id. */
+     guide-stats database (GA2, Supabase). Google Analytics is never allowed in a guide
+     (Chuck, Dec 25; tests/check-data.mjs blocks it). Add ?nostats to a guide link to test without counting. No names, emails or stay details are ever sent: only guide, action, item kind and item id. */
   // Links into the DCL website say they came from a guide, so the site hides Lodging (GD7: never point
   // guests toward other places to stay). The site also checks the referrer, this just makes it certain.
   document.addEventListener('click', function(e){
@@ -1312,7 +1311,6 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsTrack(action, it){
     if (gsNotGuest()) return;
     var d = { guide_id: GS_GUIDE, item_kind: it && it.k || '', item_id: it && it.id || '', listing_id: it && (it.listingId || (it.k === 'place' ? it.id : '')) || '' };
-    try { if (window.gtag) gtag('event', 'guide_' + action, d); } catch (x) {}
     if (GS_STATS && window.fetch && !/[?&]nostats\b/.test(location.search)) {
       try {
         fetch(GS_STATS.url, { method: 'POST', headers: { apikey: GS_STATS.key, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
@@ -1522,7 +1520,10 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       if (!M || M.el !== el || !document.body.contains(M.map.getContainer())) {
         el.innerHTML = ''; var map = L.map(el, { zoomControl: true, scrollWheelZoom: false, attributionControl: true });
         L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', { maxZoom: 18, attribution: 'Tiles &copy; Esri' }).addTo(map);
+        if (M && M.ro) M.ro.disconnect();
         M = GSM.maps[key] = { el: el, map: map, layer: L.layerGroup().addTo(map), byId: {} };
+        // A map drawn while its page is hidden has no size (grey box, one tile). Frame it again when it gets one (Dec 25).
+        if (window.ResizeObserver) (function(m){ m.ro = new ResizeObserver(function(){ if (!el.clientWidth || !el.clientHeight || !m.frame) return; m.map.invalidateSize({ pan: false }); if (m.todo) m.frame(); }); m.ro.observe(el); })(M);
       }
       M.layer.clearLayers(); M.byId = {};
       var b = [], rr = GUIDE_CONFIG.rental;
@@ -1543,13 +1544,15 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
           + '<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=' + encodeURIComponent(p.lat + ',' + p.lng) + '" target="_blank" rel="noopener" data-gs-track="directions" data-ml-lid="' + _hesc(p.id || '') + '">Directions</a>');
         mk.addTo(M.layer); if (p.id) M.byId[p.id] = mk; b.push([p.lat, p.lng]);
       });
-      setTimeout(function(){
+      M.frame = function(){
+        M.todo = !el.clientWidth || !el.clientHeight; if (M.todo && window.ResizeObserver) return;
         M.map.invalidateSize();
         // opts.focus = how many of the (closest-first) places to frame at the start, with the house; the rest stay on
         // the map for zooming out (Chuck, Dec 21: don't open the Explore map out at Cumberland and Morgantown)
         var fb = opts && opts.focus ? b.slice(0, nHome + opts.focus) : b;
         if (fb.length > 1) M.map.fitBounds(fb, { padding: [28, 28], maxZoom: 14 }); else if (fb.length) M.map.setView(fb[0], 13); else M.map.setView([39.52, -79.38], 11);
-      }, 30);
+      };
+      M.todo = true; setTimeout(M.frame, 30);
     });
   }
   document.addEventListener('click', function(e){
@@ -1716,7 +1719,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     $('dirSplit').className = 'dir-split v-' + DIR.view;
     if (DIR.view === 'list') return;
     gsMapDraw('dir', $('dirMap'), list.slice(0, 300).map(function(l){
-      var m = driveMin(l); return { lat: l.lat, lng: l.lng, id: l.id, name: l.name, sub: [dirKind(l), m != null ? '~' + m + ' min drive' : ''].filter(Boolean).join(' · '), on: dirOpen(l) === true };
+      var m = driveMin(l); return { lat: l.lat, lng: l.lng, id: l.id, name: l.name, sub: [dirKind(l), m != null ? '~' + m + ' min drive' : ''].filter(Boolean).join(' · '), on: dirOpen(l) === true && hrsSure(l) };
     }), { open: true, focus: Math.min(DIR.shown || 20, 20) });
   }
   (function dirWire(){
@@ -2019,7 +2022,6 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     $('twLocal').addEventListener('change', function(){
       EV.local = this.checked; try { localStorage.setItem('dclguide-ev-local', EV.local ? 'on' : 'off'); } catch (x) {}
       startEvents(EV.all);
-      if (window.gtag) gtag('event', 'guide_local_toggle', { on: EV.local });
     });
   }
   function startEvents(list){
@@ -2375,8 +2377,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       else window.scrollTo(0, 0);
     }
     if (!GS.first) { var f = topic ? gsSec(topic).querySelector('h2') : document.querySelector(area.id === 'home' ? '#gsHome h1' : '#gsArea h1'); if (f) { f.setAttribute('tabindex', '-1'); f.focus({ preventScroll: !!sub }); } }
-    GS.first = false;
-    try { if (window.gtag) gtag('event', 'guide_view', { guide_area: area.id, guide_topic: topic || '' }); } catch (x) {}
+    GS.first = false; document.body.classList.toggle('gs-hosts-on', area.id === 'hosts');
   }
   function gsRow(id){
     return '<a class="gs-row" href="#' + id + '" data-gs-link><span class="gs-bub">' + gi(GS_ICON_OF[id] || 'info', 20) + '</span><span class="gs-rt"><b>' + gsEsc(gsTitle(id)) + '</b><small>' + gsEsc(gsSummary(id)) + '</small></span>' + gi('chevron-right', 18) + '</a>';
@@ -2425,7 +2426,6 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + '<p>The local places, events and conditions in this guide come live from the independent visitor guide to the whole lake: every business, not just paid members, updated daily.</p>'
       + '</div>';   // (Dec 16) no site pitch or link: guests stay in the guide
   }
-  document.addEventListener('click', function(e){ if (e.target.closest && e.target.closest('[data-gs-promo]') && window.gtag) gtag('event', 'guide_site_promo'); });
   // Rainy day switch (ROADMAP A50): indoor picks on the tourism site + this guide's Rainy Day plan.
   // Shown on top and highlighted when rain is forecast today or tomorrow; a quiet tile otherwise.
   function gsRainyTile(){
@@ -2572,7 +2572,6 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
           + packs.map(function(p, i){ return '<div class="pk-pane" data-pk-pane="' + p.id + '"' + (i ? ' hidden' : '') + '><p class="gs-hp">Guide link for ' + gsEsc(p.name) + ' guests: <code>' + gsEsc(p.link) + '</code></p><h3>Listing</h3>' + p.items.map(blk).join('') + '<h3>Booking messages</h3>' + p.messages.map(blk).join('') + '</div>'; }).join('')
           + '<p class="gs-hp"><small>Where-to-paste names follow each platform\'s host menus and can change a little. The text never asks guests for contact details, reviews elsewhere, or booking off the platform.</small></p>';
         b.innerHTML = gi('sparkles', 16) + 'Make it again'; b.disabled = false;
-        try { if (window.gtag) gtag('event', 'guide_platform_pack', { unlocked: !!document.documentElement.hasAttribute('data-unlocked') }); } catch (x) {}
       };
       if (window.PlatformPack) return go();
       var s = document.createElement('script'); s.src = GS_ENGINE_BASE + 'platform-pack.js' + (window.GS_V || ''); s.onload = go; s.onerror = function(){ $('gsPackOut').innerHTML = '<p class="gs-hp">Couldn\'t load the text maker. Check your connection and try again.</p>'; b.disabled = false; };
@@ -2660,7 +2659,6 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (s && s.link === L.key) return;                                         // already applied (the guest may have changed them since)
     if ((L.to || L.from) < gsToday()) return;                                  // an old link: ignore
     gsWrite({ from: L.from, to: L.to, src: 'host', link: L.key });
-    try { if (window.gtag) gtag('event', 'guide_stay_link', { nights: L.to ? Math.round((isoDate(L.to) - isoDate(L.from)) / 864e5) : 0 }); } catch (x) {}
   }
   function gsStay(){
     var s = gsRead(); if (s === null && GS.mem !== undefined) s = GS.mem;      // private browsing: keep for this visit
@@ -2875,7 +2873,6 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       .then(function(r){ if (!r.ok) throw new Error(r.status);
         msg.className = 'gs-fb-msg ok'; msg.textContent = 'Thank you! Your note is on its way to your hosts.';
         f.querySelectorAll('input,textarea').forEach(function(x){ x.disabled = true; }); btn.textContent = 'Sent';
-        if (window.gtag) gtag('event', 'guide_feedback', { kind: (f.querySelector('[name=kind]:checked') || {}).value });
       })
       .catch(function(){ msg.className = 'gs-fb-msg err'; msg.textContent = 'Sorry, that didn\'t send. Please try again, or tell your hosts directly.'; btn.disabled = false; btn.textContent = 'Send'; });
   });
@@ -2965,7 +2962,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      Premier only. engine/ask.js (the chat) loads when a guest opens it; it draws places, events and plans with askThing(),
      from the data this phone already has, so a made-up one can't appear.
      ========================================================= */
-  var ASK_NAME = 'Ask the Local', ASK = { on: false, asked: false };
+  var ASK_NAME = 'Ask \u201cthe Local\u201d', ASK = { on: false, asked: false };
   function askOn(){ return ASK.on && (!GUIDE_CONFIG.sample || gsPremier()); }
   function askCheck(){
     var A = window.GS_HOST_API; if (ASK.asked || !A || !window.fetch) return; ASK.asked = true;

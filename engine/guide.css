@@ -887,7 +887,8 @@ button.tw-link{background:none;border:0;padding:0;color:var(--primary);font:inhe
 .dir-split.v-map{grid-template-columns:minmax(0,1fr)}.dir-split.v-map .dir-col{display:none}
 .dir-split.v-map .dir-map{height:min(75vh,620px)}
 /* isolation keeps the map's own layers (up to z-index 1000) under the guide's menus, bars and buttons (Dec 22) */
-.dir-map,.gsm-box,.tw-map{isolation:isolate}
+/* position: without it a map drawn in Split view (sticky) spills over the buttons when switched to Map (Dec 25) */
+.dir-map,.gsm-box,.tw-map{isolation:isolate;position:relative}
 .dir-map,.gsm-box{border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,.12);background:#e8eef0}
 .gsm-box{height:300px;margin:10px 0}
 @media (max-width:760px){.dir-split.v-split{grid-template-columns:minmax(0,1fr)}.dir-split.v-split .dir-map{position:relative;top:0;height:280px;order:-1}.dir-split.v-map .dir-map{height:min(52vh,420px)}}
@@ -952,7 +953,7 @@ button.tw-link{background:none;border:0;padding:0;color:var(--primary);font:inhe
 .hc-tabs{display:flex;flex-wrap:wrap;gap:6px;padding:2px 2px 10px;margin-bottom:6px}
 .hc-top .gs-btn2{white-space:nowrap;flex:none}
 .hc-pane .gs-hprint{padding:16px}
-body:has(#hc-p-edit:not([hidden])) .cfg-fab{display:none}
+body.gs-hosts-on:has(#hc-p-edit:not([hidden])) .cfg-fab{display:none}   /* only while the host is editing: it used to stay hidden on every page after (Dec 25) */
 .hc-tabs button{flex:none;min-height:42px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 14px Inter,system-ui,sans-serif;cursor:pointer}
 .hc-tabs button[aria-selected=true]{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}
 .hc-tabs i{font-style:normal;background:#b42318;color:#fff;border-radius:999px;padding:1px 7px;font-size:12px;margin-left:2px}

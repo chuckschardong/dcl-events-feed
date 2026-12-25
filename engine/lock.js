@@ -84,11 +84,9 @@
       if (!data) {
         fails++; if (fails >= 5) { waitUntil = Date.now() + 30000; fails = 0; }
         msg.textContent = 'That PIN didn\'t work. It\'s in your check-in message or on the card in the house.';
-        if (window.gtag) gtag('event', 'guide_pin_fail');
         return;
       }
       set(KEY, String(pin).trim().toLowerCase());
-      if (window.gtag) gtag('event', 'guide_pin_ok');
       msg.textContent = 'Unlocked!';
       try { sessionStorage.setItem('gs-unlock-scroll', String(window.scrollY)); } catch (e) {}
       location.reload();

@@ -29,9 +29,9 @@
   function lastMon(y, m) { var l = new Date(Date.UTC(y, m + 1, 0)); return I(new Date(Date.UTC(y, m + 1, 0 - (l.getUTCDay() + 6) % 7))); }
   function easter(y) { var a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, g = Math.floor((8 * b + 13) / 25), h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451), x = h + l - 7 * m + 114; return I(new Date(Date.UTC(y, Math.floor(x / 31) - 1, x % 31 + 1))); }
   function holidays(y) {
-    return [[y + '-01-01', 'New Year\'s'], [nth(y, 0, 1, 3), 'Martin Luther King Jr. Day weekend'], [y + '-02-14', 'Valentine\'s Day'], [nth(y, 1, 1, 3), 'Presidents\' Day weekend'], [easter(y), 'Easter'],
+    return [[y + '-01-01', 'New Year\'s'], [nth(y, 0, 1, 3), 'Martin Luther King Jr. Day weekend'], [y + '-02-14', 'Valentine\'s Day'], [nth(y, 1, 1, 3), 'Presidents\' Day weekend'], [easter(y), 'Easter'], [nth(y, 4, 0, 2), 'Mother\'s Day'], [nth(y, 5, 0, 3), 'Father\'s Day'],
       [lastMon(y, 4), 'Memorial Day weekend'], [y + '-06-19', 'Juneteenth'], [y + '-07-04', 'Fourth of July'], [nth(y, 8, 1, 1), 'Labor Day weekend'], [nth(y, 9, 1, 2), 'Columbus Day weekend'],
-      [y + '-10-31', 'Halloween'], [add(nth(y, 10, 4, 4), 1), 'Thanksgiving weekend'], [y + '-12-25', 'Christmas'], [y + '-12-31', 'New Year\'s']];
+      [y + '-10-31', 'Halloween'], [y + '-11-11', 'Veterans Day'], [add(nth(y, 10, 4, 4), 1), 'Thanksgiving weekend'], [y + '-12-25', 'Christmas'], [y + '-12-31', 'New Year\'s']];
   }
   // New moons (Meeus, main terms; good to about an hour)
   function newMoons(from, to) {
@@ -69,7 +69,7 @@
       });
       var all = Object.keys(seen).map(function (x) { return seen[x]; }).filter(function (x) { return x.s > 0; }).sort(function (a, b) { return b.s - a.s || (a.date < b.date ? -1 : 1); });
       var draws = all.filter(function (x) { return x.s > 1; }).slice(0, 4); if (!draws.length) draws = all.slice(0, 2);
-      var hs = H.filter(function (h) { return h[0] >= from && h[0] <= to; }).map(function (h) { return h[1]; }).filter(function (h, i, a) { return a.indexOf(h) === i; });
+      var hs = H.filter(function (h) { return h[0] >= from && h[0] <= to; }).map(function (h) { return h[1]; }).filter(function (h, i, a) { return a.indexOf(h) === i; }).sort(function (a, b) { return /weekend/.test(b) - /weekend/.test(a); });   // the long weekend first
       var nm = moons.filter(function (m) { return m >= from && m <= to; })[0], ms = showers.filter(function (m) { return m.peak >= from && m.peak <= to && n0(m.rate) >= 15; })[0];
       weeks.push({ from: from, to: to, holiday: hs.join(' and '), draws: draws.sort(function (a, b) { return a.date < b.date ? -1 : 1; }), music: music,
         sky: ms ? ms.name + ' meteor shower peaks ' + md(ms.peak) : nm ? 'Darkest skies around ' + md(nm) + ' (new moon)' : '' });
@@ -87,7 +87,12 @@
       var y = +today.slice(0, 4), m = ('0' + f.month).slice(-2); if (today.slice(5, 7) > m) y++; later.push({ name: f.name, date: y + '-' + m + '-28', month: y + '-' + m });
     });
     later.sort(function (a, b) { return a.date < b.date ? -1 : 1; });
-    return { today: today, weeks: weeks, later: later.slice(0, 12) };
+    // Every major holiday in the next 12 months, with the nights guests book (Chuck, Dec 25)
+    var yr = add(today, 365), hol = H.concat(holidays(+today.slice(0, 4) + 2)).filter(function (h) { return h[0] > today && h[0] <= yr && !/-01-01$/.test(h[0]); }).sort(function (a, b) { return a[0] < b[0] ? -1 : 1; }).map(function (h) {
+      var we = / weekend$/.test(h[1]), tg = /^Thanksgiving/.test(h[1]), ny = /-12-31$/.test(h[0]);
+      return { name: ny ? 'New Year\'s Eve and Day' : h[1], from: tg ? add(h[0], -1) : we ? add(h[0], -3) : h[0], to: tg ? add(h[0], 2) : ny ? add(h[0], 1) : h[0] };
+    }).sort(function (a, b) { return a.from < b.from ? -1 : a.from > b.from ? 1 : 0; });
+    return { today: today, weeks: weeks, later: later.slice(0, 12), holidays: hol };
   }
   function strong(w) { return !!w.holiday || w.draws.some(function (d) { return d.s > 2; }); }
   function reasons(w) {
@@ -239,6 +244,7 @@
           return '<details class="gi-wk' + (st ? ' top' : '') + '" data-wk="' + w.from + '"><summary><span class="gi-d">' + esc(range(w.from, w.to, true)) + '</span><span class="gi-w">' + (w.holiday ? '<b>' + esc(w.holiday) + '</b>' : '') + '<small>' + (r.length ? esc(r.slice(0, 2).join(' · ')) + (r.length > 2 ? ' · +' + (r.length - 2) + ' more' : '') : 'Nothing big posted yet') + '</small></span></summary>'
             + '<div class="gi-tx"><label>Text to paste (change anything you like)<textarea rows="' + Math.min(12, r.length + 8) + '">' + esc(paste(w, ctx.house)) + '</textarea></label><button type="button" class="gs-btn" data-gi-copy>Copy</button></div></details>';
         }).join('') + '</div>'
+        + (out.holidays && out.holidays.length ? '<h3>Holidays in the next 12 months</h3><p class="gs-hp">Open these dates early and check your minimum stay.</p><ul class="ins-l gi-hol">' + out.holidays.map(function (x) { return '<li>' + esc(x.name) + ' <small>' + esc((x.from === x.to ? wd(x.from) + ', ' : '') + range(x.from, x.to) + ', ' + x.to.slice(0, 4)) + '</small></li>'; }).join('') + '</ul>' : '')
         + (out.later.length ? '<h3>Further out: open these dates early</h3><ul class="ins-l">' + out.later.map(function (e) { return '<li>' + esc(e.name) + ' <small>' + esc(e.month ? mName(e.month, 1) + ', dates not announced yet' : range(e.date, e.last || e.date) + ', ' + e.date.slice(0, 4) + (e.maybe ? ' (date not confirmed)' : '')) + '</small></li>'; }).join('') + '</ul>' : '')
         + '<p class="gs-hp"><small>From our events calendar, updated daily. Later weeks fill in as events are announced. Organizers can change dates, so check before you promise one.</small></p>';
     }
