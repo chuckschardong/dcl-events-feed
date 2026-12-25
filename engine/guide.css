@@ -745,7 +745,7 @@ body.sg-on::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:
 
 /* GD4 printed guidebook: contents page, clean page breaks, nothing interactive */
 .gs-ptoc{display:none}
-.gs-hprint{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}.gs-hprint small{color:var(--muted)}.gs-hprint .gs-btn{align-self:flex-start}
+.gs-hprint{display:flex;flex-direction:column;gap:6px;margin-bottom:16px;padding:16px}.gs-hprint small{color:var(--muted)}.gs-hprint .gs-btn{align-self:flex-start}
 @media print{
   .gs-ptoc{display:block;break-after:page;padding:10px 0}
   .gs-ptoc h2{margin:0 0 8px}.gs-ptoc ol{margin:0 0 14px 20px;padding:0;columns:2;font-size:14px;line-height:1.7}

@@ -989,10 +989,12 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
             + (sh ? ' 🌠 ' + _hesc(sh.name) + ' meteor shower' + (sh.daysToPeak === 0 ? ' peaks tonight.' : ' is active.') : '') + '</small></li>';
         }).join('') + '</ol><p class="tp-note">Get away from house and dock lights, give your eyes 20 minutes to adjust, and use a red light.</p></div>';
   }
-  function tpCheckout(){
+  // planned: ids of the stops already in the trip. They are left out here, so nothing repeats (Dec 25), unless that would empty the route.
+  function tpCheckout(planned){
     var p = TP.checkout; if (!p) return '';
     var routes = p.days, r = Math.min(tp.route || 0, routes.length - 1), day = routes[r];
     var stops = (day.stops || []).filter(function(st){ var l = hubById(st.listingId); return l && l.status !== 'closed'; });
+    var fresh = stops.filter(function(st){ return !(planned || {})[st.listingId]; }); if (fresh.length) stops = fresh;
     var s = tpStay(), when = s && s.to ? ' · ' + isoDate(s.to).toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' }) : '';
     return '<div class="card tp-day tp-checkout" id="tpCheckout"><h3>' + _hesc((p.emoji ? p.emoji + ' ' : '') + 'Check-out day' + when + ': last stops on the way home') + '</h3>'
       + '<div class="sub">Which way are you heading?</div>'
@@ -1024,10 +1026,12 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var skipped = [];
     (TP.plans || []).forEach(function(p){ p.days.forEach(function(day){ (day.stops || []).forEach(function(st){ var l = hubById(st.listingId); if (!l || l.status === 'closed') skipped.push(st.listingId); }); }); });
     document.body.setAttribute('data-plan-skipped', skipped.filter(function(x, i, a){ return a.indexOf(x) === i; }).join(','));
+    var trip = tpBuild(cur, tp.days), planned = {};
+    trip.forEach(function(d){ (d.stops || []).forEach(function(st){ planned[st.listingId] = 1; }); });
     out.innerHTML = '<div class="tp-head">' + (cur.tagline ? '<p class="tp-tag">' + _hesc(cur.tagline) + '</p>' : '')
         + (!tpInSeason(cur) ? '<span class="tp-season">Best in ' + _hesc(cur.seasons.join(' & ')) + '</span>' : '') + '</div>'
       + (function(){
-          var trip = tpBuild(cur, tp.days), mixed = trip.some(function(d){ return d.plan && d.plan !== cur; }), free = trip.filter(function(d){ return d.free; }).length;
+          var mixed = trip.some(function(d){ return d.plan && d.plan !== cur; }), free = trip.filter(function(d){ return d.free; }).length;
           return (mixed || free ? '<p class="tp-mix">' + (mixed ? 'Days beyond the ' + _hesc(cur.name) + ' plan come from other plans for this time of year, with no repeat stops.' : '') + (free ? (mixed ? ' ' : '') + 'We left ' + (free === 1 ? 'one day' : free + ' days') + ' open for you.' : '') + '</p>' : '')
             + trip.map(function(day, i){
               var dd = tpDayDate(i);
@@ -1041,7 +1045,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
                 + '</div>';
             }).join('');
         })()
-      + tpCheckout() + tpStars()
+      + tpCheckout(planned) + tpStars()
       + ((cur.tips || []).length ? '<div class="tp-tips"><b>Good to know</b><ul>' + cur.tips.slice(0, 3).map(function(x){ return '<li>' + _hesc(x) + '</li>'; }).join('') + '</ul></div>' : '')
       + '<p class="tp-note">From the Deep Creek Lake trip planner, kept up to date as places open, close and change.</p>';
   }
