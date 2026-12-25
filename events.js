@@ -22332,6 +22332,43 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "svc-acc02"
+    },
+    {
+      "type": "dated",
+      "name": "Lego Club",
+      "description": "Come to the library for an hour of free building based on a new theme each month. Completed builds may be displayed in the library for others to enjoy. This program is designed for ages 4 and up.  Registration is not required.  Disclaimer/s: Programs, events, and classes may be photographed or videotaped for library promotional purposes. Your participation in programs signifies your permission for us to use any photos that we take of you. Please speak to a librarian at the event if you would prefer your photo not be taken.",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Grantsville",
+      "address": "Ruth Enlow Library – Grantsville, 102 Parkside Drive, Grantsville, Maryland, 21536",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/lego-club/2026-12-28/",
+      "phone": null,
+      "lat": 39.700525999999996,
+      "lng": -79.1564695,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "time": "5:00 PM – 6:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-685",
+      "sourceUrl": "https://deepcreektimes.com/event/lego-club/2026-12-28/",
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-grn02"
     }
   ]
 };
