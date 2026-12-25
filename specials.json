@@ -131,6 +131,33 @@
       "lastVerified": "2026-12-17"
     },
     {
+      "id": "spc-359db479e9",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Holiday Meal To-Go — $17.29",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-25",
+      "items": [
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Holiday Meal To-Go — $17.29",
+          "time": "10:30 AM–8:00 PM",
+          "price": null,
+          "notes": "Complete Holiday Meal for One $17.29, available 10:30 AM–8:00 PM: choice of turkey or ham, mashed potatoes, green bean casserole, stuffing, dinner roll, slice of pie. Caption says hosting this week; flyer states no dates/limits, so end date not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/arrowheadmarket/posts/pfbid02uQEADRvQR4hLVUuw5AbaTkdp6SFvAuuGpsyWy1e2HAmB2qCce4YWBJk7antqnBPsl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-25"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -1241,6 +1268,33 @@
       "lastVerified": "2026-12-23"
     },
     {
+      "id": "spc-2260114f12",
+      "listingId": "din-twv01",
+      "venue": "Shorthorns Tavern & Grill",
+      "title": "Christmas Schedule Dec 24-25",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-25",
+      "items": [
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Open 6 PM til ?? — Karaoke Night, Christmas Day",
+          "time": null,
+          "price": null,
+          "notes": "Closing time not stated in venue post."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/groups/GCHappenings/permalink/29536131975995465/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
       "id": "spc-37bd5a2cf5",
       "listingId": "din-oak30",
       "venue": "Sprinkles & Sourdough",
@@ -2111,6 +2165,20 @@
       },
       {
         "date": "2027-01-01",
+        "why": ""
+      }
+    ],
+    "svc-oak27": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      },
+      {
+        "date": "2026-12-26",
+        "why": ""
+      },
+      {
+        "date": "2026-12-27",
         "why": ""
       }
     ],

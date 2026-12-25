@@ -22369,6 +22369,121 @@ window.HUB_EVENTS = {
       "sourceUrl": "https://deepcreektimes.com/event/lego-club/2026-12-28/",
       "sourceLabel": "Deep Creek Times",
       "venueId": "svc-grn02"
+    },
+    {
+      "id": "evt-686",
+      "type": "dated",
+      "name": "Snowflake Painting — Canaan Valley Resort",
+      "description": "Snowflake Painting at Canaan Valley Resort, Sunday, December 27, 2026, 12:00–2:00 PM in the Hemlock Room, part of the resort's December 27 itinerary. Price not stated.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/canaanvalleyresort/posts/pfbid02JcgNr7JqscpjjMxpaUtftXnQtSagdM5iPEW9zj1JqYVQBCwey8UzQACkNp65rTy1l",
+      "category": "Community",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/29688612214114673/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "notes": "Hemlock Room. Part of the resort's Sunday, December 27 itinerary. Price not stated.",
+          "time": "12:00 PM – 2:00 PM"
+        }
+      ],
+      "tags": [
+        "snowflake painting",
+        "Canaan Valley Resort",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-687",
+      "type": "dated",
+      "name": "Ice Skating — Canaan Valley Resort",
+      "description": "Ice Skating at Canaan Valley Resort, Sunday, December 27, 2026, 4:00–6:00 PM at the Pavilion, part of the resort's December 27 itinerary. Price not stated.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/canaanvalleyresort/posts/pfbid02JcgNr7JqscpjjMxpaUtftXnQtSagdM5iPEW9zj1JqYVQBCwey8UzQACkNp65rTy1l",
+      "category": "Sports & Fitness",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/1841322347158908/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "notes": "Pavilion. Part of the resort's Sunday, December 27 itinerary. Price not stated.",
+          "time": "4:00 PM – 6:00 PM"
+        }
+      ],
+      "tags": [
+        "ice skating",
+        "Canaan Valley Resort",
+        "winter"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-688",
+      "type": "dated",
+      "name": "Bonfire & S'mores — Canaan Valley Resort",
+      "description": "Bonfire & S'mores at Canaan Valley Resort, Sunday, December 27, 2026, 6:00–9:00 PM behind the lodge, part of the resort's December 27 itinerary. Price not stated.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/canaanvalleyresort/posts/pfbid02JcgNr7JqscpjjMxpaUtftXnQtSagdM5iPEW9zj1JqYVQBCwey8UzQACkNp65rTy1l",
+      "category": "Community",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/1189331503746023/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "notes": "Behind the lodge. Part of the resort's Sunday, December 27 itinerary. Price not stated.",
+          "time": "6:00 PM – 9:00 PM"
+        }
+      ],
+      "tags": [
+        "bonfire",
+        "s'mores",
+        "Canaan Valley Resort",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
     }
   ]
 };
