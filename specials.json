@@ -1022,6 +1022,49 @@
       "lastVerified": "2026-12-24"
     },
     {
+      "id": "spc-f71be3609a",
+      "listingId": "svc-oak25",
+      "venue": "Green Acres Flower Basket",
+      "title": "Merry Christmas Sale — now through Dec 24",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "30% off fresh wreaths, swags and roping; 20% off all Christmas decor",
+          "time": "8 AM–5 PM",
+          "price": null,
+          "notes": "Excludes fresh florals and poinsettias. Hours Dec 21-23: 8 AM-5 PM."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve hours 8 AM-2 PM — sale ends Dec 24",
+          "time": "8 AM–2 PM",
+          "price": null,
+          "notes": "30% off fresh wreaths, swags and roping; 20% off all Christmas decor, excludes fresh florals and poinsettias."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open 8 AM-3 PM",
+          "time": "8 AM–3 PM",
+          "price": null,
+          "notes": "Christmas hours per flyer."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063737582317/posts/pfbid05DkusNpogqTzwcQ44AoYdA9hLtQgE8dF4KW1tR8ZG25dv1oA48NPMKwMgdjveysJl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-21"
+    },
+    {
       "id": "spc-5a3a8893a6",
       "listingId": "svc-mch19",
       "venue": "Halian Landscapes & Mosser Meadow Nurseries",
@@ -1490,6 +1533,84 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-5a23000295",
+      "listingId": "din-tw11103",
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "title": "Wing Night + Holiday Closures Dec 22–25",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-25",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Wing Night — open 5–9 PM",
+          "time": "5–9 PM",
+          "price": null,
+          "notes": "Wing Night tonight, open 5–9 PM. No price/deal stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02TYE1er5Vu3SXPSw5udz4kQmQAq2Hs41u1JYF85pLu4qJpVgBCF6fnoKokw9VWZTEl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-22"
+    },
+    {
+      "id": "spc-80c1846c72",
+      "listingId": "din-tw11103",
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "title": "Wing Night + Christmas/New Year Hours Dec 22-Jan 2",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-22",
+      "validTo": "2027-01-02",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-22",
+          "title": "Wing Night — open 5–9 PM",
+          "time": "5–9 PM",
+          "price": null,
+          "notes": "Wing Night tonight, open 5–9 PM. No price/deal stated."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Regular hours resume",
+          "time": null,
+          "price": null,
+          "notes": "Regular hours Dec 26-Jan 2; specific times not stated in venue post."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Open 5-9 PM",
+          "time": "5–9 PM",
+          "price": null,
+          "notes": "Normally closed Wednesdays; open Wed Dec 30, 5-9 PM per venue Christmas/New Year hours post."
+        },
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Regular hours through Jan 2",
+          "time": null,
+          "price": null,
+          "notes": "Regular hours Dec 26-Jan 2; specific times not stated in venue post."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02Evr1t3u2HcXqJtx6yB2dUoK8QAbQ5f5voj5uZ2Sni7DJCfo7Sqmr6s6Yc9WSuyxXl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
+    },
+    {
       "id": "spc-4572ce8a5c",
       "listingId": "din-mul04",
       "venue": "Mt Top Convenience",
@@ -1744,6 +1865,49 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "spc-bafdd39162",
+      "listingId": "din-oak217",
+      "venue": "Rolling Racks BBQ",
+      "title": "Christmas Eve Hours + Specials — Thu Dec 24, 11 AM-2 PM",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Chicken Pot Pie",
+          "time": "11:00 AM–2:00 PM",
+          "price": null,
+          "notes": "Christmas Eve hours 11:00 AM-2:00 PM. No prices stated. Corrects earlier Dec 21 post/FAQ closed-Eve listing."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Seafood Baked Potato",
+          "time": "11:00 AM–2:00 PM",
+          "price": null,
+          "notes": "Christmas Eve hours 11:00 AM-2:00 PM. No prices stated."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Full BBQ Menu",
+          "time": "11:00 AM–2:00 PM",
+          "price": null,
+          "notes": "Christmas Eve hours 11:00 AM-2:00 PM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063701792404/posts/pfbid02S8RkoX4WELEFJQwLW7eBVvs96peHtgqqgESjx1zoKjQz9rcEJ7qrjUdijkAT8X1Cl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-c4b51dc279",
@@ -2492,6 +2656,57 @@
       "lastVerified": "2026-12-25"
     },
     {
+      "id": "spc-10c9c6fe22",
+      "listingId": "din-grn08",
+      "venue": "The Travel Mug",
+      "title": "Holiday Schedule — Christmas Eve to New Year's Day",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve open 7 AM–2 PM",
+          "time": "7 AM–2 PM",
+          "price": null,
+          "notes": "Holiday schedule per venue post Dec 23, 2026, 11:24 AM ET."
+        },
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Christmas Day CLOSED",
+          "time": null,
+          "price": null,
+          "notes": "Holiday schedule per venue post Dec 23, 2026, 11:24 AM ET."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "New Year's Eve open 7 AM–4 PM",
+          "time": "7 AM–4 PM",
+          "price": null,
+          "notes": "Holiday schedule per venue post Dec 23, 2026, 11:24 AM ET."
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "New Year's Day open 7 AM–4 PM",
+          "time": "7 AM–4 PM",
+          "price": null,
+          "notes": "Holiday schedule per venue post Dec 23, 2026, 11:24 AM ET."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100082982574757/posts/pfbid04WFzi4wkReQ4v2yc4rzpjgSaZsFvoYDKYAQwVhgJinkTiQgtrzYoj2XZ5gaxMLkUl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-23"
+    },
+    {
       "id": "spc-1ff7b863cc",
       "listingId": "din-oak11",
       "venue": "Tomanetti's Pizzeria and Italian Eatery",
@@ -2795,6 +3010,12 @@
         "why": "New Year's Day"
       }
     ],
+    "svc-oak25": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
     "svc-mch19": [
       {
         "date": "2026-12-25",
@@ -2869,6 +3090,20 @@
         "why": "Christmas Day"
       }
     ],
+    "din-tw11103": [
+      {
+        "date": "2026-12-23",
+        "why": "private party"
+      },
+      {
+        "date": "2026-12-24",
+        "why": "Christmas Eve"
+      },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
     "din-mul04": [
       {
         "date": "2026-12-25",
@@ -2883,6 +3118,12 @@
       {
         "date": "2027-01-01",
         "why": "New Year's Day"
+      }
+    ],
+    "din-oak217": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day and Sat Dec 26; open Sun Dec 27"
       }
     ],
     "svc-oak26": [
