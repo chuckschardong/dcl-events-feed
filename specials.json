@@ -166,33 +166,6 @@
       "lastVerified": "2026-12-17"
     },
     {
-      "id": "spc-6239489170",
-      "listingId": "svc-004",
-      "venue": "Arrowhead Market",
-      "title": "Cheeseburger Thursday — Christmas Eve Dec 24",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Cheeseburger Thursday",
-          "time": "10:30 AM–8:00 PM",
-          "price": null,
-          "notes": "Christmas Eve Cheeseburger Thursday serving 10:30 AM-8:00 PM; venue mentions extra cheese and a side of fries. Price not stated in post, none invented. Christmas Day hours not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid0j2GAEK5iqJCwTVn2epiZ26vBTKSCxZvtJqG6UHW31nFfTzstQfEtue6GSZijrsa3l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-d99bdd492d",
       "listingId": "din-mch26",
       "venue": "Black Hawk Coffee + Kitchen",
@@ -411,41 +384,6 @@
       "lastVerified": "2026-12-24"
     },
     {
-      "id": "spc-6d727235f4",
-      "listingId": "din-acc04",
-      "venue": "Brewery and the Beast",
-      "title": "Girl Lunch + 25% Off Apps — Christmas Eve Dec 24",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Girl Lunch — $19",
-          "time": "11 AM–4 PM",
-          "price": null,
-          "notes": "Lunch portion Caesar or Garden Salad and Truffle Parm Fries on the side with a Sugar Cookie Martini, $19. Christmas Eve Dec 24; open 11 AM-4 PM (hours already logged; closed Christmas Day)."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "25% off apps today",
-          "time": null,
-          "price": null,
-          "notes": "25% off apps Christmas Eve Dec 24 (also the standing Thursday apps deal already logged)."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/groups/deepcreeklake/permalink/10165740523232287/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-e54f48d457",
       "listingId": "din-oak23",
       "venue": "Brewery and the Beast Social House",
@@ -476,33 +414,6 @@
       "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid021pdmcWpwkE4K4z8HawQDsN8itUJctgyKhAN5SAnp9XP7NQYc9vN49dMT5wnTBgV3l&id=61590770894481",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-642c10cd26",
-      "listingId": "din-oak23",
-      "venue": "Brewery and the Beast Social House",
-      "title": "Tomato Basil Soup and Grilled Cheese — Christmas Eve Dec 24",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Tomato Basil Soup and Grilled Cheese — Christmas Eve, open 11 AM-4 PM",
-          "time": "11 AM–4 PM",
-          "price": null,
-          "notes": "Tomato Basil Soup and Grilled Cheese today, Christmas Eve. Open 11 AM-4 PM Dec 24 (hours already logged from Dec 23 venue post; closed Christmas Day). No price stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61590770894481/posts/pfbid0dk36r2ofghqkLUxYN8siFNq2R2NT1eHBGux5rmPdL1N1dJH5D98vMC5D8MZ5RLrQl/",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
@@ -549,33 +460,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "spc-695ad93546",
-      "listingId": "svc-mch18",
-      "venue": "Deep Creek Apparel Co.",
-      "title": "Christmas Eve Hours Dec 24 — 10 AM-2 PM",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve open 10 AM-2 PM",
-          "time": "10 AM–2 PM",
-          "price": null,
-          "notes": "Christmas Eve hours 10 AM-2 PM per venue graphic (OCR); last-minute shoppers. Christmas Day hours not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100027128006587/posts/pfbid02UPUnAik4GuGZ4EBoPxWSMXXkWUbvmyAW1foB4CuYbrANAgra2WF6xmetDzt1DpZrl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-aa31abfd65",
@@ -735,33 +619,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-f1e4337839",
-      "listingId": "din-mch11",
-      "venue": "Deep Creek UNO",
-      "title": "Christmas Eve Hours — closing 5 PM",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve — closing at 5 PM",
-          "time": null,
-          "price": null,
-          "notes": "Closing at 5:00 PM Christmas Eve; stop by for lunch or an early dinner. Opening time and Christmas Day hours not stated in this post; none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063641875492/posts/pfbid02F8e7DwQgYskbRmV9JwauKU2C6AAGW2VAQSYAmQSYufxtKt6tmQttphoCGQNvkDskl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-7744f84982",
@@ -1076,33 +933,6 @@
       "lastVerified": "2026-12-23"
     },
     {
-      "id": "spc-a8e5f31a8a",
-      "listingId": "din-fri04",
-      "venue": "Friendsville Public House",
-      "title": "Christmas Eve — Country Fried Chicken Dinner $15, open until 4 PM",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Country Fried Chicken Dinner — $15 — Christmas Eve, open until 4 PM",
-          "time": null,
-          "price": null,
-          "notes": "Country Fried Chicken Dinner $15 with mashed potatoes, creamy white gravy and green beans. Closing 4 PM Christmas Eve; no wings today (normally Wing Thursday). Opening time not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100050324899660/posts/pfbid02eUJNXEzHXmTbuBSdcDsPpp8f5cLqtMAgim4zPjnDSQqETj5JhCaYfdbkTFjrXTQbl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-fdb7319885",
       "listingId": "din-fri04",
       "venue": "Friendsville Public House",
@@ -1165,33 +995,6 @@
       "lastVerified": "2026-12-24"
     },
     {
-      "id": "spc-d02c747ed3",
-      "listingId": "svc-oak25",
-      "venue": "Green Acres Flower Basket",
-      "title": "Free Poinsettia Christmas Eve — open til 2 PM",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Free poinsettia to anyone who comes in — Christmas Eve, open til 2 PM",
-          "time": null,
-          "price": null,
-          "notes": "Last-minute gifts in store. While poinsettias last (a few left over, per reel). No purchase stated as required."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/reel/4759373760976514/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-5a3a8893a6",
       "listingId": "svc-mch19",
       "venue": "Halian Landscapes & Mosser Meadow Nurseries",
@@ -1214,33 +1017,6 @@
       "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://facebook.com/100054569434910/posts/pfbid0bhsVDWYRMGzuQVmLPpGYxx5BFGDUfn5uSWTAQxNsNCrzJyziZQdijxNMABxo9YGzl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-d58f43a1ba",
-      "listingId": "svc-016",
-      "venue": "HART for Animals, Inc.",
-      "title": "Closing early 2:00 PM Christmas Eve",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Closing early 2:00 PM — Christmas Eve",
-          "time": null,
-          "price": null,
-          "notes": "Closing early at 2:00 PM Christmas Eve per venue post Dec 24, 10:00 AM ET. Opening time and Christmas Day hours not stated, none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100048677538253/posts/pfbid037SdFpFp3VptuUGBjEZeGrFoNVUQd1PYRcALd3Dsxhji9HrUB6HsRi233kG6wEYBal/",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
@@ -1295,41 +1071,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-21"
-    },
-    {
-      "id": "spc-1a7049a4ae",
-      "listingId": "din-oakheid",
-      "venue": "Heidi's Bakery & Cafe",
-      "title": "Last Cafe Day + Soup of the Day Dec 23",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Soup of the day: creamy chicken tortellini (new)",
-          "time": null,
-          "price": null,
-          "notes": "Last cafe day before Christmas. Stocked: lots of cookies, sweet breads, assorted dipped chocolates and candies for treat trays. Tag-a-friend cookie giveaway: 3 recipients chosen by noon Dec 23, pickup by noon Dec 24. No prices stated."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve pickup until noon, cafe closed",
-          "time": null,
-          "price": null,
-          "notes": "Cookie giveaway pickup by noon; Christmas Eve bakery pickup/last-minute items until noon, cafe closed (per earlier venue post already in Christmas FAQ). Christmas Day hours not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100043061514572/posts/pfbid023nkwmqFEDPnqYBc8U1JELJw7xQHnNF5qAJxFra9nfAn1LEx86Uye2WFAoMuiuUzal/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
     },
     {
       "id": "spc-c7e9fc0d76",
@@ -1453,33 +1194,6 @@
       "lastVerified": "2026-12-24"
     },
     {
-      "id": "spc-34995297db",
-      "listingId": "din-oak28",
-      "venue": "Hey Sugar by Mullenax Bakery",
-      "title": "Christmas Eve open 10 AM-2 PM — Dec 24",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve open 10 AM-2 PM",
-          "time": "10 AM–2 PM",
-          "price": null,
-          "notes": "Open Christmas Eve 10 AM-2 PM for custom-order pickups and sweet treats. Christmas Day hours not stated in post, none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063905411285/posts/pfbid02ggWgVwQbbifAbW7xMejbgUHcxUUmn6Mgbkk9AumYHLgkGkMJd63PEMDxgMUoBb34l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-9ca8ec3231",
       "listingId": "din-mul02",
       "venue": "High Ground Brewing",
@@ -1569,33 +1283,6 @@
       "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://facebook.com/100064406545195/posts/pfbid02HQtooNPkogFV9AhgF6vnfHo9m7838f8bu9XkCXWnnHxQUysBXSPVayqo5NEQNwYjl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-c339b2ee09",
-      "listingId": "svc-mch17",
-      "venue": "Hook, Line & Lake INC.",
-      "title": "Christmas Eve Open 7 AM-5 PM — Last-Minute Shopping",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Open 7 AM-5 PM — Christmas Eve last-minute shopping",
-          "time": "7 AM–5 PM",
-          "price": null,
-          "notes": "Christmas Eve open 7 AM-5 PM for last-minute shopping; gift certificates, outdoor apparel, sunglasses, rods, reels and fishing gear. Christmas Day hours not stated, none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61582218190491/posts/pfbid0kwSMvdQHuu3Y7t9AYWiFpcbMMEmTsAQZc8vUyUyzDwH8NnA2GdpeEWVEup5WAhtAl/",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
@@ -1693,33 +1380,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "spc-4d2ad95f79",
-      "listingId": "svc-swall01",
-      "venue": "Lake&Lure Country Store",
-      "title": "BOGO Sale Prices — through Dec 24 (price detail)",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "BOGO: t-shirts $20 (two for $20), sweatshirts two for $40, crew sweatshirts $30 buy-one-get-one-free",
-          "time": null,
-          "price": null,
-          "notes": "Reel Dec 23 states BOGO still going on, no end date in reel; prior Dec 15 post said extended through Dec 24. Prices differ from Dec 12 BOGO entry (crew $33/pair, hoodies $40/pair) — reel prices recorded as stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/reel/1554969199804132",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-f4abbbbb49",
@@ -1889,31 +1549,31 @@
       "lastVerified": "2026-12-24"
     },
     {
-      "id": "spc-680524bb62",
+      "id": "spc-9d4098f004",
       "listingId": "din-mul04",
       "venue": "Mt Top Convenience",
-      "title": "Thursday Lunch Special Dec 24 — price correction $8.99",
+      "title": "Christmas hours — Eve close 6 PM, closed Christmas Day",
       "kind": "weekly",
       "standing": false,
       "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
+      "validTo": "2026-12-25",
       "items": [
         {
           "day": "thu",
           "date": "2026-12-24",
-          "title": "Meatball Sub or Grilled Cheese & Soup — $8.99",
+          "title": "Closing early Christmas Eve at 6 PM",
           "time": null,
           "price": null,
-          "notes": "Thursday (Christmas Eve) lunch special. Ask about soup of the day (variety not named). Serving hours not stated, none invented. Price correction: Dec 21 weekly entry (inbox/specials-2026-12-21-0655.json) had no price; venue post Dec 24, 2026, 9:00 AM ET states $8.99."
+          "notes": "Opening time not stated. Last-minute goodies and pepperoni rolls before close."
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://facebook.com/100053636087926/posts/pfbid0qgs9vXCoRNFB8byi6ru4exkGwowtKTiXG83Rg4TwRrLaUwYCvcT2hJgFpjqZZG1Fl/",
+      "sourceUrl": "https://facebook.com/100053636087926/posts/pfbid02FZDKnms5GofcVrxWdwdK4gJf9pEMM4P7Gwos2yVyuFNuCVpqH6wMqAXJEMyfdjrGl/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-25"
     },
     {
       "id": "spc-9460a07950",
@@ -2059,57 +1719,6 @@
       "lastVerified": "2026-12-23"
     },
     {
-      "id": "spc-e77f76f988",
-      "listingId": "svc-fri01",
-      "venue": "Schoolhouse Earth",
-      "title": "Christmas Clearance Sale — Dec 21–24",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-21",
-          "title": "80% OFF all clearance",
-          "time": null,
-          "price": null,
-          "notes": "Look for red dots. Sale runs Dec 18–24, 2026; logged for remaining Dec 21–24."
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-21",
-          "title": "80% OFF all clearance",
-          "time": null,
-          "price": null,
-          "notes": "Look for red dots. Sale runs Dec 18–24, 2026; logged for remaining Dec 21–24."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-21",
-          "title": "80% OFF all clearance",
-          "time": null,
-          "price": null,
-          "notes": "Look for red dots. Sale runs Dec 18–24, 2026; logged for remaining Dec 21–24."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-21",
-          "title": "80% OFF all clearance",
-          "time": null,
-          "price": null,
-          "notes": "Look for red dots. Sale runs Dec 18–24, 2026; logged for remaining Dec 21–24."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100064094075221/posts/pfbid0jNaCFqGJK2Ng1geBBGAv4x6WFzxkT6Zdpuc4YXK4ZRe1EL73Zr1VtbHufVkqsaFAl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-21"
-    },
-    {
       "id": "spc-c4b51dc279",
       "listingId": "svc-fri01",
       "venue": "Schoolhouse Earth",
@@ -2170,41 +1779,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-22"
-    },
-    {
-      "id": "spc-b9a990e788",
-      "listingId": "din-mul01",
-      "venue": "Screech Owl Brewing",
-      "title": "Christmas Eve Pickup + Order-Ahead Baking Dec 23-24",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Order-ahead baking: Grandmother's Desserts, Spent Grain Bread, Rolls, or a you-cook-at-home Pizza",
-          "time": null,
-          "price": null,
-          "notes": "Order early Wednesday morning by phone 304-379-4777 or email screechowlbrewing@gmail.com. No prices stated."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve catering pickup / beer to go until 5 PM",
-          "time": null,
-          "price": null,
-          "notes": "Open Christmas Eve for catering pickup or beer to go until 5 PM. Closed Christmas Day. Open Saturday Dec 26 noon-8 PM. No prices stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063519254996/posts/pfbid02tzaMkm7krKbRboQURp851ShkvHKbvHRPRuhXpS7CxwxByxAcZHAGARMPWmQzsAxl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
     },
     {
       "id": "spc-a2caf11660",
@@ -2285,33 +1859,6 @@
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-5ad004a88c",
-      "listingId": "din-oak30",
-      "venue": "Sprinkles & Sourdough",
-      "title": "Christmas Eve Bread + Cookies — Dec 24",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Open Christmas Eve 8:30 AM-3 PM; plenty of Rustic and Cranberry Walnut bread, other varieties limited; tons of cookies including new Holiday Party sourdough cookie with holiday M&M's, sprinkles and ch",
-          "time": "8:30 AM–3 PM",
-          "price": null,
-          "notes": "No prices stated in post. Christmas Day hours not stated in this post; FAQ already lists Eve 8:30 AM-3 PM and closed Christmas Day."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61576334886388/posts/pfbid02WrKtsowGaXZ782oqjGY9sTCSebXNsPEcEpfTuJf3pb8b1piYcVTrCZKXqqPYDQLZl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-857553cb18",
       "listingId": "din-dwv01",
       "venue": "Stumptown Ales",
@@ -2345,41 +1892,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-16"
-    },
-    {
-      "id": "spc-59d1ab96fa",
-      "listingId": "svc-oak26",
-      "venue": "Tees Me T's",
-      "title": "Last Chance to Shop In Store — Dec 23-24",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Last-chance Christmas shopping in store — open until 4 PM",
-          "time": null,
-          "price": null,
-          "notes": "Last chance to shop in store before Christmas. Open until 4 PM Dec 23. Opening time not stated."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Last-chance Christmas shopping in store — open until noon",
-          "time": null,
-          "price": null,
-          "notes": "Last chance to shop in store before Christmas. Open until noon Dec 24. Opening time and Christmas Day hours not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid02RQ44qearBVeqbHRFeQ1DMM8MuBmX8FPKGDq7PAjkMAG4cTqCZEY3goLBQem5QM9tl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
     },
     {
       "id": "spc-1161c68bc8",
@@ -2678,33 +2190,6 @@
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-ff6f0aeb69",
-      "listingId": "svc-grn08",
-      "venue": "The Highland Thrift Shop",
-      "title": "Christmas Sale Dec 24 — price drop, closing 2 PM",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas items fill-a-bag $1.50; large Christmas items 75% off; Christmas clothing 5 cents; closing at 2 PM",
-          "time": null,
-          "price": null,
-          "notes": "Closing at 2 PM today; opening time not stated. Prices lowered from Dec 23 post: fill-a-bag was $2.50, Christmas clothing was 10 cents. Christmas Day hours not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100057440709572/posts/pfbid02SZyxNwfmU78LPMAhnHBpe5DXRTwQKjLUWcqkoT1D7QymMMfjUghEXtC48EhWK2rVl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-e4d5353ed9",
       "listingId": "din-grn02",
       "venue": "The Mountain Grape Tavern",
@@ -2789,41 +2274,6 @@
       "audience": "everyone",
       "condition": null,
       "sourceUrl": "https://facebook.com/61574549902817/posts/pfbid0CAXVPkr2sWkyusmNSKrS1winULGAm87EEBGEtVpezBsCiSiMJBvaL9aKAaTN3cebl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-e17a0f245d",
-      "listingId": "din-grn02",
-      "venue": "The Mountain Grape Tavern",
-      "title": "Christmas Eve Bagel Feature + Weekend Cheesecake — Dec 24, 2026",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Housemade Everything Asiago Bagel with smoked salmon — in restaurant, or carry-out kit at Maple & Vine Market for Christmas morning",
-          "time": null,
-          "price": null,
-          "notes": "Both open until 4 PM Christmas Eve. No price stated."
-        },
-        {
-          "day": "any",
-          "date": null,
-          "title": "Mint Cookies & Cream Cheesecake — weekend dessert feature",
-          "time": null,
-          "price": null,
-          "notes": "No price or exact dates stated in venue post Dec 23, 2026."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/mountaingrapetavern/posts/pfbid02ZEofi2abbN6vabPnr1knXyqGcjiMkiMpvqEdjuqgZZwMaAFewBBjq4QhnneKBARAl",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
@@ -2988,60 +2438,6 @@
       "lastVerified": "2026-12-24"
     },
     {
-      "id": "spc-05e11ac8bb",
-      "listingId": "din-oak10",
-      "venue": "The Rowdy Rooster Bar & Grille",
-      "title": "Christmas Eve — Chicken Parm $12.99, Happy Hour all day, kitchen closes 7 PM",
-      "kind": "happy-hour",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve Chicken Parm $12.99 + Happy Hour all day, kitchen closes 7 PM",
-          "time": "11 AM–8 PM",
-          "price": null,
-          "notes": "Christmas Eve open 11 AM-8 PM, kitchen closes 7 PM. All-day special: Chicken Parm with fries or over pasta / Chicken Parm Sub $12.99. Happy Hour all day."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61574083756889/posts/pfbid037EPoWKeBgNmFtKpdpthCUvH46x83RsHNRcUtyXAcmKTKxpwj5cLbAyn5Vv6yzXvwl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-90c72b44f9",
-      "listingId": "din-oak10",
-      "venue": "The Rowdy Rooster Bar & Grille",
-      "title": "Rooster's Booze Barn — Christmas Eve 9 AM-8 PM, 10% off select wines",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Booze Barn Eve 9 AM-8 PM, 10% off select wines",
-          "time": "9 AM–8 PM",
-          "price": null,
-          "notes": "Rooster's Booze Barn (take-home shop) Christmas Eve hours 9 AM-8 PM. Christmas Eve special: 10% off select wines; specialty brews on sale; egg nog available. Christmas Day hours not stated, none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61574083756889/posts/pfbid08LPkmXiSZxJ7eMJCLdnLTqWDYADEZEGWNscx4wchRMU4kDswcGtuqvRRCTxuS4MCl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-1ff7b863cc",
       "listingId": "din-oak11",
       "venue": "Tomanetti's Pizzeria and Italian Eatery",
@@ -3190,146 +2586,6 @@
       "lastVerified": "2026-12-19"
     },
     {
-      "id": "spc-bd737a4e7b",
-      "listingId": "din-mchtrou",
-      "venue": "Trout's House Seafood",
-      "title": "Holiday Orders Dec 22-24 + Whole Live Lobsters $14.99/lb + Gift Cards 10% Off",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-16",
-      "validTo": "2026-12-24",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Holiday orders open Tue-Thu Dec 22-24 — crab cakes, shrimp, snow crab, oysters, fresh fish, scallops",
-          "time": "10 AM–5 PM",
-          "price": null,
-          "notes": "Open Tue-Thu Dec 22-24 for holiday orders: crab cakes, Gulf shrimp, snow crab legs, oyster pints, Chilean sea bass, Scottish salmon, tuna, grouper, halibut, large dry scallops. Call 240-488-4920. Regular hours Wed-Sat 10 AM-5 PM, Sun 11 AM-4 PM. Prices subject to change daily; see price_list."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-22",
-          "title": "Holiday orders open Tue-Thu Dec 22-24 — crab cakes, shrimp, snow crab, oysters, fresh fish, scallops",
-          "time": "10 AM–5 PM",
-          "price": null,
-          "notes": "Open Tue-Thu Dec 22-24 for holiday orders: crab cakes, Gulf shrimp, snow crab legs, oyster pints, Chilean sea bass, Scottish salmon, tuna, grouper, halibut, large dry scallops. Call 240-488-4920. Regular hours Wed-Sat 10 AM-5 PM, Sun 11 AM-4 PM. Prices subject to change daily; see price_list."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-22",
-          "title": "Holiday orders open Tue-Thu Dec 22-24 — crab cakes, shrimp, snow crab, oysters, fresh fish, scallops",
-          "time": "10 AM–5 PM",
-          "price": null,
-          "notes": "Open Tue-Thu Dec 22-24 for holiday orders: crab cakes, Gulf shrimp, snow crab legs, oyster pints, Chilean sea bass, Scottish salmon, tuna, grouper, halibut, large dry scallops. Call 240-488-4920. Regular hours Wed-Sat 10 AM-5 PM, Sun 11 AM-4 PM. Prices subject to change daily; see price_list."
-        },
-        {
-          "day": "any",
-          "date": "2026-12-16",
-          "title": "Whole live lobsters 1.25 lb — $14.99/lb",
-          "time": null,
-          "price": null,
-          "notes": "Whole live lobsters 1.25 lb, $14.99/lb. Call 240-488-4920 this weekend to order; pickup Tue-Thu Dec 22-24."
-        },
-        {
-          "day": "any",
-          "date": null,
-          "title": "Gift cards 10% off all December",
-          "time": null,
-          "price": null,
-          "notes": "Gift cards 10% off all December, code GCHoliday10, eGift https://order.toasttab.com/egiftcards/trouts-house-2437-deep-creek-dr"
-        }
-      ],
-      "priceList": [
-        {
-          "item": "MD Bay oysters, bushel",
-          "price": "$109"
-        },
-        {
-          "item": "MD Bay oysters, 100ct",
-          "price": "$189"
-        },
-        {
-          "item": "MD Bay oysters, each",
-          "price": "$1.00"
-        },
-        {
-          "item": "P.E.I. oysters, each",
-          "price": "$1.99"
-        },
-        {
-          "item": "Oyster pints, farm",
-          "price": "$12.99"
-        },
-        {
-          "item": "Oyster pints, wild",
-          "price": "$17.99"
-        },
-        {
-          "item": "Oyster gallons, farm",
-          "price": "$89"
-        },
-        {
-          "item": "Oyster gallons, wild",
-          "price": "$130"
-        },
-        {
-          "item": "Gulf shrimp 26/30ct, per lb",
-          "price": "$15.99"
-        },
-        {
-          "item": "Gulf shrimp 16/20ct, per lb",
-          "price": "$17.99"
-        },
-        {
-          "item": "Crab cakes, each",
-          "price": "$17.99"
-        },
-        {
-          "item": "Large dry scallops, per lb",
-          "price": "$34.99"
-        },
-        {
-          "item": "Scottish salmon, per lb",
-          "price": "$23.99"
-        },
-        {
-          "item": "Chilean sea bass, per lb",
-          "price": "$39.99"
-        },
-        {
-          "item": "Grouper, per lb",
-          "price": "$32.99"
-        },
-        {
-          "item": "Halibut, per lb",
-          "price": "$36.99"
-        },
-        {
-          "item": "Tuna, per lb",
-          "price": "$26.99"
-        },
-        {
-          "item": "Snow crab legs 12 oz, per lb",
-          "price": "$24.99"
-        },
-        {
-          "item": "MD lump crab, per lb",
-          "price": "$40"
-        },
-        {
-          "item": "Jumbo lump crab, per lb",
-          "price": "$65"
-        }
-      ],
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100049149322399/posts/pfbid02Yp8223p2ak3XQnfNxCv1G2cFom8PjR9JeUtLShLbjztDgfMEFqcH1nBNdqiq5rKwl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-21"
-    },
-    {
       "id": "spc-a2d8ce24e2",
       "listingId": "svc-oak17",
       "venue": "Walmart Pharmacy — Oakland",
@@ -3443,6 +2699,12 @@
         "why": "Christmas Day"
       }
     ],
+    "din-oak24": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
     "act-018": [
       {
         "date": "2026-12-24",
@@ -3525,6 +2787,12 @@
         "why": "Christmas Day"
       }
     ],
+    "din-oak28": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day through Tue Dec 29 (holiday break)"
+      }
+    ],
     "din-mul02": [
       {
         "date": "2026-12-25",
@@ -3542,6 +2810,12 @@
         "date": "2026-12-24",
         "why": "Christmas Eve"
       },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-mul04": [
       {
         "date": "2026-12-25",
         "why": "Christmas Day"

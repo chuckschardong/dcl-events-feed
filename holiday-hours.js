@@ -1122,6 +1122,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": "din-oak24",
+      "venue": "Copper Kettle Popcorn Factory",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "hoursText": "Closed all day",
+      "note": "Closed for Christmas; Eve/reopen hours not stated",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100054238160195/posts/pfbid0pnE6r54XnXJdpFXs7BEZwJM5iKwgT5vdndr3masimTsSPwiAegxdKViURD4Pe8nXl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "svc-mch13",
       "venue": "Deep Creek Fitness",
       "town": "McHenry",
@@ -1316,6 +1328,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": "din-oak28",
+      "venue": "Hey Sugar by Mullenax Bakery",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "closed",
+      "hoursText": "Closed for holiday break",
+      "note": "Closed Dec 25-29, reopen Dec 30 hours not stated",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100063905411285/posts/pfbid031d4G8aHa4x1FeWR2aQzrunpAzTi216SQurmnoAHRy4gxHocxeSh7XmdYPUW9DfWCl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mul02",
       "venue": "High Ground Brewing",
       "town": "Terra Alta",
@@ -1405,6 +1429,18 @@ window.HUB_HOLIDAY = {
       "status": "closed",
       "why": "Christmas Day",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-mul04",
+      "venue": "Mt Top Convenience",
+      "town": "Thomas, WV",
+      "date": "2026-12-25",
+      "status": "closed",
+      "hoursText": "Closed all day",
+      "note": "Closed all day",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100053636087926/posts/pfbid02FZDKnms5GofcVrxWdwdK4gJf9pEMM4P7Gwos2yVyuFNuCVpqH6wMqAXJEMyfdjrGl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": "din-oak08",
@@ -1999,6 +2035,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": "din-oak28",
+      "venue": "Hey Sugar by Mullenax Bakery",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "closed",
+      "hoursText": "Closed for holiday break",
+      "note": "Closed Dec 25-29, reopen Dec 30 hours not stated",
+      "why": "Holiday break",
+      "sourceUrl": "https://facebook.com/100063905411285/posts/pfbid031d4G8aHa4x1FeWR2aQzrunpAzTi216SQurmnoAHRy4gxHocxeSh7XmdYPUW9DfWCl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mul02",
       "venue": "High Ground Brewing",
       "town": "Terra Alta",
@@ -2375,6 +2423,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": "din-oak28",
+      "venue": "Hey Sugar by Mullenax Bakery",
+      "town": "Oakland",
+      "date": "2026-12-27",
+      "status": "closed",
+      "hoursText": "Closed for holiday break",
+      "note": "Closed Dec 25-29, reopen Dec 30 hours not stated",
+      "why": "Holiday break",
+      "sourceUrl": "https://facebook.com/100063905411285/posts/pfbid031d4G8aHa4x1FeWR2aQzrunpAzTi216SQurmnoAHRy4gxHocxeSh7XmdYPUW9DfWCl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": "din-mul02",
       "venue": "High Ground Brewing",
       "town": "Terra Alta",
@@ -2620,6 +2680,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": "din-oak28",
+      "venue": "Hey Sugar by Mullenax Bakery",
+      "town": "Oakland",
+      "date": "2026-12-28",
+      "status": "closed",
+      "hoursText": "Closed for holiday break",
+      "note": "Closed Dec 25-29, reopen Dec 30 hours not stated",
+      "why": "Holiday break",
+      "sourceUrl": "https://facebook.com/100063905411285/posts/pfbid031d4G8aHa4x1FeWR2aQzrunpAzTi216SQurmnoAHRy4gxHocxeSh7XmdYPUW9DfWCl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": null,
       "venue": "Mountain State Brewing Co. in Thomas",
       "town": "Thomas",
@@ -2780,6 +2852,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
+      "listingId": "din-oak28",
+      "venue": "Hey Sugar by Mullenax Bakery",
+      "town": "Oakland",
+      "date": "2026-12-29",
+      "status": "closed",
+      "hoursText": "Closed for holiday break",
+      "note": "Closed Dec 25-29, reopen Dec 30 hours not stated",
+      "why": "Holiday break",
+      "sourceUrl": "https://facebook.com/100063905411285/posts/pfbid031d4G8aHa4x1FeWR2aQzrunpAzTi216SQurmnoAHRy4gxHocxeSh7XmdYPUW9DfWCl/",
+      "verified": "2026-12-24"
+    },
+    {
       "listingId": null,
       "venue": "Mountain State Brewing Co. in Thomas",
       "town": "Thomas",
@@ -2925,6 +3009,18 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-6408",
       "sourceUrl": "https://www.facebook.com/firewaterkitchen/posts/pfbid02Duep6VusbHhgka9WDzAUdbxDFocuVDVV3wzEfFyKSujHUehi6gt5gKn94mRKwM64l",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "din-oak28",
+      "venue": "Hey Sugar by Mullenax Bakery",
+      "town": "Oakland",
+      "date": "2026-12-30",
+      "status": "open",
+      "hoursText": "Reopens Wed Dec 30, hours not stated",
+      "note": "Hours not stated",
+      "why": "Holiday break reopening",
+      "sourceUrl": "https://facebook.com/100063905411285/posts/pfbid031d4G8aHa4x1FeWR2aQzrunpAzTi216SQurmnoAHRy4gxHocxeSh7XmdYPUW9DfWCl/",
+      "verified": "2026-12-24"
     },
     {
       "listingId": null,

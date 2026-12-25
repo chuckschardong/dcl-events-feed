@@ -21692,6 +21692,224 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-mch03"
+    },
+    {
+      "id": "evt-669",
+      "type": "dated",
+      "name": "Campfire Gypsies at Honi Honi Bar",
+      "description": "Campfire Gypsies live at Honi Honi Bar, Friday, January 15, 2027 at 8:00 PM. Acoustic duo playing favorites from America to Pearl Jam.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://facebook.com/100063648154706/posts/pfbid02vAtnurL2SHQuCxDSv7ohnbQpfMqxD1DqE7MyAk4jv6xXmdrHPJvqBQUDXLaU7jJcl/",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/2419292255572874/",
+      "phone": null,
+      "lat": 39.504602,
+      "lng": -79.324923,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "time": "8:00 PM",
+          "notes": "Acoustic duo playing favorites from America to Pearl Jam. End time/price not stated."
+        }
+      ],
+      "tags": [
+        "live music",
+        "Campfire Gypsies",
+        "Honi Honi Bar"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
+    },
+    {
+      "id": "evt-670",
+      "type": "dated",
+      "name": "Winter Crafts — Canaan Valley Resort",
+      "description": "Winter Crafts at Canaan Valley Resort, Saturday, December 26, 2026, 12:00–2:00 PM in the Hemlock Room, part of the resort's December 26 itinerary. Price not stated.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/canaanvalleyresort/posts/pfbid0FWvNDjuyDAHTo1XChpwqrkzAYfjMBfQCdTVDjAZ1qbNRkCsLs3upu9TuX9parvwHl",
+      "category": "Community",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/1677747777185587/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "notes": "Hemlock Room. Part of the resort's Saturday, December 26 itinerary. Price not stated.",
+          "time": "12:00 PM – 2:00 PM"
+        }
+      ],
+      "tags": [
+        "winter crafts",
+        "Canaan Valley Resort",
+        "family"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-671",
+      "type": "dated",
+      "name": "Night Tubing — Canaan Valley Resort",
+      "description": "Night Tubing (Session E) at Canaan Valley Resort's Tube Park, Saturday, December 26, 2026, 8:00–10:00 PM, part of the resort's December 26 itinerary. Reservation required — contact Canaan Valley Resort to reserve and for tickets. Price not stated.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Canaan Valley Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/canaanvalleyresort/posts/pfbid0FWvNDjuyDAHTo1XChpwqrkzAYfjMBfQCdTVDjAZ1qbNRkCsLs3upu9TuX9parvwHl",
+      "category": "Sports & Fitness",
+      "location": "Canaan Valley Resort, 230 Main Lodge Road",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/1615204330647460/",
+      "phone": null,
+      "lat": 39.0286196,
+      "lng": -79.4608152,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "notes": "Tube Park, Session E. Reservation required — contact Canaan Valley Resort to reserve and for tickets. Price not stated.",
+          "time": "8:00 PM – 10:00 PM"
+        }
+      ],
+      "tags": [
+        "night tubing",
+        "Canaan Valley Resort",
+        "winter"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-672",
+      "type": "dated",
+      "name": "Joy of Christmas Light Show — The Light of Christmas",
+      "description": "The Joy of Christmas Light Show presents \"The Light of Christmas: Just Watt You Need This Year!\" Tens of thousands of lights choreographed to music, shows starting at 5, 6, 7, 8 and 9 PM. Watch from your car on 87.9 FM, or hop out and try the light-up dance floor. Free.",
+      "category": "Holiday",
+      "location": "Oakland Community Center, 14 N. 8th St., Oakland, MD",
+      "address": null,
+      "town": "Oakland, MD",
+      "website": "https://www.facebook.com/events/3470574216476933/",
+      "phone": null,
+      "lat": 39.408428099999995,
+      "lng": -79.39946739999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-25",
+          "time": "5:00 PM",
+          "notes": "Shows start 5, 6, 7, 8 and 9 PM nightly; free"
+        },
+        {
+          "date": "2026-12-26",
+          "time": "5:00 PM",
+          "notes": "Shows start 5, 6, 7, 8 and 9 PM nightly; free"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "5:00 PM",
+          "notes": "Shows start 5, 6, 7, 8 and 9 PM nightly; free"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "5:00 PM",
+          "notes": "Shows start 5, 6, 7, 8 and 9 PM nightly; free"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "5:00 PM",
+          "notes": "Shows start 5, 6, 7, 8 and 9 PM nightly; free"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "5:00 PM",
+          "notes": "Shows start 5, 6, 7, 8 and 9 PM nightly; free"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "5:00 PM",
+          "notes": "Shows start 5, 6, 7, 8 and 9 PM nightly; free"
+        }
+      ],
+      "tags": [
+        "christmas lights",
+        "holiday"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-oak06"
+    },
+    {
+      "id": "evt-673",
+      "type": "dated",
+      "name": "Furs, Feathers, and Skulls! — New Germany",
+      "description": "Furs, Feathers, and Skulls! at New Germany Lake House, 11:00 AM-12:30 PM. Free.",
+      "category": "Community",
+      "location": "New Germany Lake House, 403 McAndrews Hill Road, Grantsville, MD 21536",
+      "address": null,
+      "town": "Grantsville, MD",
+      "website": "https://www.facebook.com/events/1884077619460430/",
+      "phone": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "time": "11:00 AM",
+          "notes": "11:00 AM-12:30 PM"
+        }
+      ],
+      "tags": [
+        "nature",
+        "state park"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-010"
     }
   ]
 };
