@@ -13531,6 +13531,18 @@ window.HUB_DATA={
       "description": "Hot tub & pool in Oakland",
       "sponsor": {
         "tier": "free"
+      },
+      "hours": "Monday: 8:30 AM – 5:00 PM | Tuesday: 8:30 AM – 5:00 PM | Wednesday: 8:30 AM – 5:00 PM | Thursday: 8:30 AM – 5:00 PM | Friday: 8:30 AM – 5:00 PM | Saturday: 10:00 AM – 2:00 PM | Sunday: Closed",
+      "googleBusiness": "https://maps.google.com/?cid=112477506684478586",
+      "lat": 39.4984693,
+      "lng": -79.3342924,
+      "ratings": {
+        "google": 4.9,
+        "googleCount": 208
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
       }
     },
     {
@@ -13545,6 +13557,37 @@ window.HUB_DATA={
       "description": "Shorthorns Tavern & Grill is your local gathering place for great food, refreshing drinks, and good company. Whether you're stopping in for lunch, meeting friends after work, or enjoying a night out with family, we offer a welcoming atmosphere where everyone feels at home.",
       "sponsor": {
         "tier": "free"
+      },
+      "phone": "(304) 789-8384",
+      "hours": "Monday: 11:00 AM – 10:00 PM | Tuesday: 11:00 AM – 10:00 PM | Wednesday: 11:00 AM – 10:00 PM | Thursday: 11:00 AM – 10:00 PM | Friday: 11:00 AM – 2:00 AM | Saturday: 11:00 AM – 2:00 AM | Sunday: 11:00 AM – 8:00 PM",
+      "cuisines": [
+        "Pizza",
+        "American",
+        "Bar"
+      ],
+      "features": {
+        "liveMusic": true,
+        "servesBeer": true,
+        "servesWine": true,
+        "servesCocktails": true,
+        "diningOptions": [
+          "dine-in",
+          "takeout"
+        ]
+      },
+      "priceLevel": "$",
+      "googleBusiness": "https://maps.google.com/?cid=2114288962247798019",
+      "lat": 39.443647399999996,
+      "lng": -79.54362359999999,
+      "ratings": {
+        "google": 4.3,
+        "googleCount": 420
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true,
+        "wheelchairSeating": true
       }
     }
   ]
