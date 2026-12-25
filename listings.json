@@ -13517,6 +13517,35 @@
       "tags": [],
       "indoor": true,
       "type": "Brewery / Bar"
+    },
+    {
+      "id": "svc-oak27",
+      "category": "services",
+      "subcategory": "Hardware & Home",
+      "name": "The Hot Tub Store",
+      "status": "open",
+      "town": "Oakland",
+      "address": "19139 Garrett Hwy, Oakland, MD 21550",
+      "phone": "301-387-7181",
+      "website": "https://hottubs-deepcreek.com",
+      "description": "Hot tub & pool in Oakland",
+      "sponsor": {
+        "tier": "free"
+      }
+    },
+    {
+      "id": "din-twv01",
+      "category": "dining",
+      "subcategory": "Bar & Grill",
+      "name": "Shorthorns Tavern & Grill",
+      "status": "open",
+      "town": "Terra Alta",
+      "address": "402 E State Ave, Terra Alta, WV 26764",
+      "website": "https://shorthornstavern.com",
+      "description": "Shorthorns Tavern & Grill is your local gathering place for great food, refreshing drinks, and good company. Whether you're stopping in for lunch, meeting friends after work, or enjoying a night out with family, we offer a welcoming atmosphere where everyone feels at home.",
+      "sponsor": {
+        "tier": "free"
+      }
     }
   ]
 }
