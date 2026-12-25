@@ -506,9 +506,28 @@
   }
   const AUDIENCE_GROUPS = [VISITOR].concat(AUDIENCES).map(a => ({ id: a.id, label: a.label, icon: a.icon, local: a.local }));
 
+  // Is a posted "special" really only a closing or opening-hours notice? (Chuck, Dec 25 2026: "Christmas Day CLOSED" was
+  // shown as "Special today".) Take out every word about days, times and being open or closed: if nothing is left, it is
+  // hours, not a special. "Open 4 PM — Baby Back Ribs" and "Wing Night — open 5–9 PM" keep words, so they stay specials.
+  //   'closed' = shut that day · 'hours' = opening hours, early closing, reopening, or one counter closed · null = a special
+  const HRS_WORDS = new RegExp('\\b(?:' + [
+    "we(?:'re| are| will be)?|is|are|be|will|the|a|an|our|for|on|at|and|or|of|in|to|from|until|till?|through|thru|by|after|before|then|with|this|all|only|just|as|shown|no|food|now|again|back|due",
+    'closed|closes?|closing|closure|open(?:s|ed|ing)?|re-?open(?:s|ed|ing)?|hours?|resumes?|regular|normal|usual|holidays?|special hours|adjusted|modified|limited|seasonal|season|staffed|doors?|early|late|break|schedule|correction|flagged|updated?|bar service|menu|pharmacy|lobby|office|kitchen|dining room',
+    "christmas|xmas|thanksgiving|easter|new year(?:'?s)?|memorial|labor|independence|presidents?'?|veterans|mother's|father's|eve|days?|week(?:end|s)?|today|tonight|tomorrow|morning|afternoon|evening|night|noon|midnight",
+    'mon(?:day)?|tues?(?:day)?|wed(?:nesday)?|thu(?:rs?)?(?:day)?|fri(?:day)?|sat(?:urday)?|sun(?:day)?',
+    'jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?',
+    '\\d+(?:st|nd|rd|th)?|[ap]m'].join('|') + ')\\b', 'gi');
+  function hoursNotice(title) {
+    const t = String(title || '').replace(/[\u2018\u2019]/g, "'").replace(/\b([ap])\.\s?m\.?/gi, '$1m').replace(/(\d)\s?([ap]m)\b/gi, '$1 $2').trim();
+    if (!/\b(clos(?:ed|es?|ing|ure)|(?:re-?)?open(?:s|ing)?|hours)\b/i.test(t)) return null;
+    if (/[a-z0-9]/i.test(t.replace(HRS_WORDS, ' '))) return null;
+    const shut = /\bclos(?:ed|ure)\b(?!.*(\bat\b|\bafter\b|\bearly\b|\d ?[ap]m\b))/i.test(t);
+    return shut && !/\b(pharmacy|lobby|office|kitchen|dining room|bar service)\b/i.test(t) && !/\bopen\b.*\bclos/i.test(t) ? 'closed' : 'hours';
+  }
+
   const FEED_URL = 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/events.ics';
 
   return { normTime, startMinutes, nameKey, normEvent, isDuplicate, findDuplicates, mergeEvents, cleanList,
     weekdays, isWeekly, isSeasonal, timeRange, occurrencesOn, dayBuckets, nextDateOf, addDays, localISO,
-    toICS, calendarLinks, canCalendar, downloadICS, unesc, FEED_URL, audienceOf, AUDIENCE_GROUPS, possibleDuplicates, coveredByAny, normCategory, CATEGORIES };
+    toICS, calendarLinks, canCalendar, downloadICS, unesc, FEED_URL, audienceOf, AUDIENCE_GROUPS, possibleDuplicates, coveredByAny, normCategory, CATEGORIES, hoursNotice };
 });

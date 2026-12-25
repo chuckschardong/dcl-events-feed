@@ -888,7 +888,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (!GUIDE_CONFIG.hub) { document.body.setAttribute('data-hub-status','off'); return; }
     // the site's hours parser first (open now / tonight / closed for the season — ROADMAP A51); go on either way
     if (!window.DCLHours && !loadHub._h) { loadHub._h = true; loadSiteJs('hours.js', function(){ loadHub(); }); return; }
-    if (!loadHub._hol) { loadHub._hol = true; feedFetchJSON(GUIDE_CONFIG.hub.replace(/listings\.json$/, 'holiday-hours.json')).then(function(j){ window.HUB_HOLIDAY = j; if (HUB.list) applyHub(HUB.list); dirRender(); }).catch(function(){}); }   // posted holiday hours (GD44)
+    if (!loadHub._hol) { loadHub._hol = true; feedFetchJSON(GUIDE_CONFIG.hub.replace(/listings\.json$/, 'holiday-hours.json')).then(function(j){ window.HUB_HOLIDAY = j; dirSpecials._m = null; if (HUB.list) applyHub(HUB.list); renderSpecials(); dirRender(); }).catch(function(){}); }   // posted holiday hours (GD44)
     var KEY = 'dclhub:' + GUIDE_CONFIG.hub;
     feedFetchJSON(GUIDE_CONFIG.hub)
       .then(function(j){
@@ -1628,10 +1628,12 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return H.holidaysAhead(null, 7).filter(function(x){ return HUB.list.some(function(l){ return DIR_CATS[cat].f(l) && (H.special(l.id, x.iso) || {}).status === 'open'; }); })
       .map(function(x){ return ['hol' + x.iso, (/Christmas/.test(x.name) ? '🎄 ' : '') + 'Open ' + x.name, function(l){ return (H.special(l.id, x.iso) || {}).status === 'open'; }]; });
   }
+  // "Holiday closure: closed" didn't say which day (Dec 25): a real holiday by name, any other day by its date
+  function gsHolName(x){ return DCLHours.holiday(x.date) || new Date(x.date + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }); }
   function dirHolLine(l){
     var H = window.DCLHours; if (!H || !H.upcoming) return '';
     var t = H.now().iso, u = H.upcoming(l.id, null, 4).filter(function(x){ return x.date !== t; });
-    return u.length ? '<small class="dir-hd">' + u.map(function(x){ return '<b>' + _hesc(x.name) + ':</b> ' + _hesc(x.text); }).join(' · ') + '</small>' : '';
+    return u.length ? '<small class="dir-hd">' + u.map(function(x){ return '<b>' + _hesc(gsHolName(x)) + ':</b> ' + _hesc(x.text); }).join(' · ') + '</small>' : '';
   }
   function dirChipsOf(cat){ return dirHolChips(cat).concat(DIR_CHIPS.any.slice(0, 1).concat((DIR_CHIPS[cat] || []).filter(function(c){ return c[0] !== 'special' || gsLive(); }), cat === 'services' ? [] : DIR_CHIPS.any.slice(1))); }
   function dirKind(l){
@@ -1668,7 +1670,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (l.description) h += '<p>' + _hesc(l.description.length > 320 ? l.description.slice(0, 318).replace(/\s+\S*$/, '') + '…' : l.description) + '</p>';
     if (l.address) h += '<p class="dir-addr">' + _hesc(l.address) + '</p>';
     if (l.seasonalDates) h += '<p class="dir-addr">🗓 Season: ' + _hesc(l.seasonalDates) + '</p>';
-    var hu = window.DCLHours && DCLHours.upcoming ? DCLHours.upcoming(l.id) : []; if (hu.length) h += '<div class="dir-box"><b>Holiday hours</b><ul>' + hu.map(function(x){ return '<li><b>' + _hesc(x.name) + ':</b> ' + _hesc(x.text) + (x.note ? '. ' + _hesc(x.note) : '') + '</li>'; }).join('') + '</ul></div>';
+    var hu = window.DCLHours && DCLHours.upcoming ? DCLHours.upcoming(l.id) : []; if (hu.length) h += '<div class="dir-box"><b>Holiday hours</b><ul>' + hu.map(function(x){ return '<li><b>' + _hesc(gsHolName(x)) + ':</b> ' + _hesc(x.text) + (x.note ? '. ' + _hesc(x.note) : '') + '</li>'; }).join('') + '</ul></div>';
     if (l.hours) {
       var H = window.DCLHours, today = hrsClosed(l) ? 'Closed' : H ? H.todayText(H.week(l.id, H.parse(l.hours)), H.now()) : '';
       h += '<details class="dir-hours"><summary>Hours' + (today ? ': today ' + _hesc(today) : '') + '</summary><p>' + l.hours.split('|').map(function(x){ return _hesc(x.trim()); }).join('<br>') + '</p></details>';

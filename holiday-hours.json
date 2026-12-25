@@ -2000,6 +2000,17 @@
       "verified": "2026-12-24"
     },
     {
+      "listingId": "svc-oak25",
+      "venue": "Green Acres Flower Basket",
+      "town": "Oakland",
+      "date": "2026-12-26",
+      "status": "open",
+      "open": "8:00 AM",
+      "close": "3:00 PM",
+      "sourceUrl": "https://facebook.com/100063737582317/posts/pfbid05DkusNpogqTzwcQ44AoYdA9hLtQgE8dF4KW1tR8ZG25dv1oA48NPMKwMgdjveysJl/",
+      "verified": "2026-12-25"
+    },
+    {
       "listingId": "svc-mch19",
       "venue": "Halian Landscapes & Mosser Meadow Nurseries",
       "town": "McHenry",
@@ -3048,6 +3059,17 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-tw11103",
+      "venue": "Mountain State Brewing Co. in Thomas",
+      "town": "Thomas",
+      "date": "2026-12-30",
+      "status": "open",
+      "open": "5:00 PM",
+      "close": "9:00 PM",
+      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02Evr1t3u2HcXqJtx6yB2dUoK8QAbQ5f5voj5uZ2Sni7DJCfo7Sqmr6s6Yc9WSuyxXl/",
+      "verified": "2026-12-25"
+    },
+    {
       "listingId": "din-oak08",
       "venue": "Pawn Run Bar + Kitchen",
       "town": "Oakland",
@@ -3502,6 +3524,17 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-grn08",
+      "venue": "The Travel Mug",
+      "town": "Grantsville",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "4:00 PM",
+      "sourceUrl": "https://facebook.com/100082982574757/posts/pfbid04WFzi4wkReQ4v2yc4rzpjgSaZsFvoYDKYAQwVhgJinkTiQgtrzYoj2XZ5gaxMLkUl/",
+      "verified": "2026-12-25"
+    },
+    {
       "listingId": null,
       "venue": "Town of Oakland City Hall",
       "town": "Oakland",
@@ -3896,6 +3929,17 @@
       "why": "New Year's Day",
       "sourceUrl": "https://facebook.com/100082982574757/posts/pfbid04WFzi4wkReQ4v2yc4rzpjgSaZsFvoYDKYAQwVhgJinkTiQgtrzYoj2XZ5gaxMLkUl/",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-grn08",
+      "venue": "The Travel Mug",
+      "town": "Grantsville",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "4:00 PM",
+      "sourceUrl": "https://facebook.com/100082982574757/posts/pfbid04WFzi4wkReQ4v2yc4rzpjgSaZsFvoYDKYAQwVhgJinkTiQgtrzYoj2XZ5gaxMLkUl/",
+      "verified": "2026-12-25"
     },
     {
       "listingId": null,

@@ -104,41 +104,6 @@
       "lastVerified": "2026-12-22"
     },
     {
-      "id": "spc-7d07d6a697",
-      "listingId": "din-oak18",
-      "venue": "3rd Street Diner",
-      "title": "Holiday Hours Dec 24-26",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-26",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve — closing at 2 PM",
-          "time": null,
-          "price": null,
-          "notes": "Closing at 2:00 PM Christmas Eve; opening time not stated in this post. Roast beef special already logged in weekly specials Dec 21-27."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Open 8 AM-8 PM",
-          "time": "8 AM–8 PM",
-          "price": null,
-          "notes": "Back to regular diner hours."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063610298730/posts/pfbid0ZnUeC2MQFVgNjTTxStdoAz6isiAPi3C7gfdSrXCohW8hi5ytRQtXkScVDs1kJNs6l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-ab84920414",
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
@@ -164,127 +129,6 @@
       "sourceLabel": "acesrun.com",
       "status": "active",
       "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "spc-9cee8fedf2",
-      "listingId": "svc-004",
-      "venue": "Arrowhead Market",
-      "title": "Open all day Christmas Day",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-25",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "OPEN all day Christmas Day",
-          "time": null,
-          "price": null,
-          "notes": "Open all day Christmas Day for last-minute party supplies, per venue graphic post Dec 16, 2026, 10:10 PM ET, confirmed by Chuck Dec 25, 2026. Opening/closing hours not stated, none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid02wSPkQiYYuiAP1Cd2rYnaxVjY7CENeYquv97BbJC55XXUZEn1F98nVxxsLY42ZzgXl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-25"
-    },
-    {
-      "id": "spc-d99bdd492d",
-      "listingId": "din-mch26",
-      "venue": "Black Hawk Coffee + Kitchen",
-      "title": "Holiday Hours Dec 24-Jan 1 — Deep Creek Lake location",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2027-01-01",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Open 7 AM-2 PM — Christmas Eve",
-          "time": "7 AM–2 PM",
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Open 7 AM-4 PM",
-          "time": "7 AM–4 PM",
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Open 7 AM-2 PM — New Year's Eve",
-          "time": "7 AM–2 PM",
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "fri",
-          "date": "2027-01-01",
-          "title": "Open 8 AM-2 PM — New Year's Day",
-          "time": "8 AM–2 PM",
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61575974117388/posts/pfbid02ssmRGoJkkrJae2jL9oUBVfbJ7grm1Yuf61HkctouzX2x3F3PtQPpyvesRq3iUT4Hl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-badbf53b99",
-      "listingId": "din-oak213",
-      "venue": "Black Hawk Coffee Company",
-      "title": "Holiday Hours Dec 24-Jan 1",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2027-01-01",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Open 7 AM-2 PM — Christmas Eve",
-          "time": "7 AM–2 PM",
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Open 7 AM-4 PM",
-          "time": "7 AM–4 PM",
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Open 7 AM-2 PM — New Year's Eve",
-          "time": "7 AM–2 PM",
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100092709127921/posts/pfbid0WGufmnFJ6L96q4XFrPSpZ7Xgtut2ShybbzFoEUFwdWChWkbApe1NYS6Sax911K5Vl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-7db7fd07fe",
@@ -376,76 +220,6 @@
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-62ea734e3f",
-      "listingId": "din-acc04",
-      "venue": "Brewery and the Beast",
-      "title": "Holiday Hours Dec 24-25",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Open 11 AM-4 PM — Christmas Eve",
-          "time": "11 AM–4 PM",
-          "price": null,
-          "notes": "Regular hours all other days."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Christmas Day CLOSED",
-          "time": null,
-          "price": null,
-          "notes": "Regular hours all other days."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid0E17daKpy8582LjZJe5uXKAyqAMj1PCoRAgmjn5t6aiEak2NFcNnLpCown3qtWNqil/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-e54f48d457",
-      "listingId": "din-oak23",
-      "venue": "Brewery and the Beast Social House",
-      "title": "Holiday Hours Dec 24-25",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Open 11 AM-4 PM — Christmas Eve",
-          "time": "11 AM–4 PM",
-          "price": null,
-          "notes": "Regular hours all other days. Oakland Social House, not Accident brewpub."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Christmas Day CLOSED",
-          "time": null,
-          "price": null,
-          "notes": "Regular hours all other days."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid021pdmcWpwkE4K4z8HawQDsN8itUJctgyKhAN5SAnp9XP7NQYc9vN49dMT5wnTBgV3l&id=61590770894481",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-b6761e2278",
       "listingId": "din-oak14",
       "venue": "Caddyshack Bar & Grill",
@@ -455,14 +229,6 @@
       "validFrom": "2026-12-24",
       "validTo": "2026-12-27",
       "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve open 11 AM-4 PM, bar service and limited menu",
-          "time": "11 AM–4 PM",
-          "price": null,
-          "notes": "Come see Jo. Christmas Wrapping Party same hours already logged as event."
-        },
         {
           "day": "sat",
           "date": "2026-12-26",
@@ -487,49 +253,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "spc-aa31abfd65",
-      "listingId": "svc-mch13",
-      "venue": "Deep Creek Fitness",
-      "title": "Holiday Hours Dec 24-Jan 3",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2027-01-03",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Staffed hours 8 AM-12 PM (Dec 24-Jan 3) — Christmas Eve",
-          "time": "8 AM–12 PM",
-          "price": null,
-          "notes": "24-hour access available with multi-day pass purchases."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Staffed hours 8 AM-11 AM — Christmas Day",
-          "time": "8 AM–11 AM",
-          "price": null,
-          "notes": "24-hour access available with multi-day pass purchases."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Staffed hours 8 AM-12 PM through Jan 3",
-          "time": "8 AM–12 PM",
-          "price": null,
-          "notes": "24-hour access available with multi-day pass purchases."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61569486216887/posts/pfbid0Rvk4K4CnKy4Lov88a3Xm4qjRckyfH6XxYKxDu9Kn3q1KaZqu7WTH6AdarUMkC9LUl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-ff23966612",
@@ -584,41 +307,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-2c319cf981",
-      "listingId": "att-fri02",
-      "venue": "Deep Creek Pottery",
-      "title": "Holiday Shop Hours Dec 21-27",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-27",
-      "items": [
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Open 10 AM-5 PM",
-          "time": "10 AM–5 PM",
-          "price": null,
-          "notes": "Holiday shop hours."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-27",
-          "title": "Open 10 AM-5 PM",
-          "time": "10 AM–5 PM",
-          "price": null,
-          "notes": "Holiday shop hours."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/deepcreekpottery/posts/pfbid0316au9rWwreWPL27uMrKqRkzPZMrW9mB8RwjK2hVKZfCbHmQzuoV4GvAapUdhnrRVl",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-7df89afee3",
@@ -777,14 +465,6 @@
           "time": null,
           "price": null,
           "notes": "Mon Dec 21 only."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve open 11 AM-5 PM",
-          "time": "11 AM–5 PM",
-          "price": null,
-          "notes": null
         }
       ],
       "priceList": null,
@@ -794,57 +474,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-21"
-    },
-    {
-      "id": "spc-23f37d9f17",
-      "listingId": "din-mch16",
-      "venue": "Fox's Pizza Den-Deep Creek Lake",
-      "title": "Holiday Hours Dec 24-Jan 1",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2027-01-01",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve open 11 AM-9 PM",
-          "time": "11 AM–9 PM",
-          "price": null,
-          "notes": "Delivery and takeout."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Christmas Day CLOSED",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "New Year's Eve open 11 AM-9 PM",
-          "time": "11 AM–9 PM",
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "fri",
-          "date": "2027-01-01",
-          "title": "New Year's Day open 11 AM-10 PM",
-          "time": "11 AM–10 PM",
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61550852919461/posts/pfbid0LjsMFUGaq2cqeyBcJs9tuiCRCRkX4b2bGZtL6utx7sCfTxokLVZR8zhNLdLUysmgl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
     },
     {
       "id": "spc-d6a2f7079c",
@@ -987,41 +616,6 @@
       "lastVerified": "2026-12-24"
     },
     {
-      "id": "spc-6d2ec3f570",
-      "listingId": "svc-mch06",
-      "venue": "GC CARC",
-      "title": "Holiday Hours Dec 24-25",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve CLOSED",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Christmas Day CLOSED",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063551891769/posts/pfbid0G7kwuA2yXD8EqKATUMa7rnyQSNHH92C5m7vYRUFG3C9ZekQXH8KNgGGbrEfNmkBjl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-f71be3609a",
       "listingId": "svc-oak25",
       "venue": "Green Acres Flower Basket",
@@ -1046,14 +640,6 @@
           "time": "8 AM–2 PM",
           "price": null,
           "notes": "30% off fresh wreaths, swags and roping; 20% off all Christmas decor, excludes fresh florals and poinsettias."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Open 8 AM-3 PM",
-          "time": "8 AM–3 PM",
-          "price": null,
-          "notes": "Christmas hours per flyer."
         }
       ],
       "priceList": null,
@@ -1063,33 +649,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-21"
-    },
-    {
-      "id": "spc-5a3a8893a6",
-      "listingId": "svc-mch19",
-      "venue": "Halian Landscapes & Mosser Meadow Nurseries",
-      "title": "Holiday Hours Dec 24-26 — closing 2 PM Eve, closed Day + Dec 26",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-26",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve — closing at 2 PM",
-          "time": null,
-          "price": null,
-          "notes": "Closing at 2 PM Christmas Eve; opening time not stated in post, none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100054569434910/posts/pfbid0bhsVDWYRMGzuQVmLPpGYxx5BFGDUfn5uSWTAQxNsNCrzJyziZQdijxNMABxo9YGzl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-26d541f3c4",
@@ -1143,127 +702,6 @@
       "lastVerified": "2026-12-21"
     },
     {
-      "id": "spc-c7e9fc0d76",
-      "listingId": "din-oakheid",
-      "venue": "Heidi's Bakery & Cafe",
-      "title": "Christmas Eve until noon, then closed for season until March 2027",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve open until noon, then seasonal closure",
-          "time": null,
-          "price": null,
-          "notes": "Open until noon Christmas Eve for bakery pickup/last-minute items; cafe closed per earlier venue post. Opening time not stated in this reel, none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/reel/1768954547993929/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-944015f365",
-      "listingId": "din-fmd01",
-      "venue": "Hen House Restaurant",
-      "title": "Holiday Hours Dec 24–Jan 3",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2027-01-03",
-      "items": [
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Open noon–9 PM",
-          "time": null,
-          "price": null,
-          "notes": "Holiday hours."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-27",
-          "title": "Open noon–7 PM",
-          "time": null,
-          "price": null,
-          "notes": "Holiday hours."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Open 5–9 PM — New Year's Eve",
-          "time": "5–9 PM",
-          "price": null,
-          "notes": "New Year's Eve open 5–9 PM; venue teased very special New Year's Eve/Day specials, details not stated."
-        },
-        {
-          "day": "fri",
-          "date": "2027-01-01",
-          "title": "Open 5–9 PM — New Year's Day",
-          "time": "5–9 PM",
-          "price": null,
-          "notes": "New Year's Day open 5–9 PM; venue teased very special New Year's Eve/Day specials, details not stated."
-        },
-        {
-          "day": "sat",
-          "date": "2027-01-02",
-          "title": "Open noon–9 PM",
-          "time": null,
-          "price": null,
-          "notes": "Holiday hours."
-        },
-        {
-          "day": "sun",
-          "date": "2027-01-03",
-          "title": "Open noon–7 PM",
-          "time": null,
-          "price": null,
-          "notes": "Holiday hours."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0rtRxTv3wGmuM9nFMJkyzcngRXtvDPj88tCbs5qdtJo42YPrNvm46wzULWDxGPoPxl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
-    },
-    {
-      "id": "spc-c80c3a499d",
-      "listingId": "svc-fri07",
-      "venue": "Herbal Earth Apothecary & Gardens",
-      "title": "Closed Dec 24-27 for holiday break, reopen Dec 28 noon-6 PM",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-28",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-28",
-          "title": "Reopen 12 noon-6 PM",
-          "time": null,
-          "price": null,
-          "notes": "Reopens Monday, December 28, 12 noon-6 PM per venue post."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100064800018270/posts/pfbid0JYCiBnd9QN8kZdvzQXMkbZ2MVdks2tkDEPMDmuabE64EutDHJpsTrKkrqDWjzyK8l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-9ca8ec3231",
       "listingId": "din-mul02",
       "venue": "High Ground Brewing",
@@ -1288,22 +726,6 @@
           "time": "12–4 PM",
           "price": null,
           "notes": "Open 12–4 PM Christmas Eve: $10 BONUS gift card per $50 in gift cards, 10% off merch, 10% off 4-packs. Deals Dec 23–24 only, while supplies last, one discount per transaction."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Open 12–9 PM",
-          "time": "12–9 PM",
-          "price": null,
-          "notes": "Open 12–9 PM."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-27",
-          "title": "Open 1–6 PM",
-          "time": "1–6 PM",
-          "price": null,
-          "notes": "Open 1–6 PM."
         }
       ],
       "priceList": null,
@@ -1315,49 +737,6 @@
       "lastVerified": "2026-12-22"
     },
     {
-      "id": "spc-bf02cdefde",
-      "listingId": "din-oak22",
-      "venue": "Honi Honi Bar",
-      "title": "Holiday hours — Eve 12–5 PM, closed Christmas Day, back Sat noon, NYE open noon",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve open 12–5 PM",
-          "time": "12–5 PM",
-          "price": null,
-          "notes": "Christmas Eve open 12:00–5:00 PM per venue holiday-hours post Dec 24, 9:35 AM ET."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Reopens Saturday at 12 PM",
-          "time": null,
-          "price": null,
-          "notes": "Back Saturday Dec 26 at 12:00 PM; closing time not stated, none invented."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "New Year's Eve open at 12 PM",
-          "time": null,
-          "price": null,
-          "notes": "NYE open at 12:00 PM per venue holiday-hours graphic; closing time not stated, none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100064406545195/posts/pfbid02HQtooNPkogFV9AhgF6vnfHo9m7838f8bu9XkCXWnnHxQUysBXSPVayqo5NEQNwYjl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-52943124cf",
       "listingId": "din-oak07",
       "venue": "JG's Pub",
@@ -1367,22 +746,6 @@
       "validFrom": "2026-12-24",
       "validTo": "2026-12-26",
       "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve CLOSED",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Christmas Day CLOSED",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
         {
           "day": "sat",
           "date": "2026-12-26",
@@ -1399,57 +762,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-c9fed13ff3",
-      "listingId": "svc-swall01",
-      "venue": "Lake&Lure Country Store",
-      "title": "Adjusted Christmas Holiday Hours Dec 24-27",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-27",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve open 7:00 AM-6:00 PM",
-          "time": "7:00 AM–6:00 PM",
-          "price": null,
-          "notes": "Adjusted holiday hours."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Christmas Day CLOSED",
-          "time": null,
-          "price": null,
-          "notes": "Adjusted holiday hours."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Open 10:00 AM-6:00 PM (no food)",
-          "time": "10:00 AM–6:00 PM",
-          "price": null,
-          "notes": "No food service."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-27",
-          "title": "Open 10:00 AM-4:00 PM (no food)",
-          "time": "10:00 AM–4:00 PM",
-          "price": null,
-          "notes": "No food service."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61576993836735/posts/pfbid02aSvAbfqhvoFS1JenT1rWPPshj232MVFxDkGhDK7aCWYPaeCQrc8qKfRJ1pzsNKRJl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
     },
     {
       "id": "spc-f4abbbbb49",
@@ -1576,30 +888,6 @@
           "time": "5–9 PM",
           "price": null,
           "notes": "Wing Night tonight, open 5–9 PM. No price/deal stated."
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Regular hours resume",
-          "time": null,
-          "price": null,
-          "notes": "Regular hours Dec 26-Jan 2; specific times not stated in venue post."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Open 5-9 PM",
-          "time": "5–9 PM",
-          "price": null,
-          "notes": "Normally closed Wednesdays; open Wed Dec 30, 5-9 PM per venue Christmas/New Year hours post."
-        },
-        {
-          "day": "sat",
-          "date": "2027-01-02",
-          "title": "Regular hours through Jan 2",
-          "time": null,
-          "price": null,
-          "notes": "Regular hours Dec 26-Jan 2; specific times not stated in venue post."
         }
       ],
       "priceList": null,
@@ -1697,33 +985,6 @@
       "lastVerified": "2026-12-24"
     },
     {
-      "id": "spc-9d4098f004",
-      "listingId": "din-mul04",
-      "venue": "Mt Top Convenience",
-      "title": "Christmas hours — Eve close 6 PM, closed Christmas Day",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Closing early Christmas Eve at 6 PM",
-          "time": null,
-          "price": null,
-          "notes": "Opening time not stated. Last-minute goodies and pepperoni rolls before close."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100053636087926/posts/pfbid02FZDKnms5GofcVrxWdwdK4gJf9pEMM4P7Gwos2yVyuFNuCVpqH6wMqAXJEMyfdjrGl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-25"
-    },
-    {
       "id": "spc-9460a07950",
       "listingId": "din-oak08",
       "venue": "Pawn Run Bar + Kitchen",
@@ -1749,41 +1010,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-a5e68340f9",
-      "listingId": "din-oak08",
-      "venue": "Pawn Run Bar + Kitchen",
-      "title": "Holiday Hours Correction Dec 24-Jan 1 + Holiday Menu Final Days",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2027-01-01",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Open 12-8 PM — Christmas Eve (correction)",
-          "time": "12–8 PM",
-          "price": null,
-          "notes": "Supersedes logged Eve 4-9 PM. Final days of holiday menu Dec 23-24; no dish names or prices stated."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Open 12-8 PM — New Year's Eve (correction)",
-          "time": "12–8 PM",
-          "price": null,
-          "notes": "Supersedes logged NYE 4 PM-midnight."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/pawnrun/posts/pfbid02qzLZhj4aXbt6unvavZwu9tBb1pW8ePMNM9136agqfqPRsqDsuJG3CU9jyWB3yzNYl",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-4e3be546b4",
@@ -2085,60 +1311,6 @@
       "lastVerified": "2026-12-16"
     },
     {
-      "id": "spc-1161c68bc8",
-      "listingId": "svc-oak26",
-      "venue": "Tees Me T's",
-      "title": "Holiday Break — Closed Dec 25-Jan 1, Reopening Jan 4 8 AM",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-25",
-      "validTo": "2027-01-04",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2027-01-04",
-          "title": "Reopening 8 AM after holiday break",
-          "time": null,
-          "price": null,
-          "notes": "Reopening after holiday break at 8 AM; closing time not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-d9f9e211ea",
-      "listingId": "act-ind01",
-      "venue": "The Alley",
-      "title": "Holiday Hours Dec 24-26 — closed Eve + Day, back open Dec 26",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-26",
-      "items": [
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Back open",
-          "time": null,
-          "price": null,
-          "notes": "Back open Saturday, December 26; hours not stated in post, none invented."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063747271881/posts/pfbid02SAW75NQDsM2jwKFznB2BcbPjft2sAfVRCVqtWjZBKMsBvM9uebUZ9uQQiafYKhfml/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-7b25116a5c",
       "listingId": "din-mch07",
       "venue": "The Black Bear Tavern & Restaurant",
@@ -2313,36 +1485,12 @@
       "validTo": "2027-01-01",
       "items": [
         {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Open 5-9 PM",
-          "time": "5–9 PM",
-          "price": null,
-          "notes": "Holiday hours per venue reel Dec 23, 2026."
-        },
-        {
           "day": "sat",
           "date": "2026-12-26",
           "title": "Open 4-10 PM, Team Trivia",
           "time": "4–10 PM",
           "price": null,
           "notes": "Team Trivia."
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-27",
-          "title": "Open 4-8 PM",
-          "time": "4–8 PM",
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Open from 4 PM; close shown as 12 PM (flagged)",
-          "time": "4 PM–12 PM",
-          "price": null,
-          "notes": "New Year's Eve hours shown as 4 PM-12 PM in reel; closing likely midnight but not confirmed - flagged, do not publish as midnight without venue confirmation."
         }
       ],
       "priceList": null,
@@ -2433,68 +1581,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-31e7cf9cbf",
-      "listingId": "din-grn02",
-      "venue": "The Mountain Grape Tavern",
-      "title": "Holiday Hours Dec 24-25",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Open 11 AM-4 PM — Christmas Eve",
-          "time": "11 AM–4 PM",
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Christmas Day CLOSED",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61574549902817/posts/pfbid0CAXVPkr2sWkyusmNSKrS1winULGAm87EEBGEtVpezBsCiSiMJBvaL9aKAaTN3cebl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-173ecdd9b0",
-      "listingId": "din-acc02",
-      "venue": "The Rolling Pin Bakery",
-      "title": "Holiday Closure Dec 24-Jan 11, Reopen Jan 12",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2027-01-12",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2027-01-12",
-          "title": "Reopens 7:00 AM",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-18d4e4d484",
@@ -2594,119 +1680,6 @@
       "lastVerified": "2026-12-23"
     },
     {
-      "id": "spc-c9823a9d34",
-      "listingId": "din-oak10",
-      "venue": "The Rowdy Rooster Bar & Grille",
-      "title": "Christmas Hours Dec 24-25 — Eve 11 AM-8 PM, Day 5-10 PM limited menu",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Open 11 AM-8 PM — Christmas Eve",
-          "time": "11 AM–8 PM",
-          "price": null,
-          "notes": "Christmas Eve open 11 AM-8 PM."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Open 5-10 PM — Christmas Day, limited menu until 9 PM",
-          "time": "5–10 PM",
-          "price": null,
-          "notes": "Christmas Day open 5-10 PM, limited menu until 9 PM."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/groups/33324373623/permalink/10165584532393624/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-d90fcce07d",
-      "listingId": "din-oak10",
-      "venue": "The Rowdy Rooster Bar & Grille",
-      "title": "Christmas Day correction — Rowdy Rooster doors open 4:30 PM Dec 25",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Doors open 4:30 PM, open until 10 PM — Christmas Day, limited menu until 9 PM",
-          "time": "5–10 PM",
-          "price": null,
-          "notes": "Christmas Day doors open 4:30 PM for the 4:30 & 8:15 games, open until 10 PM, limited menu until 9 PM. Corrected Dec 25, 2026 per Chuck tap (venue post Dec 24 evening); supersedes earlier 5-10 PM."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/profile.php?id=61574083756889",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-25"
-    },
-    {
-      "id": "spc-10c9c6fe22",
-      "listingId": "din-grn08",
-      "venue": "The Travel Mug",
-      "title": "Holiday Schedule — Christmas Eve to New Year's Day",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2027-01-01",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve open 7 AM–2 PM",
-          "time": "7 AM–2 PM",
-          "price": null,
-          "notes": "Holiday schedule per venue post Dec 23, 2026, 11:24 AM ET."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Christmas Day CLOSED",
-          "time": null,
-          "price": null,
-          "notes": "Holiday schedule per venue post Dec 23, 2026, 11:24 AM ET."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "New Year's Eve open 7 AM–4 PM",
-          "time": "7 AM–4 PM",
-          "price": null,
-          "notes": "Holiday schedule per venue post Dec 23, 2026, 11:24 AM ET."
-        },
-        {
-          "day": "fri",
-          "date": "2027-01-01",
-          "title": "New Year's Day open 7 AM–4 PM",
-          "time": "7 AM–4 PM",
-          "price": null,
-          "notes": "Holiday schedule per venue post Dec 23, 2026, 11:24 AM ET."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100082982574757/posts/pfbid04WFzi4wkReQ4v2yc4rzpjgSaZsFvoYDKYAQwVhgJinkTiQgtrzYoj2XZ5gaxMLkUl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
-    },
-    {
       "id": "spc-1ff7b863cc",
       "listingId": "din-oak11",
       "venue": "Tomanetti's Pizzeria and Italian Eatery",
@@ -2750,84 +1723,6 @@
       "lastVerified": "2026-12-22"
     },
     {
-      "id": "spc-c3f2232e1b",
-      "listingId": "din-oak21",
-      "venue": "Traders Coffee House",
-      "title": "Holiday Hours Dec 24-Jan 2",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2027-01-02",
-      "items": [
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Open 7 AM-6 PM Dec 26-Jan 2",
-          "time": "7 AM–6 PM",
-          "price": null,
-          "notes": "Holiday hours Dec 26, 2026 through Jan 2, 2027, 7 AM-6 PM."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100050330210453/posts/pfbid0DtftZ8fAWUDMebh4JCY4e5SWo1fLdwdRMwCdLivuPn6z33Drd7Zvcw24huDauozcl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "spc-9ef0bb0796",
-      "listingId": "din-con01",
-      "venue": "Trailhead Brewing Company",
-      "title": "Christmas Holiday Hours Dec 24-27",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-27",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Christmas Eve open 2-10 PM",
-          "time": "2–10 PM",
-          "price": null,
-          "notes": "Confluence Tap Room only."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Christmas Day CLOSED",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Open 12-10 PM",
-          "time": "12–10 PM",
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "sun",
-          "date": "2026-12-27",
-          "title": "Open 12-7 PM",
-          "time": "12–7 PM",
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100078883956279/posts/pfbid0ouSeyMq8R7mzLphDMeAjLAEyGuaon95cX4GtQH3PV2Nhss4Dw6XBikKXc3vRCtuSl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-b949395ebc",
       "listingId": "din-mchtrou",
       "venue": "Trout's House Seafood",
@@ -2853,41 +1748,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-19"
-    },
-    {
-      "id": "spc-a2d8ce24e2",
-      "listingId": "svc-oak17",
-      "venue": "Walmart Pharmacy — Oakland",
-      "title": "Pharmacy closes 5 PM Christmas Eve, closed Christmas Day",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Pharmacy closes 5:00 PM Christmas Eve",
-          "time": null,
-          "price": null,
-          "notes": "Walmart Oakland pharmacy counter closes at 5:00 PM Thu Dec 24 Christmas Eve per venue post Dec 24, 9:58 AM ET. Opening time not stated. Store itself closes 6:00 PM Eve per Walmart company holiday page, already sent in holiday-hours JSON Dec 24."
-        },
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Pharmacy closed Christmas Day",
-          "time": null,
-          "price": null,
-          "notes": "Walmart Oakland pharmacy closed Fri Dec 25 Christmas Day per venue post Dec 24."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100064183351157/posts/pfbid02iz5PfoSxzXhomWbLYnbDHEnTWkHU5VVrhJEGJnmu2M8pJmq8VEZGZ7vdkwC4C3tgl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-a64471dd12",
@@ -2962,6 +1822,18 @@
         "why": "New Year's Day"
       }
     ],
+    "din-acc04": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-oak23": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
     "din-oak14": [
       {
         "date": "2026-12-25",
@@ -3000,6 +1872,12 @@
         "why": "Christmas Day"
       }
     ],
+    "din-mch16": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
     "din-fri04": [
       {
         "date": "2026-12-25",
@@ -3008,6 +1886,16 @@
       {
         "date": "2027-01-01",
         "why": "New Year's Day"
+      }
+    ],
+    "svc-mch06": [
+      {
+        "date": "2026-12-24",
+        "why": "Christmas Eve"
+      },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
       }
     ],
     "svc-oak25": [
@@ -3075,6 +1963,22 @@
       }
     ],
     "din-oak22": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-oak07": [
+      {
+        "date": "2026-12-24",
+        "why": "Christmas Eve"
+      },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "svc-swall01": [
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
@@ -3210,11 +2114,23 @@
         "why": ""
       }
     ],
+    "din-grn02": [
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
     "din-acc02": [
       {
         "date": "2026-12-24",
         "why": "Dec 24, 2026-Jan 11, 2027 — Christmas Eve through Jan 11"
       },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-grn08": [
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
@@ -3235,6 +2151,12 @@
         "date": "2026-12-24",
         "why": "Christmas Eve"
       },
+      {
+        "date": "2026-12-25",
+        "why": "Christmas Day"
+      }
+    ],
+    "din-con01": [
       {
         "date": "2026-12-25",
         "why": "Christmas Day"

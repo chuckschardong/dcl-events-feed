@@ -32,10 +32,15 @@
     const dow = dowOf(date);
     return (s.items || []).filter(i => i.date ? i.date === date : (i.day === dow || i.day === 'any'));
   }
+  // A place that is shut that day has no special that day (Dec 25 2026: a lift-ticket discount on a place closed for Christmas)
+  function shut(id, date) {
+    const H = root.DCLHours, x = H && H.special ? H.special(id, date) : null;
+    return x ? x.status === 'closed' : (((root.HUB_SPECIALS && root.HUB_SPECIALS.closedDays) || {})[id] || []).some(c => c.date === date);
+  }
   function on(date, opts) {
     date = date || lakeDate().date;
     const withLocals = opts && opts.locals != null ? opts.locals : localsOn();
-    return all().filter(s => runs(s, date) && (withLocals || s.audience !== 'locals'))
+    return all().filter(s => runs(s, date) && !shut(s.listingId, date) && (withLocals || s.audience !== 'locals'))
       .map(s => ({ s, items: itemsOn(s, date) })).filter(x => x.items.length);
   }
   function byListing(date, opts) {
