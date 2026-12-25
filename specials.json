@@ -166,6 +166,33 @@
       "lastVerified": "2026-12-17"
     },
     {
+      "id": "spc-9cee8fedf2",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Open all day Christmas Day",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-25",
+      "items": [
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "OPEN all day Christmas Day",
+          "time": null,
+          "price": null,
+          "notes": "Open all day Christmas Day for last-minute party supplies, per venue graphic post Dec 16, 2026, 10:10 PM ET, confirmed by Chuck Dec 25, 2026. Opening/closing hours not stated, none invented."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid02wSPkQiYYuiAP1Cd2rYnaxVjY7CENeYquv97BbJC55XXUZEn1F98nVxxsLY42ZzgXl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-25"
+    },
+    {
       "id": "spc-d99bdd492d",
       "listingId": "din-mch26",
       "venue": "Black Hawk Coffee + Kitchen",
@@ -2436,6 +2463,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "spc-d90fcce07d",
+      "listingId": "din-oak10",
+      "venue": "The Rowdy Rooster Bar & Grille",
+      "title": "Christmas Day correction — Rowdy Rooster doors open 4:30 PM Dec 25",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-24",
+      "validTo": "2026-12-25",
+      "items": [
+        {
+          "day": "fri",
+          "date": "2026-12-25",
+          "title": "Doors open 4:30 PM, open until 10 PM — Christmas Day, limited menu until 9 PM",
+          "time": "5–10 PM",
+          "price": null,
+          "notes": "Christmas Day doors open 4:30 PM for the 4:30 & 8:15 games, open until 10 PM, limited menu until 9 PM. Corrected Dec 25, 2026 per Chuck tap (venue post Dec 24 evening); supersedes earlier 5-10 PM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/profile.php?id=61574083756889",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-25"
     },
     {
       "id": "spc-1ff7b863cc",

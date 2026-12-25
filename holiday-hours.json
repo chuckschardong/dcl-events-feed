@@ -1027,6 +1027,18 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "town": "Oakland",
+      "date": "2026-12-25",
+      "status": "open",
+      "hoursText": "Open all day (hours not stated)",
+      "note": "Open all day Christmas Day for last-minute party supplies; hours not stated. Venue graphic Dec 16, confirmed by Chuck Dec 25.",
+      "why": "Christmas Day",
+      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid02wSPkQiYYuiAP1Cd2rYnaxVjY7CENeYquv97BbJC55XXUZEn1F98nVxxsLY42ZzgXl/",
+      "verified": "2026-12-25"
+    },
+    {
       "listingId": "din-mch26",
       "venue": "Black Hawk Coffee + Kitchen",
       "town": "McHenry",
@@ -1721,13 +1733,13 @@
       "town": "Oakland",
       "date": "2026-12-25",
       "status": "open",
-      "open": "5:00 PM",
+      "open": "4:30 PM",
       "close": "10:00 PM",
-      "hoursText": "Open 5-10 PM, limited menu until 9 PM",
-      "note": "Christmas Day open 5-10 PM, limited menu until 9 PM",
+      "hoursText": "Doors open 4:30 PM, open until 10 PM, limited menu until 9 PM",
+      "note": "Christmas Day doors open 4:30 PM for the 4:30 & 8:15 games, limited menu until 9 PM; close 10 PM retained. Correction superseding 5 PM opening, Chuck-confirmed Dec 25.",
       "why": "Christmas Day",
-      "sourceUrl": "https://facebook.com/groups/33324373623/permalink/10165584532393624/",
-      "verified": "2026-12-24"
+      "sourceUrl": "https://www.facebook.com/profile.php?id=61574083756889",
+      "verified": "2026-12-25"
     },
     {
       "listingId": null,
@@ -3367,12 +3379,13 @@
       "town": "Oakland",
       "date": "2026-12-31",
       "status": "open",
-      "open": "4:00 PM",
-      "close": "12:00 AM",
+      "open": "12:00 PM",
+      "close": "8:00 PM",
+      "note": "Correction: supersedes 4:00 PM-12:00 AM row verified 2026-12-22. Venue post Dec 23, 2026: Christmas Eve and New Year's Eve 12-8 PM.",
       "why": "New Year's Eve",
       "phone": "240-442-5774",
-      "sourceUrl": "https://facebook.com/100083271642701/posts/pfbid037fqbPqaNULwndncCVxLbtDkpvuUqVYN29NdLRSa4cZ4psrXnQvJBRqACKn1XPEcql/",
-      "verified": "2026-12-22"
+      "sourceUrl": "https://www.facebook.com/pawnrun/posts/pfbid02qzLZhj4aXbt6unvavZwu9tBb1pW8ePMNM9136agqfqPRsqDsuJG3CU9jyWB3yzNYl",
+      "verified": "2026-12-24"
     },
     {
       "listingId": null,
