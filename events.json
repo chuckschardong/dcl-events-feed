@@ -22183,6 +22183,155 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "act-mch01"
+    },
+    {
+      "type": "dated",
+      "name": "Christmas Day Mass at St. Peter the Apostle Church in Oakland",
+      "description": "St. Peter the Apostle Catholic Parish celebrates Christmas Day Mass at 10:00 a.m. on Friday, December 25, at its Oakland church.  A new Nativity is on display on the front lawn, between the church and the Outreach Center on South Fourth Street.  For more information, call the parish at 301-334-2202.",
+      "category": "Holiday",
+      "location": "St. Peter the Apostle Church",
+      "address": "St. Peter the Apostle Church, 208 South 4th St., Oakland, MD, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/christmas-day-mass-at-st-peter-the-apostle-church-in-oakland/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-25",
+          "time": "10:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Christmas Holiday",
+        "Community",
+        "christmas",
+        "mass"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-681",
+      "sourceUrl": "https://deepcreektimes.com/event/christmas-day-mass-at-st-peter-the-apostle-church-in-oakland/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-682",
+      "type": "dated",
+      "name": "Rooted in Reading Virtual Book Club: The Forest Year",
+      "description": "University of Maryland Extension hosts Rooted in Reading, an eight-week virtual book club for nature lovers. This winter's book is \"The Forest Year: Finding Hope in a World Worth Saving\" by Ethan Tapper.\n\nThe group meets on Zoom Fridays at noon: January 8, 15, 22 and 29, and February 5, 12, 19 and 26, 2027. Each week covers about two chapters, plus a related nature topic. Reading is encouraged but not required, and recordings can be requested if you can't join live. Register: https://bit.ly/49CKqDP or call the Garrett County Extension office at 301-334-6960 with questions.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by University of Maryland Extension — they run the event, set the details, and handle registration. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://deepcreektimes.com/event/rooted-in-reading-virtual-book-club-the-forest-year/",
+      "category": "Community",
+      "location": "Online (Zoom)",
+      "address": null,
+      "town": "Garrett County, MD",
+      "website": "https://www.facebook.com/events/2112432016094336/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "time": "12:00 PM",
+          "notes": "Virtual book club on Zoom; end time not stated; price not stated; register https://bit.ly/49CKqDP"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "12:00 PM",
+          "notes": "Virtual book club on Zoom; end time not stated; price not stated; register https://bit.ly/49CKqDP"
+        },
+        {
+          "date": "2027-01-22",
+          "time": "12:00 PM",
+          "notes": "Virtual book club on Zoom; end time not stated; price not stated; register https://bit.ly/49CKqDP"
+        },
+        {
+          "date": "2027-01-29",
+          "time": "12:00 PM",
+          "notes": "Virtual book club on Zoom; end time not stated; price not stated; register https://bit.ly/49CKqDP"
+        },
+        {
+          "date": "2027-02-05",
+          "time": "12:00 PM",
+          "notes": "Virtual book club on Zoom; end time not stated; price not stated; register https://bit.ly/49CKqDP"
+        },
+        {
+          "date": "2027-02-12",
+          "time": "12:00 PM",
+          "notes": "Virtual book club on Zoom; end time not stated; price not stated; register https://bit.ly/49CKqDP"
+        },
+        {
+          "date": "2027-02-19",
+          "time": "12:00 PM",
+          "notes": "Virtual book club on Zoom; end time not stated; price not stated; register https://bit.ly/49CKqDP"
+        },
+        {
+          "date": "2027-02-26",
+          "time": "12:00 PM",
+          "notes": "Virtual book club on Zoom; end time not stated; price not stated; register https://bit.ly/49CKqDP"
+        }
+      ],
+      "tags": [
+        "book club",
+        "University of Maryland Extension",
+        "virtual",
+        "nature"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-684",
+      "type": "dated",
+      "name": "Needlework — Ruth Enlow Library Accident",
+      "description": "Needlework at Ruth Enlow Library – Accident, 9:30-11:30 AM.",
+      "category": "Community",
+      "location": "Ruth Enlow Library – Accident, 106 S. North Street, Accident, MD 21520",
+      "address": null,
+      "town": "Accident, MD",
+      "website": "https://www.facebook.com/events/3089359438071067/",
+      "phone": null,
+      "lat": 39.6287137,
+      "lng": -79.3211398,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-26",
+          "time": "9:30 AM",
+          "notes": "9:30-11:30 AM"
+        }
+      ],
+      "tags": [
+        "needlework",
+        "library"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-acc02"
     }
   ]
 }
