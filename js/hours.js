@@ -6,6 +6,7 @@
  *   const h = DCLHours.parse(listing.hours);            // [[ [from, to], … ] × 7]  (0 = Monday, minutes; to may pass 1440)
  *   const now = DCLHours.now();                          // { d, m, iso }  — at the lake (US Eastern)
  *   DCLHours.status(h, now, listing.seasonalDates)       // { open, closes, left } | { open:false, next, seasonal? } | null
+ *                                                        // open also covers the last 5 minutes before opening: { open, soon: true, opens }
  *   DCLHours.tonight(h, now, season)                     // open some time 5–10 PM today (and not already closed for the night)
  *   DCLHours.tomorrowMorning(h, now, season)             // opens before 11 AM tomorrow
  *   DCLHours.inSeason(season, iso)                       // true / false / null (no season set or not understood)
@@ -134,6 +135,7 @@
     }
     return null;
   }
+  const SOON = 5;   // "open right now" starts 5 minutes before the doors open (Chuck, Dec 25, 2026)
   const allDay = x => x && x[0] === 0 && x[1] === 1440;
 
   function status(h, n, season, conf) {   // conf(iso): true when that day's hours were posted by the place
@@ -147,6 +149,7 @@
     const cur = h[d].find(x => m >= x[0] && m < x[1]);
     if (cur) return { open: true, closes: cur[1], left: cur[1] - m, hol: allDay(cur) ? null : hday(n.iso) };
     const later = h[d].find(x => x[0] > m);
+    if (later && later[0] - m <= SOON) return { open: true, soon: true, opens: later[0], closes: later[1], left: later[1] - m, hol: hday(n.iso) };
     if (later) return { open: false, next: 'today ' + fmt(later[0]), hol: hday(n.iso) };
     for (let i = 1; i <= 7; i++) { const dd = (d + i) % 7; if (h[dd].length) return { open: false, next: (i === 1 ? 'tomorrow ' : DAYN[dd].slice(0, 3) + ' ') + fmt(h[dd][0][0]), hol: hday(addDays(n.iso, i)) }; }
     return { open: false, next: null };
@@ -178,6 +181,7 @@
     if (s.txt) return s.txt;
     if (s.closedToday) return 'Closed today' + (s.why ? ' · ' + s.why : '') + (s.next && !s.hol ? ' · opens ' + s.next : '');
     if (s.hol) return s.hol + ': call first · usually ' + (s.open ? 'open until ' + fmt(s.closes) : 'opens ' + s.next);
+    if (s.soon) return 'Opens at ' + fmt(s.opens) + (s.day ? ' (' + s.day + ' hours)' : '');
     if (s.open) return s.left <= 60 ? 'Closes soon · ' + fmt(s.closes) : 'Open now · until ' + fmt(s.closes) + (s.day ? ' (' + s.day + ' hours)' : '');
     return 'Closed' + (s.next ? (s.seasonal ? ' ' : ' · opens ') + s.next : '');
   }

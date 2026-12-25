@@ -1613,7 +1613,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var its = []; (dirSpecials._m[l.id] || []).forEach(function(e){ e.items.forEach(function(i){ i._sid = e.s && e.s.id; its.push(i); }); }); return its;
   }
   var DIR_CHIPS = {
-    any:        [['open', 'Open now', function(l){ return dirOpen(l) === true; }], ['dog', '🐕 Dog-friendly', function(l){ return dirFeat(l, 'dogFriendly') || dirFeat(l, 'petFriendly'); }]],
+    any:        [['open', 'Open now', function(l){ return dirOpen(l) === true && hrsSure(l); }], ['dog', '🐕 Dog-friendly', function(l){ return dirFeat(l, 'dogFriendly') || dirFeat(l, 'petFriendly'); }]],
     dining:     [['special', 'Special today', function(l){ return dirSpecials(l).length > 0; }], ['takeout', 'Takeout', function(l){ return ((l.features || {}).diningOptions || []).indexOf('takeout') !== -1; }], ['kids', 'Good for kids', dirKids], ['water', 'On the water', function(l){ return dirFeat(l, 'lakefront') || dirFeat(l, 'waterfront') || dirFeat(l, 'boatAccessible'); }]],
     activities: [['kids', 'Good for kids', dirKids], ['indoor', 'Indoor', function(l){ return l.indoor === true; }], ['free', 'Free', function(l){ return (l.tags || []).indexOf('Free') !== -1; }]],
     sights:     [['kids', 'Good for kids', dirKids], ['indoor', 'Indoor', function(l){ return l.indoor === true; }], ['free', 'Free', function(l){ return (l.tags || []).indexOf('Free') !== -1; }]],
@@ -2183,6 +2183,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      Icons: Lucide (lucide.dev, ISC licence), embedded so the guide works offline.
      ========================================================= */
   // GD33 (Dec 22): the street address is never on this public page, so point to where the guest already has it
+  // GD50 (Dec 25): a home whose guests deal with a manager, not the owner. GUIDE_CONFIG.managedBy = { name, phone }
+  function gsMgr(){ var m = GUIDE_CONFIG.managedBy; return m && m.name ? m : null; }
+  function gsAskHost(verb, rest){ var m = gsMgr(); return m ? (verb ? 'contact ' : 'Contact ') + _hesc(m.name) + (m.phone ? ' at <a href="tel:' + _hesc(String(m.phone).replace(/[^0-9]/g, '')) + '">' + _hesc(m.phone) + '</a>' : '') + '.' : (verb ? 'message' : 'Message') + rest; }
   var GS_ADDR = 'They will ask where you are: the house address is in the app you booked with, or in your booking confirmation.';
   function gsLines(){   // GD32 (Dec 22): free national lines, open 24/7
     return '<div class="gs-card gs-lines"><a href="tel:18002221222"><b>Poison Control: 1-800-222-1222</b><small>Swallowed, touched or breathed in something harmful. Free, day and night.</small></a>'
@@ -2382,7 +2385,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   // their hosts in the app they booked with, which also keeps Airbnb and Vrbo bookings on-platform.
   // Whether to show management contact details is an open roadmap item (GD17).
   function gsHostCard(){
-    return '<div class="gs-card gs-host"><span class="gs-bub gold">' + gi('message-circle', 20) + '</span><div><b>Questions about the house?</b><small>Message your hosts in the app you booked with (Airbnb, Vrbo), or the way you booked directly.</small></div></div>';
+    return '<div class="gs-card gs-host"><span class="gs-bub gold">' + gi('message-circle', 20) + '</span><div><b>Questions about the house?</b><small>' + gsAskHost(0, ' your hosts in the app you booked with (Airbnb, Vrbo), or the way you booked directly.') + '</small></div></div>';
   }
   function gsRenderArea(area){
     if (area.id === 'hosts') return gsRenderHosts();
@@ -2460,7 +2463,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
           + (id === GS.topic ? (function(p){ return p.length ? '<div class="gs-parts">' + p.map(function(x){ return '<a href="#' + id + '/' + x[0] + '" data-gs-link' + (location.hash === '#' + id + '/' + x[0] ? ' class="at"' : '') + '>' + gsEsc(x[1]) + '</a>'; }).join('') + '</div>' : ''; })(gsParts(id)) : ''); }).join('') + '</div>' : '');
     }).join('');
     var f = document.querySelector('.gs-sfoot');
-    f.innerHTML = '<small>Questions about the house? Message your hosts in the app you booked with.</small>';
+    f.innerHTML = '<small>Questions about the house? ' + gsAskHost(0, ' your hosts in the app you booked with.') + '</small>';
   }
   // The sections of the open page, listed under it in the left menu (Chuck, Dec 22). This replaces the "On this page"
   // panel on the right, which missed some pages and stopped at 10. Every page with two or more headed sections gets it.
@@ -2703,7 +2706,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + '<p>Thanks for staying at ' + gsEsc(GS.name) + '. ' + (picks.length ? 'Here\'s what\'s coming up at the lake:' : 'Every season at the lake has something new.') + '</p>'
       + (picks.length ? '<ul class="cb-list">' + picks.map(function(p){ return '<li>' + (p.iso ? mlBtn({ k: 'event', id: p.e.id, iso: p.iso, name: p.e.name }, true) : '') + '<b>' + gsEsc(p.e.name) + '</b> <small>' + gsEsc(p.w) + '</small></li>'; }).join('') + '</ul>' : '')
       + (url ? '<a class="gs-btn" href="' + gsEsc(url) + '" target="_blank" rel="noopener" data-gs-track="book_again">' + gi('calendar-days', 16) + 'Book your next stay ' + where + '</a>'
-             : '<p class="cb-note">To plan your next stay, message your hosts in the app you booked with.</p>') + '</div>';
+             : '<p class="cb-note">To plan your next stay, ' + gsAskHost(1, ' your hosts in the app you booked with.') + '</p>') + '</div>';
   }
   /* ---------- Today at the lake (Dec 16): the daily reel from the dcl-reels feed ----------
      Quick Skinny Dip (9:00 AM) and Deep Dive (4:30 PM). The guide plays the GUIDE cut (no end card, no website or
@@ -2850,7 +2853,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
           + '<label><input type="radio" name="kind" value="Guest book" checked> Sign the guest book</label>'
           + '<label><input type="radio" name="kind" value="Needs attention"> Tell us something needs attention</label></fieldset>')
       + '<label class="gs-fb-f">' + (gsPlatformSafe() ? 'What needs attention?' : 'Your note') + '<textarea name="message" rows="4" maxlength="2000" required></textarea></label>'
-      + '<p class="gs-fb-urgent">Something urgent, like no heat or a leak? Message your hosts right away in the app you booked with. For emergencies, call 911.</p>'
+      + '<p class="gs-fb-urgent">Something urgent, like no heat or a leak? ' + gsAskHost(0, ' your hosts right away in the app you booked with.') + ' For emergencies, call 911.</p>'
       + '<button type="submit" class="gs-btn wide">Send</button><p class="gs-fb-msg" role="status"></p></form>';
   }
   document.addEventListener('click', function(e){
@@ -3014,7 +3017,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + '<a class="gs-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=' + encodeURIComponent(dest) + '" target="_blank" rel="noopener"' + tk('directions') + '>' + gi('map-pinned', 16) + 'Directions</a>' + (plCat(l) && gsAvail('local') ? '<button type="button" class="gs-btn2" data-gs-explore="' + gsEsc(l.id) + '" data-gs-cat="' + plCat(l) + '">More</button>' : '') + '</div></div>';
   }
   function askOpen(q){
-    var go = function(){ AskLocal.open({ guide: GS_GUIDE, name: ASK_NAME, esc: gsEsc, gi: gi, addr: GS_ADDR, ideas: askIdeas, live: askLive, card: askThing, search: function(t){ return gsSearchHTML(t, true); }, day: function(){ return window.DCLHours ? DCLHours.now().iso : gsToday(); } }, q); };
+    var go = function(){ AskLocal.open({ guide: GS_GUIDE, name: ASK_NAME, esc: gsEsc, gi: gi, addr: GS_ADDR, askHost: gsMgr() ? gsAskHost(1, '') : '', ideas: askIdeas, live: askLive, card: askThing, search: function(t){ return gsSearchHTML(t, true); }, day: function(){ return window.DCLHours ? DCLHours.now().iso : gsToday(); } }, q); };
     if (window.AskLocal) return go();
     loadScript(GS_ENGINE_BASE + 'ask.js' + (window.GS_V || ''), function(ok){ if (ok && window.AskLocal) return go(); gsSearchOpen(); if (q) $('gsQ').value = q; $('gsRes').innerHTML = (q ? gsSearchHTML(q, true) : '') + '<p class="gs-hint">' + ASK_NAME + ' can\'t open right now, but you can search the guide here. In danger? <a href="tel:911">Call 911</a>.</p>'; });
   }

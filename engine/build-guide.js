@@ -175,6 +175,8 @@
       + (lead ? '    <p class="lead">' + tx(lead) + '</p>\n' : '') + '    ' + inner.trim() + '\n  </div>\n</section>\n';
   }
 
+  function mgr(d) { var m = d.managedBy; return m && clean(m.name) ? { name: clean(m.name).slice(0, 60), phone: phoneDigits(m.phone) ? clean(m.phone).slice(0, 20) : '' } : null; }   // GD50
+
   var BUILD = {
     welcome: function (d) {
       var w = d.welcome || {}, tags = String(w.tags || '').split(',').map(function (t) { return t.trim(); }).filter(Boolean);
@@ -252,7 +254,7 @@
       var h = d.host || {}, ph = phoneDigits(h.phone);
       return section('help', 'Help', 'Help & emergencies', '',
         '<div class="callout"><b>Emergency? Call 911.</b></div>\n    '
-        + '<div class="card"><p><b>Questions about the house?</b> Message your hosts in the app you booked with.</p></div>\n    '
+        + '<div class="card"><p><b>Questions about the house?</b> ' + (mgr(d) ? 'Contact ' + esc(mgr(d).name) + (phoneDigits(mgr(d).phone) ? ' at <a href="tel:' + phoneDigits(mgr(d).phone) + '">' + esc(mgr(d).phone) + '</a>' : '') + ', who manages this home.' : 'Message your hosts in the app you booked with.') + '</p></div>\n    '
         + '<details>\n      <summary>Hospital &amp; urgent care</summary>\n      <div class="body" id="hub-medical-body"><p><b>Garrett Regional Medical Center</b> (24 hrs), 251 N 4th St, Oakland</p></div>\n    </details>\n    '
         + '<details>\n      <summary>Pharmacies &amp; groceries</summary>\n      <div class="body" id="hub-grocery-body"><p>Pharmacies and grocery stores are in Oakland and McHenry.</p></div>\n    </details>');
     }
@@ -340,6 +342,7 @@
     if (d.hideEventTypes) cfg.hideEventTypes = d.hideEventTypes;
     // Signature look (one-time add-on; included in Open). One-time guides keep the season they were first built in;
     // Live and Premier guides change with the seasons on their own.
+    if (mgr(d)) cfg.managedBy = mgr(d);
     if (d.custom) { cfg.custom = true; if (d.homeLook) cfg.homeLook = d.homeLook; }   // Your Home look (GD40, GD41): homeLook = engine/look-<id>.js
     if (d.signature || d.custom || cfg.plan === 'open') {
       cfg.signature = !!d.signature;

@@ -80,7 +80,7 @@
   function fallback(q, why) {
     var h = ''; try { h = X.search(q); } catch (e) {}
     return h ? '<p>' + (WHY[why] || 'I can\'t answer that right now. Here\'s what the guide has:') + '</p><div class="gs-sres">' + h + '</div>' + DANGER
-      : '<p>' + (WHY[why] ? WHY[why].replace(/ Here.*$/, '') : 'I can\'t answer that right now.') + ' Try <a href="#explore" data-gs-link>Explore</a>, or message your hosts in the app you booked with.</p>' + DANGER;
+      : '<p>' + (WHY[why] ? WHY[why].replace(/ Here.*$/, '') : 'I can\'t answer that right now.') + ' Try <a href="#explore" data-gs-link>Explore</a>, or ' + (X.askHost || 'message your hosts in the app you booked with.') + '</p>' + DANGER;
   }
   // Never disabled: an emergency has to get through while another question is loading
   function setBusy(b) { busy = b; $('.ask-send').classList.toggle('wait', b); }
