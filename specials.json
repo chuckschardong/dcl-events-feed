@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "dcl_specials": [
     {
+      "id": "spc-f3787f6649",
+      "listingId": "din-cmd01",
+      "venue": "1812 Brewery",
+      "title": "Guest Cocktail Bartender — Sat Dec 26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Guest cocktail bartender Derrick DuVall, exclusive cocktail menu tonight; Saturday hours 12:00-10:00 PM; no food truck available",
+          "time": "12:00–10:00 PM",
+          "price": null,
+          "notes": "Cocktails: Sleigh It Santa (vodka, orange liquor, lemon, coconut, cranberry, sugar; N/A mocktail available); You'll Shoot Your Eye Out Kid! (whiskey, orange liquor, ginger, blackberry, lemon, sugar); A Tiny Tim, and Alot of Whiskey (whiskey, orange bitters, orange peel, sugar; smoke finish available); I Made My Family Disappear (vodka, pomegranate, lemon, sugar, soda water, cranberries; N/A mocktail available). No prices stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063533502182/posts/pfbid0G9WNL72ftfrJYsKLP35yzFRySjxxP2DutbgGGuksxTeEYEpzzNhXjSbJC3yUsiy1l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
       "id": "spc-5a8555ea3e",
       "listingId": "din-oak206",
       "venue": "206 Alder Bistro and Bar",
@@ -158,6 +185,33 @@
       "lastVerified": "2026-12-17"
     },
     {
+      "id": "spc-20afdc8ac0",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Saturday Chef's Choice — Dec 26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Chef's Choice — $11.29",
+          "time": null,
+          "price": null,
+          "notes": "Saturday Special Chef's Choice $11.29. Dish and serving hours not stated in venue post Dec 26, 2026 10:00 AM ET."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid02TFxKMbBUvyGFFRhgMqg7dEZwXnAHRRtQ9AinYjj3XbXjY4ox4wSzUerqEnUKchRCl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -274,6 +328,116 @@
       "lastVerified": "2026-12-26"
     },
     {
+      "id": "spc-f57d8a93c1",
+      "listingId": "din-acc04",
+      "venue": "Brewery and the Beast",
+      "title": "Prime Rib + Girl Dinner Sat Dec 26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "16 oz Prime Rib",
+          "time": null,
+          "price": null,
+          "notes": "16 oz Prime Rib w/ Baked Potato, Sauteed Mushrooms, Au jus, Creamy Horseradish. No brisket today. Price/hours not stated."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Girl Dinner — $25",
+          "time": null,
+          "price": null,
+          "notes": "Truffle Parm Fries, Caesar Salad and Sugar Cookie Martini $25."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Bluefin tuna App",
+          "time": null,
+          "price": null,
+          "notes": "Blue fin tuna App with Quinoa Pilaf, Tomato Yuzu Sauce. Price not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid02sfKPwQBkSUNYgsyWTbfuTQEBpjZ8mHvGkn9hVzdr6CjDUQoE6eCeDnoK8REcQcedl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "spc-6d2cf2f351",
+      "listingId": "din-oak23",
+      "venue": "Brewery and the Beast Social House",
+      "title": "Seafood Saturday Holiday Menu — Dec 26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Fish Sandwich w/ FF and green apple coleslaw — $19.99",
+          "time": null,
+          "price": null,
+          "notes": "Seafood Saturday holiday menu per venue post Dec 26, 2026, 11:07 AM ET (noon light sweep). Serving hours not stated. Oakland Social House, not Accident brewpub."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Shrimp PoBoy w/ FF — $15.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Shrimp Salad on Sourdough w/ side — $13.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Crab Rangoons drizzled w/ Sweet Chili sauce + Sriracha Mayo — $13.99",
+          "time": null,
+          "price": null,
+          "notes": "Flyer spelling: 'Crab Ragoons', 'Siracha Mayo'."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Girl Dinner: Caesar Salad, Truffle Fries and Sugar Cookie Martini — $22.50",
+          "time": null,
+          "price": null,
+          "notes": "Flyer spelling: 'Ceasar Salad'."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Soup of the Day: Tomato Basil",
+          "time": null,
+          "price": null,
+          "notes": "No soup price stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=122107008381285987&id=61590770894481",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
       "id": "spc-b6761e2278",
       "listingId": "din-oak14",
       "venue": "Caddyshack Bar & Grill",
@@ -363,6 +527,54 @@
       "lastVerified": "2026-12-21"
     },
     {
+      "id": "spc-457a1745ca",
+      "listingId": "act-018",
+      "venue": "Deep Creek Funzone",
+      "title": "New Mac & Cheese Bowls — Sat Dec 26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Open 11 AM–9 PM today — NEW Mac & Cheese Bowls: Classic White Cheddar Mac $12; Buffalo Chicken $14; BBQ Chicken $14; Chicken Bacon Ranch $14; double chicken +$4",
+          "time": "11 AM–9 PM",
+          "price": null,
+          "notes": "Laser tag, arcade, bar and restaurant. Classic: creamy white cheddar macaroni with melted cheddar jack cheese. Buffalo Chicken: chicken tossed in Buffalo sauce, topped with melted mozzarella and a Buffalo drizzle. BBQ Chicken: chicken tossed in smoky BBQ sauce, topped with bacon, melted cheddar jack and a BBQ drizzle. Chicken Bacon Ranch: chicken, crispy bacon, melted cheddar-jack cheese and ranch drizzle. Crispy or grilled chicken; double chicken +$4. Menu end date not stated."
+        }
+      ],
+      "priceList": [
+        {
+          "item": "Classic White Cheddar Mac",
+          "price": "$12"
+        },
+        {
+          "item": "Buffalo Chicken Mac & Cheese Bowl",
+          "price": "$14"
+        },
+        {
+          "item": "BBQ Chicken Mac & Cheese Bowl",
+          "price": "$14"
+        },
+        {
+          "item": "Chicken Bacon Ranch Mac & Cheese Bowl",
+          "price": "$14"
+        },
+        {
+          "item": "Double chicken add-on",
+          "price": "+$4"
+        }
+      ],
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063615188318/posts/pfbid02tJLgi73MA31uT5yZye8D8qf4U4LPQDB6Jeq5AbAQZZxUkPXai2sLABk1N28C2XoFl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
       "id": "spc-da2d857c26",
       "listingId": "att-fri02",
       "venue": "Deep Creek Pottery",
@@ -388,6 +600,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-00ca5a7fcc",
+      "listingId": "att-fri02",
+      "venue": "Deep Creek Pottery",
+      "title": "February Special — Pottery Wheel for 2, $150 per couple",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2027-02-01",
+      "validTo": "2027-02-28",
+      "items": [
+        {
+          "day": "any",
+          "date": "2027-02-01",
+          "title": "Pottery Wheel for 2 — $150.00 per couple, 1-hour lesson",
+          "time": null,
+          "price": null,
+          "notes": "February special; a $50 savings. Call 301-501-1619 or email deepcreekpottery@gmail.com to schedule. Specific February dates/times not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100042066445240/posts/pfbid0cx4TZBLkX72dVVYMSFTroYXB79TXu3AS9Cr1Rvee8kZ34ankD9knQ31AgLbYJVAXl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "spc-7df89afee3",
@@ -695,6 +934,49 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "spc-4715d37b72",
+      "listingId": "din-fri04",
+      "venue": "Friendsville Public House",
+      "title": "Christmas Week Specials Dec 23-26 — Dec 26 Chicken Chesapeake correction ($17, starts 4 PM)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "Whipped Sweet Heat Burger — $14",
+          "time": null,
+          "price": null,
+          "notes": "Burger Wednesday: juicy beef patty, pickled jalapeños, fresh lettuce, sweet cream cheese, garlic mayo. $14. Serving times not stated."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Country Fried Chicken Dinner — $15 — Christmas Eve, open until 4 PM",
+          "time": null,
+          "price": null,
+          "notes": "Country Fried Chicken Dinner $15 with mashed potatoes, creamy white gravy and green beans. Open Christmas Eve until 4 PM; no wings today (normally Wing Thursday). Opening time not stated."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Chicken Chesapeake — $17 — dinner starts 4 PM",
+          "time": null,
+          "price": null,
+          "notes": "Saturday Night Dinner Special: chicken topped with rich, creamy crab sauce, served with baby potatoes and grilled asparagus. $17. Dinner special starts at 4 PM; closing/serving end not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100050324899660/posts/pfbid0MJdjGStUY2PyUziBQnzbTXQsy9QD5vMogC8tqVRpGBiBq7FzSYSjeJ5YA7UERuHvl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "spc-f71be3609a",
@@ -1061,6 +1343,49 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-a17009545b",
+      "listingId": "din-mch04",
+      "venue": "Pine Lodge Steakhouse",
+      "title": "Holiday Week Hours Dec 26-Jan 2",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2027-01-02",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Open from 4 PM (closing time not legible in graphic)",
+          "time": null,
+          "price": null,
+          "notes": "Holiday Week Hours graphic, venue post Dec 26, 2026, 8:10 AM ET."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Open from 4 PM (closing time not legible in graphic)",
+          "time": null,
+          "price": null,
+          "notes": "Holiday Week Hours graphic, venue post Dec 26, 2026, 8:10 AM ET."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "New Year's Eve — open from 3 PM, closing shown as '?' in graphic",
+          "time": null,
+          "price": null,
+          "notes": "Holiday Week Hours graphic, venue post Dec 26, 2026, 8:10 AM ET."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063485563649/posts/pfbid02xBCmuQ3Jfkzvvf8QAGEHgFb2s4nnDqkKvUjsHuFqNJhRFMgKj6WYSs2RGkZAw8val/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
       "id": "spc-684fe3cf71",
       "listingId": "att-oak02",
       "venue": "Play Out Loud",
@@ -1088,47 +1413,39 @@
       "lastVerified": "2026-12-23"
     },
     {
-      "id": "spc-bafdd39162",
+      "id": "spc-7647c733aa",
       "listingId": "din-oak217",
       "venue": "Rolling Racks BBQ",
-      "title": "Christmas Eve Hours + Specials — Thu Dec 24, 11 AM-2 PM",
+      "title": "Sunday Specials — Dec 27, 11 AM-2 PM",
       "kind": "weekly",
       "standing": false,
-      "validFrom": "2026-12-24",
+      "validFrom": "2026-12-27",
       "validTo": "2026-12-27",
       "items": [
         {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Chicken Pot Pie",
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Baked Steak with Mashed Potatoes/Gravy, Vegetable & Dinner Roll",
           "time": "11:00 AM–2:00 PM",
           "price": null,
-          "notes": "Christmas Eve hours 11:00 AM-2:00 PM. No prices stated. Corrects earlier Dec 21 post/FAQ closed-Eve listing."
+          "notes": "Sunday special, serving 11:00 AM-2:00 PM. Full BBQ menu also available. No price stated."
         },
         {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Seafood Baked Potato",
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Pulled Turkey with Mashed Potatoes/Gravy, Vegetable & Dinner Roll",
           "time": "11:00 AM–2:00 PM",
           "price": null,
-          "notes": "Christmas Eve hours 11:00 AM-2:00 PM. No prices stated."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Full BBQ Menu",
-          "time": "11:00 AM–2:00 PM",
-          "price": null,
-          "notes": "Christmas Eve hours 11:00 AM-2:00 PM."
+          "notes": "Sunday special, serving 11:00 AM-2:00 PM. Full BBQ menu also available. No price stated."
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://facebook.com/100063701792404/posts/pfbid02S8RkoX4WELEFJQwLW7eBVvs96peHtgqqgESjx1zoKjQz9rcEJ7qrjUdijkAT8X1Cl/",
+      "sourceUrl": "https://facebook.com/100063701792404/posts/pfbid0C5HVtVu3zMxAuo1eVXnRzP3V1VP1pJyU6Ha61bnif5LHY3TV28kigbJmbANmVSwPl/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "spc-c4b51dc279",
@@ -1357,6 +1674,33 @@
       "lastVerified": "2026-12-16"
     },
     {
+      "id": "spc-9fb0d25cf0",
+      "listingId": "act-mch03",
+      "venue": "The 19th Greene - Deep Creek",
+      "title": "Golf Simulators Between Christmas & New Year's",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "any",
+          "date": "2026-12-26",
+          "title": "Golf simulators between Christmas & New Year's — Swing Into the New Year",
+          "time": null,
+          "price": null,
+          "notes": "Indoor golf with Trackman simulators inside The Greene Turtle at Deep Creek Lake; play world-class courses, gather with family and friends, food and drinks from The Greene Turtle. Book simulator time. Hours and price not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61566673931886/posts/pfbid024REfNTtMeZ6et3Z3UsXnTgr5tPvWK6sMUB5cs9CnM2N7sjihyhiZunTzkkXP11hKl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
       "id": "spc-7b25116a5c",
       "listingId": "din-mch07",
       "venue": "The Black Bear Tavern & Restaurant",
@@ -1414,6 +1758,92 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "spc-5293b0567a",
+      "listingId": "din-mch07",
+      "venue": "The Black Bear Tavern & Restaurant",
+      "title": "Black Bear week of Dec 21 — Dec 26 correction (Game Day Menu, Happy Hour 2-6, Denise 6-10)",
+      "kind": "happy-hour",
+      "standing": false,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-21",
+          "title": "Wings & Yuengs — $5 half dozen / $9 dozen wings",
+          "time": "4–6 PM",
+          "price": null,
+          "notes": "Happy Hour 4-6 PM. Wings $5 half dozen / $9 dozen."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-23",
+          "title": "$1 Tacos & $5 Margaritas",
+          "time": "4–6 PM",
+          "price": null,
+          "notes": "$1 tacos; $5 margaritas; Happy Hour 4-6 PM; bar and kitchen open until 10 PM."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-24",
+          "title": "Christmas Eve — $8 Build-Your-Own Burgers ALL DAY + karaoke 5-9 PM",
+          "time": "5–9 PM",
+          "price": null,
+          "notes": "Kitchen open 12-8 PM; $8 Build-Your-Own Burgers all day; draft specials; holiday cocktails; karaoke 5-9 PM; Happy Hour 4-6 PM. Corrects Dec 21 post ($8 burger from 4 PM, kitchen close unstated)."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Game Day Menu ALL DAY + Happy Hour 2-6 PM; Denise Baldwin 6-10 PM + DJ Thoro 10 PM-2 AM",
+          "time": "2–6 PM",
+          "price": null,
+          "notes": "Venue post Dec 26, 2026, 1:59 PM ET (latest): Game Day Menu all day, Happy Hour 2-6 PM, live music Denise Baldwin 6-10 PM (corrects 6-9 PM), DJ Thoro 10 PM-2 AM. Formal events exist for both shows and are already shared/logged in DCL Events."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Game Day food & drinks",
+          "time": null,
+          "price": null,
+          "notes": "Game Day drinks & food; no prices/times stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063543944324/posts/pfbid0kJdnnoLSjT3B6B6KjoZ5gjEVpobKjnTR8Zeu7B2HhQrP9X973vTJ7Pk7HRZ7VwbDl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "spc-b0f944bff7",
+      "listingId": "din-mch07",
+      "venue": "The Black Bear Wine Cellar",
+      "title": "Free Tastings — Sat Dec 26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Opening Saturday at 12 PM; free tastings all day — bold reds and crisp whites",
+          "time": null,
+          "price": null,
+          "notes": "Venue post Dec 26, 2026, 6:14 AM ET. Closing time not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100052004566240/posts/pfbid037TwKHA9YKQfBXEy2VkzhxYxdvyUv4tWJirdEXJwZEy4MSWghbRTD7w5RLnCcHUyMl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "spc-2bd7afa931",
@@ -1675,6 +2105,33 @@
       "lastVerified": "2026-12-23"
     },
     {
+      "id": "spc-9f68adcfac",
+      "listingId": "din-oak10",
+      "venue": "The Rowdy Rooster Bar & Grille",
+      "title": "Weekend Dinner Special — Wild Boar Schnitzel, starting Sat Dec 26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Wild Boar Schnitzel with a creamy mustard sauce over Pumpkin & Beet Gnocchi — $24.99",
+          "time": null,
+          "price": null,
+          "notes": "Weekend Dinner Special starting Sat Dec 26, 2026 at 4:00 PM. End date/time not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61574083756889/posts/pfbid02RT1DMJAGSxL2WW7peXSCPirxpeHnaRRafAZTAq6aSXVahb2rUXfc8oHyyCYigRxql/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
       "id": "spc-1ff7b863cc",
       "listingId": "din-oak11",
       "venue": "Tomanetti's Pizzeria and Italian Eatery",
@@ -1745,6 +2202,33 @@
       "lastVerified": "2026-12-19"
     },
     {
+      "id": "spc-a1c80e5197",
+      "listingId": "din-mchtrou",
+      "venue": "Trout's House Seafood",
+      "title": "New Year Gift Card Celebration 2027 — bonus gift cards",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2027-01-02",
+      "items": [
+        {
+          "day": "any",
+          "date": "2026-12-26",
+          "title": "Online gift cards: spend $50 get $10 bonus, spend $100 get $20 bonus, spend $200 get $50 bonus",
+          "time": null,
+          "price": null,
+          "notes": "Buy online at https://order.toasttab.com/egiftcards/trouts-house-2437-deep-creek-dr — online gift card bonus offer only. In-store gift card purchases receive a bonus voucher instead; in-store bonus voucher must be used by January 2, 2027. Purchase end date not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100049149322399/posts/pfbid0DaKsRG4XjuznGBjUYv66bPDe6gzRogk985rWpo5BeyvwZJX2aZ6BmmHkY1VVefdpl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
       "id": "spc-a64471dd12",
       "listingId": "lod-spc02",
       "venue": "Wisp Resort",
@@ -1786,6 +2270,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-ee94f3af20",
+      "listingId": "din-mch29",
+      "venue": "Wisp Resort — Hearth & Hops Tavern",
+      "title": "Day-After-Christmas Specials — Sat Dec 26, all day",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "1/2 off appetizers (wings, pot roast poutine, new chicken and waffle sliders pictured); $2.99 drafts; $1.99 select 12 oz. cans; $6.99 call-brand cocktails",
+          "time": null,
+          "price": null,
+          "notes": "All day Sat Dec 26 at Hearth & Hops Tavern. Live music 4:30 PM Duo from Second Wind Bluegrass already logged as Off the Mountain event."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100064728489043/posts/pfbid02FnKTAL58WzoPhBP1UT5NcXYVr7v5hDZ1hGyqnCujo1ubWizy2itfePoeY1C3qH46l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
     }
   ],
   "closedDays": {
@@ -1957,12 +2468,6 @@
       {
         "date": "2027-01-01",
         "why": "New Year's Day"
-      }
-    ],
-    "din-oak217": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day and Sat Dec 26; open Sun Dec 27"
       }
     ],
     "svc-oak26": [

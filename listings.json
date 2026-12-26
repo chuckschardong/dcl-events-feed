@@ -161,7 +161,7 @@
         ]
       },
       "priceLevel": "$",
-      "menuUrl": null,
+      "menuUrl": "https://dennys.com/menu",
       "dietary": {
         "glutenFree": "available",
         "vegetarianVegan": "available",
@@ -851,7 +851,7 @@
         "wheelchairSeating": true
       },
       "email": "caddyshack21550@gmail.com",
-      "menuUrl": null,
+      "menuUrl": "https://sites.google.com/caddyshackmd.com/caddyshackbarandgrill/menu",
       "specialFeatures": null,
       "indoor": true,
       "costRank": 3
@@ -1026,7 +1026,7 @@
         "wheelchairRestroom": true
       },
       "email": null,
-      "menuUrl": null,
+      "menuUrl": "https://locations.pizzahut.com/md/oakland/6-s-3rd-st/takeout",
       "specialFeatures": null,
       "indoor": true,
       "costRank": 2
@@ -1125,7 +1125,7 @@
         ],
         "servesCocktails": true
       },
-      "menuUrl": null,
+      "menuUrl": "https://order.toasttab.com/online/baja-street-tacos-wings-1527-maryland-highway",
       "cuisines": [
         "Mexican"
       ],
@@ -1189,7 +1189,7 @@
       ],
       "priceLevel": "$",
       "email": "jean@traderscoffeehouse.com",
-      "menuUrl": null,
+      "menuUrl": "https://order.toasttab.com/online/traders-coffee-house-new-21311-garrett-highway",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
@@ -1315,7 +1315,8 @@
         "wheelchairEntrance": true
       },
       "indoor": true,
-      "costRank": 2
+      "costRank": 2,
+      "menuUrl": "https://order.ledopizza.com/menu/ledo-pizza-deep-creek-lake"
     },
     {
       "id": "din-mch03",
@@ -1513,7 +1514,7 @@
         "wheelchairRestroom": true
       },
       "email": "gtdeepcreek@thegreeneturtle.com",
-      "menuUrl": null,
+      "menuUrl": "https://www.thegreeneturtle.com/menu/",
       "specialFeatures": null,
       "indoor": true,
       "costRank": 3
@@ -1795,7 +1796,7 @@
         "wheelchairSeating": true
       },
       "email": "christa@arrowheadmarket.com",
-      "menuUrl": null,
+      "menuUrl": "https://unos.com/menus/craft-pizza/",
       "specialFeatures": null,
       "indoor": true,
       "costRank": 3
@@ -1851,7 +1852,7 @@
       },
       "priceLevel": "$",
       "email": null,
-      "menuUrl": null,
+      "menuUrl": "https://perkinsrestaurants.com/locations/md/mc-henry/perkins-family-restaurant-2576-53370873",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
@@ -2310,7 +2311,7 @@
         "wheelchairSeating": true
       },
       "email": null,
-      "menuUrl": null,
+      "menuUrl": "https://cash.app/order/$therootcafeus",
       "specialFeatures": null,
       "indoor": true,
       "costRank": 2
@@ -2418,7 +2419,7 @@
         "wheelchairSeating": true
       },
       "email": null,
-      "menuUrl": null,
+      "menuUrl": "https://order.toasttab.com/online/mountain-grape-tavern",
       "specialFeatures": null,
       "indoor": true,
       "costRank": 3
@@ -2523,7 +2524,7 @@
         "wheelchairParking": true
       },
       "email": null,
-      "menuUrl": null,
+      "menuUrl": "https://thecasselman.com/wp-content/uploads/LunchDinner-Menu-Feb-2024.pdf",
       "specialFeatures": null,
       "indoor": true,
       "costRank": 3
@@ -4336,7 +4337,7 @@
         "googleCount": 13
       },
       "email": "drinkanddine@breweryandthebeastmd.com",
-      "menuUrl": null,
+      "menuUrl": "https://breweryandthebeastmd.com/brewery-and-the-beast-menu-craft-beer-and-food/",
       "indoor": true,
       "costRank": 3
     },
@@ -4378,7 +4379,7 @@
         "tier": "free"
       },
       "hours": "Monday: 7:00 AM – 3:00 PM | Tuesday: 7:00 AM – 3:00 PM | Wednesday: 7:00 AM – 3:00 PM | Thursday: 7:00 AM – 3:00 PM | Friday: 7:00 AM – 3:00 PM | Saturday: 8:00 AM – 3:00 PM | Sunday: 8:00 AM – 3:00 PM",
-      "menuUrl": null,
+      "menuUrl": "http://espressoalleyonlineordering.square.site/",
       "cuisines": [
         "Coffee"
       ],
@@ -4415,7 +4416,7 @@
         "waterfront": true
       },
       "businessType": "local",
-      "menuUrl": null,
+      "menuUrl": "https://copperkettlepopcornfactory.com/popcorn/",
       "dietary": {
         "glutenFree": "available",
         "vegetarianVegan": "available",
@@ -4519,7 +4520,7 @@
       "facebook": null,
       "email": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://deepcreeksandwichshop.cloveronline.com/menu/all",
       "description": null,
       "tags": [],
       "sponsor": {
@@ -4548,7 +4549,7 @@
       "price": 3,
       "lat": 39.4011844,
       "lng": -79.3922994,
-      "menuUrl": null,
+      "menuUrl": "https://deepcreekwinetastings.com/menu",
       "description": null,
       "tags": [],
       "sponsor": {
@@ -4598,7 +4599,7 @@
       "facebook": "https://www.facebook.com/foxspizzaDCL",
       "email": "aaronmullenax@gmail.com",
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.foxspizza.com/menu/sides/",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -4649,7 +4650,7 @@
       "facebook": null,
       "email": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.foxspizza.com/menu/sides/",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -4863,7 +4864,7 @@
       "facebook": "https://www.facebook.com/SprinklesSourdough",
       "email": "sprinklesnsourdough@gmail.com",
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/SprinklesSourdough/posts/pfbid0cnscus7ZWWCJRyWuAvzsuZYaXaDffuMhDmegKs5BCxsi5Bhrk2CiE1c64Lm2DYYMl",
       "description": "Artisan sourdough, sweet treats, and a kitchen boutique - slow-fermented artisan sourdough breads and signature sea salt brown butter sourdough chocolate chip cookies.",
       "tags": [],
       "sponsor": {
@@ -7575,14 +7576,14 @@
       "facebook": "https://www.facebook.com/heidisbakeryandcafe/",
       "email": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/heidisbakeryandcafe/posts/pfbid0255efPxUcpUPsjfJZvYDPWU4CSrnxTi7NnroS2sHgVQhMpm2CUb1qKZagJRSNfpLsl",
       "description": "Heidi's Bakery & Cafe strives to serve you delicious homemade food in a unique country setting.",
       "tags": [],
       "lastVerified": null,
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 2
     },
     {
       "id": "din-mchtrou",
@@ -7667,7 +7668,7 @@
       "facebook": "https://www.facebook.com/profile.php?id=100092632871585",
       "email": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://order.toasttab.com/online/ftf-garrett-county-206-e-alder-st",
       "description": "Scratch-made food, local ingredients, craft cocktails, local beer, wine, brunch and lunch in historic downtown Oakland, Maryland.",
       "tags": [],
       "lastVerified": null,
@@ -7847,7 +7848,7 @@
       "facebook": null,
       "email": null,
       "price": 1,
-      "menuUrl": null,
+      "menuUrl": "https://www.mcdonalds.com/us/en-us/full-menu.html",
       "tags": [],
       "lastVerified": null,
       "accessibility": {
@@ -7902,7 +7903,7 @@
       "email": null,
       "price": 1,
       "multipleLocations": true,
-      "menuUrl": null,
+      "menuUrl": "https://www.mcdonalds.com/us/en-us/full-menu.html",
       "tags": [],
       "lastVerified": null,
       "specialFeatures": null,
@@ -7958,7 +7959,7 @@
       "facebook": null,
       "email": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.bk.com/menu",
       "tags": [],
       "lastVerified": null,
       "businessType": "chain",
@@ -8008,7 +8009,7 @@
       "facebook": null,
       "email": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.dairyqueen.com/en-us/menu/",
       "description": null,
       "tags": [],
       "sponsor": {
@@ -8051,7 +8052,7 @@
       "facebook": "https://www.facebook.com/profile.php?id=100063519254996",
       "email": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://screech-owl-brewing-bruceton-mills.cloveronline.com/menu/all",
       "description": null,
       "tags": [],
       "sponsor": {
@@ -8142,7 +8143,7 @@
       "facebook": "https://www.facebook.com/shortstorydcl",
       "email": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://r2.shortstorybrewing.com/deep-creek-menu.pdf",
       "description": null,
       "tags": [],
       "sponsor": {
@@ -8231,7 +8232,7 @@
       "email": null,
       "hours": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.wispresort.com/lastchair/",
       "description": null,
       "tags": [],
       "sponsor": {
@@ -8319,7 +8320,7 @@
       "facebook": null,
       "email": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://sites.google.com/view/chinawok-oakland-md-21550/menu/main-menu",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -8489,7 +8490,7 @@
       "facebook": null,
       "email": null,
       "price": 1,
-      "menuUrl": null,
+      "menuUrl": "https://order.dripos.com/Black-Hawk-Coffee-Co.",
       "tags": [],
       "lastVerified": "2026-11-11",
       "multipleLocations": true,
@@ -8535,7 +8536,7 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "menuUrl": null,
+      "menuUrl": "https://order.dripos.com/Black-Hawk-Coffee-&-Kitchen",
       "tags": [],
       "lastVerified": "2026-11-11",
       "cuisines": [
@@ -8591,7 +8592,8 @@
         "wheelchairSeating": true
       },
       "indoor": true,
-      "costRank": 1
+      "costRank": 1,
+      "menuUrl": "https://www.bk.com/menu"
     },
     {
       "id": "din-fri04",
@@ -8866,7 +8868,7 @@
       "email": null,
       "price": null,
       "businessType": "local",
-      "menuUrl": null,
+      "menuUrl": "https://www.henhousewest.com/menus?menu=dinner-menu",
       "description": null,
       "specialFeatures": null,
       "tags": [],
@@ -8876,7 +8878,7 @@
       "lastVerified": null,
       "indoor": true,
       "outsideArea": true,
-      "costRank": 3
+      "costRank": 4
     },
     {
       "id": "din-oak214",
@@ -8916,7 +8918,7 @@
       "email": null,
       "price": null,
       "businessType": "local",
-      "menuUrl": null,
+      "menuUrl": "https://order.toasttab.com/online/aris-pizza-wings-446-weber-rd",
       "description": null,
       "specialFeatures": null,
       "tags": [],
@@ -11198,7 +11200,7 @@
       "email": null,
       "price": 1,
       "businessType": "local",
-      "menuUrl": null,
+      "menuUrl": "https://www.mttopconvenience.com/our-story",
       "specialFeatures": null,
       "tags": [],
       "lastVerified": null,
@@ -11313,7 +11315,7 @@
         "wheelchairSeating": true
       },
       "businessType": "local",
-      "menuUrl": null,
+      "menuUrl": "https://purplefiddle.com/wp-content/uploads/2023/09/PF_NEW-MENU.pdf",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -11359,7 +11361,7 @@
         "wheelchairParking": true
       },
       "businessType": "local",
-      "menuUrl": null,
+      "menuUrl": "https://1812brewery.com/beer/",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -12051,7 +12053,8 @@
       "accessibility": {
         "wheelchairParking": true
       },
-      "costRank": 3
+      "costRank": 3,
+      "menuUrl": "https://christianklaywinery.com/shop-the-wines/"
     },
     {
       "id": "svc-mch15",
@@ -13548,7 +13551,8 @@
       "indoor": true,
       "type": "Restaurant",
       "priceLevel": "$",
-      "costRank": 1
+      "costRank": 1,
+      "menuUrl": "https://www.tacobell.com/food"
     },
     {
       "id": "din-con01",
@@ -13573,7 +13577,8 @@
       "tags": [],
       "indoor": true,
       "type": "Brewery / Bar",
-      "costRank": 3
+      "costRank": 3,
+      "menuUrl": "https://drinktrailhead.com/on-tap/"
     },
     {
       "id": "svc-oak27",
@@ -13646,7 +13651,8 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "costRank": 2
+      "costRank": 3,
+      "menuUrl": "https://shorthornstavern.com/food-menu"
     }
   ]
 }
