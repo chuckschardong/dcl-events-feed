@@ -728,7 +728,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function driveMin(l){
     var rd = GUIDE_CONFIG.roads && GUIDE_CONFIG.roads.mi, moved = rd && l && l.pinFixed && l.pinFixed >= String(GUIDE_CONFIG.roads.at || ''), mi = rd && l && !moved ? rd[l.id] : null;   // a distance measured to a pin that was later corrected doesn't count
     if (rd && l && mi == null && l.lat != null) mi = nearRoad(l, rd);   // moved pin, or added after the guide was built: borrow the closest neighbor's measured distance (within half a mile)
-    if (mi != null) return Math.max(2, Math.round(mi / 10 / 30 * 60) + 2);   // GD2 (Dec 16): road miles x10, measured at build; ~30 mph + 2 min to park
+    if (mi != null) { var rm = mi / 10; return Math.max(2, Math.round(Math.min(rm, 10) * 2 + Math.max(0, rm - 10) * 4 / 3) + 2); }   // GD2 (Dec 16): road miles x10, measured at build; ~30 mph for the first 10 miles, 45 after that (Dec 26: Canaan Valley showed 95 minutes), + 2 min to park
     var rr = GUIDE_CONFIG.rental; if (!rr || l.lat == null) return null;
     var R = 3958.8, toR = Math.PI/180, dLat = (l.lat-rr.lat)*toR, dLng = (l.lng-rr.lng)*toR;
     var a = Math.sin(dLat/2)*Math.sin(dLat/2) + Math.cos(rr.lat*toR)*Math.cos(l.lat*toR)*Math.sin(dLng/2)*Math.sin(dLng/2);
@@ -2401,10 +2401,10 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (area.id === 'help') html += '<a class="gs-card gs-sos" href="tel:911">' + gi('siren', 24) + '<div><b>Emergency? Call 911</b><small>Fire, police or ambulance. ' + GS_ADDR + '</small></div></a>' + gsLines() + gsHostCard();
     if (area.id === 'explore') {
       html += '<a class="gs-card gs-tile ml-tile" href="#my-list" data-gs-link><span class="gs-tt"><span class="gs-bub gold">' + gi('star', 22) + '</span><span class="gs-rt"><b>My list</b><small data-ml-count>' + (ML.length ? ML.length + ' saved' : 'Nothing saved yet') + '</small></span>' + gi('chevron-right', 18) + '</span></a>';
+      var tc = $('tcCard');
+      if (tc && !tc.hidden) html += '<a class="gs-card gs-tile" href="' + (TRIP.on ? '#trip' : '#concierge') + '" data-gs-link><span class="gs-tt"><span class="gs-bub gold">' + gi('sparkles', 22) + '</span><span class="gs-rt"><b>Trip Concierge</b><small>A day-by-day plan made just for your group, free</small></span>' + gi('chevron-right', 18) + '</span></a>';
       html += gsRainyTile();
       html += gsTopicsOf(area).map(gsTile).join('');
-      var tc = $('tcCard');
-      if (tc && !tc.hidden) html += '<a class="gs-card gs-tile" href="' + (TRIP.on ? '#trip' : '#concierge') + '" data-gs-link><span class="gs-tt"><span class="gs-bub gold">' + gi('sparkles', 22) + '</span><span class="gs-rt"><b>Trip concierge</b><small>A day-by-day plan made just for you, free</small></span>' + gi('chevron-right', 18) + '</span></a>';
       html += gsSitePromo();
     } else {
       (area.groups || [['', []]]).forEach(function(g, i){
@@ -2459,7 +2459,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     nav.innerHTML = (host ? '<a class="gs-nav hc-nav' + (here ? ' on" aria-current="page' : '') + '" href="#for-hosts" data-gs-link>' + gi('key-round', 20) + 'Host corner' + (unsaved ? '<small>Unsaved</small>' : '') + '</a><p class="hc-navnote">Only you see this link. Below is your guide as guests see it.</p>' : '') + GS_AREAS.map(function(a){
       var on = a.id === GS.area, all = a.id !== 'home' ? gsTopicsOf(a) : [], subs = on ? all : [];
       var caret = all.length || a.id === 'explore' ? '<span class="gs-caret" aria-hidden="true">' + gi('chevron-down', 16) + '</span>' : '';   // more inside (Dec 16)
-      var ml = a.id === 'explore' ? '<a href="#my-list" data-gs-link class="gs-sub-ml' + (GS.myList ? ' on" aria-current="page' : '') + '">★ My list' + (ML.length ? ' (' + ML.length + ')' : '') + '</a>' : '';
+      var ml = a.id === 'explore' ? '<a href="#my-list" data-gs-link class="gs-sub-ml' + (GS.myList ? ' on" aria-current="page' : '') + '">★ My list' + (ML.length ? ' (' + ML.length + ')' : '') + '</a>' + (TRIP.on && $('tcCard') && !$('tcCard').hidden ? '<a href="#trip" data-gs-link class="gs-sub-ml">✦ Trip Concierge</a>' : '') : '';
       var hs = a.id === 'home' && on ? gsHomeParts() : []; if (a.id === 'home') { caret = '<span class="gs-caret" aria-hidden="true">' + gi('chevron-down', 16) + '</span>'; gsSideNav.hub = hs.map(String).join(); }
       return '<a class="gs-nav' + (on && !GS.myList ? ' on' : '') + '" href="#' + a.route + '" data-gs-link data-gs-area="' + a.id + '"' + (on && !GS.myList ? ' aria-current="page"' : '') + (caret ? ' aria-expanded="' + on + '"' : '') + '>' + gi(a.icon, 20) + a.label + caret + '</a>'
         + (hs.length ? '<div class="gs-sub">' + hs.map(function(x){ return '<a href="#home/' + x[0] + '" data-gs-link' + (location.hash === '#home/' + x[0] ? ' class="on"' : '') + '>' + gsEsc(x[1]) + '</a>'; }).join('') + '</div>' : '')
@@ -3042,15 +3042,15 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       tripRedraw();
     }).catch(function(){});
   }
-  function tripRedraw(){ if (!GS.topic && (GS.area === 'home' || GS.area === 'explore')) { if (GS.area === 'home') gsRenderHome(); else gsRenderArea(gsArea(GS.area)); } tripCard(); }
+  function tripRedraw(){ gsSideNav(); if (!GS.topic && (GS.area === 'home' || GS.area === 'explore')) { if (GS.area === 'home') gsRenderHome(); else gsRenderArea(gsArea(GS.area)); } tripCard(); }
   function tripCard(){
     var c = $('tcCard'); if (!c || !TRIP.on) return; var m = tripMine(), d = c.querySelector('.trip-cta');
     c.querySelectorAll('.tc-head,#tcOpen,#tcForm').forEach(function(x){ x.hidden = true; x.style.display = 'none'; });
     if (!d) { d = document.createElement('div'); d.className = 'trip-cta'; c.appendChild(d); }
-    d.innerHTML = '<span class="gs-bub gold">' + gi('sparkles', 22) + '</span><div><b>' + (m ? m.status === 'ready' ? 'Your trip plan is ready' : 'Your trip plan is being made' : 'Want a plan made just for you?') + '</b><small>'
+    d.innerHTML = '<span class="gs-bub gold">' + gi('sparkles', 22) + '</span><div><span class="trip-tag">Trip Concierge</span><b>' + (m ? m.status === 'ready' ? 'Your trip plan is ready' : 'Your request is in' : 'Want a plan made just for you?') + '</b><small>'
       + (m ? m.status === 'ready' ? gsEsc(m.plan && m.plan.title || 'Day by day, made for your group') : 'A local checks every plan before you see it, usually within a day.' : 'Free for guests of this home. Tell us about your group and get a day-by-day plan, checked by a local, right here in your guide.') + '</small><button type="button" class="tc-open" data-trip-open>' + (m ? m.status === 'ready' ? 'Open my plan' : 'See my request' : 'Plan my trip') + '</button></div>';
   }
-  function tripHub(){ var m = TRIP.on && $('tcCard') && !$('tcCard').hidden && tripMine(); return !m ? '' : m.status === 'ready' ? gsNow('sparkles', 'Your trip plan is ready', m.plan && m.plan.title || 'Day by day, made for your group', '#trip/' + m.code) : gsNow('sparkles', 'Your trip plan is being made', 'A local checks it first, usually within a day', '#trip/' + m.code); }
+  function tripHub(){ var m = TRIP.on && $('tcCard') && !$('tcCard').hidden && tripMine(); return !m ? (TRIP.on && TRIP.free && $('tcCard') && !$('tcCard').hidden ? gsNow('sparkles', 'Trip Concierge', 'Tell us about your group and get a day-by-day plan, free with your stay', '#trip') : '') : m.status === 'ready' ? gsNow('sparkles', 'Trip Concierge: your plan is ready', m.plan && m.plan.title || 'Day by day, made for your group', '#trip/' + m.code) : gsNow('sparkles', 'Trip Concierge: your request is in', 'Your plan will show here, usually within a day', '#trip/' + m.code); }
   function tripOpen(code){
     var go = function(){ TripPlan.open({ guide: GS_GUIDE, esc: gsEsc, gi: gi, api: tripApi, stay: gsStay, today: gsToday, map: gsMapDraw, place: mlPlace, free: function(){ return TRIP.free !== false; }, changed: tripRedraw, track: function(a){ gsTrack(a, { k: 'guide', id: GS_GUIDE }); },
       still: function(){ return !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); },

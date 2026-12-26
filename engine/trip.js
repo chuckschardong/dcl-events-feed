@@ -28,7 +28,7 @@
   function ask() {
     var s = X.stay() || {}, t = X.today(), part = [['morning', 'Morning'], ['afternoon', 'Afternoon'], ['evening', 'Evening']];
     if (!X.free()) return body('<div class="trip-msg"><h3>This month\'s plans are taken</h3><p>Each home gets a set number of custom plans a month. The Trip planner in this guide has ready-made days you can use right away.</p><a class="trip-main" href="#planner" data-gs-link>Open the Trip planner</a></div>');
-    body('<form class="trip-form"><p class="trip-lead">Tell us about your group. You\'ll get a day-by-day plan made for you, here in this guide.</p>'
+    body('<form class="trip-form"><p class="trip-lead">Think of us as your travel agent at the lake. Tell us about your group, and we\'ll plan your days, with a plan B for the weather.</p>'
       + '<fieldset><legend>When are you coming?</legend><div class="trip-row trip-dates"><label>Check-in<input type="date" name="from" min="' + t + '" value="' + E(s.from || '') + '"></label><label>Check-out<input type="date" name="to" min="' + t + '" value="' + E(s.to || '') + '"></label></div>'
       + '<label class="trip-tick"><input type="checkbox" name="nodates"> We don\'t have dates yet</label><div class="trip-row trip-month" hidden><label>Month<select name="month">' + opts(months()) + '</select></label><label>Nights<select name="nights">' + opts(nums(1, 7), '2') + '</select></label></div>'
       + '<div class="trip-row"><label>You arrive in the<select name="arrive">' + opts(part, 'afternoon') + '</select></label><label>You leave in the<select name="leave">' + opts(part, 'morning') + '</select></label></div></fieldset>'
@@ -36,7 +36,7 @@
       + '<fieldset><legend>What sounds fun?</legend><div class="trip-likes">' + LIKES.map(function (l) { return '<label><input type="checkbox" name="likes" value="' + E(l[0]) + '"><span>' + l[1] + ' ' + E(l[0]) + '</span></label>'; }).join('') + '</div></fieldset>'
       + '<fieldset><legend>How do you like to travel?</legend><p class="trip-q">Pace</p>' + chips('pace', [['easy', 'Easy'], ['steady', 'Steady'], ['full', 'Pack it in']], 'steady') + '<p class="trip-q">Budget</p>' + chips('budget', [['low', 'Keep it low'], ['mid', 'Middle'], ['high', 'Splurge']], 'mid') + '<p class="trip-q">Driving</p>' + chips('far', [['near', 'Stay close'], ['some', 'Up to an hour'], ['any', 'Worth a day trip']], 'some') + '</fieldset>'
       + '<fieldset><legend>Anything special? <small>(all optional)</small></legend><label>One thing you really want to do<textarea name="must" rows="2" maxlength="500"></textarea></label><label>Celebrating something?<input name="occasion" maxlength="120"></label><label>Food needs<input name="food" maxlength="300" placeholder="e.g. gluten-free, vegetarian"></label><label>Anything else<textarea name="notes" rows="2" maxlength="700" placeholder="e.g. can\'t walk far, naps at 1"></textarea></label></fieldset>'
-      + '<p class="trip-fine">An AI drafts your plan and a local checks it before you see it. Please leave out names, phone numbers and emails. We delete everything the day after check-out. No dates? Then 30 days after the month you picked.</p>'
+      + '<p class="trip-fine">Every plan is built from scratch for your group, and a local goes over it before you see it. Please leave out names, phone numbers and emails.</p><details class="trip-how"><summary>How it works and your privacy</summary><p class="trip-fine">We use AI to search current hours, openings and events and to help draft your days. Then a person here checks the plan. We delete your request and plan the day after check-out. No dates? Then 30 days after the month you picked.</p></details>'
       + '<p class="trip-err" role="alert"></p><button class="trip-main" type="submit">Make my plan</button></form>');
     form = $('.trip-form');
     form.addEventListener('change', function (e) {
@@ -67,7 +67,9 @@
       if (r.status === 'gone') { if (had && had.code === code) write(null); return body('<div class="trip-msg"><h3>This plan is gone</h3><p>Trip plans are deleted the day after check-out, or this link isn\'t complete.</p><button type="button" class="trip-main" data-trip-new>Ask for a new plan</button></div>'); }
       if (r.status === 'ready') { write({ code: code, status: 'ready', until: r.until, plan: r.plan, rev: r.rev, seen: true }); return draw(r.plan, code, r.until); }
       write({ code: code, status: 'making', until: r.until }); if (r.stuck) X.post({ op: 'wake' }).catch(function () {});
-      body('<div class="trip-msg"><span class="trip-spin" aria-hidden="true"></span><h3>We\'re on it</h3><p>Your plan is being made. A local checks every one before you see it, usually within a day.</p><p><b>Save this link.</b> It\'s the only way back to your plan on another phone, and you can send it to your group.</p>' + share(code) + '<p class="trip-fine">On this phone, the plan also shows up on this guide\'s Hub when it\'s ready.</p><button type="button" class="trip-link" data-trip-forget>Delete my request</button></div>');
+      body('<div class="trip-msg trip-in"><span class="trip-ok">' + X.gi('check', 26) + '</span><h3>Your request is in</h3><p class="trip-lead"><b>You\'re all set. You can close this now.</b> There\'s nothing to wait for on this page.</p>'
+        + '<ol class="trip-next"><li><b>We plan your days</b> around your group, the weather and what\'s really open.</li><li><b>A local goes over it,</b> usually within a day.</li><li><b>Come back to this guide to see it.</b> It will be on the Hub on this ' + (matchMedia('(pointer:coarse)').matches ? 'phone' : 'device') + '. We don\'t have your email or number, so we can\'t send you a message.</li></ol>'
+        + '<p class="trip-q">Save this link for your other phones and your group</p>' + share(code) + '<button type="button" class="trip-main" data-trip-close>Done</button><br><button type="button" class="trip-link" data-trip-forget>Delete my request</button></div>');
       timer = setTimeout(function () { if (box.open) show(code); }, 45000);
     }).catch(function () { if (!(had && had.plan)) body('<div class="trip-msg"><h3>Can\'t reach your plan</h3><p>Check your connection and try again.</p><button type="button" class="trip-main" data-trip-again>Try again</button></div>'); });
     box.dataset.code = code;
@@ -89,13 +91,22 @@
     return '<li class="trip-stop' + (h ? ' is-house' : '') + '">' + (s.drive ? '<p class="trip-drive">' + X.gi('car', 14) + 'About ' + s.drive + ' min drive</p>' : '') + '<div class="trip-card"><span class="trip-n">' + (h ? X.gi('house', 15) : n) + '</span><div><p class="trip-time">' + E(s.start) + ' – ' + E(s.end) + '</p><h4>' + E(h ? 'At the house' : s.name) + '</h4>' + (meta && !h ? '<p class="trip-meta">' + E(meta) + '</p>' : '') + (s.text ? '<p>' + E(s.text) + '</p>' : '')
       + (w ? '<p class="trip-hint is-new">' + E(w) + '</p>' : s.hint ? '<p class="trip-hint">' + E(s.hint) + '</p>' : '') + acts(s) + '</div></div></li>';
   }
+  // Plan B: what to do when it isn't open, the weather turns or the roads are bad
+  function planB(d) {
+    var all = (d.backups || []).concat(d.rain ? [{ kind: d.rain.kind, name: d.rain.name, sub: d.rain.sub, hours: d.rain.hours, lat: d.rain.lat, lng: d.rain.lng, phone: d.rain.phone, url: d.rain.url, ref: d.rain.ref, text: d.rain.text, instead: d.rain.instead, when: 'weather' }] : []); if (!all.length) return '';
+    var icon = { closed: 'ban', weather: 'cloud-rain', roads: 'car' };
+    return '<div class="trip-rain"><h4>' + X.gi('life-buoy', 17) + ' Plan B</h4>' + all.map(function (b) {
+      var why = { closed: 'If ' + E(b.instead || 'it') + ' isn\'t open', weather: 'If the weather turns', roads: 'If the roads are bad' }[b.when], w = late(b, d.date);
+      return '<div class="trip-alt"><p class="trip-if">' + X.gi(icon[b.when], 15) + why + '</p><p><b>' + E(b.kind === 'house' ? 'Stay in at the house' : b.name) + '</b>' + (b.instead && b.when !== 'closed' ? ' instead of ' + E(b.instead) : '') + '</p>' + (b.kind !== 'house' && (b.sub || b.hours || b.drive) ? '<p class="trip-meta">' + E([b.sub, b.hours ? 'open ' + b.hours : '', b.drive ? 'about ' + b.drive + ' min from the house' : ''].filter(Boolean).join(' · ')) + '</p>' : '') + (b.text ? '<p>' + E(b.text) + '</p>' : '') + (w ? '<p class="trip-hint is-new">' + E(w) + '</p>' : '') + (b.kind === 'house' ? '' : acts(b)) + '</div>';
+    }).join('') + '</div>';
+  }
   function draw(p, code, until) {
     var when = p.from ? day(p.from) + ' – ' + day(p.to) : p.month ? new Date(p.month + '-15T12:00:00').toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : '';
     body('<article class="trip-plan"><header><p class="trip-when">' + E(when) + '</p><h3>' + E(p.title) + '</h3><p>' + E(p.summary) + '</p></header>' + share(code)
       + '<nav class="trip-days" aria-label="Days">' + p.days.map(function (d) { return '<button type="button" data-trip-day="' + d.n + '">' + (d.date ? E(day(d.date)) : 'Day ' + d.n) + '</button>'; }).join('') + '</nav>'
       + (p.book.length ? '<section class="trip-book"><h4>Do this first</h4><ul>' + p.book.map(function (b) { var ph = String(b.phone || '').replace(/\D/g, ''); return '<li><b>' + E(b.name) + '</b>' + (b.by ? ' <span>' + E(b.by) + '</span>' : '') + '<br>' + E(b.why) + ' ' + (/^https?:/.test(b.url || '') ? '<a href="' + E(b.url) + '" target="_blank" rel="noopener">Website</a> ' : '') + (ph.length >= 10 ? '<a href="tel:' + ph + '">Call</a>' : '') + '</li>'; }).join('') + '</ul><p class="trip-fine">Nothing is booked for you. These are yours to reserve.</p></section>' : '')
       + p.days.map(function (d) { var n = 0; return '<section class="trip-day" id="trip-d' + d.n + '"><h3><small>' + (d.date ? E(day(d.date, true)) : 'Day ' + d.n) + (d.holiday ? ' · ' + E(d.holiday) : '') + '</small>' + E(d.title) + '</h3>' + (d.intro ? '<p>' + E(d.intro) + '</p>' : '') + '<div class="trip-map" data-trip-map="' + d.n + '"></div><ol>' + d.stops.map(function (s) { return stop(s, s.kind === 'house' ? 0 : ++n, d.date); }).join('') + '</ol>'
-        + (d.rain ? '<div class="trip-rain"><b>' + X.gi('cloud-rain', 16) + ' If the weather turns</b><p><b>' + E(d.rain.name) + '</b>' + (d.rain.instead ? ' instead of ' + E(d.rain.instead) : '') + (d.rain.hours ? ' · open ' + E(d.rain.hours) : '') + '</p><p>' + E(d.rain.text) + '</p>' + (d.rain.hint ? '<p class="trip-hint">' + E(d.rain.hint) + '</p>' : '') + acts(d.rain) + '</div>' : '') + (d.tip ? '<p class="trip-tip"><b>Tip:</b> ' + E(d.tip) + '</p>' : '') + '</section>'; }).join('')
+        + planB(d) + (d.tip ? '<p class="trip-tip"><b>Tip:</b> ' + E(d.tip) + '</p>' : '') + '</section>'; }).join('')
       + (p.pack.length ? '<section class="trip-pack"><h4>Bring along</h4><ul>' + p.pack.map(function (x) { return '<li>' + E(x) + '</li>'; }).join('') + '</ul></section>' : '')
       + '<div class="trip-foot"><button type="button" class="trip-main" data-trip-print>' + X.gi('printer', 17) + ' Print my plan</button><p class="trip-fine">Hours were checked on ' + E(day(p.checked)) + ' and can change, so call before you drive. Drive times are estimates. This plan is deleted on ' + E(day(until)) + '; print it to keep it.</p><button type="button" class="trip-link" data-trip-forget>Delete it now</button></div></article>');
     maps(p);
@@ -109,6 +120,7 @@
 
   function click(e) {
     var t = e.target, b, code = box.dataset.code; if (t === box || t.closest('.trip-x')) return box.close(); if (t.closest('a[data-gs-link]')) return box.close();
+    if (t.closest('[data-trip-close]')) return box.close();
     if (t.closest('[data-trip-new]')) return ask(); if (t.closest('[data-trip-again]')) return show(code);
     if ((b = t.closest('[data-trip-day]'))) return $('#trip-d' + b.dataset.tripDay).scrollIntoView({ block: 'start', behavior: X.still() ? 'auto' : 'smooth' });
     if ((b = t.closest('[data-trip-copy]'))) { var i = $('.trip-share input'), ok = function () { b.textContent = 'Copied'; }; i.select(); if (navigator.clipboard) navigator.clipboard.writeText(i.value).then(ok, function () {}); else if (document.execCommand('copy')) ok(); return; }
