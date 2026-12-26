@@ -73,7 +73,7 @@
         "wheelchairSeating": true
       },
       "indoor": true,
-      "costRank": 3
+      "costRank": 4
     },
     {
       "id": "din-oak02",
@@ -373,7 +373,7 @@
         "wheelchairEntrance": true
       },
       "indoor": true,
-      "costRank": 2
+      "costRank": 1
     },
     {
       "id": "din-oak07",
@@ -486,7 +486,7 @@
       "menuUrl": "https://www.pawnrun.com/menu",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 4
     },
     {
       "id": "din-oak09",
@@ -663,7 +663,7 @@
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "din-oak12",
@@ -911,7 +911,7 @@
       },
       "email": "cafe@thecasselman.com",
       "indoor": true,
-      "costRank": 1
+      "costRank": 2
     },
     {
       "id": "din-oak16",
@@ -1254,7 +1254,7 @@
         "wheelchairEntrance": true
       },
       "indoor": true,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "din-mch02",
@@ -1932,7 +1932,7 @@
       },
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 4
     },
     {
       "id": "din-acc02",
@@ -1989,7 +1989,7 @@
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 2
     },
     {
       "id": "din-acc03",
@@ -2152,7 +2152,7 @@
       "email": null,
       "specialFeatures": null,
       "indoor": false,
-      "costRank": 2
+      "costRank": 4
     },
     {
       "id": "din-acc06",
@@ -2313,7 +2313,7 @@
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 3
     },
     {
       "id": "din-grn01",
@@ -4529,7 +4529,7 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 2
     },
     {
       "id": "din-oak26",
@@ -4877,7 +4877,7 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 2
     },
     {
       "id": "act-007",
@@ -7529,7 +7529,7 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 4
     },
     {
       "id": "din-oakheid",
@@ -7674,7 +7674,7 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "act-west01",
@@ -8018,7 +8018,7 @@
       "businessType": "chain",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 2
     },
     {
       "id": "din-mul01",
@@ -8062,7 +8062,7 @@
       "businessType": "local",
       "indoor": true,
       "outsideArea": true,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "din-mul02",
@@ -8152,7 +8152,7 @@
       "specialFeatures": null,
       "businessType": "local",
       "indoor": true,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "din-oak210",
@@ -8240,7 +8240,7 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "din-mch25",
@@ -8697,7 +8697,7 @@
       "specialFeatures": null,
       "indoor": true,
       "outsideArea": true,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "din-fri05",
@@ -8744,7 +8744,7 @@
       "lastVerified": null,
       "specialFeatures": null,
       "indoor": false,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "svc-fri01",
@@ -9230,7 +9230,8 @@
         "tier": "free"
       },
       "lastVerified": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 4
     },
     {
       "id": "din-fri06",
@@ -11327,7 +11328,7 @@
         "google": 4.6,
         "googleCount": 1302
       },
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "din-cmd01",
@@ -11369,7 +11370,7 @@
         "google": 4.8,
         "googleCount": 263
       },
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "svc-oak05",
@@ -11877,7 +11878,7 @@
         "tier": "free"
       },
       "lastVerified": null,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "act-dwv01",
@@ -11967,7 +11968,7 @@
         "tier": "free"
       },
       "lastVerified": null,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "din-mch29",
@@ -12016,7 +12017,7 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "din-fpa01",
@@ -12050,7 +12051,7 @@
       "accessibility": {
         "wheelchairParking": true
       },
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "svc-mch15",
@@ -13303,7 +13304,7 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "costRank": 2
+      "costRank": 1
     },
     {
       "id": "din-oak217",
@@ -13390,7 +13391,7 @@
       "tags": [],
       "lastVerified": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "svc-mch17",
@@ -13572,7 +13573,7 @@
       "tags": [],
       "indoor": true,
       "type": "Brewery / Bar",
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "svc-oak27",
