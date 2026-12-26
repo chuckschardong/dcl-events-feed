@@ -154,6 +154,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
    ENGINE (no need to edit below)
    ========================================================= */
 (function(){
+  var TRIP = { on: false, off: false, asked: false };   // Trip Concierge (GD54), see tripCheck
   var state = { theme: GUIDE_CONFIG.theme, sections: GUIDE_CONFIG.sections.slice(), plan: GUIDE_CONFIG.plan || 'guide', insights: !!GUIDE_CONFIG.insights, concierge: !!GUIDE_CONFIG.concierge, signature: !!GUIDE_CONFIG.signature, custom: !!GUIDE_CONFIG.custom };
   var showCfg = GUIDE_CONFIG.showConfigurator;
 
@@ -349,8 +350,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     // Guests see the concierge card on Premier only
     if ($('tcCard')) {
-      $('tcCard').hidden = !p.conOn; $('tcPerk').hidden = true;   // only when bought (or Open)
-      tcSafeMode();
+      $('tcCard').hidden = !p.conOn || TRIP.off; $('tcPerk').hidden = true;   // only when bought (or Open)
+      if (TRIP.on) tripCard(); else tcSafeMode();
       // It sits in the Trip planner; without the planner it moves to Explore Deep Creek (a core section)
       var tc = $('tcCard'), call = document.querySelector('#planner .callout.gold');
       if (has('planner') && call) { if (tc.nextElementSibling !== call) call.parentNode.insertBefore(tc, call); }
@@ -2350,6 +2351,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (key === 'my-list') { gsShow(gsArea('explore'), null); gsSideNav(); document.body.setAttribute('data-gs-view', 'area'); mlRender(); window.scrollTo(0, 0); gsTrack('list_open', { k: 'list', id: String(ML.length) }); return; }
     var a = gsSec(key) ? null : gsArea(key);           // a section id wins (#help is the Help topic; #get-help is the Help tab)
     if (a) return gsShow(a, null, a.id === 'home' ? parts[1] : '');
+    if (key === 'trip') { gsShow(gsArea('explore'), null); tripOpen(/^[0-9a-f]{32}$/.test(parts[1] || '') ? parts[1] : (tripMine() || { code: '' }).code); return; }   // a plan's pickup link (GD54)
     if (key === 'concierge') { var tc = $('tcCard'); var sec = tc && tc.closest('main > section'); if (sec && !tc.hidden) { gsShow(gsAreaOf(sec.id), sec.id); setTimeout(function(){ tc.scrollIntoView({ block:'start' }); }, 30); return; } return gsShow(GS_AREAS[2], null); }
     if (gsSec(key)) return gsShow(gsAreaOf(key), key, parts[1]);
     var target = document.getElementById(key), host = target && target.closest && target.closest('main > section');
@@ -2402,7 +2404,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       html += gsRainyTile();
       html += gsTopicsOf(area).map(gsTile).join('');
       var tc = $('tcCard');
-      if (tc && !tc.hidden) html += '<a class="gs-card gs-tile" href="#concierge" data-gs-link><span class="gs-tt"><span class="gs-bub gold">' + gi('sparkles', 22) + '</span><span class="gs-rt"><b>Trip concierge</b><small>A day-by-day plan made just for you, free</small></span>' + gi('chevron-right', 18) + '</span></a>';
+      if (tc && !tc.hidden) html += '<a class="gs-card gs-tile" href="' + (TRIP.on ? '#trip' : '#concierge') + '" data-gs-link><span class="gs-tt"><span class="gs-bub gold">' + gi('sparkles', 22) + '</span><span class="gs-rt"><b>Trip concierge</b><small>A day-by-day plan made just for you, free</small></span>' + gi('chevron-right', 18) + '</span></a>';
       html += gsSitePromo();
     } else {
       (area.groups || [['', []]]).forEach(function(g, i){
@@ -2780,7 +2782,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (stay && stay.to && today && (today === stay.to || isoDate(stay.to) - isoDate(today) === 864e5)) html += gsComeBack();   // A46: last day
     if (ML_PAST.length && !ML.length) html += gsNow('star', 'Welcome back!', 'Your favorite places from last visit are in My list', '#my-list');
     else if (ML.length) html += gsNow('star', 'My list', ML.length + ' saved: ' + mlSorted().slice(0, 2).map(function(i){ return i.name; }).join(', ') + (ML.length > 2 ? '…' : ''), '#my-list');
-    html += askCard();
+    html += tripHub() + askCard();
     var facts = [];
     document.querySelectorAll('.quick .qc').forEach(function(q){
       var l = q.querySelector('.lbl'), v = q.querySelector('.val'), c = q.querySelector('[data-copy]'); if (!l || !v) return;
@@ -2926,6 +2928,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function gsClick(e){
     var t = e.target, b;
     if ((b = t.closest('[data-gs-search]'))) { gsSearchOpen(); return; }
+    if (t.closest('[data-trip-open]')) { tripOpen(tripMine() ? tripMine().code : ''); return; }
     if ((b = t.closest('[data-ask]'))) { askOpen(b.getAttribute('data-ask')); return; }
     if ((b = t.closest('[data-gs-try]'))) { $('gsQ').value = b.textContent; gsSearchRun(b.textContent); return; }
     if (t.closest('.gs-search') && (t.closest('[data-gs-close]') || t === document.querySelector('.gs-search'))) { gsSearchClose(); if (!t.closest('a')) return; }
@@ -3021,9 +3024,45 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     loadScript(GS_ENGINE_BASE + 'ask.js' + (window.GS_V || ''), function(ok){ if (ok && window.AskLocal) return go(); gsSearchOpen(); if (q) $('gsQ').value = q; $('gsRes').innerHTML = (q ? gsSearchHTML(q, true) : '') + '<p class="gs-hint">' + ASK_NAME + ' can\'t open right now, but you can search the guide here. In danger? <a href="tel:911">Call 911</a>.</p>'; });
   }
 
+  /* =========================================================
+     TRIP CONCIERGE (ROADMAP GD54, Dec 25, 2026): an AI drafts the guest's plan, Chuck approves it in hub-admin, the guest reads
+     it here. engine/trip.js has the form and the plan. Supabase decides whether a guide has it. Until it answers (or before it
+     is set up) the older request form in the page stays as it was.
+     ========================================================= */
+  function tripMine(){ try { var m = JSON.parse(localStorage.getItem('gs-trip:' + GS_GUIDE)); if (m && m.until && m.until <= gsToday()) { localStorage.removeItem('gs-trip:' + GS_GUIDE); return null; } return m && m.code ? m : null; } catch (x) { return null; } }
+  function tripApi(fn, a){ var A = window.GS_HOST_API; return A && window.fetch ? fetch(A.url + fn, { method: 'POST', headers: { apikey: A.key, 'Content-Type': 'application/json' }, body: JSON.stringify(a) }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }) : Promise.reject(new Error('offline')); }
+  function tripCheck(){
+    if (TRIP.asked || !window.GS_HOST_API) return; TRIP.asked = true;
+    tripApi('trip_on', { p_guide: GS_GUIDE }).then(function(r){
+      TRIP.on = !!(r && r.on); TRIP.off = !TRIP.on; TRIP.free = !!(r && r.open); if (!TRIP.on) { if ($('tcCard')) $('tcCard').hidden = true; } else tripCard();
+      var m = tripMine(); if (TRIP.on && m && m.status === 'making') tripApi('trip_get', { p_guide: GS_GUIDE, p_code: m.code }).then(function(g){   // is it ready?
+        if (g.status === 'ready') m = { code: m.code, status: 'ready', until: g.until, plan: g.plan, rev: g.rev }; else if (g.status === 'gone') m = null; else return;
+        try { if (m) localStorage.setItem('gs-trip:' + GS_GUIDE, JSON.stringify(m)); else localStorage.removeItem('gs-trip:' + GS_GUIDE); } catch (x) {} tripRedraw();
+      }).catch(function(){});
+      tripRedraw();
+    }).catch(function(){});
+  }
+  function tripRedraw(){ if (!GS.topic && (GS.area === 'home' || GS.area === 'explore')) { if (GS.area === 'home') gsRenderHome(); else gsRenderArea(gsArea(GS.area)); } tripCard(); }
+  function tripCard(){
+    var c = $('tcCard'); if (!c || !TRIP.on) return; var m = tripMine(), d = c.querySelector('.trip-cta');
+    c.querySelectorAll('.tc-head,#tcOpen,#tcForm').forEach(function(x){ x.hidden = true; x.style.display = 'none'; });
+    if (!d) { d = document.createElement('div'); d.className = 'trip-cta'; c.appendChild(d); }
+    d.innerHTML = '<span class="gs-bub gold">' + gi('sparkles', 22) + '</span><div><b>' + (m ? m.status === 'ready' ? 'Your trip plan is ready' : 'Your trip plan is being made' : 'Want a plan made just for you?') + '</b><small>'
+      + (m ? m.status === 'ready' ? gsEsc(m.plan && m.plan.title || 'Day by day, made for your group') : 'A local checks every plan before you see it, usually within a day.' : 'Free for guests of this home. Tell us about your group and get a day-by-day plan, checked by a local, right here in your guide.') + '</small><button type="button" class="tc-open" data-trip-open>' + (m ? m.status === 'ready' ? 'Open my plan' : 'See my request' : 'Plan my trip') + '</button></div>';
+  }
+  function tripHub(){ var m = TRIP.on && $('tcCard') && !$('tcCard').hidden && tripMine(); return !m ? '' : m.status === 'ready' ? gsNow('sparkles', 'Your trip plan is ready', m.plan && m.plan.title || 'Day by day, made for your group', '#trip/' + m.code) : gsNow('sparkles', 'Your trip plan is being made', 'A local checks it first, usually within a day', '#trip/' + m.code); }
+  function tripOpen(code){
+    var go = function(){ TripPlan.open({ guide: GS_GUIDE, esc: gsEsc, gi: gi, api: tripApi, stay: gsStay, today: gsToday, map: gsMapDraw, place: mlPlace, free: function(){ return TRIP.free !== false; }, changed: tripRedraw, track: function(a){ gsTrack(a, { k: 'guide', id: GS_GUIDE }); },
+      still: function(){ return !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); },
+      post: function(b){ return fetch('https://prqwjhvltzlsohkvjqqy.supabase.co/functions/v1/hyper-service', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) }).then(function(r){ return r.json(); }); } }, code); };
+    if (window.TripPlan) return go();
+    loadScript(GS_ENGINE_BASE + 'trip.js' + (window.GS_V || ''), function(ok){ if (ok && window.TripPlan) go(); else gsToastTrip(); });
+  }
+  function gsToastTrip(){ mlToast('Trip Concierge can\'t open right now. Please check your connection and try again.'); }
+
   // Re-draw after the Customize panel, hub data, events, plans or forecast change
   function gsRefresh(){
-    gsInit(); if (!GS.ready) return; askCheck(); askButton();
+    gsInit(); if (!GS.ready) return; askCheck(); askButton(); tripCheck();
     if (GS.first) { gsRoute(); return; }
     if (GS.topic && !gsAvail(GS.topic)) { location.hash = '#' + gsArea(GS.area).route; return; }
     if (!GS.topic) { if (GS.area === 'home') gsRenderHome(); else gsRenderArea(gsArea(GS.area)); }
