@@ -9624,30 +9624,24 @@ window.HUB_DATA={
       "category": "activities",
       "name": "Deep Creek Paddle Co.",
       "status": "open",
-      "town": "Oakland",
+      "town": "McHenry",
       "phone": "301-501-8720",
-      "website": "https://deepcreekpaddle.com",
-      "description": "McHenry, MD 21541",
+      "website": "https://www.deepcreekpaddle.com",
+      "description": "Kayak and paddleboard rentals delivered to your lakefront, with free delivery and pickup. Paddle and life vest included.",
       "subcategory": "Tours & Sightseeing",
       "type": "Outdoor",
-      "address": "898 State Park Rd, Swanton, MD 21561, USA",
+      "address": null,
       "facebook": null,
-      "email": null,
-      "googleBusiness": "https://maps.google.com/?cid=13053799740424658643",
-      "hours": "Monday: 8:00 AM – 9:00 PM | Tuesday: 8:00 AM – 9:00 PM | Wednesday: 8:00 AM – 9:00 PM | Thursday: 8:00 AM – 9:00 PM | Friday: 8:00 AM – 9:00 PM | Saturday: 8:00 AM – 9:00 PM | Sunday: 8:00 AM – 9:00 PM",
+      "email": "deepcreekpaddleco@gmail.com",
+      "googleBusiness": null,
+      "hours": null,
       "price": null,
-      "lat": 39.5243957,
-      "lng": -79.3006309,
-      "features": {
-        "dogFriendly": true
-      },
-      "accessibility": {
-        "wheelchairEntrance": true,
-        "wheelchairParking": true,
-        "wheelchairRestroom": true
-      },
+      "lat": null,
+      "lng": null,
+      "features": {},
+      "accessibility": null,
       "menuUrl": null,
-      "specialFeatures": null,
+      "specialFeatures": "Free delivery and pickup",
       "seasons": [],
       "image": null,
       "imageCredit": null,
@@ -9656,11 +9650,9 @@ window.HUB_DATA={
         "tier": "free"
       },
       "lastVerified": null,
-      "ratings": {
-        "google": 4.7,
-        "googleCount": 1494
-      },
-      "indoor": false
+      "ratings": null,
+      "indoor": false,
+      "businessType": "local"
     },
     {
       "id": "att-mch06",
@@ -9772,25 +9764,16 @@ window.HUB_DATA={
       "name": "Mountain Maryland Marine",
       "status": "open",
       "town": "Accident",
-      "address": "36116 Garrett Hwy",
+      "address": "36116 Garrett Hwy, Accident, MD 21520",
       "phone": "240-673-7010",
       "website": "https://mountainmarylandmarine.com",
-      "hours": "Monday: 8:00 AM – 9:00 PM | Tuesday: 8:00 AM – 9:00 PM | Wednesday: 8:00 AM – 9:00 PM | Thursday: 8:00 AM – 9:00 PM | Friday: 8:00 AM – 9:00 PM | Saturday: 8:00 AM – 9:00 PM | Sunday: 8:00 AM – 9:00 PM",
-      "features": {
-        "dogFriendly": true
-      },
-      "googleBusiness": "https://maps.google.com/?cid=13053799740424658643",
+      "hours": "By appointment only",
+      "features": {},
+      "googleBusiness": null,
       "lat": 39.67841223335947,
       "lng": -79.26500613208951,
-      "ratings": {
-        "google": 4.7,
-        "googleCount": 1494
-      },
-      "accessibility": {
-        "wheelchairEntrance": true,
-        "wheelchairParking": true,
-        "wheelchairRestroom": true
-      },
+      "ratings": null,
+      "accessibility": null,
       "indoor": true,
       "subcategory": "Marina & Boat Service",
       "type": "Appointment",
@@ -9799,7 +9782,7 @@ window.HUB_DATA={
       "price": null,
       "businessType": "local",
       "menuUrl": null,
-      "description": null,
+      "description": "Custom marine upholstery, vinyl fabrication and repair. Also does ATV and motorcycle seats.",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -9878,27 +9861,21 @@ window.HUB_DATA={
       "address": "McHenry, MD 21541",
       "phone": "240-321-0028",
       "website": "https://dclconcierge.com",
-      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
-      "googleBusiness": "https://maps.google.com/?cid=4349214451056373070",
-      "lat": 39.533744999999996,
-      "lng": -79.3603206,
-      "ratings": {
-        "google": 4.9,
-        "googleCount": 43
-      },
-      "accessibility": {
-        "wheelchairEntrance": true,
-        "wheelchairParking": true
-      },
+      "hours": null,
+      "googleBusiness": null,
+      "lat": null,
+      "lng": null,
+      "ratings": null,
+      "accessibility": null,
       "indoor": true,
       "subcategory": null,
       "type": null,
       "facebook": null,
-      "email": null,
+      "email": "dclcmanage@gmail.com",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
-      "description": null,
+      "description": "Guest services, grocery delivery and special occasion décor, plus property checks and vacation rental support.",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -11539,27 +11516,20 @@ window.HUB_DATA={
       "name": "Deep Creek Lake Lions Community Park",
       "status": "open",
       "town": "Accident",
-      "address": "1249 Bumble Bee Rd",
+      "address": "1249 Bumble Bee Rd, Accident, MD 21520",
       "website": "https://deepcreeklions.org",
       "subcategory": "Parks & Nature",
-      "description": "Community park run by the Deep Creek Lake Lions Club: pavilions, playground, softball field, dog park, trails and the Meshach Browning History Center. Pavilions can be rented for events.",
-      "phone": "301-387-5563",
-      "hours": "Monday: 8:00 AM – 9:00 PM | Tuesday: 8:00 AM – 9:00 PM | Wednesday: 8:00 AM – 9:00 PM | Thursday: 8:00 AM – 9:00 PM | Friday: 8:00 AM – 9:00 PM | Saturday: 8:00 AM – 9:00 PM | Sunday: 8:00 AM – 9:00 PM",
+      "description": "Free community park run by the Deep Creek Lake Lions Club: pavilion, play area, softball field, off-leash dog park, disc golf, trails and the Meshach Browning History Center. To reserve the pavilion, call or text 267-353-2155.",
+      "phone": "323-325-5466",
+      "hours": "Daily dawn–dusk",
       "features": {
         "dogFriendly": true
       },
-      "googleBusiness": "https://maps.google.com/?cid=13053799740424658643",
+      "googleBusiness": null,
       "lat": 39.57320161959696,
       "lng": -79.33566400325871,
-      "ratings": {
-        "google": 4.7,
-        "googleCount": 1494
-      },
-      "accessibility": {
-        "wheelchairEntrance": true,
-        "wheelchairParking": true,
-        "wheelchairRestroom": true
-      },
+      "ratings": null,
+      "accessibility": null,
       "type": null,
       "facebook": "https://www.facebook.com/deepcreeklions",
       "email": null,
