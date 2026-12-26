@@ -911,7 +911,7 @@ window.HUB_DATA={
       },
       "email": "cafe@thecasselman.com",
       "indoor": true,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "din-oak16",
@@ -1198,7 +1198,7 @@ window.HUB_DATA={
       },
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 2
     },
     {
       "id": "din-mch01",
@@ -2313,7 +2313,7 @@ window.HUB_DATA={
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 2
     },
     {
       "id": "din-grn01",
@@ -4388,7 +4388,7 @@ window.HUB_DATA={
         "googleCount": 226
       },
       "indoor": false,
-      "costRank": 1
+      "costRank": 2
     },
     {
       "id": "din-oak24",
@@ -4840,7 +4840,7 @@ window.HUB_DATA={
       "specialFeatures": "Deep Creek Lake's favorite homemade ice cream for 30 years!",
       "indoor": true,
       "seasonalDates": "Apr–Oct",
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "din-oak30",
@@ -4877,7 +4877,7 @@ window.HUB_DATA={
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 3
     },
     {
       "id": "act-007",
@@ -7153,7 +7153,7 @@ window.HUB_DATA={
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 2
     },
     {
       "id": "din-grn07",
@@ -8495,7 +8495,7 @@ window.HUB_DATA={
       "multipleLocations": true,
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 2
     },
     {
       "id": "din-mch26",
@@ -8548,7 +8548,7 @@ window.HUB_DATA={
       },
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 2
     },
     {
       "id": "din-mch27",
