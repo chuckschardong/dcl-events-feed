@@ -13286,57 +13286,47 @@ window.HUB_DATA={
     {
       "id": "din-tw11103",
       "category": "dining",
-      "subcategory": "Pizza & Italian",
+      "subcategory": "Brewery & Taproom",
       "name": "Mountain State Brewing Co. in Thomas",
       "status": "open",
       "town": "Thomas",
-      "address": "19 Nelson Rd, Thomas, WV 26292",
-      "description": "Pizza",
+      "address": "1 Nelson Blvd, Thomas, WV 26292",
+      "description": "Mountain State Brewing's original brewery and pub, pouring its own beer since 2005, with pizza.",
       "sponsor": {
         "tier": "free"
       },
-      "phone": "301-387-3360",
-      "website": "https://www.msbcdeepcreek.com/",
-      "hours": "Monday: 12:00 – 9:00 PM | Tuesday: 12:00 – 9:00 PM | Wednesday: 12:00 – 9:00 PM | Thursday: 12:00 – 10:00 PM | Friday: 12:00 – 10:00 PM | Saturday: 12:00 – 10:00 PM | Sunday: 12:00 – 10:00 PM",
+      "phone": "304-463-4500",
+      "website": "https://mountainstatebrewing.com",
+      "hours": "Monday: 5:00 PM – 9:00 PM | Tuesday: 5:00 PM – 9:00 PM | Wednesday: Closed | Thursday: 5:00 PM – 9:00 PM | Friday: 12:00 PM – 9:00 PM | Saturday: 12:00 PM – 9:00 PM | Sunday: 12:00 PM – 7:00 PM",
       "cuisines": [
         "Pub",
         "Bar",
-        "American"
+        "Pizza"
       ],
       "features": {
-        "outdoorSeating": true,
-        "liveMusic": true,
-        "dogFriendly": true,
-        "servesBeer": true,
-        "servesWine": true,
-        "servesCocktails": true,
         "diningOptions": [
-          "dine-in",
-          "takeout"
-        ]
+          "dine-in"
+        ],
+        "servesBeer": true
       },
-      "priceLevel": "$$",
-      "googleBusiness": "https://maps.google.com/?cid=9666090756410578491",
-      "lat": 39.5644479,
-      "lng": -79.3813426,
+      "priceLevel": "$",
+      "googleBusiness": "https://maps.google.com/?cid=14715914303769182865",
+      "lat": 39.1416533,
+      "lng": -79.4983589,
       "ratings": {
-        "google": 4.4,
-        "googleCount": 1546
+        "google": 4.3,
+        "googleCount": 480
       },
-      "accessibility": {
-        "wheelchairEntrance": true,
-        "wheelchairParking": true,
-        "wheelchairRestroom": true
-      },
-      "type": null,
-      "facebook": null,
+      "type": "Brewery / Restaurant",
+      "facebook": "https://www.facebook.com/100041698970037",
       "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null,
       "tags": [],
-      "lastVerified": null
+      "lastVerified": null,
+      "indoor": true
     },
     {
       "id": "svc-mch17",
