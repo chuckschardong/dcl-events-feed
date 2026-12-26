@@ -72,7 +72,8 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oak02",
@@ -172,7 +173,8 @@
         "wheelchairParking": true,
         "wheelchairSeating": true
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-oak04",
@@ -228,7 +230,7 @@
       "googleBusiness": "https://maps.app.goo.gl/jnLfFKda24rXpxKQ6",
       "businessType": "local",
       "email": null,
-      "menuUrl": null,
+      "menuUrl": "https://dutchsatsilvertree.com/menu/",
       "dietary": {
         "glutenFree": "available",
         "vegetarianVegan": "available",
@@ -245,7 +247,8 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 5
     },
     {
       "id": "din-oak05",
@@ -307,7 +310,8 @@
         "wheelchairParking": true,
         "wheelchairSeating": true
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-oak06",
@@ -368,7 +372,8 @@
         "wheelchairParking": true,
         "wheelchairEntrance": true
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-oak07",
@@ -418,8 +423,9 @@
       ],
       "priceLevel": "$",
       "email": null,
-      "menuUrl": null,
-      "indoor": true
+      "menuUrl": "https://jgspub.com/menu/",
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oak08",
@@ -477,9 +483,10 @@
         "wheelchairRestroom": true
       },
       "email": "pawnrundcl@gmail.com",
-      "menuUrl": null,
+      "menuUrl": "https://www.pawnrun.com/menu",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oak09",
@@ -593,7 +600,8 @@
       "email": null,
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oak11",
@@ -654,7 +662,8 @@
       "email": null,
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-oak12",
@@ -705,7 +714,7 @@
       "facebook": "https://www.facebook.com/brendaspizzeria/",
       "googleBusiness": "https://maps.app.goo.gl/pTLQW6cJuody5fnX8",
       "businessType": "local",
-      "menuUrl": null,
+      "menuUrl": "https://www.brendaspizzeria.com/our-menu/",
       "cuisines": [
         "Pizza"
       ],
@@ -723,7 +732,8 @@
         "wheelchairSeating": true
       },
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oak13",
@@ -780,7 +790,8 @@
       "email": null,
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": false
+      "indoor": false,
+      "costRank": 2
     },
     {
       "id": "din-oak14",
@@ -842,7 +853,8 @@
       "email": "caddyshack21550@gmail.com",
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oak15",
@@ -898,7 +910,8 @@
         "wheelchairSeating": true
       },
       "email": "cafe@thecasselman.com",
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-oak16",
@@ -957,7 +970,8 @@
       "email": null,
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oak17",
@@ -1014,7 +1028,8 @@
       "email": null,
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-oak18",
@@ -1064,7 +1079,8 @@
       "priceLevel": "$",
       "email": null,
       "menuUrl": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-oak19",
@@ -1119,7 +1135,8 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oak21",
@@ -1180,7 +1197,8 @@
         "wheelchairSeating": true
       },
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-mch01",
@@ -1235,7 +1253,8 @@
         "wheelchairParking": true,
         "wheelchairEntrance": true
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-mch02",
@@ -1295,7 +1314,8 @@
         "wheelchairParking": true,
         "wheelchairEntrance": true
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-mch03",
@@ -1365,7 +1385,8 @@
         "wheelchairRestroom": true
       },
       "specialFeatures": "Winter Igloo Dining (reserve first)",
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-mch04",
@@ -1423,7 +1444,7 @@
       ],
       "priceLevel": "$$",
       "email": "rhonda@pinelodgesteakhouse.com",
-      "menuUrl": null,
+      "menuUrl": "https://pinelodgesteakhouse.com/dinner-menu/",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
@@ -1431,7 +1452,8 @@
         "wheelchairSeating": true
       },
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 5
     },
     {
       "id": "din-mch05",
@@ -1493,7 +1515,8 @@
       "email": "gtdeepcreek@thegreeneturtle.com",
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-mch06",
@@ -1546,9 +1569,10 @@
       ],
       "priceLevel": "$$",
       "email": "archiesbbq@archiesbbq.com",
-      "menuUrl": null,
+      "menuUrl": "https://archiesbbq.com/menu/",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-mch07",
@@ -1603,7 +1627,8 @@
       "priceLevel": "$",
       "email": "info@dclpartnersllc.com",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-mch08",
@@ -1660,7 +1685,8 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-mch10",
@@ -1703,7 +1729,9 @@
       "accessibility": {
         "wheelchairParking": true
       },
-      "indoor": true
+      "indoor": true,
+      "menuUrl": "https://www.deerparkinn.com/index.php/menu/",
+      "costRank": 3
     },
     {
       "id": "din-mch11",
@@ -1769,7 +1797,8 @@
       "email": "christa@arrowheadmarket.com",
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-mch12",
@@ -1830,7 +1859,8 @@
         "wheelchairSeating": true
       },
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-acc01",
@@ -1888,7 +1918,7 @@
         "Bar"
       ],
       "email": "info@moonshadow145.com",
-      "menuUrl": null,
+      "menuUrl": "https://moonshadow145.com/our-menu/",
       "dietary": {
         "glutenFree": "menu",
         "vegetarianVegan": "menu",
@@ -1901,7 +1931,8 @@
         "wheelchairSeating": true
       },
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-acc02",
@@ -1957,7 +1988,8 @@
       "email": null,
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-acc03",
@@ -2001,7 +2033,8 @@
       ],
       "email": "chesteryoder@icloud.com",
       "menuUrl": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-acc04",
@@ -2063,8 +2096,9 @@
         "wheelchairRestroom": true
       },
       "email": "drinkanddine@breweryandthebeastmd.com",
-      "menuUrl": null,
-      "indoor": true
+      "menuUrl": "https://breweryandthebeastmd.com/brewery-and-the-beast-menu-craft-beer-and-food/",
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-acc05",
@@ -2117,7 +2151,8 @@
       },
       "email": null,
       "specialFeatures": null,
-      "indoor": false
+      "indoor": false,
+      "costRank": 2
     },
     {
       "id": "din-acc06",
@@ -2216,7 +2251,9 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "indoor": true
+      "indoor": true,
+      "menuUrl": "https://www.harvesthousedcl.com/dinner/",
+      "costRank": 3
     },
     {
       "id": "din-fri02",
@@ -2275,7 +2312,8 @@
       "email": null,
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-grn01",
@@ -2324,7 +2362,8 @@
           "delivery"
         ]
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-grn02",
@@ -2381,7 +2420,8 @@
       "email": null,
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-grn04",
@@ -2433,9 +2473,10 @@
         "wheelchairSeating": true
       },
       "email": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.pennalps.com/menu",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-grn05",
@@ -2484,7 +2525,8 @@
       "email": null,
       "menuUrl": null,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-swa02",
@@ -4241,7 +4283,8 @@
         "googleCount": 909
       },
       "email": "christa@arrowheadmarket.com",
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oak23",
@@ -4294,7 +4337,8 @@
       },
       "email": "drinkanddine@breweryandthebeastmd.com",
       "menuUrl": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-mch13",
@@ -4343,7 +4387,8 @@
         "google": 4.6,
         "googleCount": 226
       },
-      "indoor": false
+      "indoor": false,
+      "costRank": 1
     },
     {
       "id": "din-oak24",
@@ -4391,7 +4436,8 @@
         "wheelchairParking": true
       },
       "email": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-mch15",
@@ -4438,7 +4484,8 @@
         "wheelchairRestroom": true
       },
       "businessType": "local",
-      "indoor": false
+      "indoor": false,
+      "costRank": 1
     },
     {
       "id": "din-oak25",
@@ -4481,7 +4528,8 @@
       "lastVerified": null,
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-oak26",
@@ -4513,7 +4561,8 @@
       "email": null,
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 4
     },
     {
       "id": "din-mch16",
@@ -4557,7 +4606,8 @@
       "lastVerified": null,
       "specialFeatures": null,
       "businessType": "chain",
-      "indoor": false
+      "indoor": false,
+      "costRank": 2
     },
     {
       "id": "din-oak27",
@@ -4607,7 +4657,8 @@
       "lastVerified": null,
       "specialFeatures": null,
       "businessType": "chain",
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-mch17",
@@ -4655,7 +4706,8 @@
       },
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-mch18",
@@ -4695,7 +4747,8 @@
       "lastVerified": null,
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-oak28",
@@ -4732,7 +4785,8 @@
       "email": "mullenaxbakery@gmail.com",
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-oak29",
@@ -4785,7 +4839,8 @@
       "businessType": "local",
       "specialFeatures": "Deep Creek Lake's favorite homemade ice cream for 30 years!",
       "indoor": true,
-      "seasonalDates": "Apr–Oct"
+      "seasonalDates": "Apr–Oct",
+      "costRank": 2
     },
     {
       "id": "din-oak30",
@@ -4821,7 +4876,8 @@
       },
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "act-007",
@@ -6953,7 +7009,8 @@
       "lastVerified": null,
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": false
+      "indoor": false,
+      "costRank": 1
     },
     {
       "id": "din-grn06",
@@ -7003,7 +7060,8 @@
       "lastVerified": null,
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-oak32",
@@ -7045,7 +7103,8 @@
       "lastVerified": null,
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": false
+      "indoor": false,
+      "costRank": 1
     },
     {
       "id": "din-mch19",
@@ -7093,7 +7152,8 @@
       "lastVerified": null,
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-grn07",
@@ -7462,13 +7522,14 @@
       "facebook": "https://www.facebook.com/acesrun",
       "email": "brenda@acesrun.com",
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.acesrun.com/menu/food-menu/",
       "description": "A great place to meet friends for great food and fun. Located at the historic Will O' the Wisp!",
       "tags": [],
       "lastVerified": "2026-11-11",
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oakheid",
@@ -7520,7 +7581,8 @@
       "lastVerified": null,
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-mchtrou",
@@ -7557,7 +7619,8 @@
       "lastVerified": null,
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oak206",
@@ -7610,7 +7673,8 @@
       "lastVerified": null,
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "act-west01",
@@ -7793,7 +7857,8 @@
       },
       "multipleLocations": true,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-oak207",
@@ -7847,7 +7912,8 @@
       "ratings": {
         "google": 3.7,
         "googleCount": 752
-      }
+      },
+      "costRank": 1
     },
     {
       "id": "din-oak208",
@@ -7897,7 +7963,8 @@
       "lastVerified": null,
       "businessType": "chain",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-oak209",
@@ -7950,7 +8017,8 @@
       "lastVerified": null,
       "businessType": "chain",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-mul01",
@@ -7993,7 +8061,8 @@
       "specialFeatures": null,
       "businessType": "local",
       "indoor": true,
-      "outsideArea": true
+      "outsideArea": true,
+      "costRank": 2
     },
     {
       "id": "din-mul02",
@@ -8035,7 +8104,8 @@
       "specialFeatures": null,
       "businessType": "local",
       "indoor": true,
-      "outsideArea": true
+      "outsideArea": true,
+      "costRank": 3
     },
     {
       "id": "din-mch23",
@@ -8081,7 +8151,8 @@
       "lastVerified": null,
       "specialFeatures": null,
       "businessType": "local",
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-oak210",
@@ -8168,7 +8239,8 @@
       },
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-mch25",
@@ -8205,7 +8277,8 @@
       "lastVerified": null,
       "specialFeatures": null,
       "businessType": "local",
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-oak211",
@@ -8254,7 +8327,8 @@
       "lastVerified": null,
       "businessType": "local",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "din-oak212",
@@ -8307,7 +8381,8 @@
       "lastVerified": null,
       "businessType": "chain",
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "act-oak02",
@@ -8419,7 +8494,8 @@
       "lastVerified": "2026-11-11",
       "multipleLocations": true,
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-mch26",
@@ -8471,7 +8547,8 @@
         "googleCount": 68
       },
       "specialFeatures": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-mch27",
@@ -8513,7 +8590,8 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 1
     },
     {
       "id": "din-fri04",
@@ -8567,7 +8645,8 @@
       "menuUrl": null,
       "tags": [],
       "lastVerified": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 3
     },
     {
       "id": "din-mul03",
@@ -8617,7 +8696,8 @@
       "lastVerified": null,
       "specialFeatures": null,
       "indoor": true,
-      "outsideArea": true
+      "outsideArea": true,
+      "costRank": 2
     },
     {
       "id": "din-fri05",
@@ -8663,7 +8743,8 @@
       "tags": [],
       "lastVerified": null,
       "specialFeatures": null,
-      "indoor": false
+      "indoor": false,
+      "costRank": 2
     },
     {
       "id": "svc-fri01",
@@ -8794,7 +8875,8 @@
       },
       "lastVerified": null,
       "indoor": true,
-      "outsideArea": true
+      "outsideArea": true,
+      "costRank": 3
     },
     {
       "id": "din-oak214",
@@ -8842,7 +8924,8 @@
         "tier": "free"
       },
       "lastVerified": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "att-016",
@@ -10069,7 +10152,8 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "act-grn01",
@@ -11117,7 +11201,8 @@
       "specialFeatures": null,
       "tags": [],
       "lastVerified": null,
-      "outsideArea": true
+      "outsideArea": true,
+      "costRank": 1
     },
     {
       "id": "att-mch09",
@@ -11241,7 +11326,8 @@
       "ratings": {
         "google": 4.6,
         "googleCount": 1302
-      }
+      },
+      "costRank": 2
     },
     {
       "id": "din-cmd01",
@@ -11282,7 +11368,8 @@
       "ratings": {
         "google": 4.8,
         "googleCount": 263
-      }
+      },
+      "costRank": 2
     },
     {
       "id": "svc-oak05",
@@ -11789,7 +11876,8 @@
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null
+      "lastVerified": null,
+      "costRank": 2
     },
     {
       "id": "act-dwv01",
@@ -11878,7 +11966,8 @@
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null
+      "lastVerified": null,
+      "costRank": 2
     },
     {
       "id": "din-mch29",
@@ -11926,7 +12015,8 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true,
         "wheelchairSeating": true
-      }
+      },
+      "costRank": 2
     },
     {
       "id": "din-fpa01",
@@ -11959,7 +12049,8 @@
       },
       "accessibility": {
         "wheelchairParking": true
-      }
+      },
+      "costRank": 2
     },
     {
       "id": "svc-mch15",
@@ -13211,7 +13302,8 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true,
         "wheelchairSeating": true
-      }
+      },
+      "costRank": 2
     },
     {
       "id": "din-oak217",
@@ -13251,7 +13343,8 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true,
         "wheelchairSeating": true
-      }
+      },
+      "costRank": 2
     },
     {
       "id": "din-tw11103",
@@ -13296,7 +13389,8 @@
       "specialFeatures": null,
       "tags": [],
       "lastVerified": null,
-      "indoor": true
+      "indoor": true,
+      "costRank": 2
     },
     {
       "id": "svc-mch17",
@@ -13452,7 +13546,8 @@
       "tags": [],
       "indoor": true,
       "type": "Restaurant",
-      "priceLevel": "$"
+      "priceLevel": "$",
+      "costRank": 1
     },
     {
       "id": "din-con01",
@@ -13476,7 +13571,8 @@
       "lng": -79.358787,
       "tags": [],
       "indoor": true,
-      "type": "Brewery / Bar"
+      "type": "Brewery / Bar",
+      "costRank": 2
     },
     {
       "id": "svc-oak27",
@@ -13548,7 +13644,8 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true,
         "wheelchairSeating": true
-      }
+      },
+      "costRank": 2
     }
   ]
 }
