@@ -131,33 +131,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-17"
     },
     {
-      "id": "spc-359db479e9",
-      "listingId": "svc-004",
-      "venue": "Arrowhead Market",
-      "title": "Holiday Meal To-Go — $17.29",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-25",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Holiday Meal To-Go — $17.29",
-          "time": "10:30 AM–8:00 PM",
-          "price": null,
-          "notes": "Complete Holiday Meal for One $17.29, available 10:30 AM–8:00 PM: choice of turkey or ham, mashed potatoes, green bean casserole, stuffing, dinner roll, slice of pie. Caption says hosting this week; flyer states no dates/limits, so end date not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/arrowheadmarket/posts/pfbid02uQEADRvQR4hLVUuw5AbaTkdp6SFvAuuGpsyWy1e2HAmB2qCce4YWBJk7antqnBPsl",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-25"
-    },
-    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -245,6 +218,33 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-33c045ff32",
+      "listingId": "din-acc04",
+      "venue": "Brewery and the Beast",
+      "title": "Prime Rib special Sat Dec 26",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Prime Rib special (no brisket)",
+          "time": null,
+          "price": null,
+          "notes": "Saturday 12/26 special: Prime Rib (no brisket). Price and serving hours not stated in venue post Dec 25, 2026, 6:59 PM ET."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid02Ju4XhkA8yAytbBdt2ATMkM2eu8hDnmyWDSkin9wZHTzwvRSzpdjVNcxHRJoWSAZCl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "spc-b6761e2278",
@@ -872,33 +872,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-5a23000295",
-      "listingId": "din-tw11103",
-      "venue": "Mountain State Brewing Co. in Thomas",
-      "title": "Wing Night + Holiday Closures Dec 22–25",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Wing Night — open 5–9 PM",
-          "time": "5–9 PM",
-          "price": null,
-          "notes": "Wing Night tonight, open 5–9 PM. No price/deal stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100041698970037/posts/pfbid02TYE1er5Vu3SXPSw5udz4kQmQAq2Hs41u1JYF85pLu4qJpVgBCF6fnoKokw9VWZTEl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-22"
-    },
-    {
       "id": "spc-80c1846c72",
       "listingId": "din-tw11103",
       "venue": "Mountain State Brewing Co. in Thomas",
@@ -924,65 +897,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-4572ce8a5c",
-      "listingId": "din-mul04",
-      "venue": "Mt Top Convenience",
-      "title": "Daily Lunch Specials Dec 21-25",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-21",
-          "title": "BLT on focaccia with chips",
-          "time": null,
-          "price": null,
-          "notes": "Monday lunch special. No price stated."
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Pork Rib Sandwich, mac & cheese and slaw — $12.99",
-          "time": null,
-          "price": null,
-          "notes": "Tuesday lunch special, corrected Dec 22, 2026 (supersedes Mexican Chicken Cornbread Bake from Dec 21 weekly flyer). Price $12.99. Ask about soup of the day."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "Mexican Chicken Cornbread Bake with chips and queso — $12.99",
-          "time": null,
-          "price": null,
-          "notes": "Wednesday lunch special, corrected Dec 23, 2026 (supersedes Pork Rib Sandwich from Dec 21 weekly flyer; chips and queso per venue post image, correcting earlier 'salsa'). Ask about soup of the day. Serving hours not stated."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Meatball Sub or Grilled Cheese and Soup",
-          "time": null,
-          "price": null,
-          "notes": "Thursday lunch special. No price stated."
-        },
-        {
-          "day": "any",
-          "date": "2026-12-21",
-          "title": "Mountain Morning Roll",
-          "time": null,
-          "price": null,
-          "notes": "Eggs, hashbrowns, sausage gravy and cheese. No price stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100053636087926/posts/pfbid0XPnCbQCXP5PoDH7jVHDhNY1URXp9JdTgw8HJrbMvzHRReXVsk8aVRpz2q7nd42yRl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
     },
     {
       "id": "spc-fc202e72a4",
@@ -1225,6 +1139,57 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-22"
     },
     {
+      "id": "spc-296c2ddaaa",
+      "listingId": "din-mul01",
+      "venue": "Screech Owl Brewing",
+      "title": "Saturday Specials Dec 26 — Smoked Ribs, Kids Eat Free",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Jameson special Smoked Ribs with Green Beans, Mashed Potatoes and a slice of Spent Grain Toast",
+          "time": null,
+          "price": null,
+          "notes": "Open noon-8 PM, kitchen closes 7 PM. Full menu also available. No price stated. Updated per venue post Dec 25, 2026, 7:43 PM ET (supersedes Fried Potatoes)."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Zuppa Toscana soup",
+          "time": null,
+          "price": null,
+          "notes": "Plus regular menu. No price stated. From venue post Dec 21; not mentioned in Dec 25 update."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Children under 12 eat free from children's menu with adult entree purchase",
+          "time": null,
+          "price": null,
+          "notes": "Open noon-8 PM, kitchen closes 7 PM. Per venue post Dec 25, 2026, 7:43 PM ET."
+        },
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Grandmother's Peanut Butter Pie",
+          "time": null,
+          "price": null,
+          "notes": "Full menu and pizza lineup also available. No price stated. Per venue post Dec 25, 2026, 7:43 PM ET."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063519254996/posts/pfbid0ATN6gCpsbLorU17ccGGhw7XCNY1j9oVaEbUfxgCFV2TiMdh18D7S8q5yMfapheyJl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
       "id": "spc-a2caf11660",
       "listingId": "svc-fri06",
       "venue": "Secondhand Citizen",
@@ -1266,33 +1231,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "spc-2260114f12",
-      "listingId": "din-twv01",
-      "venue": "Shorthorns Tavern & Grill",
-      "title": "Christmas Schedule Dec 24-25",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "fri",
-          "date": "2026-12-25",
-          "title": "Open 6 PM til ?? — Karaoke Night, Christmas Day",
-          "time": null,
-          "price": null,
-          "notes": "Closing time not stated in venue post."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/groups/GCHappenings/permalink/29536131975995465/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
     },
     {
       "id": "spc-37bd5a2cf5",
@@ -1449,57 +1387,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-cf8d1fc8db",
-      "listingId": "din-grn05",
-      "venue": "The Casselman Inn and Restaurant",
-      "title": "Weekly specials Dec 21-25",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-25",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-21",
-          "title": "Apple Butter BBQ Mac-n-Cheese Bowl — $9.99",
-          "time": null,
-          "price": null,
-          "notes": "Served with soft homemade bread."
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-22",
-          "title": "Honey Mustard Chicken Wrap — $9.99",
-          "time": null,
-          "price": null,
-          "notes": "Served with Fresh Cut Fries."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-23",
-          "title": "AYCE hot soup and salad bar — $11.99",
-          "time": null,
-          "price": null,
-          "notes": "Soups: tomato, chicken noodle, vegetable. Served with grilled cheese and homemade rolls."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Brown Sugar Glazed Ham — $13.99",
-          "time": null,
-          "price": null,
-          "notes": "Served with Roasted Potatoes, Green Beans and soft homemade bread."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063505242517/posts/pfbid0WRY29KbHkmoPGESLsQ8bqXoY3xUvXDA9gvjFbPPrEFnyGtbsWojwgwJKvJ8TrUhRl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-21"
     },
     {
       "id": "spc-3cf7738b88",
@@ -1876,35 +1763,7 @@ window.HUB_SPECIALS = {
         "why": "New Year's Day"
       }
     ],
-    "din-acc04": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
-    "din-oak23": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
     "din-oak14": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
-    "din-oak24": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
-    "act-018": [
-      {
-        "date": "2026-12-24",
-        "why": "Christmas Eve"
-      },
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
@@ -1942,16 +1801,6 @@ window.HUB_SPECIALS = {
         "why": "New Year's Day"
       }
     ],
-    "svc-mch06": [
-      {
-        "date": "2026-12-24",
-        "why": "Christmas Eve"
-      },
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
     "svc-oak25": [
       {
         "date": "2026-12-25",
@@ -1976,12 +1825,6 @@ window.HUB_SPECIALS = {
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
-      }
-    ],
-    "din-oakheid": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day / seasonal closure until March 2027"
       }
     ],
     "din-fmd01": [
@@ -2038,16 +1881,6 @@ window.HUB_SPECIALS = {
         "why": "Christmas Day"
       }
     ],
-    "din-oak216": [
-      {
-        "date": "2026-12-24",
-        "why": "Christmas Eve"
-      },
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
     "din-tw11103": [
       {
         "date": "2026-12-23",
@@ -2057,12 +1890,6 @@ window.HUB_SPECIALS = {
         "date": "2026-12-24",
         "why": "Christmas Eve"
       },
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
-    "din-mul04": [
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
@@ -2148,12 +1975,6 @@ window.HUB_SPECIALS = {
         "why": ""
       }
     ],
-    "din-grn05": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas"
-      }
-    ],
     "din-oak16": [
       {
         "date": "2026-12-24",
@@ -2180,12 +2001,6 @@ window.HUB_SPECIALS = {
       {
         "date": "2026-12-27",
         "why": ""
-      }
-    ],
-    "din-grn02": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
       }
     ],
     "din-acc02": [
