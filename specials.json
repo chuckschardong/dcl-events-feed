@@ -37,6 +37,33 @@
       "lastVerified": "2026-12-24"
     },
     {
+      "id": "spc-d109ed6135",
+      "listingId": "din-oak206",
+      "venue": "206 Alder Bistro and Bar",
+      "title": "Saturday Brunch — Dec 26, 10 AM-5 PM",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Brunch 10 AM-5 PM — French toast, crispy bacon, Bloody Mary",
+          "time": "10 AM–5 PM",
+          "price": null,
+          "notes": "Day-after-Christmas brunch. Price not stated in venue post Dec 26, 2026 ~8:01 AM ET. Dec 26 10 AM-5 PM open hours already logged Dec 21/24; brunch menu detail is new."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02sdF3fYr2oUv53ebRYx2UUDfJKshLyiTB4x4GSB6ZstbqN73PRQFeaECWfZCeQSCHl&id=100092632871585",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
+    },
+    {
       "id": "spc-1f0d2fda7b",
       "listingId": "din-oak18",
       "venue": "3rd Street Diner",
@@ -280,6 +307,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "spc-dae82b0bbf",
+      "listingId": "din-oak14",
+      "venue": "Caddyshack Bar & Grill",
+      "title": "Saturday Specials — Dec 26 (price/details correction)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-26",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2026-12-26",
+          "title": "Lunch: Clam Strip Basket with Fries $13; Dinner: Surf & Turf — Ribeye & Sweet Chili Shrimp Skewers with Baked Potato and Green Beans $36; Drink specials $2 Domestics / $5 Mixers; new appetizer menu",
+          "time": null,
+          "price": null,
+          "notes": "Correction to Dec 23 logged entry (clam strip basket was $14, surf & turf price/sides unstated, drink specials unpriced). Serving times not stated in venue flyer post Dec 26, 2026 ~8:27 AM ET."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02iCeRHxkvUPwkb759QH8woQGnqptgrTMf9RRAhVpxAZohnHrCvo1r7VR8mnca2hSsl&id=100089754998935",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "spc-ff23966612",
