@@ -18,7 +18,7 @@
   function load() {
     if (cache) return Promise.resolve(cache);
     if (w.HUB_FOLIAGE) return Promise.resolve(cache = w.HUB_FOLIAGE);
-    var u = w.DCLFeed && w.DCLFeed.url ? w.DCLFeed.url('foliage') : 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/foliage.json?v=' + Math.floor(Date.now() / 6e5);
+    var u = w.DCLFeed && w.DCLFeed.url ? w.DCLFeed.url('foliage') : (w.GS_FEED || 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/') + 'foliage.json?v=' + Math.floor(Date.now() / 6e5);
     return fetch(u).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { return (cache = j); }).catch(function () { return null; });
   }
   function inSeason(now) { var md = iso(now || new Date()).slice(5); return md >= '09-15' && md <= '11-15'; }

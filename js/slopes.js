@@ -24,7 +24,7 @@
   async function load() {
     if (cache) return cache;
     if (w.HUB_SLOPES) return (cache = w.HUB_SLOPES);
-    const feed = w.DCLFeed ? w.DCLFeed.url('slopes') : 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/slopes.json?v=' + Math.floor(Date.now() / 6e5);   // free data feed
+    const feed = w.DCLFeed ? w.DCLFeed.url('slopes') : (w.GS_FEED || 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/') + 'slopes.json?v=' + Math.floor(Date.now() / 6e5);   // free data feed
     const urls = [feed, ROOT + 'data/slopes.json'];
     for (const u of urls) { try { const r = await fetch(u); if (r.ok) return (cache = await r.json()); } catch (e) {} }
     return null;
