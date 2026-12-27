@@ -1217,6 +1217,81 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-26"
     },
     {
+      "id": "spc-394085ed39",
+      "listingId": "din-mch07",
+      "venue": "The Black Bear Tavern & Restaurant",
+      "title": "Weekly Specials — standing weekly lineup",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "sun",
+          "date": null,
+          "title": "Game-Day Menu",
+          "time": null,
+          "price": null,
+          "notes": "Price/times not stated in flyer."
+        },
+        {
+          "day": "mon",
+          "date": null,
+          "title": "Wing Night — $5 half dozen / $9 dozen",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": null,
+          "title": "$1 Tacos & $5 Margaritas",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "thu",
+          "date": null,
+          "title": "Surf & Turf — Ribeye with Fried Shrimp, Baked Potato and Green Beans — $30",
+          "time": null,
+          "price": null,
+          "notes": "Ribeye size not legible in flyer OCR (fragment '10'); not stated here."
+        },
+        {
+          "day": "thu",
+          "date": null,
+          "title": "Pork & Sauerkraut Egg Rolls — $12.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": null,
+          "title": "Full English Breakfast — $20",
+          "time": null,
+          "price": null,
+          "notes": "Serving times not stated."
+        },
+        {
+          "day": "sat",
+          "date": null,
+          "title": "Prime Rib",
+          "time": null,
+          "price": null,
+          "notes": "Price/sizes not stated in this flyer."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063543944324/posts/pfbid0CzFbz2ar6DmmjvY1Yx7Dea4CKqE2Hbv2rErYDhiy1eMhhU8kG5SMxAJCYTvH54SUl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "id": "spc-3cf7738b88",
       "listingId": "din-oak16",
       "venue": "The Green Room Lounge",
