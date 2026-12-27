@@ -420,9 +420,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var ad = SECTIONS.filter(function(x){ return x.tier === 'add'; }), pl = ad.filter(function(x){ return x.price; })[0], C = function(t){ return '<i class="p">' + t + '</i>'; };
     // A one-item row is a group heading
     var rows = [['Setup, one time', money(PRICING.base), money(PRICING.liveSetup), money(PRICING.openSetup)], ['Monthly', '$0', money(PRICING.keptCurrent), money(PRICING.openMonthly)],
-      ['In every guide'], [SECTIONS.filter(function(x){ return x.tier === 'base'; }).length + ' core sections, every theme, print and QR card', Y, Y, Y], ['Guest links and support', Y, Y, Y],
-      ['New every day'], ['This Week at the Lake: events and forecast', N, Y, Y], ['Today\'s specials', N, Y, Y], ['Daily Today at the lake reel', N, Y, Y],
-      ['Fill more nights'], ['Your next 90 days, with text to post', N, N, Y], ['Monthly email: what to do next', N, N, Y], ['Airbnb and Vrbo listing text', N, N, Y], ['Guest Insights: what guests use', P(PRICING.insights, 1), P(PRICING.insights, 1), Y],
+      ['In every guide'], [SECTIONS.filter(function(x){ return x.tier === 'base'; }).length + ' core sections, every theme, print and QR card', Y, Y, Y], ['Works without a signal: house info, Wi-Fi, check-out', Y, Y, Y], ['Guest links and support', Y, Y, Y],
+      ['New every day'], ['This Week at the Lake: events and forecast', N, Y, Y], ['Today\'s specials', N, Y, Y], ['Daily Today at the lake reel', N, Y, Y], ['Group voting on the trip list', N, Y, Y],
+      ['Fill more nights'], ['Your next 90 days, with text and pictures to post', N, N, Y], ['Monthly email: what to do next', N, N, Y], ['Airbnb and Vrbo listing text', N, N, Y], ['Guest Insights: what guests use', P(PRICING.insights, 1), P(PRICING.insights, 1), Y],
       ['Wow your guests'], ['Tonight\'s Sky planetarium, named after your house', N, N, Y], ['Signature look', P(PRICING.signature), P(PRICING.signature), Y], ['Your Home look: art and colors from your own house', P(PRICING.custom), P(PRICING.custom), P(PRICING.customPremier)], ['Trip Concierge: custom plans for your guests', N, N, C('Up to ' + PRICING.tripPlans + ' a month')],
       [ad.length + ' add-on sections', C('+' + money(PRICING.addonSection) + ' each' + (pl ? ', ' + pl.name.toLowerCase() + ' ' + money(pl.price) : '')), C('Any ' + PRICING.liveAddons + ' included, then +' + money(PRICING.addonSection)), 'All ' + ad.length],
       ['Changes'], ['Edit your guide yourself, no limit', N, C('The basics'), Y], ['Changes we make for you', C(money(PRICING.change) + ' each'), C(PRICING.liveChanges + ' a year, then ' + money(PRICING.change) + ' each'), C(PRICING.openChanges + ' a year, then ' + money(PRICING.change) + ' each')]];
@@ -1394,6 +1394,24 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     mlSorted().forEach(function(it){ lines.push('• ' + (it.iso ? gsFmt(it.iso) + (it.time ? ' ' + shortTime(it.time) : '') + ': ' : '') + it.name); });
     return lines.join('\n') + '\n\n' + location.origin + location.pathname;
   }
+  /* Group voting (A44): engine/vote.js. The button shows on Live and Premier once Supabase has it (tools/supabase/group_vote.sql). */
+  var VT = { ready: null, n: null };
+  function vtMine(){ try { return JSON.parse(localStorage.getItem('gs-vote:' + GS_GUIDE)); } catch (x) { return null; } }
+  function vtUse(cb){
+    var go = function(){ GroupVote.init({ guide: GS_GUIDE, esc: _hesc, gi: gi, api: tripApi, stay: gsStay, key: mlKey, toast: mlToast, items: mlSorted, place: mlPlace, event: evById, track: function(a){ gsTrack(a, { k: 'list', id: 'vote' }); }, save: function(i){ return mlBtn(i, true); }, changed: function(){ if (GS.myList) mlRender(); },
+      sub: function(it){ var l = it.k === 'place' ? mlPlace(it.id) : mlPlace(it.listingId), m = l ? driveMin(l) : null; return [it.iso ? dayLabel(it.iso) + (it.time ? ', ' + shortTime(it.time) : '') : '', it.k === 'place' && l ? dirKind(l) : { event: 'Event', special: 'Special', pick: "Host's pick", sky: 'Night sky' }[it.k] || '', m != null ? '~' + m + ' min drive' : ''].filter(Boolean).map(_hesc).join(' · '); } }); cb(GroupVote); };
+    if (window.GroupVote) return go();
+    loadScript(GS_ENGINE_BASE + 'vote.js' + (window.GS_V || ''), function(ok){ if (ok && window.GroupVote) go(); else mlToast('Voting can\'t open right now. Please check your connection and try again.'); });
+  }
+  function vtCard(){
+    var m = vtMine(); if (!gsLive() || !VT.ready && !m) return ''; if (!m) return '';
+    return '<a class="gs-card gs-now vt-card" href="#vote/' + m.code + '" data-gs-link><span class="gs-bub gold">' + gi('users', 20) + '</span><span class="gs-rt"><b>Your group is voting</b><small>' + (VT.n ? VT.n + (VT.n === 1 ? ' person has' : ' people have') + ' voted so far' : 'See the votes or send the link again') + '</small></span>' + gi('chevron-right', 18) + '</a>';
+  }
+  function vtCheck(){   // is it set up, and how is our own vote going? Asked once per visit to My list
+    if (!gsLive() || !ML.length) return;
+    if (VT.ready === null) { VT.ready = false; tripApi('vote_ready', {}).then(function(r){ VT.ready = r === true; if (VT.ready && GS.myList) mlRender(); }).catch(function(){ VT.ready = null; }); }
+    if (vtMine()) vtUse(function(V){ V.sync(mlSorted()).then(function(){ var m = V.mine(); return m ? V.load(m.code) : null; }).then(function(d){ if (!d) return; if (!d.gone) { VT.n = d.people; VT.votes = d.votes; } if (GS.myList) mlRender(); }).catch(function(){}); });
+  }
   var ML_WORDS = ['early morning', 'morning', 'late morning', 'midday', 'lunch', 'early afternoon', 'afternoon', 'late afternoon', 'dinner', 'evening', 'night'];
   function mlTimeRank(t){
     t = String(t || '').toLowerCase().trim(); if (!t) return 9999;
@@ -1408,6 +1426,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var dest = l && l.lat != null ? l.lat + ',' + l.lng : '';
     return '<div class="ml-row' + (past ? ' past' : '') + '"><div class="ml-t"><b>' + _hesc(it.name) + '</b><small>' + sub + '</small></div>'
       + (dest ? '<a class="ml-go" href="https://www.google.com/maps/dir/?api=1&amp;destination=' + encodeURIComponent(dest) + '" target="_blank" rel="noopener" data-gs-track="directions" data-ml-lid="' + _hesc(l.id) + '" aria-label="Directions to ' + _hesc(it.name) + '">' + gi('map-pinned', 16) + '</a>' : '')
+      + (VT.votes && vtMine() && VT.votes[mlKey(it)] ? '<span class="vt-n" title="Votes from your group">👍 ' + VT.votes[mlKey(it)] + '</span>' : '')
       + mlBtn(it, true) + '</div>';
   }
   function mlMapPts(){
@@ -1424,7 +1443,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (!items.length) html += '<div class="gs-card ml-empty"><p>Nothing saved yet. Tap <b>☆ Save</b> on an event, a special or a place in <a href="#local" data-gs-link>Explore Deep Creek</a> or <a href="#thisweek" data-gs-link>This week at the lake</a> and it lands here.</p></div>';
     else {
       var dated = items.filter(function(i){ return i.iso; }), places = items.filter(function(i){ return !i.iso; }), up = dated.filter(function(i){ return i.iso >= today; }), past = dated.filter(function(i){ return i.iso < today; });
-      html += '<div class="ml-tools">' + (up.length ? '<button type="button" class="gs-btn" data-ml-ics>' + gi('calendar-days', 16) + 'Add ' + up.length + ' dated item' + (up.length === 1 ? '' : 's') + ' to my calendar</button>' : '')
+      html += vtCard() + '<div class="ml-tools">' + (up.length ? '<button type="button" class="gs-btn" data-ml-ics>' + gi('calendar-days', 16) + 'Add ' + up.length + ' dated item' + (up.length === 1 ? '' : 's') + ' to my calendar</button>' : '')
+        + (gsLive() && VT.ready && !vtMine() ? '<button type="button" class="gs-btn alt" data-vt-start>👍 Vote with my group</button>' : '')
         + '<button type="button" class="gs-btn alt" data-ml-share>Share my list</button>'
         + '<button type="button" class="gs-btn alt" data-ml-map aria-pressed="' + (GSM.mlOpen ? 'true' : 'false') + '">🗺 ' + (GSM.mlOpen ? 'Hide map' : 'Map') + '</button></div>'
         + (GSM.mlOpen ? '<div class="gsm-box" id="mlMap" aria-label="Map of my saved places"></div>' : '');
@@ -1441,7 +1461,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       if (back.length) html += '<h3 class="ml-day">From your last visit' + (ML_PAST[0].stay ? ' (' + _hesc(gsFmt(ML_PAST[0].stay)) + ')' : '') + '</h3><div class="gs-card ml-list">'
         + back.slice(0, 8).map(function(it){ return mlRow(it); }).join('') + '</div>';
     }
-    html += '<p class="ml-privacy">' + (stay ? 'Your list is kept for this stay; next visit it moves to "From your last visit".' : 'Your list is kept until you haven\'t opened the guide for two weeks; then it moves to "From your last visit".') + ' It stays on this phone. To learn what guests enjoy, we count saves and taps anonymously: never your name, email or stay details. <a href="' + SITE_URL + '/privacy.html" target="_blank" rel="noopener">Privacy</a></p>';
+    html += '<p class="ml-privacy">' + (stay ? 'Your list is kept for this stay; next visit it moves to "From your last visit".' : 'Your list is kept until you haven\'t opened the guide for two weeks; then it moves to "From your last visit".') + ' It stays on this phone unless you share it or start a group vote. To learn what guests enjoy, we count saves and taps anonymously: never your name, email or stay details. <a href="' + SITE_URL + '/privacy.html" target="_blank" rel="noopener">Privacy</a></p>';
     box.innerHTML = html;
     if (GSM.mlOpen && $('mlMap')) gsMapDraw('ml', $('mlMap'), mlMapPts(), { open: true });   // GD18
   }
@@ -1461,6 +1481,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     }
     var b = e.target.closest && e.target.closest('.ml-btn'); if (b) { e.preventDefault(); e.stopPropagation(); mlToggle(mlFromBtn(b)); return; }
     if (e.target.closest && e.target.closest('[data-ml-ics]')) { var t = window.EventUtils ? EventUtils.localISO() : ''; mlDownload(ML.filter(function(i){ return i.iso && i.iso >= t; })); mlToast('Calendar file downloaded'); return; }
+    if (e.target.closest && e.target.closest('[data-vt-start]')) { vtUse(function(V){ V.start(mlSorted()); }); return; }
     if (e.target.closest && e.target.closest('[data-ml-share]')) {
       var txt = mlShareText(); gsTrack('share_list', { k: 'list', id: String(ML.length) });
       if (navigator.share) navigator.share({ title: 'My Deep Creek list', text: txt }).catch(function(){});
@@ -1881,7 +1902,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return [t, U.addDays(t, 6)];
   }
   var RANGE_LABEL = { today:'today', weekend:'this weekend', week:'in the next 7 days', month:'in the next 30 days' };
-  function dayLabel(iso){ var U = window.EventUtils, t = U.localISO(); return iso === t ? 'Today' : iso === U.addDays(t, 1) ? 'Tomorrow' : dayLong(iso); }
+  function dayLabel(iso){ var U = window.EventUtils; if (!U) return dayLong(iso); var t = U.localISO(); return iso === t ? 'Today' : iso === U.addDays(t, 1) ? 'Tomorrow' : dayLong(iso); }
 
   // Each matching event once, under the first day it happens in the chosen time span
   function evAgenda(){
@@ -2319,6 +2340,40 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     $('gsQ').addEventListener('input', function(){ gsSearchRun(this.value); });
     $('gsQ').addEventListener('keydown', function(e){ if (e.key === 'Enter') { var f = $('gsRes').querySelector('a'); if (f) f.click(); } });
     window.addEventListener('hashchange', gsRoute);
+    gsOffline();
+  }
+
+  /* =========================================================
+     WORKS WITHOUT A SIGNAL (ROADMAP GD15, Dec 27, 2026), on every plan. guides/sw.js keeps a copy of the page and the files
+     it used on this phone. This part asks for it, says so only once it's really saved, and shows a bar when there's no signal.
+     ========================================================= */
+  var OFF = { key: 'gs-offline:' + location.pathname, n: 0 };
+  function offSaved(){ try { return +localStorage.getItem(OFF.key) || 0; } catch (x) { return 0; } }
+  function offWhen(t){ return new Date(t).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }); }
+  function offLine(){ return offSaved() && 'caches' in window ? '<p class="gs-offok">' + gi('check', 15) + '<span><b>Works without a signal.</b> This guide is saved on this phone.</span></p>' : ''; }
+  function offBar(){
+    var off = navigator.onLine === false, b = $('gsOffBar'); document.body.classList.toggle('gs-off', off);
+    if (!off) { if (b) b.remove(); return; }
+    if (b) return; b = document.createElement('div'); b.id = 'gsOffBar'; b.className = 'gs-offbar'; b.setAttribute('role', 'status');
+    b.innerHTML = '<b>No signal.</b> ' + (offSaved() ? 'This is the copy saved on ' + offWhen(offSaved()) + '. House info, Wi-Fi and check-out still work. Weather, roads, alerts and maps need a signal, and opening hours may have changed.' : 'Weather, roads, alerts and maps need a signal, and opening hours may have changed.');
+    var m = document.querySelector('main'); if (m) m.insertBefore(b, m.firstChild);
+  }
+  function offSave(){
+    var sw = navigator.serviceWorker, urls = [location.href.split('#')[0]].concat((performance.getEntriesByType('resource') || []).map(function(r){ return r.name; }));
+    if (!sw || !sw.controller && !OFF.reg || navigator.onLine === false || urls.length === OFF.n) return; OFF.n = urls.length;
+    sw.ready.then(function(r){
+      if (!r.active) return; var ch = new MessageChannel();
+      ch.port1.onmessage = function(e){
+        if (!e.data || !e.data.ok) return; var first = !offSaved(); try { localStorage.setItem(OFF.key, String(Date.now())); } catch (x) {}
+        if (first && !GS.topic && (GS.area === 'stay' || GS.area === 'help')) gsRenderArea(gsArea(GS.area));
+      };
+      r.active.postMessage({ type: 'save', urls: urls }, [ch.port2]);
+    });
+  }
+  function gsOffline(){
+    offBar(); window.addEventListener('offline', offBar); window.addEventListener('online', offBar);
+    if (!('serviceWorker' in navigator) || location.protocol !== 'https:' || !/\/guides\/[^\/]*$/.test(location.pathname)) return;
+    navigator.serviceWorker.register(location.pathname.replace(/[^\/]*$/, 'sw.js')).then(function(r){ OFF.reg = r; setTimeout(offSave, 5000); setTimeout(offSave, 20000); }).catch(function(){});
   }
 
   // Line icons for the section headers, fold-out arrows, and the emoji in guide content
@@ -2347,8 +2402,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var h = decodeURIComponent(location.hash.slice(1) || ''), parts = h.split('/'), key = parts[0] || 'home';
     if (key === 'welcome') key = 'home';
     mlRollStay(); if (!gsRoute._counted) { gsRoute._counted = true; gsCountVisit(); }
-    GS.myList = key === 'my-list';
-    if (key === 'my-list') { gsShow(gsArea('explore'), null); gsSideNav(); document.body.setAttribute('data-gs-view', 'area'); mlRender(); window.scrollTo(0, 0); gsTrack('list_open', { k: 'list', id: String(ML.length) }); return; }
+    GS.myList = key === 'my-list'; GS.vote = false;
+    if (key === 'my-list') { gsShow(gsArea('explore'), null); gsSideNav(); document.body.setAttribute('data-gs-view', 'area'); mlRender(); vtCheck(); window.scrollTo(0, 0); gsTrack('list_open', { k: 'list', id: String(ML.length) }); return; }
+    if (key === 'vote' && /^[0-9a-f]{32}$/.test(parts[1] || '')) { gsShow(gsArea('explore'), null); $('gsArea').innerHTML = ''; GS.vote = true; vtUse(function(V){ V.open(parts[1]); }); window.scrollTo(0, 0); return; }   // A44: a group's vote
     var a = gsSec(key) ? null : gsArea(key);           // a section id wins (#help is the Help topic; #get-help is the Help tab)
     if (a) return gsShow(a, null, a.id === 'home' ? parts[1] : '');
     if (key === 'trip') { gsShow(gsArea('explore'), null); tripOpen(/^[0-9a-f]{32}$/.test(parts[1] || '') ? parts[1] : (tripMine() || { code: '' }).code); return; }   // a plan's pickup link (GD54)
@@ -2393,9 +2449,11 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     return '<div class="gs-card gs-host"><span class="gs-bub gold">' + gi('message-circle', 20) + '</span><div><b>Questions about the house?</b><small>' + gsAskHost(0, ' your hosts in the app you booked with (Airbnb, Vrbo), or the way you booked directly.') + '</small></div></div>';
   }
   function gsRenderArea(area){
+    if (GS.vote) { if (window.GroupVote) GroupVote.redraw(); return; } if (GS.myList) return mlRender();   // data that arrives later must not draw over the vote or My list
     if (area.id === 'hosts') return gsRenderHosts();
     $('gsArea').removeAttribute('data-hosts');
     var html = (sgOn() ? sgBand() : '') + '<h1 class="gs-h1">' + area.label + '</h1>' + (area.desc ? '<p class="gs-desc">' + gsEsc(area.desc) + '</p>' : '');
+    if (area.id === 'stay' || area.id === 'help') html += offLine();
     if (area.id === 'stay') html += gsAboutHouse();
     if (area.id === 'stay') html += '<button type="button" class="gs-sfield" data-gs-search>' + gi('search', 17) + '<span>Search the guide — hot tub, trash, Wi-Fi…</span></button>';
     if (area.id === 'help') html += '<a class="gs-card gs-sos" href="tel:911">' + gi('siren', 24) + '<div><b>Emergency? Call 911</b><small>Fire, police or ambulance. ' + GS_ADDR + '</small></div></a>' + gsLines() + gsHostCard();
@@ -2590,6 +2648,17 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   // GA3 (Dec 16): Guest insights for the host, from the weekly summary in the data feed (insights/<guide>.json).
   // Place-by-place detail only once 5+ guest phones are counted. The sales sample shows labelled demo numbers.
   // Dec 21: real numbers come only through the host's sign-in (no longer in the public data feed); the sample shows demo numbers.
+  // GD59: the picture maker (engine/promo.js), with this home's art for the week's own season
+  function gsPromo(el, o){
+    el.innerHTML = '<p class="gs-hp">Drawing…</p>'; sgDefs();
+    var cs = getComputedStyle(document.body), v = function(n, d){ return cs.getPropertyValue(n).trim() || d; };
+    o.colors = { card: v('--card', '#fffdf8'), ink: v('--ink', '#222'), muted: v('--muted', '#5a6b72'), primary: v('--primary', '#1f3d36'), accent: v('--accent', '#9c4420'), gold: v('--gold', '#dd9a35'), head: v('--head-font', 'Georgia, serif'), body: 'Inter, system-ui, sans-serif' };
+    o.defs = $('sgDefs').querySelector('defs').outerHTML;
+    o.art = function(iso, eve){ return sgParts(state.theme, SG_SEASONS[isoDate(iso).getMonth()], eve, hlLook()); };
+    var go = function(){ GuidePromo.open(el, o); };
+    if (window.GuidePromo) return go();
+    loadScript(GS_ENGINE_BASE + 'promo.js' + (window.GS_V || ''), function(ok){ if (ok && window.GuidePromo) go(); else el.innerHTML = '<p class="gs-hp">The picture maker didn\'t load. Check your connection and try again.</p>'; });
+  }
   function gsInsights(box, j, demo, nights){
     // GD30: signed in on the sales sample, the host can flip between example data (a busy year, labeled) and the real
     // numbers. Only the sample has example data; a client's guide always shows its own.
@@ -2615,7 +2684,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     ]).then(function(r){
       if (!box.isConnected) return;
       var d = window.GS_LIVE && GS_LIVE.data || {}, today = gsToday(), ev = r[2] && (r[2].dcl_events || r[2].events);
-      GuideInsights.render(box, r[4] || {}, { full: gsPremier(), today: today, house: d.name || GUIDE_CONFIG.name || 'Our home', picks: GuideInsights.pickNames(d.picks && d.picks.items), out: ev ? GuideInsights.addOpen(GuideInsights.outlook(ev, r[3], today, EventUtils), demo ? GuideInsights.demoOpen(today) : r[5], today) : null });
+      GuideInsights.render(box, r[4] || {}, { full: gsPremier(), promo: gsPromo, today: today, house: d.name || GUIDE_CONFIG.name || 'Our home', picks: GuideInsights.pickNames(d.picks && d.picks.items), out: ev ? GuideInsights.addOpen(GuideInsights.outlook(ev, r[3], today, EventUtils), demo ? GuideInsights.demoOpen(today) : r[5], today) : null });
     }).catch(fail);
   }
 

@@ -1268,3 +1268,14 @@ dialog.trip::backdrop{background:rgba(15,23,32,.5)}
 @media(min-width:760px){dialog.trip{width:min(820px,94vw);height:94dvh;margin:auto;border-radius:18px;overflow:hidden}.trip-body{padding:22px 34px 34px}.trip-days{top:-22px;margin:0 -34px;padding:10px 34px}.trip-map{height:280px}}
 @media screen{.trip-pr{display:none}}
 @media print{body.trip-on > *:not(dialog.trip){display:none!important}body.trip-on dialog.trip{position:static;display:block!important;width:auto;height:auto;max-width:none;overflow:visible;background:#fff;color:#000}.trip-body{overflow:visible;padding:0}.trip-hd,.trip-share,.trip-days,.trip-map,.trip .dir-acts,.trip-foot .trip-main,.trip-link{display:none!important}.trip-card,.trip-rain,.trip-book{break-inside:avoid}.trip-day{padding-top:12px}}
+/* Works without a signal (GD15) */
+.gs-offbar{background:#3a4148;color:#fff;border-radius:12px;padding:10px 14px;margin:12px 0;font:500 14px/1.45 Inter,system-ui,sans-serif}
+.gs-offok{display:flex;gap:8px;align-items:center;margin:0 0 12px;font-size:13.5px;color:var(--ink)}.gs-offok svg{color:#14713a;flex:none}
+@media print{.gs-offbar,.gs-offok{display:none!important}}
+/* Group voting (A44) */
+.vt-b{flex:none;min-width:64px;min-height:44px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;font:600 15px Inter,system-ui,sans-serif;cursor:pointer;padding:0 12px}
+.vt-b[aria-pressed=true]{background:#d7efdd;border-color:#2f7d4a;color:#14532d}.vt-b:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.vt-top{display:inline-block;background:#fdeccb;color:#6b4300;border-radius:99px;padding:1px 9px;font:700 12px Inter,system-ui,sans-serif;vertical-align:1px}.vt-n{flex:none;font:600 14px Inter,system-ui,sans-serif;color:var(--ink)}.vt-card{margin:0 0 12px}
+/* Open-week picture (GD59) */
+.gi-pic:not(:empty){margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.pr-opts{display:flex;flex-wrap:wrap;gap:12px}.pr-opts label{font:600 13.5px Inter,system-ui,sans-serif}.pr-opts select{display:block;margin-top:4px;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.pr-ev{border:0;padding:0;margin:12px 0}.pr-ev legend{font:600 13.5px Inter,system-ui,sans-serif;padding:0 0 4px}.pr-ev label{display:block;padding:4px 0;font-weight:500}.pr-ev small{color:var(--muted)}.pr-cv{display:block;width:100%;max-width:420px;height:auto;border:1px solid var(--line);border-radius:12px;margin:8px 0 12px}
