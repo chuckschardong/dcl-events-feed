@@ -11885,7 +11885,7 @@ window.HUB_DATA={
     {
       "id": "act-dwv01",
       "category": "activities",
-      "name": "Canaan Valley Resort",
+      "name": "Canaan Valley Resort State Park",
       "status": "open",
       "town": "Davis",
       "address": "230 Main Lodge Rd",
@@ -11904,9 +11904,9 @@ window.HUB_DATA={
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "subcategory": null,
-      "type": null,
-      "facebook": null,
+      "subcategory": "Family Fun",
+      "type": "Outdoor",
+      "facebook": "https://www.facebook.com/canaanvalleyresort/",
       "email": null,
       "price": null,
       "indoor": false,
@@ -11920,7 +11920,8 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null
+      "lastVerified": null,
+      "costRank": 3
     },
     {
       "id": "din-tw1102",
