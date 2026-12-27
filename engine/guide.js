@@ -1416,7 +1416,10 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     mlSorted().forEach(function(it){ lines.push('• ' + (it.iso ? gsFmt(it.iso) + (it.time ? ' ' + shortTime(it.time) : '') + ': ' : '') + it.name); });
     return lines.join('\n') + '\n\n' + location.origin + location.pathname;
   }
-  /* Group voting (A44): engine/vote.js. The button shows on Live and Premier once Supabase has it (tools/supabase/group_vote.sql). */
+  /* Group voting (A44): engine/vote.js. The button shows on Live and Premier once Supabase has it (tools/supabase/group_vote.sql)
+     and the host has switched it on (Host corner > Edit my guide > Extras). A vote that is already running always opens. */
+  function vtOn(){ var d = window.GS_LIVE && GS_LIVE.data; return gsLive() && !!(d && d.extras && d.extras.vote === 'on'); }
+  function vtReady(){ return tripApi('vote_ready', {}).then(function(r){ return r === true; }).catch(function(){ return false; }); }
   var VT = { ready: null, n: null };
   function vtMine(){ try { return JSON.parse(localStorage.getItem('gs-vote:' + GS_GUIDE)); } catch (x) { return null; } }
   function vtUse(cb){
@@ -1431,7 +1434,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function vtCheck(){   // is it set up, and how is our own vote going? Asked once per visit to My list
     if (!gsLive() || !ML.length) return;
-    if (VT.ready === null) { VT.ready = false; tripApi('vote_ready', {}).then(function(r){ VT.ready = r === true; if (VT.ready && GS.myList) mlRender(); }).catch(function(){ VT.ready = null; }); }
+    if (vtOn() && VT.ready === null) { VT.ready = false; tripApi('vote_ready', {}).then(function(r){ VT.ready = r === true; if (VT.ready && GS.myList) mlRender(); }).catch(function(){ VT.ready = null; }); }
     if (vtMine()) vtUse(function(V){ V.sync(mlSorted()).then(function(){ var m = V.mine(); return m ? V.load(m.code) : null; }).then(function(d){ if (!d) return; if (!d.gone) { VT.n = d.people; VT.votes = d.votes; } if (GS.myList) mlRender(); }).catch(function(){}); });
   }
   var ML_WORDS = ['early morning', 'morning', 'late morning', 'midday', 'lunch', 'early afternoon', 'afternoon', 'late afternoon', 'dinner', 'evening', 'night'];
@@ -1507,7 +1510,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     else {
       var dated = items.filter(function(i){ return i.iso; }), places = items.filter(function(i){ return !i.iso; }), up = dated.filter(function(i){ return i.iso >= today; }), past = dated.filter(function(i){ return i.iso < today; });
       html += vtCard() + '<div class="ml-tools">' + (up.length ? '<button type="button" class="gs-btn" data-ml-ics>' + gi('calendar-days', 16) + 'Add ' + up.length + ' dated item' + (up.length === 1 ? '' : 's') + ' to my calendar</button>' : '')
-        + (gsLive() && VT.ready && !vtMine() ? '<button type="button" class="gs-btn alt" data-vt-start>👍 Vote with my group</button>' : '')
+        + (vtOn() && VT.ready && !vtMine() ? '<button type="button" class="gs-btn alt" data-vt-start>👍 Vote with my group</button>' : '')
         + '<button type="button" class="gs-btn alt" data-ml-share>Share my list</button>'
         + '<button type="button" class="gs-btn alt" data-ml-map aria-pressed="' + (GSM.mlOpen ? 'true' : 'false') + '">🗺 ' + (GSM.mlOpen ? 'Hide map' : 'Map') + '</button></div>'
         + (GSM.mlOpen ? '<div class="gsm-box" id="mlMap" aria-label="Map of my saved places"></div>' : '');
@@ -2627,7 +2630,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     box.setAttribute('data-hosts', '1'); box.innerHTML = '<p class="gs-hp">Opening your Host corner…</p>';
     var need = [['HostCorner', 'host-corner.js'], ['GuideBuilder', 'build-guide.js']].filter(function(n){ return !window[n[0]]; }), left = need.length;
     var go = function(){ if (GS.area !== 'hosts') { box.removeAttribute('data-hosts'); return; }
-      HostCorner.start({ box: box, key: key, guide: GS_GUIDE, live: gsLive, premier: gsPremier, limits: PRICING, sections: function(){ return state.sections; }, link: gsHostLink, pack: gsPack, insights: gsInsights,
+      HostCorner.start({ box: box, key: key, guide: GS_GUIDE, live: gsLive, premier: gsPremier, limits: PRICING, voting: vtReady, sections: function(){ return state.sections; }, link: gsHostLink, pack: gsPack, insights: gsInsights,
         places: function(){ return (HUB.list || []).filter(plOpen).map(function(l){ return { id: l.id, name: l.name, town: l.town || '' }; }); }, links: plLinks }); };
     if (!left) return go();
     need.forEach(function(n){ var el = document.createElement('script'); el.src = GS_ENGINE_BASE + n[1] + (window.GS_V || ''); el.onload = function(){ if (!--left) go(); }; el.onerror = function(){ box.removeAttribute('data-hosts'); box.innerHTML = '<p class="gs-hp">Couldn\'t open the Host corner. Check your connection and reload.</p>'; }; document.head.appendChild(el); });

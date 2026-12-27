@@ -30,6 +30,8 @@ window.HostCorner = (function () {
     ['lake.directions', 'lake', 'Lake directions', 4], ['lake.details', 'lake', 'Lake details', 6],
     ['cams.own', '', 'Your own webcam', 3, 'Same format. Only guests with the house PIN see it. Point it at a view, like the lake or the road. Never show the house, doors, hot tub or people. Airbnb bans cameras indoors and asks you to list outdoor ones.']
   ];
+  // Extras a host can switch on (Chuck, Dec 27: off until the host chooses). Live and Premier.
+  var SW = [['extras.vote', 'Let guests vote on what to do', 'Adds "Vote with my group" to My list. A guest texts a private link, and friends tap 👍 on the places and events they\'d like. We count votes without names, and everything is deleted after the stay. If you switch this off, no new votes can start. Votes already running finish on their own.']];
   // What a Live host edits (Chuck, Dec 23). Premier edits everything above. We change the rest for Live hosts.
   var BASIC = ['welcome.title', 'welcome.text', 'quick.checkout', 'quick.quiet', 'quick.trash', 'house.details', 'checkout.items', 'quick.wifi', 'quick.wifiPassword', 'arrival.wifiNotes'];
   var KIND = { problem: 'Something is wrong', idea: 'Idea', change: 'Change request', plan: 'Guest trip plan', attention: 'From DCL' };
@@ -45,7 +47,8 @@ window.HostCorner = (function () {
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function when(iso) { var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ', ' + d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }); }
   function at(d, p) { var k = p.split('.'), v = d && d[k[0]] && d[k[0]][k[1]]; return typeof v === 'string' ? v : ''; }
-  function label(f) { if (f === 'private') return 'Private details (locked)'; var m = F.concat(P).filter(function (x) { return x[0] === f; })[0]; return m ? m[2] : f; }
+  function label(f) { if (f === 'private') return 'Private details (locked)'; var m = F.concat(P).filter(function (x) { return x[0] === f; })[0] || SW.filter(function (x) { return x[0] === f; }).map(function (x) { return [f, '', x[1]]; })[0]; return m ? m[2] : f; }
+  function val(i) { return i.type === 'checkbox' ? (i.checked ? 'on' : at(window.GS_LIVE.data, i.getAttribute('data-f')) ? 'off' : '') : i.value; }
 
   function call(fn, args) {
     var A = window.GS_HOST_API; if (!A) return Promise.reject(new Error('offline'));
@@ -224,7 +227,7 @@ window.HostCorner = (function () {
   // The section as guests will see it, with everything typed so far
   function preview(w, x) {
     var ta = w.querySelector('textarea'), f = ta.getAttribute('data-f'), id = f.split('.')[0], d = JSON.parse(JSON.stringify(window.GS_LIVE.data || {}));
-    pane('edit').querySelectorAll('[data-f]').forEach(function (i) { var k = i.getAttribute('data-f').split('.'); d[k[0]] = d[k[0]] || {}; d[k[0]][k[1]] = i.value; });
+    pane('edit').querySelectorAll('[data-f]').forEach(function (i) { var k = i.getAttribute('data-f').split('.'); d[k[0]] = d[k[0]] || {}; d[k[0]][k[1]] = val(i); });
     if (id === 'cams') {
       var l = window.GSRoads ? window.GSRoads.parse(ta.value) : [], n = ta.value.split('\n').filter(function (y) { return y.trim(); }).length;
       x.innerHTML = '<div class="hc-pvh"><b>Preview</b> <small>Not saved yet</small></div>' + (l.length ? '<ul class="hc-log">' + l.map(function (c) { return '<li><b>' + esc(c.name) + '</b> · <a href="' + esc(c.url) + '" target="_blank" rel="noopener">Test the link ↗</a>' + (c.where ? ' · goes on: ' + esc(c.where) : ' · no page named, so we pick one') + '</li>'; }).join('') + '</ul>' : '')
@@ -242,6 +245,12 @@ window.HostCorner = (function () {
     var id = 'hcf-' + f[0].replace('.', '-');
     return '<div class="hc-l hc-fw"><label for="' + id + '">' + esc(f[2]) + '</label>' + (f[4] ? '<small>' + esc(f[4]) + '</small>' : '') + tools(f[2]) + '<textarea id="' + id + '" rows="' + f[3] + '"' + a + '>' + esc(v) + '</textarea></div>';
   }
+  function switches() {
+    if (!S.extras) return '';   // nothing to switch on until Supabase has it
+    return '<h2 class="gs-h2">Extras for your guests</h2><div class="gs-card hc-pad hc-rl">' + SW.map(function (f) {
+      var v = f[0] in draft ? draft[f[0]] : at(window.GS_LIVE.data, f[0]);
+      return '<div class="hc-r"><label><input type="checkbox" data-f="' + f[0] + '"' + (v === 'on' ? ' checked' : '') + '><span><b>' + f[1] + '</b><small>' + f[2] + '</small></span></label></div>'; }).join('') + '</div>';
+  }
   // What the plan includes when we make the change. Nothing here counts for the host; hub-admin shows Chuck the tally.
   function allowance() {
     var L = X.limits, n = X.premier() ? L.openChanges : X.live() ? L.liveChanges : 0;
@@ -257,7 +266,7 @@ window.HostCorner = (function () {
       : L.open ? '<p class="gs-hp">Locked with your house PIN before they leave this device. We can see that you changed them, not what they say.</p>' + P.filter(has).map(function (f) { return field(f, true); }).join('')
       : '<p class="gs-hp">Unlock your guide with the house PIN on this device to change these.</p><button type="button" class="gs-btn2" data-unlock>Enter the house PIN</button>';
     el.innerHTML = legend() + (all ? '' : '<div class="gs-card hc-pad"><b>You can change the basics yourself</b><p class="gs-hp">Your welcome, Wi-Fi, house notes and check-out list, as often as you like. For anything else, ask us. ' + allowance() + ' Premier hosts can edit everything.</p><button type="button" class="gs-btn2" data-hc="ask">Request a change</button></div>') + '<div class="gs-card hc-pad hc-form"><p class="gs-hp">Change what you like and save once. Guests see it the next time they open the guide. Look around the guide any time: <b>Host corner</b> in the menu brings you back. <b>Never enter door, gate or lock-box codes.</b></p>'
-      + F.filter(has).map(function (f) { return field(f); }).join('') + '</div><h2 class="gs-h2">Private details</h2><div class="gs-card hc-pad hc-form">' + priv + '</div>'
+      + F.filter(has).map(function (f) { return field(f); }).join('') + '</div><h2 class="gs-h2">Private details</h2><div class="gs-card hc-pad hc-form">' + priv + '</div>' + switches()
       + '<div class="hc-save"><button type="button" class="gs-btn" data-hc="save">Save and publish</button><span class="hc-msg" role="status"></span></div>';
     if (unsaved()) el.querySelector('.hc-save .hc-msg').textContent = 'You have changes that aren\'t saved yet.';
   }
@@ -275,7 +284,7 @@ window.HostCorner = (function () {
     var f = e.target.getAttribute && e.target.getAttribute('data-f'), id = e.target.id;
     if (id === 'hcSub' || id === 'hcBody') { draft['#' + id] = e.target.value; return; }
     if (!f) return;
-    if (e.target.value === at(window.GS_LIVE.data, f)) delete draft[f]; else draft[f] = e.target.value;
+    if (val(e.target) === at(window.GS_LIVE.data, f)) delete draft[f]; else draft[f] = val(e.target);
     var m = pane('edit').querySelector('.hc-save .hc-msg'); m.className = 'hc-msg'; m.textContent = unsaved() ? 'You have changes that aren\'t saved yet.' : '';
   }
   window.addEventListener('beforeunload', function (e) { if (unsaved()) { e.preventDefault(); e.returnValue = ''; } });
@@ -291,7 +300,7 @@ window.HostCorner = (function () {
   function save(btn) {
     var L = window.GS_LIVE, msg = btn.parentNode.querySelector('.hc-msg'), ch = {}, pr = {}, bad = '';
     pane('edit').querySelectorAll('[data-f]').forEach(function (i) {
-      var f = i.getAttribute('data-f'), v = i.value.replace(/\r\n/g, '\n').trim(); if (v === at(L.data, f).trim()) return;
+      var f = i.getAttribute('data-f'), v = val(i).replace(/\r\n/g, '\n').trim(); if (v === at(L.data, f).trim()) return;
       if (f !== 'community.contactPhone' && f !== 'quick.wifiPassword' && f !== 'quick.wifi' && window.GuideBuilder.hasCode(v)) bad = bad || label(f);
       (i.hasAttribute('data-priv') ? pr : ch)[f] = v;
     });
@@ -332,6 +341,7 @@ window.HostCorner = (function () {
   }
   function draw() {
     box.innerHTML = shell(); drawTodo(); drawEdit(); drawRules(); drawHelp();
+    if (S.extras == null && X.live()) { S.extras = false; X.voting().then(function (ok) { if (ok && (S.extras = true)) drawEdit(); }); }   // typing is kept in draft
     X.link(pane('link')); X.pack(pane('text')); if (!S.demo && !S.nights) S.nights = call('host_open_nights', {}).catch(function () { return null; });   // GD58; not set up yet = none
     X.insights(pane('stats'), S.insights, !!S.demo, S.nights);
     if (!box._hc) { box._hc = true; box.addEventListener('click', click); box.addEventListener('input', typed);

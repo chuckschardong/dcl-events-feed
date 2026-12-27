@@ -29,7 +29,7 @@
   var CODE_RE = /\b(door|lock\s?box|lockbox|gate|keypad|alarm|garage|entry|key)\s*(code|combo|combination)?\s*(is|:|#|-)?\s*\d{3,8}\b(?!\s*(?:feet|ft|yards|yds|miles|steps)\b)/i;
   // GD19: the fields a host can change in the Host corner. Same list as dcl_host.field_ok in tools/supabase/host_corner.sql
   var HOST_FIELDS = ['welcome.title', 'welcome.text', 'quick.checkout', 'quick.quiet', 'quick.trash', 'rules.items', 'rules.important', 'house.details', 'outdoors.lead', 'outdoors.items',
-    'community.lead', 'community.rules', 'lake.lead', 'winter.text', 'pets.rules', 'checkout.items', 'picks.lead', 'picks.items', 'cams.items'];
+    'community.lead', 'community.rules', 'lake.lead', 'winter.text', 'pets.rules', 'checkout.items', 'picks.lead', 'picks.items', 'cams.items', 'extras.vote'];   // extras.*: 'on' or 'off' switches
   // …and the private ones: always encrypted with the house PIN before they leave the host's browser
   var HOST_PRIVATE = ['quick.wifi', 'quick.wifiPassword', 'arrival.steps', 'arrival.wifiNotes', 'arrival.parking', 'arrival.trash', 'community.contactName', 'community.contactPhone', 'lake.directions', 'lake.details', 'cams.own'];
 
