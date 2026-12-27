@@ -332,7 +332,8 @@ window.HostCorner = (function () {
   }
   function draw() {
     box.innerHTML = shell(); drawTodo(); drawEdit(); drawRules(); drawHelp();
-    X.link(pane('link')); X.pack(pane('text')); X.insights(pane('stats'), S.insights, !!S.demo);
+    X.link(pane('link')); X.pack(pane('text')); if (!S.demo && !S.nights) S.nights = call('host_open_nights', {}).catch(function () { return null; });   // GD58; not set up yet = none
+    X.insights(pane('stats'), S.insights, !!S.demo, S.nights);
     if (!box._hc) { box._hc = true; box.addEventListener('click', click); box.addEventListener('input', typed);
       box.addEventListener('change', function (e) { if (e.target.hasAttribute('data-rule')) rtick(e.target); });
       box.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.matches('[data-lw],[data-lu]')) { e.preventDefault(); addLink(e.target.closest('.hc-ttx')); } });

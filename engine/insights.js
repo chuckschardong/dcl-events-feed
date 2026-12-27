@@ -7,9 +7,10 @@
  *   outlook(events, sky, today, EU)  -> { weeks:[{from,to,holiday,draws,music,sky}], later:[…] }   no guest data needed
  *   actions(j, out, ctx)             -> up to 3 things worth doing
  *   email(j, out, ctx)               -> { subject, text }
+ *   addOpen(out, data, today)        -> marks each week with the home's open nights (GD58); demoOpen(today) for the sample
  *   render(box, j, ctx)              -> the screen
  * Local reasons come only from our events calendar, the public-holiday calendar and moon and meteor dates. It never
- * says demand will be high: we don't have booking data.
+ * says demand will be high. Open nights come from the home's own calendar and are never public.
  */
 (function (root, make) { if (typeof module === 'object' && module.exports) module.exports = make(); else root.GuideInsights = make(); })(this, function () {
   'use strict';
@@ -51,7 +52,7 @@
   var NOT = /zumba|yoga|\btap with|training|meeting|\bclass(es)?\b|\bprogram\b|support group|auction|\bservice\b|trip preview|chamber|\bbook(s|store)?\b|vfrd|bingo|trivia|karaoke|take-a-hike|meditation|brunch|ladies night|library/i;
   var SIGNATURE = [{ name: 'Deep Creek Lake Art, Wine & Spirits Festival', month: 9, re: /art,? wine/i }, { name: 'Autumn Glory Festival', month: 10, re: /^(\d+\w* annual )?autumn glory festival/i }];
   function miles(e) { if (e.lat == null || e.lng == null) return null; var r = Math.PI / 180, a = 39.52, b = -79.32, x = (e.lng - b) * r * Math.cos(a * r), y = (e.lat - a) * r; return Math.sqrt(x * x + y * y) * 3959; }
-  function score(e) { var m = miles(e); return (CAT[e.category] || 0) + (BIG.test(e.name) ? 3 : 0) - (NOT.test(e.name) ? 6 : 0) - (m != null && m > 28 ? 2 : 0); }
+  function score(e) { var m = miles(e); return (CAT[e.category] || 0) + (BIG.test(e.category === 'Music' ? e.name.replace(/parade/i, '') : e.name) ? 3 : 0) - (NOT.test(e.name) ? 6 : 0) - (m != null && m > 28 ? 2 : 0); }
   function monthOnly(e) { return e.type !== 'dated' && e.schedule && !e.schedule.dayOfWeek && !(e.dates || []).length; }   // "December and January": no exact days
   function outlook(events, sky, today, EU) {
     var L = EU.cleanList(events || []).events.filter(function (e) { return e.status !== 'removed' && e.status !== 'cancelled' && !EU.audienceOf(e).local; });
@@ -94,14 +95,41 @@
     }).sort(function (a, b) { return a.from < b.from ? -1 : a.from > b.from ? 1 : 0; });
     return { today: today, weeks: weeks, later: later.slice(0, 12), holidays: hol };
   }
+  // ── open nights (GD58): from the home's own booking calendar, for the signed-in host only ──
+  // data = { source, through, min, booked: [[first night, last night]], checked }. Adds w.open (ranges), w.free, w.nights to each week.
+  function addOpen(out, data, today) {
+    if (!out || !data || !Array.isArray(data.booked) || !data.through) return out;
+    if (!data.demo && (!data.checked || (D(today) - new Date(data.checked)) / 864e5 > 7)) { out.openOld = data.checked ? I(new Date(data.checked)) : ''; return out; }   // too old to trust
+    var free = function (d) { return d >= today && d <= data.through && !data.booked.some(function (b) { return d >= b[0] && d <= b[1]; }); };
+    var runs = function (a, b) { var r = []; for (var d = a; d <= b; d = add(d, 1)) if (free(d)) { var l = r[r.length - 1]; if (l && add(l[1], 1) === d) l[1] = d; else r.push([d, d]); } return r; };
+    var over = function (r, a, b) { return r.some(function (x) { return x[0] <= b && x[1] >= a; }); }, len = function (r) { return r.reduce(function (n, x) { return n + (D(x[1]) - D(x[0])) / 864e5 + 1; }, 0); };
+    var end = add(today, 89), all = runs(today, end < data.through ? end : data.through);
+    out.weeks.forEach(function (w) {
+      if (w.from > data.through) return; w.open = runs(w.from, w.to); w.free = len(w.open); w.nights = (D(w.to) - D(w.from < today ? today : w.from)) / 864e5 + 1;
+      w.hit = w.draws.filter(function (x) { return over(w.open, x.date, x.last); });
+      w.holFree = !!w.holiday && (out.holidays || []).some(function (h) { return h.from <= w.to && h.to >= w.from && len(runs(h.from, h.to)) >= Math.min(2, (D(h.to) - D(h.from)) / 864e5 + 1); });   // one free Monday isn't a holiday weekend
+    });
+    (out.holidays || []).forEach(function (h) { if (h.to <= data.through) { var f = len(runs(h.from, h.to)); h.state = !f ? 'full' : f === (D(h.to) - D(h.from)) / 864e5 + 1 ? 'open' : 'part'; } });
+    var ends = 0; for (var d = today; d <= end; d = add(d, 1)) if (D(d).getUTCDay() === 5 && free(d) && free(add(d, 1))) ends++;
+    var big = all.slice().sort(function (a, b) { return (D(b[1]) - D(b[0])) - (D(a[1]) - D(a[0])); })[0];
+    out.open = { source: data.source, checked: data.checked, min: data.min, demo: !!data.demo, free: len(all), of: (D(end) - D(today)) / 864e5 + 1, weekends: ends, gap: big || null, runs: all };
+    return out;
+  }
+  // Made-up dates for the sales sample: a few booked weekends and one booked week, always from today
+  function demoOpen(today) {
+    var fri = add(today, (5 - D(today).getUTCDay() + 7) % 7), w = function (n, a, b) { return [add(fri, 7 * n + a), add(fri, 7 * n + b)]; };
+    return { demo: true, source: 'an example calendar', through: add(today, 365), min: 2, booked: [w(0, 0, 2), w(1, 0, 6), w(3, 0, 1), w(4, -1, 2), w(7, 0, 2), w(10, 0, 1)] };
+  }
+  function nightsText(r) { return r.map(function (x) { return range(x[0], x[1]); }).join(' and '); }
+  function useful(w) { return w.open ? w.free >= 2 && (w.holFree || w.hit.some(function (d) { return d.s > 2; })) : strong(w); }
   function strong(w) { return !!w.holiday || w.draws.some(function (d) { return d.s > 2; }); }
-  function reasons(w) {
-    return w.draws.map(function (d) { return d.name + ' (' + wd(d.date) + ', ' + md(d.date, true) + (d.last !== d.date ? '–' + (d.last.slice(0, 7) === d.date.slice(0, 7) ? D(d.last).getUTCDate() : md(d.last, true)) : '') + (d.town ? ', ' + d.town : '') + ')'; })
+  function reasons(w, openOnly) {
+    return (openOnly && w.hit ? w.hit : w.draws).map(function (d) { return d.name + ' (' + wd(d.date) + ', ' + md(d.date, true) + (d.last !== d.date ? '–' + (d.last.slice(0, 7) === d.date.slice(0, 7) ? D(d.last).getUTCDate() : md(d.last, true)) : '') + (d.town ? ', ' + d.town : '') + ')'; })
       .concat(w.music > 1 ? ['Live music: ' + w.music + ' shows on the calendar'] : [], w.sky ? [w.sky] : []);
   }
   function paste(w, house) {
-    var r = reasons(w);
-    return (w.holiday ? w.holiday + ' at Deep Creek Lake' : 'Deep Creek Lake, ' + range(w.from, w.to)) + '\n\n' + (house || 'Our home') + ' still has open nights ' + range(w.from, w.to) + '.'
+    var r = reasons(w, true), when = w.open && w.open.length ? nightsText(w.open) : range(w.from, w.to);   // only what guests could really come for
+    return (w.holiday && (!w.open || w.holFree) ? w.holiday + ' at Deep Creek Lake' : 'Deep Creek Lake, ' + when) + '\n\n' + (house || 'Our home') + ' still has open nights ' + when + '.'
       + (r.length ? '\n\nHappening while you\'re here:\n' + r.map(function (x) { return '• ' + x; }).join('\n') : '') + '\n\nEvery guest gets our local guide: what\'s on, what\'s open and the forecast for their stay. Check our calendar for the nights that suit you.';
   }
 
@@ -146,8 +174,15 @@
       var sec = (j.sections || []).filter(function (s) { return /hot tub|arrival|check-out|house works|pets|lake/i.test(s.name); })[0];
       if (sec) A.push({ t: 'Answer "' + sec.name + '" before they ask', why: 'It\'s the house section guests open most (' + many(sec.count, 'visit') + '). Add a line about it to your check-in message.', tab: 'text', b: 'Get message text' });
     } else if (n0(j.all && j.all.phones) < 5) A.push({ t: 'Put the guide link in your check-in message', why: 'Few guests have opened the guide so far. The guest link opens it with their dates already set.', tab: 'link', b: 'Make a guest link' });
-    var w = out && out.weeks.filter(function (x, i) { return i > 0 && strong(x); })[0];
-    var tip = w && { t: 'Fill ' + (w.holiday || range(w.from, w.to)), why: range(w.from, w.to) + (w.draws[0] ? ': ' + w.draws.slice(0, 2).map(function (d) { return d.name; }).join(', ') : '') + '. If you have open nights, copy the text and post it.', week: w.from, b: 'See the text' };
+    var w = out && out.weeks.filter(function (x, i) { return (i > 0 || x.open) && useful(x); })[0], gap = out && out.open && (out.open.runs.filter(function (x) { return (D(x[1]) - D(x[0])) / 864e5 >= 6; })[0] || out.open.gap), gn = gap && (D(gap[1]) - D(gap[0])) / 864e5 + 1;
+    var tip = null;
+    if (out && out.open) {   // real open nights: never suggest a date that's taken
+      if (w) tip = { t: 'Fill ' + nightsText(w.open), why: (w.holFree ? [w.holiday] : []).concat(w.hit.slice(0, 2).map(function (d) { return d.name; })).join(', ') + '. You have ' + many(w.free, 'open night') + ' that week. Copy the text and post it.', week: w.from, b: 'See the text' };
+      else if (gap && gn >= 5) {
+        var gw = out.weeks.filter(function (x) { return x.open && x.open.length && x.from <= gap[1] && x.to >= gap[0]; }), best = gw.slice().sort(function (a, b) { return b.hit.length - a.hit.length || b.free - a.free; })[0], names = []; gw.forEach(function (x) { x.hit.forEach(function (d) { if (names.indexOf(d.name) < 0) names.push(d.name); }); });
+        tip = { t: 'Fill your next long gap, ' + range(gap[0], gap[1]), why: many(gn, 'open night') + ' in a row' + (names.length ? '. On then: ' + names.slice(0, 2).join(', ') : '') + '. A lower midweek rate' + (out.open.min > 2 ? ' or a shorter minimum stay' : '') + ' can help.', week: best && best.from, b: 'See the text' };
+      }
+    } else tip = w && { t: 'Fill ' + (w.holiday || range(w.from, w.to)), why: range(w.from, w.to) + (w.draws[0] ? ': ' + w.draws.slice(0, 2).map(function (d) { return d.name; }).join(', ') : '') + '. If you have open nights, copy the text and post it.', week: w.from, b: 'See the text' };
     return (tip ? [tip] : []).concat(A).slice(0, 3);
   }
 
@@ -158,8 +193,9 @@
     if (c) T.push('• ' + many(c.phones, 'guest phone') + vs('phones'), '• ' + (c.saves == null ? 'Opens and saves are held back: fewer than 5 phones, so no one guest can be picked out' : many(c.opens, 'guide open') + vs('opens') + '\n• ' + c.saves + (c.saves === 1 ? ' place or event saved' : ' places and events saved') + vs('saves')), '');
     var a = actions(j, out, ctx), one = a.filter(function (x) { return !x.week; })[0] || a[0];
     if (one) T.push('WORTH DOING THIS MONTH', one.t + '. ' + one.why, '');
-    out.weeks.slice(1).filter(strong).slice(0, 4).forEach(function (w) { L.push('• ' + range(w.from, w.to) + (w.holiday ? ', ' + w.holiday : '') + (w.draws.length ? ': ' + w.draws.slice(0, 2).map(function (d) { return d.name; }).join('; ') : '')); });
-    if (L.length) T.push('DATES WORTH FILLING', L.join('\n'), '', 'Got open nights then? Your Host corner has text ready to paste, under Insights. Open it with your private link.', '');
+    if (out.open) L.push('• ' + out.open.free + ' of your next ' + out.open.of + ' nights are open' + (out.open.gap ? '. Longest gap: ' + range(out.open.gap[0], out.open.gap[1]) : ''));
+    out.weeks.slice(1).filter(useful).slice(0, 4).forEach(function (w) { var dr = w.hit || w.draws; L.push('• ' + (w.open ? nightsText(w.open) : range(w.from, w.to)) + (w.holiday && (!w.open || w.holFree) ? ', ' + w.holiday : '') + (dr.length ? ': ' + dr.slice(0, 2).map(function (d) { return d.name; }).join('; ') : '')); });
+    if (L.length) T.push('DATES WORTH FILLING', L.join('\n'), '', (out.open ? 'Your' : 'Got open nights then? Your') + ' Host corner has text ready to paste, under Insights. Open it with your private link.', '');
     T.push('Want something changed in your guide? Just reply.', '', 'Chuck', 'Deep Creek Lake Tourism');
     return { subject: house + ': ' + (c ? 'your guide in ' + mName(c.k) : 'coming up at the lake'), text: T.join('\n') };
   }
@@ -230,7 +266,7 @@
   function render(box, j, ctx) {
     j = demoFill(j || {}, ctx.today); var out = ctx.out, ms = months(j), nowK = ctx.today.slice(0, 7), lf = lastFull(j, ctx.today), acts = actions(j, out, ctx), h = '', sel = 'phones';
     var act = function (a) { return '<li><b>' + esc(a.t) + '</b><span>' + esc(a.why) + '</span><button type="button" class="gs-btn2" ' + (a.week ? 'data-gi-week="' + a.week + '"' : 'data-hc-tab="' + a.tab + '"') + '>' + esc(a.b) + '</button></li>'; };
-    h += (j.demo ? '<p class="ins-demo">Demo guest numbers, not real guests. Dates and events below are real.</p>' : '');
+    h += (j.demo ? '<p class="ins-demo">Demo guest numbers and open nights, not a real home\'s. Holidays and events below are real.</p>' : '');
     if (ctx.full) h += '<section class="gs-card gi-c gi-prem"><h2 class="gs-h2">What to do this month</h2>' + (acts.length ? '<ol class="gi-act">' + acts.map(act).join('') + '</ol>' : '<p class="gs-hp">Nothing stands out yet. Check back once more guests have used the guide.</p>') + '</section>';
     h = h.replace(/^(<p class="ins-demo">.*?<\/p>)?/, function (m) { return m + dash_(j, out, ctx, ms, lf); });   // pictures first
     // next 90 days
@@ -238,14 +274,18 @@
     h += '<section class="gs-card gi-c gi-prem" id="giAhead"><h2 class="gs-h2">Your next 90 days</h2>';
     if (!out) h += '<p class="gs-hp">Couldn\'t load the events calendar. Reload the page to try again.</p>';
     else {
-      h += '<p class="gs-hp">Good reasons to visit, week by week. Got open nights? Tap the week for text you can paste into a post, a message or your listing.</p><div class="gi-wks">'
+      var op = out.open; if (out.openOld != null) h += '<p class="gs-hp gi-old">Your booking calendar hasn\'t answered' + (out.openOld ? ' since ' + md(out.openOld) : '') + ', so open nights aren\'t shown. We\'re told when that happens.</p>';
+      if (op) h += '<div class="ins-row"><div class="ins-n"><small>Open nights, next 90 days</small><b>' + op.free + '</b><small class="gi-ch">of ' + op.of + '</small></div><div class="ins-n"><small>Open weekends</small><b>' + op.weekends + '</b><small class="gi-ch">Friday and Saturday both free</small></div><div class="ins-n"><small>Longest gap</small><b class="gi-gap">' + (op.gap ? esc(range(op.gap[0], op.gap[1], true)) : 'None') + '</b>' + (op.gap ? '<small class="gi-ch">' + many((D(op.gap[1]) - D(op.gap[0])) / 864e5 + 1, 'night') + '</small>' : '') + '</div></div>'
+        + '<div class="gi-tabs" role="group" aria-label="Which weeks to show"><button type="button" data-gi-o="all" aria-pressed="true">All weeks</button><button type="button" data-gi-o="open" aria-pressed="false">With open nights</button><button type="button" data-gi-o="good" aria-pressed="false">Open with something on</button></div>';
+      h += '<p class="gs-hp">' + (op ? 'What\'s on while you have open nights. Tap a week for text you can paste into a post, a message or your listing.' : 'Good reasons to visit, week by week. Got open nights? Tap the week for text you can paste into a post, a message or your listing.') + '</p><div class="gi-wks">'
         + out.weeks.map(function (w) {
-          var r = reasons(w), st = strong(w);
-          return '<details class="gi-wk' + (st ? ' top' : '') + '" data-wk="' + w.from + '"><summary><span class="gi-d">' + esc(range(w.from, w.to, true)) + '</span><span class="gi-w">' + (w.holiday ? '<b>' + esc(w.holiday) + '</b>' : '') + '<small>' + (r.length ? esc(r.slice(0, 2).join(' · ')) + (r.length > 2 ? ' · +' + (r.length - 2) + ' more' : '') : 'Nothing big posted yet') + '</small></span></summary>'
-            + '<div class="gi-tx"><label>Text to paste (change anything you like)<textarea rows="' + Math.min(12, r.length + 8) + '">' + esc(paste(w, ctx.house)) + '</textarea></label><button type="button" class="gs-btn" data-gi-copy>Copy</button></div></details>';
+          var r = reasons(w), st = useful(w), full = w.open && !w.free, bdg = !w.open ? '' : '<span class="gi-b ' + (full ? 'full' : w.free === w.nights ? 'open' : 'part') + '">' + (full ? 'Not available' : w.free === w.nights ? 'Open' : w.free + ' of ' + w.nights + ' nights open') + '</span>';
+          return '<details class="gi-wk' + (st ? ' top' : '') + '" data-wk="' + w.from + '"' + (w.open ? ' data-free="' + w.free + '" data-good="' + (w.free && (w.holFree || w.hit.length) ? 1 : 0) + '"' : '') + '><summary><span class="gi-d">' + esc(range(w.from, w.to, true)) + '</span><span class="gi-w">' + bdg + (w.holiday ? '<b>' + esc(w.holiday) + '</b>' : '') + '<small>' + (r.length ? esc(r.slice(0, 2).join(' · ')) + (r.length > 2 ? ' · +' + (r.length - 2) + ' more' : '') : 'Nothing big posted yet') + '</small></span></summary>'
+            + (full ? '<div class="gi-tx"><p class="gs-hp">Nothing to fill here.' + (r.length ? ' Your guests that week might like: ' + esc(r.join(' · ')) + '.' : '') + '</p></div></details>' : '<div class="gi-tx">' + (w.open ? '<p class="gs-hp"><b>Open nights:</b> ' + esc(nightsText(w.open)) + '</p>' : '') + '<label>Text to paste (change anything you like)<textarea rows="' + Math.min(12, r.length + 8) + '">' + esc(paste(w, ctx.house)) + '</textarea></label><button type="button" class="gs-btn" data-gi-copy>Copy</button></div></details>');
         }).join('') + '</div>'
-        + (out.holidays && out.holidays.length ? '<h3>Holidays in the next 12 months</h3><p class="gs-hp">Open these dates early and check your minimum stay.</p><ul class="ins-l gi-hol">' + out.holidays.map(function (x) { return '<li>' + esc(x.name) + ' <small>' + esc((x.from === x.to ? wd(x.from) + ', ' : '') + range(x.from, x.to) + ', ' + x.to.slice(0, 4)) + '</small></li>'; }).join('') + '</ul>' : '')
+        + (out.holidays && out.holidays.length ? '<h3>Holidays in the next 12 months</h3><p class="gs-hp">Open these dates early and check your minimum stay.</p><ul class="ins-l gi-hol">' + out.holidays.map(function (x) { return '<li>' + esc(x.name) + ' <small>' + esc((x.from === x.to ? wd(x.from) + ', ' : '') + range(x.from, x.to) + ', ' + x.to.slice(0, 4)) + (x.state ? ' · ' + { full: 'not available', open: 'open', part: 'partly open' }[x.state] : '') + '</small></li>'; }).join('') + '</ul>' : '')
         + (out.later.length ? '<h3>Further out: open these dates early</h3><ul class="ins-l">' + out.later.map(function (e) { return '<li>' + esc(e.name) + ' <small>' + esc(e.month ? mName(e.month, 1) + ', dates not announced yet' : range(e.date, e.last || e.date) + ', ' + e.date.slice(0, 4) + (e.maybe ? ' (date not confirmed)' : '')) + '</small></li>'; }).join('') + '</ul>' : '')
+        + (op ? '<p class="gs-hp"><small>Open nights come from ' + esc(op.source) + (op.checked ? ', checked ' + md(I(new Date(new Date(op.checked).getTime() - 5 * 36e5))) : '') + '. "Not available" can mean booked or held for the owner. Only you see this. Check your calendar before you promise a date.</small></p>' : '')
         + '<p class="gs-hp"><small>From our events calendar, updated daily. Later weeks fill in as events are announced. Organizers can change dates, so check before you promise one.</small></p>';
     }
     h += '</section>';
@@ -288,9 +328,10 @@
       var t = e.target.closest('button'); if (!t) return;
       if (t.hasAttribute('data-gi-m')) { sel = t.getAttribute('data-gi-m'); root_.querySelectorAll('[data-gi-m]').forEach(function (b) { b.setAttribute('aria-pressed', b === t); }); root_.querySelector('[data-gi-months]').innerHTML = chart(ms.slice(-12), sel, nowK); }
       else if (t.hasAttribute('data-gi-w')) { root_.querySelectorAll('[data-gi-w]').forEach(function (b) { b.setAttribute('aria-pressed', b === t); }); root_.querySelector('[data-gi-weeks]').innerHTML = weekChart(weeksOf(j, ctx.today), t.getAttribute('data-gi-w')); }
-      else if (t.hasAttribute('data-gi-week')) { var d = root_.querySelector('[data-wk="' + t.getAttribute('data-gi-week') + '"]'); if (d) { d.open = true; d.scrollIntoView({ block: 'center' }); d.querySelector('summary').focus({ preventScroll: true }); } }
+      else if (t.hasAttribute('data-gi-o')) { var o = t.getAttribute('data-gi-o'); root_.querySelectorAll('[data-gi-o]').forEach(function (b) { b.setAttribute('aria-pressed', b === t); }); root_.querySelectorAll('.gi-wk').forEach(function (x) { x.hidden = o === 'open' && x.dataset.free === '0' || o === 'good' && x.dataset.good !== '1'; }); }
+      else if (t.hasAttribute('data-gi-week')) { root_.querySelectorAll('.gi-wk').forEach(function (x) { x.hidden = false; }); root_.querySelectorAll('[data-gi-o]').forEach(function (b, i) { b.setAttribute('aria-pressed', !i); }); var d = root_.querySelector('[data-wk="' + t.getAttribute('data-gi-week') + '"]'); if (d) { d.open = true; d.scrollIntoView({ block: 'center' }); d.querySelector('summary').focus({ preventScroll: true }); } }
       else if (t.hasAttribute('data-gi-copy')) { var a = t.parentNode.querySelector('textarea'), ok = function () { t.textContent = 'Copied'; setTimeout(function () { t.textContent = 'Copy'; }, 1800); }; a.select(); if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(a.value).then(ok, function () { document.execCommand('copy'); ok(); }); else { document.execCommand('copy'); ok(); } }
     });
   }
-  return { outlook: outlook, actions: actions, email: email, render: render, months: months, demoFill: demoFill, pickNames: pickNames, paste: paste, range: range, holidays: holidays, newMoons: newMoons, strong: strong, reasons: reasons };
+  return { outlook: outlook, addOpen: addOpen, demoOpen: demoOpen, actions: actions, email: email, render: render, months: months, demoFill: demoFill, pickNames: pickNames, paste: paste, range: range, holidays: holidays, newMoons: newMoons, strong: strong, reasons: reasons };
 });

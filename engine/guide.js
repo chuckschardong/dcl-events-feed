@@ -2590,14 +2590,14 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   // GA3 (Dec 16): Guest insights for the host, from the weekly summary in the data feed (insights/<guide>.json).
   // Place-by-place detail only once 5+ guest phones are counted. The sales sample shows labelled demo numbers.
   // Dec 21: real numbers come only through the host's sign-in (no longer in the public data feed); the sample shows demo numbers.
-  function gsInsights(box, j, demo){
+  function gsInsights(box, j, demo, nights){
     // GD30: signed in on the sales sample, the host can flip between example data (a busy year, labeled) and the real
     // numbers. Only the sample has example data; a client's guide always shows its own.
     if (GUIDE_CONFIG.sample && !demo && j) {
       var ex = gsInsights.real !== true;
       box.innerHTML = '<div class="gi-sw" role="group" aria-label="Which numbers to show"><button type="button" aria-pressed="' + ex + '">Example data</button><button type="button" aria-pressed="' + !ex + '">My real numbers</button></div><div></div>';
-      box.querySelectorAll('.gi-sw button').forEach(function(b, i){ b.addEventListener('click', function(){ gsInsights.real = i === 1; gsInsights(box, j, false); }); });
-      return gsInsights(box.lastChild, ex ? null : j, ex ? true : 'own');
+      box.querySelectorAll('.gi-sw button').forEach(function(b, i){ b.addEventListener('click', function(){ gsInsights.real = i === 1; gsInsights(box, j, false, nights); }); });
+      return gsInsights(box.lastChild, ex ? null : j, ex ? true : 'own', nights);
     }
     if (demo === 'own') demo = false;
     if (!demo && !j && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">Guest Insights isn\'t part of your plan. Ask us under Support to add it.</p></div>'; return; }
@@ -2610,11 +2610,12 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     Promise.all([
       js(function(){ return window.GuideInsights; }, function(cb){ var x = document.createElement('script'); x.src = GS_ENGINE_BASE + 'insights.js' + (window.GS_V || ''); x.onload = cb; x.onerror = function(){ cb(false); }; document.head.appendChild(x); }),
       js(function(){ return window.EventUtils; }, function(cb){ loadSiteJs('event-utils.js', cb); }), get('events'), get('sky'),
-      demo ? fetch((window.GS_FEED || 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/') + 'insights/demo.json?v=' + Math.floor(Date.now() / 36e5), { cache: 'no-cache' }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }) : j
+      demo ? fetch((window.GS_FEED || 'https://cdn.jsdelivr.net/gh/chuckschardong/dcl-events-feed@main/') + 'insights/demo.json?v=' + Math.floor(Date.now() / 36e5), { cache: 'no-cache' }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }) : j,
+      demo ? null : nights   // GD58: open nights, only through the host's sign-in
     ]).then(function(r){
       if (!box.isConnected) return;
       var d = window.GS_LIVE && GS_LIVE.data || {}, today = gsToday(), ev = r[2] && (r[2].dcl_events || r[2].events);
-      GuideInsights.render(box, r[4] || {}, { full: gsPremier(), today: today, house: d.name || GUIDE_CONFIG.name || 'Our home', picks: GuideInsights.pickNames(d.picks && d.picks.items), out: ev ? GuideInsights.outlook(ev, r[3], today, EventUtils) : null });
+      GuideInsights.render(box, r[4] || {}, { full: gsPremier(), today: today, house: d.name || GUIDE_CONFIG.name || 'Our home', picks: GuideInsights.pickNames(d.picks && d.picks.items), out: ev ? GuideInsights.addOpen(GuideInsights.outlook(ev, r[3], today, EventUtils), demo ? GuideInsights.demoOpen(today) : r[5], today) : null });
     }).catch(fail);
   }
 
