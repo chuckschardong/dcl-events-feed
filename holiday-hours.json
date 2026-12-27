@@ -4025,12 +4025,12 @@
       "town": "Frostburg",
       "date": "2027-01-01",
       "status": "open",
-      "open": "5:00 PM",
-      "close": "9:00 PM",
+      "hoursText": "Opens noon",
+      "note": "Venue update Dec 27: opening at noon (supersedes earlier 5 PM opening); closing not restated",
       "why": "New Year's Day",
       "phone": "301-689-5001",
-      "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0rtRxTv3wGmuM9nFMJkyzcngRXtvDPj88tCbs5qdtJo42YPrNvm46wzULWDxGPoPxl/",
-      "verified": "2026-12-22"
+      "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0uEWXV5vpu3WLbf2rVayM196Kh59fAkeeJULTFMc59YdxGKKWzSahaCCg184cyHrYl/",
+      "verified": "2026-12-27"
     },
     {
       "listingId": "att-oak04",

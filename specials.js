@@ -131,6 +131,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-17"
     },
     {
+      "id": "spc-0092557c4b",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Sunday Special — Turkey Dinner",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-27",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Turkey dinner with two sides — $11.29",
+          "time": "10:30 AM–8:00 PM",
+          "price": null,
+          "notes": "Sunday Special, 10:30 AM–8:00 PM. Turkey dinner served with two sides for $11.29."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid0LDwuY7fqeoKDDosuiw13faJxJP4p7pRPPWd4w63aHwp6x7PaA4oonVx31gCCjgkCl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "id": "spc-e6468565d0",
       "listingId": "din-tw1102",
       "venue": "Blackwater Galley",
@@ -286,13 +313,13 @@ window.HUB_SPECIALS = {
           "title": "Mini Brunch plus full menu — open 11 AM–6 PM; cocktail specials",
           "time": "11 AM–6 PM",
           "price": null,
-          "notes": "Full menu plus Mini Brunch Sunday 12/27/26, open 11 AM–6 PM. Mushroom Omelette $11.50; Biscuits & Gravy $9.50; Buckwheat Cakes & Sausage Gravy $8; Pancakes (price not shown); Chorizo, Ham, Bacon, Potato, Egg & Cheese Wrap w/ Mole Cheese Sauce $14; Creme Brulee French Toast with Caramelized Sugar Topping, Creme Anglaise $11; Bananas Foster French Toast $14; Cocktail Specials (details/prices not stated)."
+          "notes": "Full menu plus Mini Brunch Sunday 12/27/26, open 11 AM–6 PM. Mushroom Omelette $11.50; Biscuits & Gravy $9.50; Buckwheat Cakes & Sausage Gravy $8; Pancakes $10; Chorizo, Ham, Potato, Egg & Cheese Wrap w/ Mole Cheese Sauce $14; Creme Brulee French Toast $11; Bananas Foster French Toast $14; NY Steak and Eggs $34. Loaded Bloody Marys; cocktail special Dirty Banana Iced Coffee."
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid0kcKvodbw8L6knKT65fbofTaqEYnWWfJNRAkS16FGPjW2EdNLRBzpXFXjTjo7VcQYl/",
+      "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid0JAFdyzUrAFvkaHh69ZD96pFeHnEDSZPjfu4vGcpHv4qUPkrWpQLwbeTdKfhNWJ8kl/",
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-27"
@@ -867,6 +894,73 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-24"
     },
     {
+      "id": "spc-7e85118b3c",
+      "listingId": "din-mul04",
+      "venue": "Mt Top Convenience",
+      "title": "Daily Lunch Specials Dec 28–Jan 1 + Reuben Roll of the Week",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Jalapeno Sausage Sub with chips",
+          "time": null,
+          "price": null,
+          "notes": "Daily lunch special. No price on flyer."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-29",
+          "title": "Stuffed Shells with garlic bread",
+          "time": null,
+          "price": null,
+          "notes": "Daily lunch special. No price on flyer."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Hot Pastrami Sandwich with curly fries",
+          "time": null,
+          "price": null,
+          "notes": "Daily lunch special. No price on flyer."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Meatball Sub OR Grilled Cheese and Soup",
+          "time": null,
+          "price": null,
+          "notes": "Daily lunch special. No price on flyer."
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Happy New Year",
+          "time": null,
+          "price": null,
+          "notes": "Flyer shows Happy New Year for Friday; no lunch special named."
+        },
+        {
+          "day": "any",
+          "date": null,
+          "title": "Roll of the Week: The Reuben Roll — corned beef, sauerkraut, Swiss, Thousand Island",
+          "time": null,
+          "price": null,
+          "notes": "Ask about daily homemade soups. Subject to change. Call to order. No price/hours on flyer."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/mttopconvenience/posts/pfbid07uAf5evuUQrhVS196GaX2mExFYEwSUCiEoejPVv1KmVBjCztp1ixvatAEE8yr6Qal",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "id": "spc-9460a07950",
       "listingId": "din-oak08",
       "venue": "Pawn Run Bar + Kitchen",
@@ -1343,6 +1437,57 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-27"
     },
     {
+      "id": "spc-6ba1fc5e3c",
+      "listingId": "din-oak15",
+      "venue": "The Casselman Inn and Restaurant",
+      "title": "Weekly specials Dec 28–Jan 1 (closed Fri Jan 1)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Grilled chicken fajita wrap and fresh cut fries $9.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-29",
+          "title": "Homemade bread bowl and broccoli cheddar soup $9.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "AYCE hot soup and fresh salad bar with grilled cheese sandwiches and homemade rolls $11.99",
+          "time": null,
+          "price": null,
+          "notes": "Soups include tomato, chicken noodle and vegetable."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Wing special: 12 Apple Butter BBQ, garlic parmesan or regular wings with fresh cut fries and coleslaw $18.99",
+          "time": null,
+          "price": null,
+          "notes": "Ring in the new year."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063505242517/posts/pfbid0exhPps39riMgab9bdmytAZwjLAA4NPAuh6rWqszRV5ZtzTof9iyquDURVawGwKA6l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "id": "spc-3cf7738b88",
       "listingId": "din-oak16",
       "venue": "The Green Room Lounge",
@@ -1513,6 +1658,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-52ee6e1eba",
+      "listingId": "din-oak10",
+      "venue": "The Rowdy Rooster Bar & Grille",
+      "title": "Sunday Lunch Special — Salmon Croquettes",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-27",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Salmon Croquettes with lemon pepper cream sauce over veggie rice — $16.99",
+          "time": null,
+          "price": null,
+          "notes": "Sunday Lunch Special. Salmon Croquettes with lemon pepper cream sauce over veggie rice, $16.99. Lunch time window not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/groups/369033986531566/permalink/28707776915563894/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "id": "spc-b949395ebc",
       "listingId": "din-mchtrou",
       "venue": "Trout's House Seafood",
@@ -1643,6 +1815,49 @@ window.HUB_SPECIALS = {
       "sourceLabel": "wispresort.com",
       "lastVerified": "2026-12-14",
       "onlyWhen": "wisp-open"
+    },
+    {
+      "id": "spc-046ca969f9",
+      "listingId": "lod-spc02",
+      "venue": "Wisp Resort",
+      "title": "Slope hours Dec 27–Jan 3 + Last Chair beer special",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-27",
+      "validTo": "2027-01-03",
+      "items": [
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Slopes 9 AM–9 PM; Big Timber brews $6.99 at Last Chair",
+          "time": "9 AM–9 PM",
+          "price": null,
+          "notes": "Opening Day. Wisp Krispy Kölsch and Squirrel Cage IPA $6.99 tonight at Last Chair Bar + Bistro during Jonathan Zinn 4:30–7:30 PM."
+        },
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Slopes 9 AM–9 PM",
+          "time": "9 AM–9 PM",
+          "price": null,
+          "notes": "Slope hours Dec 28–Jan 2: 9 AM–9 PM."
+        },
+        {
+          "day": "sun",
+          "date": "2027-01-03",
+          "title": "Slopes 9 AM–5 PM",
+          "time": "9 AM–5 PM",
+          "price": null,
+          "notes": "Sunday Jan 3 slope hours 9 AM–5 PM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100064728489043/posts/pfbid03W3zrDsNoVAEdX1VhocVYe7Fjnw7ianLz2EqtZC5UHmSwj9JVYJzu98S2Ewzj9JAl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-27"
     }
   ],
   "closedDays": {
@@ -1703,16 +1918,6 @@ window.HUB_SPECIALS = {
       }
     ],
     "din-fri01": [
-      {
-        "date": "2026-12-24",
-        "why": "Christmas Eve"
-      },
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
-    "din-fmd01": [
       {
         "date": "2026-12-24",
         "why": "Christmas Eve"
@@ -1822,6 +2027,12 @@ window.HUB_SPECIALS = {
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
+      }
+    ],
+    "din-oak15": [
+      {
+        "date": "2027-01-01",
+        "why": ""
       }
     ],
     "din-oak16": [
