@@ -299,7 +299,7 @@ window.HUB_DATA={
       },
       "priceLevel": "$",
       "email": "elcanelooakland@hotmail.com",
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid024ZY5u6tL3NjkKrbHtYUAgauKBXA9Muhcosakers2ksVHm8iTSc6ZXhUdGQNNUNqGl&id=100063506295461",
       "dietary": {
         "glutenFree": "available",
         "vegetarianVegan": "menu",
@@ -598,7 +598,7 @@ window.HUB_DATA={
         "wheelchairSeating": true
       },
       "email": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/stories/595104469739047/?source=profile_highlight",
       "specialFeatures": null,
       "indoor": true,
       "costRank": 3
@@ -660,7 +660,7 @@ window.HUB_DATA={
         "wheelchairSeating": true
       },
       "email": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0k2N2BqX8F7dGeyxQSEqba4LyrHzn2LUZZzeBcAWsZHxHxdT12d4tEPTAY4rkgTykl&id=100063508003950",
       "specialFeatures": null,
       "indoor": true,
       "costRank": 3
@@ -788,7 +788,7 @@ window.HUB_DATA={
         "wheelchairRestroom": true
       },
       "email": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.ordercabinlodgegrill.com/",
       "specialFeatures": null,
       "indoor": false,
       "costRank": 2
@@ -911,7 +911,8 @@ window.HUB_DATA={
       },
       "email": "cafe@thecasselman.com",
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "menuUrl": "https://www.facebook.com/casselmancafe/posts/pfbid027LBg1E6og3i1dwbSdhxoiEQsv8aBHDHuDcMomq7gw6FZCEpXTPxW2Qp3XUVhJuiSl"
     },
     {
       "id": "din-oak16",
@@ -1621,7 +1622,7 @@ window.HUB_DATA={
       "facebook": "https://www.facebook.com/BlackBearDCL/",
       "googleBusiness": "https://maps.app.goo.gl/vCwujfRzRpym7sJg9",
       "businessType": "local",
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/BlackBearDCL/posts/pfbid02P3enth7qr1eB1S1S2GAZpoD7CifpvyD1Dj5pnWZKqfEaNAxv12VSKAv1woszFFYBl",
       "cuisines": [
         "American"
       ],
@@ -1987,7 +1988,7 @@ window.HUB_DATA={
         "wheelchairParking": true
       },
       "email": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02zpkfZaqXoETgA5whWAHi3rmLeDGKWW2peKeZHdfXfcMUHax8PeQ7B3ks5aLfjzQ2l&id=100063535514663",
       "specialFeatures": null,
       "indoor": true,
       "costRank": 2
@@ -7095,7 +7096,7 @@ window.HUB_DATA={
       "email": null,
       "hours": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/photo/?fbid=468500588651479&set=a.468500585318146",
       "description": "Closed for season / Opening spring 2027",
       "tags": [],
       "sponsor": {
@@ -7614,7 +7615,7 @@ window.HUB_DATA={
       "facebook": "https://www.facebook.com/TroutsHouseSeafood",
       "email": "info@troutshouseseafood.com",
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/photo.php?fbid=1872483337733292&set=pb.100049149322399.-2207520000&type=3",
       "description": "Eastern shore seafood brought to Deep Creek Lake.",
       "tags": [],
       "lastVerified": null,
@@ -8095,7 +8096,7 @@ window.HUB_DATA={
       "facebook": "https://www.facebook.com/highgroundbrewingwv",
       "email": null,
       "price": 2,
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/photo.php?fbid=1833498445451704&set=pb.100063746975146.-2207520000&type=3",
       "description": null,
       "tags": [],
       "sponsor": {
@@ -8373,7 +8374,7 @@ window.HUB_DATA={
       "facebook": null,
       "email": null,
       "price": null,
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02r3qMh9mmbNKTkahHdTAf3wviUvR77FeAwoB221rvHQXhxQnpYaNLqZvv3U6TG6tel&id=100057149092034",
       "description": null,
       "tags": [],
       "sponsor": {
@@ -8644,7 +8645,7 @@ window.HUB_DATA={
       "email": "pubfriendsville@gmail.com",
       "price": 2,
       "businessType": "local",
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/FriendsvillePublicHouse/posts/pfbid0xwYYE914rmU8pyjnVcer7QJPko3f8rf7Ya9CWQeRQY7GakAqNKAnRa58jDdixqqWl",
       "tags": [],
       "lastVerified": null,
       "indoor": true,
@@ -9268,7 +9269,7 @@ window.HUB_DATA={
       "email": null,
       "price": null,
       "businessType": "local",
-      "menuUrl": null,
+      "menuUrl": "https://www.facebook.com/photo.php?fbid=1619082723567839&set=pb.100063983795708.-2207520000&type=3",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {

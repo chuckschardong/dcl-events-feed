@@ -131,6 +131,57 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-17"
     },
     {
+      "id": "spc-e6468565d0",
+      "listingId": "din-tw1102",
+      "venue": "Blackwater Galley",
+      "title": "Sunday specials Dec 27",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-27",
+      "validTo": "2026-12-27",
+      "items": [
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Gluten Free Spiced Cranberry French Toast Bake — $14",
+          "time": "7 AM–2 PM",
+          "price": null,
+          "notes": "Made with brown cinnamon bread, served with homemade icing and Still Hollow bourbon barrel maple syrup. 7 AM–2 PM."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Gravy Boat — $14",
+          "time": "7 AM–2 PM",
+          "price": null,
+          "notes": "Biscuit, hillbilly sausage, over-medium egg, yellow American cheese and gravy. 7 AM–2 PM."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Wassail — $3",
+          "time": "7 AM–2 PM",
+          "price": null,
+          "notes": "Mulled spices and apple juice. 7 AM–2 PM."
+        },
+        {
+          "day": "sun",
+          "date": "2026-12-27",
+          "title": "Belington Bakery bagels and Bailey's Bread sourdough",
+          "time": null,
+          "price": null,
+          "notes": "A few left, per venue post; price not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/BlackwaterGalley/posts/pfbid02LLwEZs5Fdp8uEb8D6jeQVWAkbjB3jXegXKbuUsPnchSKdGBipKr1A92bvHGxmEkpl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-27"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -297,7 +348,7 @@ window.HUB_SPECIALS = {
           "title": "Sunday Wing Day Specials: 6 Wings $4.50; 12 Wings $9; appetizers $6-$8; pull tabs with Oakland Charitable Fund",
           "time": null,
           "price": null,
-          "notes": "Enrichment to Dec 23 logged entry (wing specials all day + pull tabs with Oakland Charitable Fund, prices/flavors unstated). Wing flavors: Mild, Hot, Old Bay, Plain, Sweet Chili, Garlic Parm, Garlic Butter, Spicy Ranch, Teriyaki, Mango Habanero. Appetizers: Breaded Mushrooms $8, Cheese Curds $7, Battered Jalapeno Bottle Caps $6, Sweet Corn Nuggets $7, Chili Cheese Baked Potato $8. Serving times not stated in venue flyer post Dec 26, 2026, 4:37 PM ET."
+          "notes": "Enrichment to Dec 23 logged entry (wing specials all day + pull tabs with Oakland Charitable Fund, prices/flavors unstated). Wing flavors: Mild, Hot, Old Bay, Plain, Sweet Chili, Garlic Parm, Garlic Butter, Spicy Ranch, Teriyaki, Mango Habanero. Appetizers: Breaded Mushrooms $8, Cheese Curds $7, Battered Jalapeno Bottle Caps $6, Sweet Corn Nuggets $7, Chili Cheese Baked Potato $8. Serving times not stated in venue flyer post Dec 26, 2026, 4:37 PM ET. Game Day Dec 27 venue post 8:26 AM ET adds Steelers vs Panthers and Ravens vs Browns on; game times not stated in flyer."
         }
       ],
       "priceList": null,

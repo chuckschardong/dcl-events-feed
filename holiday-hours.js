@@ -2865,6 +2865,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-26"
     },
     {
+      "listingId": "svc-oak03",
+      "venue": "Polska Polish Pottery of Deep Creek Lake",
+      "town": "Oakland",
+      "date": "2026-12-28",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "5:00 PM",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Xp2Tt6fnztqBHNAJLkMcxK39QpU5p1wkgyQXFBA8zNKeQgNy7oiCddsLY6k6CFcdl&id=61557390930970",
+      "verified": "2026-12-27"
+    },
+    {
       "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
@@ -3066,6 +3077,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-26"
     },
     {
+      "listingId": "svc-oak03",
+      "venue": "Polska Polish Pottery of Deep Creek Lake",
+      "town": "Oakland",
+      "date": "2026-12-29",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "5:00 PM",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Xp2Tt6fnztqBHNAJLkMcxK39QpU5p1wkgyQXFBA8zNKeQgNy7oiCddsLY6k6CFcdl&id=61557390930970",
+      "verified": "2026-12-27"
+    },
+    {
       "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
@@ -3251,6 +3273,17 @@ window.HUB_HOLIDAY = {
       "why": "Holiday week",
       "sourceUrl": "https://facebook.com/100063485563649/posts/pfbid02xBCmuQ3Jfkzvvf8QAGEHgFb2s4nnDqkKvUjsHuFqNJhRFMgKj6WYSs2RGkZAw8val/",
       "verified": "2026-12-26"
+    },
+    {
+      "listingId": "svc-oak03",
+      "venue": "Polska Polish Pottery of Deep Creek Lake",
+      "town": "Oakland",
+      "date": "2026-12-30",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "5:00 PM",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Xp2Tt6fnztqBHNAJLkMcxK39QpU5p1wkgyQXFBA8zNKeQgNy7oiCddsLY6k6CFcdl&id=61557390930970",
+      "verified": "2026-12-27"
     },
     {
       "listingId": "svc-oak26",
@@ -3618,6 +3651,20 @@ window.HUB_HOLIDAY = {
       "why": "New Year's Eve",
       "sourceUrl": "https://facebook.com/100063485563649/posts/pfbid02xBCmuQ3Jfkzvvf8QAGEHgFb2s4nnDqkKvUjsHuFqNJhRFMgKj6WYSs2RGkZAw8val/",
       "verified": "2026-12-26"
+    },
+    {
+      "listingId": "svc-oak03",
+      "venue": "Polska Polish Pottery of Deep Creek Lake",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "5:00 PM",
+      "hoursText": "Open 10:00-17:00",
+      "note": "Venue week-of-Dec-27 hours flyer, post Dec 27, 2026 9:49 AM ET.",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Xp2Tt6fnztqBHNAJLkMcxK39QpU5p1wkgyQXFBA8zNKeQgNy7oiCddsLY6k6CFcdl&id=61557390930970",
+      "verified": "2026-12-27"
     },
     {
       "listingId": "svc-010",
@@ -4062,6 +4109,20 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-26"
     },
     {
+      "listingId": "svc-oak03",
+      "venue": "Polska Polish Pottery of Deep Creek Lake",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "6:00 PM",
+      "hoursText": "Open 10:00-18:00",
+      "note": "Venue week-of-Dec-27 hours flyer, post Dec 27, 2026 9:49 AM ET.",
+      "why": "New Year's Day",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Xp2Tt6fnztqBHNAJLkMcxK39QpU5p1wkgyQXFBA8zNKeQgNy7oiCddsLY6k6CFcdl&id=61557390930970",
+      "verified": "2026-12-27"
+    },
+    {
       "listingId": "svc-010",
       "venue": "Sheetz",
       "town": "Oakland",
@@ -4327,6 +4388,17 @@ window.HUB_HOLIDAY = {
       "why": "Holiday week",
       "sourceUrl": "https://facebook.com/100063485563649/posts/pfbid02xBCmuQ3Jfkzvvf8QAGEHgFb2s4nnDqkKvUjsHuFqNJhRFMgKj6WYSs2RGkZAw8val/",
       "verified": "2026-12-26"
+    },
+    {
+      "listingId": "svc-oak03",
+      "venue": "Polska Polish Pottery of Deep Creek Lake",
+      "town": "Oakland",
+      "date": "2027-01-02",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "7:00 PM",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Xp2Tt6fnztqBHNAJLkMcxK39QpU5p1wkgyQXFBA8zNKeQgNy7oiCddsLY6k6CFcdl&id=61557390930970",
+      "verified": "2026-12-27"
     },
     {
       "listingId": "din-acc02",
