@@ -66,6 +66,22 @@
     return { head: lead + bits.join(' · '), sub: [level, extras.length ? extras.join(' · ') : ''].filter(Boolean).join('   '), open: true };
   }
 
+  // Opening day (Dec 27, 2026): for the first 10 days Wisp is open, the site and the guides announce it. '' when there's no news.
+  function justOpened(s, now) {
+    now = now || new Date();
+    if (!s || s.status !== 'open' || !s.openedOn) return null;
+    const days = Math.floor((new Date(now.toLocaleDateString('en-CA', { timeZone: 'America/New_York' }) + 'T12:00:00') - new Date(s.openedOn + 'T12:00:00')) / 864e5);
+    if (days < 0 || days > 9) return null;
+    return { title: days === 0 ? 'Wisp opened for the season today!' : 'Wisp is open for the season!',
+      sub: `${s.runs.open} of ${s.runs.total} trails and ${s.lifts.open} of ${s.lifts.total} lifts open` + (s.tubing === true ? ', plus tubing' : '') };
+  }
+  // The announcement bar at the top of the website's Home page (it looks for #wispNews, else goes above the first section)
+  function news(s, now) {
+    const n = justOpened(s, now), at = document.getElementById('wispNews'); if (!n || !at) return;
+    addStyles();
+    at.innerHTML = `<a class="slopes-news" href="weather.html#slopesBox"><span aria-hidden="true">⛷</span><span><b>${esc(n.title)}</b> ${esc(n.sub)}.</span><span class="go">Today's report ›</span></a>`; at.hidden = false;
+  }
+
   function updated(s) {
     if (!s.reportedAt) return '';
     const d = new Date(s.reportedAt);
@@ -104,7 +120,10 @@
   function addStyles() {
     if (styled) return; styled = true;
     const st = document.createElement('style');
-    st.textContent = `.slopes-jumps{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem}
+    st.textContent = `.slopes-news{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.35rem .7rem;padding:.7rem 1rem;background:#12395a;color:#fff;text-decoration:none;font-size:.98rem;text-align:center}
+.slopes-news .go{font-weight:700;text-decoration:underline}
+.slopes-news:focus-visible{outline:3px solid #ffd27a;outline-offset:-4px}
+.slopes-jumps{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem}
 .slopes-jumps a{display:inline-flex;align-items:center;min-height:36px;padding:.25rem .75rem;border-radius:999px;border:1px solid #9cc7d0;background:#fff;color:#1f6f7e;font-size:.82rem;font-weight:600;text-decoration:none}
 .slopes-jumps a:hover{background:#e9f5f7}
 .slopes-jumps a:focus-visible{outline:3px solid #2a7f8f;outline-offset:2px}
@@ -147,5 +166,5 @@
 
   function line(s, now) { const p = parts(s, now); return p ? '⛷ ' + p.head : ''; }
 
-  w.DCLSlopes = { load, html, line, parts, CAMS, openLive };
+  w.DCLSlopes = { load, html, line, parts, justOpened, news, CAMS, openLive };
 })(window);
