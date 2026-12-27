@@ -109,7 +109,7 @@
       w.hit = w.draws.filter(function (x) { return over(w.open, x.date, x.last); });
       w.holFree = !!w.holiday && (out.holidays || []).some(function (h) { return h.from <= w.to && h.to >= w.from && len(runs(h.from, h.to)) >= Math.min(2, (D(h.to) - D(h.from)) / 864e5 + 1); });   // one free Monday isn't a holiday weekend
     });
-    (out.holidays || []).forEach(function (h) { if (h.to <= data.through) { var f = len(runs(h.from, h.to)); h.state = !f ? 'full' : f === (D(h.to) - D(h.from)) / 864e5 + 1 ? 'open' : 'part'; } });
+    (out.holidays || []).forEach(function (h) { if (h.to <= data.through) { var f = len(runs(h.from, h.to)); h.free = f; h.nights = (D(h.to) - D(h.from)) / 864e5 + 1; h.state = !f ? 'full' : f === h.nights ? 'open' : 'part'; } });
     var ends = 0; for (var d = today; d <= end; d = add(d, 1)) if (D(d).getUTCDay() === 5 && free(d) && free(add(d, 1))) ends++;
     var big = all.slice().sort(function (a, b) { return (D(b[1]) - D(b[0])) - (D(a[1]) - D(a[0])); })[0];
     out.open = { source: data.source, checked: data.checked, min: data.min, demo: !!data.demo, free: len(all), of: (D(end) - D(today)) / 864e5 + 1, weekends: ends, gap: big || null, runs: all };
@@ -121,6 +121,8 @@
     return { demo: true, source: 'an example calendar', through: add(today, 365), min: 2, booked: [w(0, 0, 2), w(1, 0, 6), w(3, 0, 1), w(4, -1, 2), w(7, 0, 2), w(10, 0, 1)] };
   }
   function nightsText(r) { return r.map(function (x) { return range(x[0], x[1]); }).join(' and '); }
+  // The colored tag on a week or a holiday: Open, some nights open, or Not available.
+  function tag(free, nights) { return '<span class="gi-b ' + (!free ? 'full' : free === nights ? 'open' : 'part') + '">' + (!free ? 'Not available' : free === nights ? 'Open' : free + ' of ' + nights + ' nights open') + '</span>'; }
   function useful(w) { return w.open ? w.free >= 2 && (w.holFree || w.hit.some(function (d) { return d.s > 2; })) : strong(w); }
   function strong(w) { return !!w.holiday || w.draws.some(function (d) { return d.s > 2; }); }
   function reasons(w, openOnly) {
@@ -279,11 +281,11 @@
         + '<div class="gi-tabs" role="group" aria-label="Which weeks to show"><button type="button" data-gi-o="all" aria-pressed="true">All weeks</button><button type="button" data-gi-o="open" aria-pressed="false">With open nights</button><button type="button" data-gi-o="good" aria-pressed="false">Open with something on</button></div>';
       h += '<p class="gs-hp">' + (op ? 'What\'s on while you have open nights. Tap a week for text you can paste into a post, a message or your listing.' : 'Good reasons to visit, week by week. Got open nights? Tap the week for text you can paste into a post, a message or your listing.') + '</p><div class="gi-wks">'
         + out.weeks.map(function (w) {
-          var r = reasons(w), st = useful(w), full = w.open && !w.free, bdg = !w.open ? '' : '<span class="gi-b ' + (full ? 'full' : w.free === w.nights ? 'open' : 'part') + '">' + (full ? 'Not available' : w.free === w.nights ? 'Open' : w.free + ' of ' + w.nights + ' nights open') + '</span>';
+          var r = reasons(w), st = useful(w), full = w.open && !w.free, bdg = !w.open ? '' : tag(w.free, w.nights);
           return '<details class="gi-wk' + (st ? ' top' : '') + '" data-wk="' + w.from + '"' + (w.open ? ' data-free="' + w.free + '" data-good="' + (w.free && (w.holFree || w.hit.length) ? 1 : 0) + '"' : '') + '><summary><span class="gi-d">' + esc(range(w.from, w.to, true)) + '</span><span class="gi-w">' + bdg + (w.holiday ? '<b>' + esc(w.holiday) + '</b>' : '') + '<small>' + (r.length ? esc(r.slice(0, 2).join(' · ')) + (r.length > 2 ? ' · +' + (r.length - 2) + ' more' : '') : 'Nothing big posted yet') + '</small></span></summary>'
             + (full ? '<div class="gi-tx"><p class="gs-hp">Nothing to fill here.' + (r.length ? ' Your guests that week might like: ' + esc(r.join(' · ')) + '.' : '') + '</p></div></details>' : '<div class="gi-tx">' + (w.open ? '<p class="gs-hp"><b>Open nights:</b> ' + esc(nightsText(w.open)) + '</p>' : '') + '<label>Text to paste (change anything you like)<textarea rows="' + Math.min(12, r.length + 8) + '">' + esc(paste(w, ctx.house)) + '</textarea></label><button type="button" class="gs-btn" data-gi-copy>Copy</button></div></details>');
         }).join('') + '</div>'
-        + (out.holidays && out.holidays.length ? '<h3>Holidays in the next 12 months</h3><p class="gs-hp">Open these dates early and check your minimum stay.</p><ul class="ins-l gi-hol">' + out.holidays.map(function (x) { return '<li>' + esc(x.name) + ' <small>' + esc((x.from === x.to ? wd(x.from) + ', ' : '') + range(x.from, x.to) + ', ' + x.to.slice(0, 4)) + (x.state ? ' · ' + { full: 'not available', open: 'open', part: 'partly open' }[x.state] : '') + '</small></li>'; }).join('') + '</ul>' : '')
+        + (out.holidays && out.holidays.length ? '<h3>Holidays in the next 12 months</h3><p class="gs-hp">Open these dates early and check your minimum stay.</p><ul class="ins-l gi-hol">' + out.holidays.map(function (x) { return '<li' + (x.state ? ' class="gi-ht">' + tag(x.free, x.nights) + '<span>' : '><span>') + esc(x.name) + ' <small>' + esc((x.from === x.to ? wd(x.from) + ', ' : '') + range(x.from, x.to) + ', ' + x.to.slice(0, 4)) + '</small></span></li>'; }).join('') + '</ul>' : '')
         + (out.later.length ? '<h3>Further out: open these dates early</h3><ul class="ins-l">' + out.later.map(function (e) { return '<li>' + esc(e.name) + ' <small>' + esc(e.month ? mName(e.month, 1) + ', dates not announced yet' : range(e.date, e.last || e.date) + ', ' + e.date.slice(0, 4) + (e.maybe ? ' (date not confirmed)' : '')) + '</small></li>'; }).join('') + '</ul>' : '')
         + (op ? '<p class="gs-hp"><small>Open nights come from ' + esc(op.source) + (op.checked ? ', checked ' + md(I(new Date(new Date(op.checked).getTime() - 5 * 36e5))) : '') + '. "Not available" can mean booked or held for the owner. Only you see this. Check your calendar before you promise a date.</small></p>' : '')
         + '<p class="gs-hp"><small>From our events calendar, updated daily. Later weeks fill in as events are announced. Organizers can change dates, so check before you promise one.</small></p>';
