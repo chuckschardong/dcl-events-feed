@@ -16016,6 +16016,21 @@ window.HUB_EVENTS = {
           "date": "2027-05-27",
           "notes": null,
           "time": "16:00"
+        },
+        {
+          "date": "2027-05-28",
+          "notes": null,
+          "time": null
+        },
+        {
+          "date": "2027-05-29",
+          "notes": null,
+          "time": null
+        },
+        {
+          "date": "2027-05-30",
+          "notes": null,
+          "time": null
         }
       ],
       "tags": [],
