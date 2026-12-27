@@ -69,5 +69,6 @@ window.HUB_SLOPES = {
     "base": 9,
     "summit": null
   },
-  "note": ""
+  "note": "",
+  "openedOn": "2026-12-27"
 };
