@@ -22542,6 +22542,43 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "act-dwv01"
+    },
+    {
+      "id": "evt-689",
+      "type": "dated",
+      "name": "Wisp Resort Opening Day — Ski Season",
+      "description": "Opening Day at Wisp Resort, Sun Dec 27, 2026, slopes 9 AM–9 PM. Trails: Happy Camper, Possum, Sunset Boulevard. Chairs 2 and 3, Carpets 3 and 4. Jonathan Zinn playing Last Chair 4:30–7:30 PM.",
+      "category": "Sports & Fitness",
+      "location": "Wisp Resort, 296 Marsh Hill Rd",
+      "address": null,
+      "town": "McHenry, MD",
+      "website": "https://www.facebook.com/WispResort",
+      "phone": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "time": "9:00 AM – 9:00 PM",
+          "notes": "Correction/update: Wisp announced Opening Day Sun Dec 27, 2026 (supersedes pulled unverified Dec 15 listing). Trails Happy Camper, Possum, Sunset Boulevard; Chairs 2 and 3, Carpets 3 and 4. Jonathan Zinn at Last Chair 4:30–7:30 PM. Slope hours Dec 28–Jan 2 daily 9 AM–9 PM, Sun Jan 3 9 AM–5 PM."
+        }
+      ],
+      "tags": [
+        "correction",
+        "opening-day"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
     }
   ]
 }
