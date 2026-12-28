@@ -8776,7 +8776,7 @@
       },
       "subcategory": "Shopping & Gifts",
       "type": "Retail",
-      "facebook": "www.facebook.com/schoolhouseearthmd",
+      "facebook": "https://www.facebook.com/schoolhouseearthmd",
       "email": "stephen@schoolhouseearth.com",
       "price": null,
       "menuUrl": null,
@@ -13046,9 +13046,9 @@
         "24 Hours"
       ],
       "type": null,
-      "website": "buddystowing@live.com",
+      "website": null,
       "facebook": "https://www.facebook.com/profile.php?id=100077176177086",
-      "email": null,
+      "email": "buddystowing@live.com",
       "googleBusiness": "https://maps.app.goo.gl/TAuQKzU1Lce4zZZf8",
       "price": null,
       "businessType": "local",
@@ -13107,7 +13107,7 @@
         "24 Hours"
       ],
       "type": null,
-      "website": "westernmarylandtowing.com",
+      "website": "https://westernmarylandtowing.com",
       "facebook": "https://www.facebook.com/profile.php?id=61550360259569",
       "email": null,
       "googleBusiness": "https://maps.app.goo.gl/NVj5qwxjsgnesNmp8",
@@ -13283,7 +13283,7 @@
       "status": "open",
       "town": "Grantsville",
       "address": "168 Miller St, Grantsville, MD",
-      "facebook": "www.facebook.com/thetravelmugmd",
+      "facebook": "https://www.facebook.com/thetravelmugmd",
       "description": "Coffee & tea",
       "sponsor": {
         "tier": "free"
