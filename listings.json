@@ -14421,20 +14421,6 @@
       "lastVerified": "2026-12-28"
     },
     {
-      "id": "svc-oak46",
-      "category": "services",
-      "subcategory": "Gas & Convenience",
-      "name": "Get N Go",
-      "status": "open",
-      "town": "Oakland",
-      "address": "212 Oak St, Oakland, MD 21550",
-      "description": "Gas and convenience stop on Oak Street in Oakland.",
-      "businessType": "local",
-      "sponsor": {
-        "tier": "free"
-      }
-    },
-    {
       "id": "svc-oak47",
       "category": "services",
       "subcategory": "Gas & Convenience",
