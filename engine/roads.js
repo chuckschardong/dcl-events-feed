@@ -107,7 +107,7 @@ window.GSRoads = (function () {
     var d = document.createElement('dialog'); d.className = 'gs-dlg al-dlg'; d.setAttribute('aria-label', 'Alerts for Deep Creek Lake');
     d.innerHTML = l.map(function (a) {
       return '<article class="' + (a.big ? 'big' : '') + '"><h3>' + X.gi('triangle-alert', 22) + esc(a.title) + '</h3><p class="al-w">' + esc([until(a), a.by].filter(Boolean).join(' · ')) + '</p>'
-        + (a.todo ? '<p><b>What to do:</b> ' + esc(a.todo) + '</p>' : '') + (a.text ? '<details' + (a.todo ? '' : ' open') + '><summary>Full message</summary><div class="al-t">' + esc(a.text) + '</div></details>' : '')
+        + (a.todo ? '<p><b>What to do:</b> ' + esc(String(a.todo).replace(/\b5 1 1\b/g, '511')) + '</p>' : '') + (a.text ? '<details' + (a.todo ? '' : ' open') + '><summary>Full message</summary><div class="al-t">' + esc(a.text) + '</div></details>' : '')
         + '<p><a href="' + esc(a.url) + '" target="_blank" rel="noopener">Latest from the source ↗</a></p></article>'; }).join('')
       + '<p class="al-n">In danger? Call 911. This guide may not show every alert, so keep emergency alerts turned on in your phone\'s settings.</p><div class="gs-dlgacts"><button type="button" class="gs-btn" data-x autofocus>Got it</button></div>';
     document.body.appendChild(d); l.forEach(function (a) { if (!a.demo) mark(a.key); });
@@ -153,7 +153,7 @@ window.GSRoads = (function () {
         else { cam = cam === t.getAttribute('data-rcam') ? '' : t.getAttribute('data-rcam'); cams(true); var g = b.querySelector('[data-rcam="' + t.getAttribute('data-rcam') + '"]'); if (g) g.focus(); }
       });
     }
-    var v = verdict(), ev = has('events') && age() < OLD ? D.events : null;
+    var v = verdict(), ev = has('events') && age() < OLD ? D.events.filter(function (x) { return x.closed || !/^weather service event|\bSEP FOR\b/i.test(x.text); }) : null;   // the snow emergency has its own line
     $('rdNow').innerHTML = '<div class="card rd-now ' + v.k + '"><h3>Roads right now' + (DEMO[X.demo] && DEMO[X.demo].road ? ' <span class="rd-ex">Example</span>' : '') + '</h3><p class="rd-v">' + esc(v.t) + '</p>'
       + (ev ? '<p>' + (ev.length ? '<b>Crashes and road work nearby:</b></p><ul class="rd-l">' + ev.slice(0, 5).map(function (x) { return '<li><span>' + esc(x.text.replace(/\s*\[[^\]]*\]\s*$/, '')) + (x.closed ? ' <b>Road closed</b>' : '') + '</span></li>'; }).join('') + '</ul><p>' : 'No crashes or closures reported on state highways nearby. ') : '<p>')
       + 'Back roads and hills are often worse than the highways.</p><small>' + (v.at ? 'Readings from ' + clock(v.at) + ' · ' : '') + '<a href="' + CHART + '" target="_blank" rel="noopener">Maryland DOT ↗</a></small></div>';

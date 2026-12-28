@@ -3,7 +3,8 @@
  * Moved here from js/listing-page.js so Dining/Lodging/Services and the guest guides answer
  * "open now / open tonight / open tomorrow morning / closed for the season" the same way.
  *
- *   const h = DCLHours.parse(listing.hours);            // [[ [from, to], … ] × 7]  (0 = Monday, minutes; to may pass 1440)
+ *   const h = DCLHours.parse(listing.hours, iso);       // iso only matters for "8am–sunset"
+ *                                                        // [[ [from, to], … ] × 7]  (0 = Monday, minutes; to may pass 1440)
  *   const now = DCLHours.now();                          // { d, m, iso }  — at the lake (US Eastern)
  *   DCLHours.status(h, now, listing.seasonalDates)       // { open, closes, left } | { open:false, next, seasonal? } | null
  *                                                        // open also covers the last 5 minutes before opening: { open, soon: true, opens }
@@ -11,6 +12,7 @@
  *   DCLHours.tomorrowMorning(h, now, season)             // opens before 11 AM tomorrow
  *   DCLHours.inSeason(season, iso)                       // true / false / null (no season set or not understood)
  *
+ *   DCLHours.part('10:30 AM')                          // 'Late morning': the general time a trip plan shows (also takes minutes or '10:30')
  *   DCLHours.holiday(iso)                               // 'Christmas Day' … or null: days when usual hours can't be trusted
  *   status() adds hol: '<name>' when the answer rests on usual hours on such a day (never for places open 24 hours)
  *
@@ -23,7 +25,16 @@
   const AB = { mon: 0, tue: 1, wed: 2, thu: 3, fri: 4, sat: 5, sun: 6 };
   const MON = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
 
+  // "8am–sunset" (state parks): sunset at the lake on that date, to 5 minutes. Without a date, today's
+  function sun(rise, iso) {
+    const d = new Date((iso || now().iso) + 'T17:00:00Z'), g = 2 * Math.PI / 365 * ((d - Date.UTC(d.getUTCFullYear(), 0, 1)) / 864e5), rad = Math.PI / 180;
+    const eq = 229.18 * (.000075 + .001868 * Math.cos(g) - .032077 * Math.sin(g) - .014615 * Math.cos(2 * g) - .040849 * Math.sin(2 * g)), dec = .006918 - .399912 * Math.cos(g) + .070257 * Math.sin(g) - .006758 * Math.cos(2 * g) + .000907 * Math.sin(2 * g);
+    const ha = Math.acos(Math.cos(90.833 * rad) / (Math.cos(39.5 * rad) * Math.cos(dec)) - Math.tan(39.5 * rad) * Math.tan(dec)) / rad, off = now(d).m - 1020;   // 17:00 UTC read on a lake clock gives the offset
+    return Math.round((720 + 4 * (79.33 + (rise ? -ha : ha)) - eq + off) / 5) * 5;
+  }
+  let sunIso = null;
   function tmin(t) {
+    if (/^\s*(sunset|dusk)\b/i.test(t)) return sun(false, sunIso); if (/^\s*(sunrise|dawn)\b/i.test(t)) return sun(true, sunIso);
     t = String(t).trim().toLowerCase().replace(/[   ]/g, ' ');
     if (t === 'noon') return 720; if (t === 'midnight') return 1440;
     const m = t.match(/^(\d{1,2})(?::(\d\d))?\s*(am|pm)?/); if (!m) return null;
@@ -38,9 +49,11 @@
     if (!/am|pm|noon/i.test(a) && /(am|pm)/i.test(b)) a += b.match(/(am|pm)/i)[1];
     const x = tmin(a); let y = tmin(b); if (x == null || y == null) return null;
     if (y <= x) y += 1440;
+    if (y % 1440 === 1439) y += 1;                        // "11:59 PM" means midnight
     return [x, y];
   }
-  function parse(h) {
+  function parse(h, iso) { sunIso = iso || null; try { return parseWeek(h); } finally { sunIso = null; } }
+  function parseWeek(h) {
     if (!h) return null;
     const out = [[], [], [], [], [], [], []];
     // "Always open" / "Open 24 hours" and "Daily 8am–9pm" / "Every day …" (E7, 2026-12-16)
@@ -196,12 +209,24 @@
     const c = ((root.HUB_SPECIALS && root.HUB_SPECIALS.closedDays) || {})[id], y = c && c.find(x => x.date === iso);
     return y ? { status: 'closed', date: iso, why: y.why || '' } : null;
   }
+  // Hours typed in words, made readable: "Open 15:00 (closing time not stated)" → "from 3 PM, closing time not posted"
+  function words(t) {
+    const c = x => { const m = /^(\d\d?):(\d\d)$/.exec(x); return fmt(+m[1] * 60 + +m[2]); };
+    t = String(t).trim().replace(/\s*\((closing time )?not stated[^)]*\)/i, '; closing not stated').replace(/\s*\(clos[^)]*not stated[^)]*\)/i, '; closing not stated').replace(/;?\s*close shown as [^;]*/i, '; closing not stated')
+      .replace(/;\s*serving hours not stated/i, '').replace(/[;,]\s*clos\w*( time)? not (re)?stated/i, ', closing time not posted').replace(/[;,]\s*hours not stated/i, ', hours not posted')
+      .replace(/^open (\d\d?:\d\d)\s*[-–]\s*(\d\d?:\d\d)(?!\s*[ap]m)/i, (m, a, b) => c(a) + ' – ' + c(b)).replace(/^open (\d\d?:\d\d)(?!\s*[ap]m)\b/i, (m, a) => 'from ' + c(a)).replace(/^open (at|from) /i, 'from ')
+      .replace(/\b12 ?noon\b/i, 'noon').replace(/:00(?= ?[AP]M)/g, '').replace(/(\d ?[AP]M|noon|midnight)\s*-\s*(?=\d)/g, '$1 – ');
+    return t;
+  }
   function label(r) {                                   // "7 AM – 2 PM", "until 4 PM", "closed", "pickup only, until noon"
     if (r.status === 'closed') return 'closed';
     const a = mins(r.open), b = mins(r.close);
-    const t = r.hoursText || (a === 0 && (b === 0 || b === 1439) ? 'open 24 hours' : a != null && b != null ? fmt(a) + ' – ' + fmt(b) : b != null ? 'until ' + fmt(b) : a != null ? 'from ' + fmt(a) : 'open, hours not posted');
+    const t = (r.hoursText ? words(r.hoursText) : '') || (a === 0 && (b === 0 || b === 1439) ? 'open 24 hours' : a != null && b != null ? fmt(a) + ' – ' + fmt(b) : b != null ? 'until ' + fmt(b) : a != null ? 'from ' + fmt(a) : 'open, hours not posted');
     return (r.status === 'pickup' ? 'pickup only, ' : '') + t;
   }
+  // Notes come from the person who read the post. Only the parts a guest can use are shown, never how we know
+  const INNER = /\b(posts?|posted|graphic|flyer|corrections?|supersed\w*|listing_?id|listings|rows?|verified|hours_?text|statement|invented|guess|confirmed|restated|company|store page|not stated|does not specify|not listed|location|otherwise|listed hours)\b/i;
+  const noteOf = r => String((r && r.note) || '').split(/;\s+|\.\s+(?=[A-Z])/).map(x => x.trim().replace(/\.$/, '')).filter(x => x && !INNER.test(x) && !/^(extended )?(regular|holiday) hours\b/i.test(x)).map(x => x.charAt(0).toUpperCase() + x.slice(1)).join('. ');
   const dayName = r => r.why || holiday(r.date) || '';
   function week(id, h, n) {                             // the usual week with the posted days put in
     n = n || now(); if (!id) return h;
@@ -231,7 +256,7 @@
   const statusTextOf = (id, h, n, season) => textFor(statusOf(id, h, n, season));
   function upcoming(id, n, days) {                      // posted days from today on: [{ date, name, text, note }]
     n = n || now(); const out = [];
-    for (let i = 0; i <= (days == null ? 7 : days); i++) { const iso = addDays(n.iso, i), r = special(id, iso); if (r) out.push({ date: iso, name: dayName(r) || new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }), text: label(r), note: r.note || '' }); }
+    for (let i = 0; i <= (days == null ? 7 : days); i++) { const iso = addDays(n.iso, i), r = special(id, iso); if (r) out.push({ date: iso, name: dayName(r) || new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }), text: label(r), note: noteOf(r) }); }
     return out;
   }
   // Holidays in the next days that places have posted hours for: [{ iso, name }]
@@ -248,7 +273,7 @@
     const hs = holidaysAhead(n, 7); if (!hs.length) return null;
     const names = hs.map(x => x.name), long = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
     const place = r => r.venue.replace(/ — /g, ', ') + (r.town ? ' (' + r.town + ')' : '');
-    const line = r => '- ' + place(r) + (r.listingId ? ' @' + r.listingId : '') + ' — ' + label(r) + (r.note ? '. ' + r.note : '') + (r.phone ? ' · ' + r.phone : '');
+    const line = r => '- ' + place(r) + (r.listingId ? ' @' + r.listingId : '') + ' — ' + label(r) + (noteOf(r) ? '. ' + noteOf(r) : '') + (r.phone ? ' · ' + r.phone : '');
     const answer = hs.map(x => {
       const rows = hrows().filter(r => r.date === x.iso), by = (s, c) => rows.filter(r => r.status === s && isChain(r.venue) === !!c), t = x.name + ', ' + long(x.iso);
       return [by('open').length ? '## ' + t + ': open\n' + by('open').map(line).join('\n') : '', by('open', 1).length ? '## Also open: chains\n' + by('open', 1).map(line).join('\n') : '', by('pickup').concat(by('pickup', 1)).length ? '## ' + t + ': pickup only\n' + by('pickup').concat(by('pickup', 1)).map(line).join('\n') : '',
@@ -258,5 +283,11 @@
     return { id: 'holiday-hours', cat: 'Dining', q: 'What\u2019s open on ' + (names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0]) + '?', tags: ['seasonal'], reviewed: verified.slice(0, 7), featured: .5, answer };
   }
 
-  root.DCLHours = { special, statusOf, statusTextOf, week, upcoming, holidaysAhead, holidayFaq, isChain, dayLabel: label, holiday, parse, now, fmt, status, tonight, tomorrowMorning, inSeason, reopens, todayText, statusText, DAYN };
+  // General times of day for trip plans (Dec 28): guests see "Late morning", never "10:30 AM". [name, from, up to] in minutes
+  const PARTS = [['Early morning', 300, 540], ['Mid-morning', 540, 630], ['Late morning', 630, 690], ['Midday', 690, 780], ['Early afternoon', 780, 870], ['Mid-afternoon', 870, 960], ['Late afternoon', 960, 1020], ['Early evening', 1020, 1110], ['Evening', 1110, 1230], ['Late evening', 1230, 1740]];
+  function part(t) { const m = typeof t === 'number' ? t : t ? tmin(t) : null; if (m == null) return ''; const x = m < 300 ? m + 1440 : m; return (PARTS.find(p => x >= p[1] && x < p[2]) || ['Late evening'])[0]; }
+  // 'about 1½ hours' between two times, to the nearest half hour
+  function about(a, b) { const x = tmin(a || ''), y = tmin(b || ''); if (x == null || y == null) return ''; const h = Math.max(1, Math.round((y - x + (y < x ? 1440 : 0)) / 30)) / 2; return h === .5 ? 'about 30 minutes' : h === 1 ? 'about an hour' : 'about ' + Math.floor(h) + (h % 1 ? '½' : '') + ' hours'; }
+
+  root.DCLHours = { PARTS, part, about, special, statusOf, statusTextOf, week, upcoming, holidaysAhead, holidayFaq, isChain, dayLabel: label, holiday, parse, now, fmt, status, tonight, tomorrowMorning, inSeason, reopens, todayText, statusText, DAYN };
 })(typeof window !== 'undefined' ? window : globalThis);

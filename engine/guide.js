@@ -1925,7 +1925,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (window.EventUtils) go();
     else loadSiteJs('event-utils.js', function(ok){ if (ok && window.EventUtils) go(); else box.innerHTML = EV_FALLBACK; });
   }
-  function shortTime(t){ return String(t).replace(/\b([01]\d|2[0-3]):(\d\d)\b(?!\s*[AP]M)/gi, function(m, h, n){ return (h % 12 || 12) + ':' + n + (h < 12 ? ' AM' : ' PM'); }).replace(/:00 (AM|PM)/g, ' $1'); }
+  function shortTime(t){ if (/^12:00 AM\s*[–-]\s*11:\d\d PM$/i.test(t)) return 'All day'; return String(t).replace(/\b([01]\d|2[0-3]):(\d\d)\b(?!\s*[AP]M)/gi, function(m, h, n){ return (h % 12 || 12) + ':' + n + (h < 12 ? ' AM' : ' PM'); }).replace(/:00 (AM|PM)/g, ' $1'); }
   // venue name only: drop the street address ("Last Chair Bar, Wisp Resort, 296 Marsh Hill Rd" -> "Last Chair Bar, Wisp Resort")
   function venue(e){
     var parts = String(e.location || e.town || '').split(/,\s*/), keep = [];
@@ -2019,7 +2019,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var meta = [venue(e), m ? 'about ' + m + ' min away' : '',
       it.o.kind === 'weekly' && e.schedule && e.schedule.dayOfWeek ? 'every ' + e.schedule.dayOfWeek : '',
       it.o.kind === 'dated' && it.more ? '+' + it.more + ' more date' + (it.more > 1 ? 's' : '') : ''].filter(Boolean).join(' · ');
-    var when = it.o.time ? shortTime(it.o.time) : (it.o.kind === 'season' ? 'All season' : 'All day');
+    var when = it.o.time ? shortTime(it.o.time) : (it.o.kind === 'season' ? 'All season' : 'Time TBA');
     return '<div class="tw-ev' + (sel ? ' sel' : '') + '" role="button" tabindex="0" aria-expanded="' + sel + '" data-ev="' + _hesc(e.id) + '" data-iso="' + it.iso + '" data-time="' + _hesc(it.o.time || '') + '">'
       + '<div class="t">' + (it.o.now ? '<span class="now">● NOW</span><br>' : '') + _hesc(when) + '</div>'
       + '<div class="b"><b>' + _hesc(e.name) + '</b>' + (evIsLocal(e) ? ' <span class="tw-local-tag">Local</span>' : '') + (meta ? '<div class="w">' + _hesc(meta) + '</div>' : '') + '</div>'
@@ -2475,7 +2475,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   var OFF = { key: 'gs-offline:' + location.pathname, n: 0 };
   function offSaved(){ try { return +localStorage.getItem(OFF.key) || 0; } catch (x) { return 0; } }
   function offWhen(t){ return new Date(t).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }); }
-  function offLine(){ return offSaved() && 'caches' in window ? '<p class="gs-offok">' + gi('check', 15) + '<span><b>Works without a signal.</b> This guide is saved on this phone.</span></p>' : ''; }
+  function offLine(){ return offSaved() && 'caches' in window ? '<p class="gs-offok">' + gi('check', 15) + '<span><b>Works without a signal.</b> This guide is saved on this ' + (window.matchMedia && matchMedia('(pointer:coarse)').matches ? 'phone' : 'device') + '.</span></p>' : ''; }
   function offBar(){
     var off = navigator.onLine === false, b = $('gsOffBar'); document.body.classList.toggle('gs-off', off);
     if (!off) { if (b) b.remove(); return; }
@@ -2997,7 +2997,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var up = gsUpcoming(2).slice(0, 4);
     if (gsAvail('thisweek') && up.length) {
       left += '<div class="gs-hd"><h2>' + (up[0].when === 'Today' ? 'Happening today' : 'Coming up') + '</h2><a href="#thisweek" data-gs-link>This week ›</a></div><div class="gs-card gs-list">'
-        + up.map(function(o){ var m = evDrive(o.e); return '<button type="button" class="gs-ev" data-gs-ev="' + gsEsc(o.e.id) + '" data-iso="' + o.iso + '" data-time="' + gsEsc(o.time || '') + '"><span class="tm">' + (o.now ? '<i>● NOW</i>' : (o.when !== 'Today' ? '<i class="d">' + o.when + '</i>' : '')) + gsEsc(o.time ? shortTime(o.time) : 'All day') + '</span><span class="gs-rt"><b>' + gsEsc(o.e.name) + '</b><small>' + gsEsc([venue(o.e), m ? m + ' min' : ''].filter(Boolean).join(' · ')) + '</small></span></button>'; }).join('') + '</div>';
+        + up.map(function(o){ var m = evDrive(o.e); return '<button type="button" class="gs-ev" data-gs-ev="' + gsEsc(o.e.id) + '" data-iso="' + o.iso + '" data-time="' + gsEsc(o.time || '') + '"><span class="tm">' + (o.now ? '<i>● NOW</i>' : (o.when !== 'Today' ? '<i class="d">' + o.when + '</i>' : '')) + gsEsc(o.time ? shortTime(o.time) : 'Time TBA') + '</span><span class="gs-rt"><b>' + gsEsc(o.e.name) + '</b><small>' + gsEsc([venue(o.e), m ? m + ' min' : ''].filter(Boolean).join(' · ')) + '</small></span></button>'; }).join('') + '</div>';
     }
     if (gsAvail('thisweek') && WX) {
       left += '<div class="gs-hd"><h2>Weather' + (GS_DEMO.wx ? ' <small style="font:600 12px Inter,system-ui,sans-serif;color:var(--muted)">Example for today and tomorrow</small>' : '') + '</h2><a href="#thisweek/weather" data-gs-link>Forecast ›</a></div><div class="gs-card gs-wx">'
@@ -3098,7 +3098,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       idx.push({ topic:topic, route:'#' + (topic === 'home' ? 'home' : topic), title:title, text:gsClean((s.querySelector('.lead') || {}).textContent || ''), top:true });
       s.querySelectorAll('details, .card, .rule, .pick, .checklist label, .contact-row').forEach(function(b){
         if (b.closest('.tw-evbox, #tpOut, .tc-form') || (b.classList.contains('card') && b.querySelector('details, .card'))) return;
-        var h = b.querySelector('summary, h3, b'), t = h ? gsClean(h.textContent) : '', body = gsClean(b.textContent).replace(t, '').trim();
+        var h = b.querySelector('summary, h3, b'), t = h ? gsClean(h.textContent) : '', body = gsClean(b.innerHTML.replace(/<(br|\/(b|h3|li|p|div|summary|span))\b[^>]*>/gi, ' $&').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&(#39|rsquo);/g, '’').replace(/&nbsp;/g, ' ')).replace(t, '').trim();
         if (!t && !body) return;
         idx.push({ topic:topic, route:'#' + topic + (t && topic !== 'home' ? '/' + gsSlug(t) : ''), title:t || title, text:body.slice(0, 400), sec:title });
       });
@@ -3266,7 +3266,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     c.querySelectorAll('.tc-head,#tcOpen,#tcForm').forEach(function(x){ x.hidden = true; x.style.display = 'none'; });
     if (!d) { d = document.createElement('div'); d.className = 'trip-cta'; c.appendChild(d); }
     d.innerHTML = '<span class="gs-bub gold">' + gi('sparkles', 22) + '</span><div><span class="trip-tag">Trip Concierge</span><b>' + (m ? m.status === 'ready' ? 'Your trip plan is ready' : 'Your request is in' : 'Want a plan made just for you?') + '</b><small>'
-      + (m ? m.status === 'ready' ? gsEsc(m.plan && m.plan.title || 'Day by day, made for your group') : 'A local checks every plan before you see it, usually within a day.' : 'Free for guests of this home. Tell us about your group and get a day-by-day plan, checked by a local, right here in your guide.') + '</small><button type="button" class="tc-open" data-trip-open>' + (m ? m.status === 'ready' ? 'Open my plan' : 'See my request' : 'Plan my trip') + '</button></div>';
+      + (m ? m.status === 'ready' ? gsEsc(m.plan && m.plan.title || 'Day by day, made for your group') : 'The real person behind “the Local” checks every plan before you see it, usually within a day.' : 'Free for guests of this home. Tell us about your group and get a day-by-day plan, checked by the real person behind “the Local,” right here in your guide.') + '</small><button type="button" class="tc-open" data-trip-open>' + (m ? m.status === 'ready' ? 'Open my plan' : 'See my request' : 'Plan my trip') + '</button></div>';
   }
   function tripHub(){ var m = TRIP.on && $('tcCard') && !$('tcCard').hidden && tripMine(); return !m ? (TRIP.on && TRIP.free && $('tcCard') && !$('tcCard').hidden ? gsNow('sparkles', 'Trip Concierge', 'Tell us about your group and get a day-by-day plan, free with your stay', '#trip') : '') : m.status === 'ready' ? gsNow('sparkles', 'Trip Concierge: your plan is ready', m.plan && m.plan.title || 'Day by day, made for your group', '#trip/' + m.code) : gsNow('sparkles', 'Trip Concierge: your request is in', 'Your plan will show here, usually within a day', '#trip/' + m.code); }
   function tripOpen(code){

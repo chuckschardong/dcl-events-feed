@@ -159,7 +159,7 @@
       return (secret && fresh ? B.openData(live.locked.box, pin) : Promise.resolve(null)).then(function (priv) {
         var m = B.mergeHost(d, live, priv), ids = {}; window.GS_LIVE.data = m.data; window.GS_LIVE.priv = priv;
         if (!m.changed.length) return;
-        m.changed.forEach(function (f) { var a = f.split('.')[0]; if (a === 'quick') ids.arrival = 1; else ids[a] = 1; });
+        m.changed.forEach(function (f) { var a = f.split('.')[0]; if (a === 'quick') { ids.arrival = 1; if (f === 'quick.quiet') ids.rules = 1; } else ids[a] = 1; });
         if (!secret) delete ids.arrival;   // all of it is private: its PIN box stays
         var out = B.partial(m.data, Object.keys(ids), !!secret);
         Object.keys(out.sections).forEach(function (id) {

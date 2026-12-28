@@ -1207,8 +1207,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -1317,8 +1317,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -1354,8 +1354,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5644479,
+      "lng": -79.3813426,
       "schedule": null,
       "dates": [
         {
@@ -1377,7 +1377,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch03"
     },
     {
       "id": "evt-049",
@@ -1822,8 +1823,8 @@ window.HUB_EVENTS = {
       "town": "Friendsville",
       "website": "https://deepcreektimes.com/event/friendsville-girl-scout-troop-10249-toy-drive-4/2026-11-12/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6632805,
+      "lng": -79.4044691,
       "schedule": null,
       "dates": [
         {
@@ -1847,7 +1848,8 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "id": "evt-062",
       "sourceUrl": "https://deepcreektimes.com/event/friendsville-girl-scout-troop-10249-toy-drive-4/2026-11-12/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-fri07"
     },
     {
       "type": "dated",
@@ -2305,8 +2307,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -2416,8 +2418,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://deepcreektimes.com/event/minor-fall-at-honi-honi-bar/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -2961,8 +2963,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1847971743175740/",
       "phone": null,
-      "lat": 39.5243957,
-      "lng": -79.3006309,
+      "lat": 39.57320161959696,
+      "lng": -79.33566400325871,
       "schedule": null,
       "dates": [
         {
@@ -3038,8 +3040,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/2001560113872200/",
       "phone": null,
-      "lat": 39.5243957,
-      "lng": -79.3006309,
+      "lat": 39.57320161959696,
+      "lng": -79.33566400325871,
       "schedule": null,
       "dates": [
         {
@@ -3395,8 +3397,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1961957641441815/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.8115789,
+      "lng": -79.358787,
       "schedule": null,
       "dates": [
         {
@@ -3417,7 +3419,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-con01"
     },
     {
       "id": "evt-113",
@@ -4050,8 +4053,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6632805,
+      "lng": -79.4044691,
       "schedule": null,
       "dates": [
         {
@@ -4072,7 +4075,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "svc-fri07"
     },
     {
       "type": "dated",
@@ -6017,8 +6021,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": "https://www.facebook.com/events/1666369291654083/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.8115789,
+      "lng": -79.358787,
       "schedule": null,
       "dates": [
         {
@@ -6038,7 +6042,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-con01"
     },
     {
       "id": "evt-188",
@@ -6157,8 +6162,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1580784590526303/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -6193,8 +6198,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2436257430478346/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -6230,8 +6235,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1203295785696534/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -8004,8 +8009,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1681257726787670/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -8114,8 +8119,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2373940013391769/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -8186,8 +8191,8 @@ window.HUB_EVENTS = {
       "town": "McHenry",
       "website": "https://www.facebook.com/events/1916959302795230/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.560856099999995,
+      "lng": -79.3399711,
       "schedule": null,
       "dates": [
         {
@@ -8450,8 +8455,8 @@ window.HUB_EVENTS = {
       "town": null,
       "website": "https://business.visitdeepcreek.com/events/details/coffee-with-connor-12-04-2026-47591",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6979137,
+      "lng": -79.15743270000002,
       "schedule": null,
       "dates": [
         {
@@ -8472,7 +8477,8 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "id": "evt-261",
       "sourceUrl": "https://business.visitdeepcreek.com/events/details/coffee-with-connor-12-04-2026-47591",
-      "sourceLabel": "Visit Deep Creek"
+      "sourceLabel": "Visit Deep Creek",
+      "venueId": "din-grn08"
     },
     {
       "id": "evt-262",
@@ -8700,8 +8706,8 @@ window.HUB_EVENTS = {
       "town": "Confluence",
       "website": "https://www.facebook.com/events/1228694499488093/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.8115789,
+      "lng": -79.358787,
       "schedule": null,
       "dates": [
         {
@@ -8723,7 +8729,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-con01"
     },
     {
       "id": "evt-269",
@@ -10443,8 +10450,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2179360579618551/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -10551,8 +10558,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1495766682659193/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -10587,8 +10594,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1130271323142157/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -10623,8 +10630,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1471347005115183/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -10659,8 +10666,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1186883723768601/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -10695,8 +10702,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/2450243689115157/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -10955,8 +10962,8 @@ window.HUB_EVENTS = {
       "town": "Friendsville",
       "website": "https://www.facebook.com/events/29616320907992652/",
       "phone": null,
-      "lat": 39.550688699999995,
-      "lng": -79.350736,
+      "lat": 39.59513831759265,
+      "lng": -79.38325971675344,
       "schedule": null,
       "dates": [
         {
@@ -11443,8 +11450,8 @@ window.HUB_EVENTS = {
       "town": "Confluence",
       "website": "https://www.facebook.com/events/2684068365358059/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.8115789,
+      "lng": -79.358787,
       "schedule": null,
       "dates": [
         {
@@ -11465,7 +11472,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-con01"
     },
     {
       "id": "evt-354",
@@ -12400,8 +12408,8 @@ window.HUB_EVENTS = {
       "town": "Confluence",
       "website": "https://www.facebook.com/events/1478655791123897/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.8115789,
+      "lng": -79.358787,
       "schedule": null,
       "dates": [
         {
@@ -12423,7 +12431,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-con01"
     },
     {
       "id": "evt-382",
@@ -13864,7 +13873,7 @@ window.HUB_EVENTS = {
         {
           "date": "2026-12-31",
           "notes": "One night at Alpine Lake Resort, dinner and party at La Tavola. No start time stated — check with the resort when booking.",
-          "time": "12:00 AM – 11:30 PM"
+          "time": null
         }
       ],
       "tags": [
@@ -14372,7 +14381,7 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2027-01-01",
-          "time": "12:00 AM – 11:30 PM",
+          "time": "All day",
           "notes": "Runs Jan 1-10, 2027; online auction - bid from home"
         }
       ],
@@ -14849,8 +14858,8 @@ window.HUB_EVENTS = {
       "town": "McHenry",
       "website": "https://deepcreektimes.com/event/holiday-at-the-meadow-market-at-mosser-meadow-nurseries/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5609681,
+      "lng": -79.3238576,
       "schedule": null,
       "dates": [
         {
@@ -14873,7 +14882,8 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "id": "evt-452",
       "sourceUrl": "https://deepcreektimes.com/event/holiday-at-the-meadow-market-at-mosser-meadow-nurseries/",
-      "sourceLabel": "Deep Creek Times"
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "svc-mch19"
     },
     {
       "type": "dated",
@@ -14885,8 +14895,8 @@ window.HUB_EVENTS = {
       "town": "Friendsville",
       "website": "https://deepcreektimes.com/event/holiday-glass-resin-suncatcher-class-at-deep-creek-pottery/",
       "phone": null,
-      "lat": 39.550688699999995,
-      "lng": -79.350736,
+      "lat": 39.59513831759265,
+      "lng": -79.38325971675344,
       "schedule": null,
       "dates": [
         {
@@ -16375,8 +16385,8 @@ window.HUB_EVENTS = {
       "town": "McHenry",
       "website": "https://www.facebook.com/events/2095882521229672/",
       "phone": null,
-      "lat": 39.422661,
-      "lng": -79.396494,
+      "lat": 39.50817,
+      "lng": -79.32322,
       "schedule": null,
       "dates": [
         {
@@ -16928,8 +16938,8 @@ window.HUB_EVENTS = {
       "town": "Oakland",
       "website": "https://www.facebook.com/events/1217332520628486/",
       "phone": null,
-      "lat": 39.5067,
-      "lng": -79.3532,
+      "lat": 39.504602,
+      "lng": -79.324923,
       "schedule": null,
       "dates": [
         {
@@ -18331,8 +18341,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.6623161,
+      "lng": -79.4050188,
       "schedule": null,
       "dates": [
         {
@@ -18353,7 +18363,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "svc-fri03"
     },
     {
       "id": "evt-559",
@@ -18366,8 +18377,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.696399899999996,
+      "lng": -79.1411111,
       "schedule": null,
       "dates": [
         {
@@ -18387,7 +18398,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-grn04"
     },
     {
       "id": "evt-562",
@@ -19413,8 +19425,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5626667,
+      "lng": -79.35698390000002,
       "schedule": null,
       "dates": [
         {
@@ -19435,7 +19447,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "svc-012"
     },
     {
       "id": "evt-595",
@@ -19484,8 +19497,8 @@ window.HUB_EVENTS = {
       "town": "Terra Alta, WV",
       "website": "https://www.facebook.com/events/1191122296805339/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.443647399999996,
+      "lng": -79.54362359999999,
       "schedule": null,
       "dates": [
         {
@@ -19508,7 +19521,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-twv01"
     },
     {
       "id": "evt-597",
@@ -19521,8 +19535,8 @@ window.HUB_EVENTS = {
       "town": "Terra Alta, WV",
       "website": "https://www.facebook.com/events/1176841331990214/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.443647399999996,
+      "lng": -79.54362359999999,
       "schedule": null,
       "dates": [
         {
@@ -19545,7 +19559,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-twv01"
     },
     {
       "id": "evt-598",
@@ -21622,8 +21637,8 @@ window.HUB_EVENTS = {
       "town": "Deep Creek Lake",
       "website": null,
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5606,
+      "lng": -79.35857,
       "schedule": null,
       "dates": [
         {
@@ -21643,7 +21658,8 @@ window.HUB_EVENTS = {
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null
+      "lastVerified": null,
+      "venueId": "din-mch05"
     },
     {
       "id": "evt-667",
@@ -21945,8 +21961,8 @@ window.HUB_EVENTS = {
       "town": "Terra Alta",
       "website": "https://www.facebook.com/events/2045561919691383/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.443647399999996,
+      "lng": -79.54362359999999,
       "schedule": null,
       "dates": [
         {
@@ -21970,7 +21986,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-twv01"
     },
     {
       "id": "evt-675",

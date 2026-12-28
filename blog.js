@@ -49,7 +49,7 @@ window.HUB_BLOG = {
     },
     {
       "slug": "welcome-to-dcl-tourism",
-      "title": "Welcome to Deep Creek Lake Tourism(tm) — Your Complete Local Guide",
+      "title": "Welcome to Deep Creek Lake Tourism™ — Your Complete Local Guide",
       "date": "2026-04-10",
       "category": "Site News",
       "excerpt": "We've launched a brand-new independent visitor guide for Deep Creek Lake, Maryland — covering every restaurant, hotel, activity, and service in Garrett County, completely free of charge.",

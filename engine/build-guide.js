@@ -135,7 +135,7 @@
   // "Title — details" (also " - " or ": ") per line
   function lines(text) {
     if (Array.isArray(text)) return text;
-    return clean(text).split('\n').map(function (l) { return l.trim().replace(/^[-•*]\s+/, ''); }).filter(Boolean).map(function (l) {
+    return clean(text).split('\n').map(function (l) { return l.trim().replace(/^[-•*]\s+/, '').replace(/\s+[—–-]$/, ''); }).filter(Boolean).map(function (l) {   // a dash with nothing after it is dropped
       var m = l.match(/^(.+?)\s+—\s+(.+)$/) || l.match(/^(.+?)\s+(?:–|-)\s+(.+)$/) || l.match(/^([^:]{2,60}):\s+(.+)$/);   // an em dash wins ("11 PM – 8 AM — …")
       return m ? { title: m[1].trim(), text: m[2].trim() } : { title: l, text: '' };
     });
@@ -198,7 +198,9 @@
         + '<div class="callout gold"><b>Access codes aren\'t in this guide.</b> Lock-box, door and gate codes are always sent separately through your booking platform or a direct text. Check your booking messages if you can\'t find them.</div>');
     },
     rules: function (d) {
-      var r = d.rules || {}, items = lines(r.items), note = lines(r.important)[0];
+      var r = d.rules || {}, qh = clean((d.quick || {}).quiet), items = lines(r.items), note = lines(r.important)[0];
+      // the times set at the top answer a quiet-hours rule still waiting for them, so the two never disagree
+      if (qh && !/added at setup/i.test(qh)) items = items.map(function (i) { return /quiet hours/i.test(i.title) && /added at setup/i.test(i.text) ? { title: i.title, text: qh } : i; });
       return section('rules', 'House rules', 'House rules', r.lead || 'A few simple things that keep the house great for everyone.',
         (items.length ? ruleCards(items) : '<p>Please treat our home like your own.</p>')
         + (note ? '\n    <div class="callout"><b>' + tx(note.title) + '</b>' + (note.text ? ' ' + tx(note.text) : '') + '</div>' : ''));

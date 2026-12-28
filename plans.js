@@ -413,7 +413,7 @@ window.HUB_PLANS = {
         },
         {
           "day": 2,
-          "title": "",
+          "title": "A Slow Day Indoors",
           "stops": [
             {
               "listingId": "din-mch26",
