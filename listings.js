@@ -14244,6 +14244,320 @@ window.HUB_DATA={
       "menuUrl": null,
       "specialFeatures": null,
       "tags": []
+    },
+    {
+      "id": "svc-oak40",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "Dollar General",
+      "status": "open",
+      "town": "Oakland",
+      "address": "437 N 3rd St, Oakland, MD 21550",
+      "phone": "240-594-0826",
+      "website": "https://www.dollargeneral.com/store-directory/md/oakland/892",
+      "description": "Bargain retail chain selling a range of household goods, groceries, beauty products & more.",
+      "hours": "Monday: 8:00 AM – 9:00 PM | Tuesday: 8:00 AM – 9:00 PM | Wednesday: 8:00 AM – 9:00 PM | Thursday: 8:00 AM – 9:00 PM | Friday: 8:00 AM – 9:00 PM | Saturday: 8:00 AM – 9:00 PM | Sunday: 8:00 AM – 9:00 PM",
+      "lat": 39.4175548,
+      "lng": -79.4005718,
+      "googleBusiness": "https://maps.google.com/?cid=12111075419961478370",
+      "ratings": {
+        "google": 4.2,
+        "googleCount": 190
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak41",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "Dollar General",
+      "status": "open",
+      "town": "Oakland",
+      "address": "4500 Maryland Hwy, Oakland, MD 21550",
+      "phone": "301-750-6410",
+      "website": "https://www.dollargeneral.com/store-directory/md/oakland/20558",
+      "description": "Bargain retail chain selling a range of household goods, groceries, beauty products & more.",
+      "hours": "Monday: 8:00 AM – 10:00 PM | Tuesday: 8:00 AM – 10:00 PM | Wednesday: 8:00 AM – 10:00 PM | Thursday: 8:00 AM – 10:00 PM | Friday: 8:00 AM – 10:00 PM | Saturday: 8:00 AM – 10:00 PM | Sunday: 8:00 AM – 10:00 PM",
+      "lat": 39.4261589,
+      "lng": -79.333496,
+      "googleBusiness": "https://maps.google.com/?cid=13003311383829386194",
+      "ratings": {
+        "google": 4.6,
+        "googleCount": 51
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak42",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "Dollar General",
+      "status": "open",
+      "town": "Oakland",
+      "address": "437 N 3rd St, Oakland, MD 21550",
+      "phone": "240-594-0826",
+      "website": "https://www.dollargeneral.com/store-directory/md/oakland/892",
+      "description": "Bargain retail chain selling a range of household goods, groceries, beauty products & more.",
+      "hours": "Monday: 8:00 AM – 9:00 PM | Tuesday: 8:00 AM – 9:00 PM | Wednesday: 8:00 AM – 9:00 PM | Thursday: 8:00 AM – 9:00 PM | Friday: 8:00 AM – 9:00 PM | Saturday: 8:00 AM – 9:00 PM | Sunday: 8:00 AM – 9:00 PM",
+      "lat": 39.4175548,
+      "lng": -79.4005718,
+      "googleBusiness": "https://maps.google.com/?cid=12111075419961478370",
+      "ratings": {
+        "google": 4.2,
+        "googleCount": 190
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak43",
+      "category": "services",
+      "subcategory": "Grocery & Food",
+      "name": "DG Market",
+      "status": "open",
+      "town": "Oakland",
+      "address": "3 Rowland Hl, Oakland, MD 21550",
+      "phone": "240-442-8350",
+      "website": "https://www.dollargeneral.com/store-directory/md/oakland/24136",
+      "description": "Our stores deliver everyday low prices on items including food, snacks, health and beauty aids, cleaning supplies, basic apparel, housewares, seasonal items, paper products and much more from America’s most-trusted brands and products, along with high-quality private brands.",
+      "hours": "Monday: 8:00 AM – 10:00 PM | Tuesday: 8:00 AM – 10:00 PM | Wednesday: 8:00 AM – 10:00 PM | Thursday: 8:00 AM – 10:00 PM | Friday: 8:00 AM – 10:00 PM | Saturday: 8:00 AM – 10:00 PM | Sunday: 8:00 AM – 10:00 PM",
+      "lat": 39.5005983,
+      "lng": -79.3259159,
+      "googleBusiness": "https://maps.google.com/?cid=10447492612182914662",
+      "ratings": {
+        "google": 4.5,
+        "googleCount": 17
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak44",
+      "category": "services",
+      "subcategory": "Shopping & Gifts",
+      "name": "Dollar Tree",
+      "status": "open",
+      "town": "Oakland",
+      "address": "4000 Starlite Plz, Oakland, MD 21550",
+      "phone": "240-442-2305",
+      "website": "https://locations.dollartree.com/md/oakland/4000-starlite-plaza?utm_source=google&utm_medium=organic&utm_campaign=maps",
+      "description": "Chain offering a mix of household items, beauty products, food & more at discount prices.",
+      "hours": "Monday: 8:00 AM – 10:00 PM | Tuesday: 8:00 AM – 10:00 PM | Wednesday: 8:00 AM – 10:00 PM | Thursday: 9:00 AM – 7:00 PM | Friday: 9:00 AM – 7:00 PM | Saturday: 8:00 AM – 10:00 PM | Sunday: 8:00 AM – 9:00 PM",
+      "lat": 39.4196245,
+      "lng": -79.4007149,
+      "googleBusiness": "https://maps.google.com/?cid=5362367885910709406",
+      "ratings": {
+        "google": 4.5,
+        "googleCount": 107
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak45",
+      "category": "services",
+      "name": "7-Eleven",
+      "status": "open",
+      "town": "Oakland",
+      "address": "435N S 3rd St, Oakland, MD 21550",
+      "phone": "301-334-1199",
+      "website": "https://www.7-eleven.com/locations/md/oakland/435n-3rd-st-36162",
+      "description": "Pit stop for snacks, drinks & daily essentials",
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "lat": 39.4171111,
+      "lng": -79.40119279999999,
+      "googleBusiness": "https://maps.google.com/?cid=910420447460960217",
+      "ratings": {
+        "google": 4.1,
+        "googleCount": 13
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak46",
+      "category": "services",
+      "subcategory": "Gas & Convenience",
+      "name": "Get N Go",
+      "status": "open",
+      "town": "Oakland",
+      "address": "212 Oak St, Oakland, MD 21550",
+      "description": "Get N Go",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      }
+    },
+    {
+      "id": "svc-oak47",
+      "category": "services",
+      "subcategory": "Gas & Convenience",
+      "name": "BFS Foods 47",
+      "status": "open",
+      "town": "Oakland",
+      "address": "837 E Oak St, Oakland, MD 21550",
+      "description": "Gas & Convenience",
+      "lat": 39.4040408,
+      "lng": -79.399536,
+      "googleBusiness": "https://maps.google.com/?cid=16930572228180843302",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak48",
+      "category": "services",
+      "name": "Par Mar Stores",
+      "status": "open",
+      "town": "Oakland",
+      "address": "458 Weber Rd, Oakland, MD 21550",
+      "website": "https://www.parmarstores.com/",
+      "description": "Par Mar Stores",
+      "hours": "Monday: 6:00 AM – 10:00 PM | Tuesday: 6:00 AM – 10:00 PM | Wednesday: 6:00 AM – 10:00 PM | Thursday: 6:00 AM – 10:00 PM | Friday: 6:00 AM – 10:00 PM | Saturday: 6:00 AM – 10:00 PM | Sunday: 6:00 AM – 9:00 PM",
+      "lat": 39.402590499999995,
+      "lng": -79.39194719999999,
+      "googleBusiness": "https://maps.google.com/?cid=7425922851288567005",
+      "ratings": {
+        "google": 5,
+        "googleCount": 5
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28",
+      "subcategory": "Shopping & Gifts",
+      "type": null,
+      "phone": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": []
+    },
+    {
+      "id": "svc-oak49",
+      "category": "services",
+      "subcategory": "Gas & Convenience",
+      "name": "bp",
+      "status": "open",
+      "town": "Oakland",
+      "address": "458 Weber Rd, Oakland, MD 21550",
+      "phone": "301-334-1429",
+      "website": "https://map.bp.com/en-US/US/gas-station/oakland/bp/128049",
+      "description": "bp",
+      "lat": 39.4025983,
+      "lng": -79.3921691,
+      "googleBusiness": "https://maps.google.com/?cid=9998631842546673068",
+      "ratings": {
+        "google": 5,
+        "googleCount": 1
+      },
+      "accessibility": {
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-mch22",
+      "category": "services",
+      "subcategory": "Gas & Convenience",
+      "name": "Exxon",
+      "status": "open",
+      "town": "McHenry",
+      "address": "7857 Sang Run Rd, McHenry, MD 21541",
+      "phone": "301-387-5055",
+      "website": "https://www.exxonmobilfuels.com/en/find-gas-station/200316036",
+      "description": "Exxon",
+      "hours": "Monday: 6:00 AM – 10:00 PM | Tuesday: 6:00 AM – 11:00 PM | Wednesday: 6:00 AM – 11:00 PM | Thursday: 6:00 AM – 11:00 PM | Friday: 6:00 AM – 11:00 PM | Saturday: 6:00 AM – 11:00 PM | Sunday: 6:00 AM – 10:00 PM",
+      "lat": 39.562512,
+      "lng": -79.3602938,
+      "googleBusiness": "https://maps.google.com/?cid=8411225606724748281",
+      "ratings": {
+        "google": 4.2,
+        "googleCount": 244
+      },
+      "accessibility": {
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-mch23",
+      "category": "services",
+      "name": "BFS",
+      "status": "open",
+      "town": "McHenry",
+      "address": "24179 Garrett Hwy, McHenry, MD 21541",
+      "phone": "301-387-2561",
+      "website": "https://www.bfscompanies.com/",
+      "description": "BFS",
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "lat": 39.5563935,
+      "lng": -79.351968,
+      "googleBusiness": "https://maps.google.com/?cid=5312732848871350302",
+      "ratings": {
+        "google": 4.1,
+        "googleCount": 136
+      },
+      "accessibility": {
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
     }
   ]
 };
