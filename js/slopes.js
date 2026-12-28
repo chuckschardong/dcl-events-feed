@@ -61,8 +61,8 @@
     if (s.terrainPark === true) extras.push('terrain park open');
     const lv = s.byLevel || {};
     const level = ['green', 'blue', 'black'].filter(k => lv[k]).map(k => `${{ green: '🟢', blue: '🔵', black: '⚫' }[k]} ${lv[k].open}/${lv[k].total}`).join('  ');
-    const stale = s.reportedAt && now - new Date(s.reportedAt) > 36 * 3600e3;
-    const lead = stale ? `Wisp (last report ${DAY(s.reportedAt.slice(0, 10))}): ` : 'Wisp today: ';
+    const lake = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+    const lead = s.reportedAt && lake(s.reportedAt) !== lake(now) ? `Wisp (reported ${DAY(lake(s.reportedAt))}): ` : 'Wisp today: ';   // "today" only when the report is
     return { head: lead + bits.join(' · '), sub: [level, extras.length ? extras.join(' · ') : ''].filter(Boolean).join('   '), open: true };
   }
 
@@ -85,7 +85,7 @@
   function updated(s) {
     if (!s.reportedAt) return '';
     const d = new Date(s.reportedAt);
-    return 'Updated ' + d.toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit' });
+    return 'Wisp last updated it ' + d.toLocaleString('en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + '; we check every 30 minutes';
   }
 
   function html(s, opts) {
