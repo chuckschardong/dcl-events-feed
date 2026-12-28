@@ -55,7 +55,6 @@
       "facebook": "https://www.facebook.com/firewaterkitchen/",
       "googleBusiness": "https://maps.app.goo.gl/5Ngwt3PTKzYYY2Uc9",
       "businessType": "local",
-      "email": "marketing@firewaterkitchen.com",
       "menuUrl": "https://firewaterkitchen.com/food-menu-2",
       "dietary": {
         "glutenFree": "available",
@@ -167,7 +166,6 @@
         "vegetarianVegan": "available",
         "dairyFree": "available"
       },
-      "email": null,
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
@@ -229,7 +227,6 @@
       "facebook": "https://www.facebook.com/p/Dutchs-At-Silver-Tree-100063836040464/",
       "googleBusiness": "https://maps.app.goo.gl/jnLfFKda24rXpxKQ6",
       "businessType": "local",
-      "email": null,
       "menuUrl": "https://dutchsatsilvertree.com/menu/",
       "dietary": {
         "glutenFree": "available",
@@ -298,7 +295,6 @@
         ]
       },
       "priceLevel": "$",
-      "email": "elcanelooakland@hotmail.com",
       "menuUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid024ZY5u6tL3NjkKrbHtYUAgauKBXA9Muhcosakers2ksVHm8iTSc6ZXhUdGQNNUNqGl&id=100063506295461",
       "dietary": {
         "glutenFree": "available",
@@ -366,7 +362,6 @@
         "vegetarianVegan": "available",
         "dairyFree": "available"
       },
-      "email": null,
       "accessibility": {
         "wheelchairSeating": true,
         "wheelchairParking": true,
@@ -422,7 +417,6 @@
         "Bar"
       ],
       "priceLevel": "$",
-      "email": null,
       "menuUrl": "https://jgspub.com/menu/",
       "indoor": true,
       "costRank": 3
@@ -482,7 +476,6 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "email": "pawnrundcl@gmail.com",
       "menuUrl": "https://www.pawnrun.com/menu",
       "specialFeatures": null,
       "indoor": true,
@@ -536,7 +529,6 @@
         "American"
       ],
       "priceLevel": "$$",
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": true
@@ -597,7 +589,6 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "email": null,
       "menuUrl": "https://www.facebook.com/stories/595104469739047/?source=profile_highlight",
       "specialFeatures": null,
       "indoor": true,
@@ -659,7 +650,6 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "email": null,
       "menuUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0k2N2BqX8F7dGeyxQSEqba4LyrHzn2LUZZzeBcAWsZHxHxdT12d4tEPTAY4rkgTykl&id=100063508003950",
       "specialFeatures": null,
       "indoor": true,
@@ -719,7 +709,6 @@
         "Pizza"
       ],
       "priceLevel": "$",
-      "email": "jeany@brendaspizzeria.com",
       "dietary": {
         "glutenFree": "kitchen",
         "vegetarianVegan": "available",
@@ -787,7 +776,6 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "email": null,
       "menuUrl": "https://www.ordercabinlodgegrill.com/",
       "specialFeatures": null,
       "indoor": false,
@@ -850,7 +838,6 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "email": "caddyshack21550@gmail.com",
       "menuUrl": "https://sites.google.com/caddyshackmd.com/caddyshackbarandgrill/menu",
       "specialFeatures": null,
       "indoor": true,
@@ -909,7 +896,6 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "email": "cafe@thecasselman.com",
       "indoor": true,
       "costRank": 3,
       "menuUrl": "https://www.facebook.com/casselmancafe/posts/pfbid027LBg1E6og3i1dwbSdhxoiEQsv8aBHDHuDcMomq7gw6FZCEpXTPxW2Qp3XUVhJuiSl"
@@ -968,7 +954,6 @@
       "accessibility": {
         "wheelchairParking": true
       },
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": true,
@@ -1026,7 +1011,6 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "email": null,
       "menuUrl": "https://locations.pizzahut.com/md/oakland/6-s-3rd-st/takeout",
       "specialFeatures": null,
       "indoor": true,
@@ -1078,7 +1062,6 @@
         "Diner"
       ],
       "priceLevel": "$",
-      "email": null,
       "menuUrl": null,
       "indoor": true,
       "costRank": 2
@@ -1189,7 +1172,6 @@
         "Coffee"
       ],
       "priceLevel": "$",
-      "email": "jean@traderscoffeehouse.com",
       "menuUrl": "https://order.toasttab.com/online/traders-coffee-house-new-21311-garrett-highway",
       "accessibility": {
         "wheelchairEntrance": true,
@@ -1380,7 +1362,6 @@
         "Bar"
       ],
       "priceLevel": "$$",
-      "email": "info@mountainstatebrewing.com",
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true,
@@ -1445,7 +1426,6 @@
         "Bar"
       ],
       "priceLevel": "$$",
-      "email": "rhonda@pinelodgesteakhouse.com",
       "menuUrl": "https://pinelodgesteakhouse.com/dinner-menu/",
       "accessibility": {
         "wheelchairEntrance": true,
@@ -1514,7 +1494,6 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "email": "gtdeepcreek@thegreeneturtle.com",
       "menuUrl": "https://www.thegreeneturtle.com/menu/",
       "specialFeatures": null,
       "indoor": true,
@@ -1570,7 +1549,6 @@
         "BBQ"
       ],
       "priceLevel": "$$",
-      "email": "archiesbbq@archiesbbq.com",
       "menuUrl": "https://archiesbbq.com/menu/",
       "specialFeatures": null,
       "indoor": true,
@@ -1627,7 +1605,6 @@
         "American"
       ],
       "priceLevel": "$",
-      "email": "info@dclpartnersllc.com",
       "specialFeatures": null,
       "indoor": true,
       "costRank": 3
@@ -1679,7 +1656,6 @@
         ]
       },
       "priceLevel": "$",
-      "email": null,
       "menuUrl": null,
       "accessibility": {
         "wheelchairEntrance": true,
@@ -1796,7 +1772,6 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "email": "christa@arrowheadmarket.com",
       "menuUrl": "https://unos.com/menus/craft-pizza/",
       "specialFeatures": null,
       "indoor": true,
@@ -1852,7 +1827,6 @@
         ]
       },
       "priceLevel": "$",
-      "email": null,
       "menuUrl": "https://perkinsrestaurants.com/locations/md/mc-henry/perkins-family-restaurant-2576-53370873",
       "accessibility": {
         "wheelchairEntrance": true,
@@ -1919,7 +1893,6 @@
       "cuisines": [
         "Bar"
       ],
-      "email": "info@moonshadow145.com",
       "menuUrl": "https://moonshadow145.com/our-menu/",
       "dietary": {
         "glutenFree": "menu",
@@ -1987,7 +1960,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "menuUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02zpkfZaqXoETgA5whWAHi3rmLeDGKWW2peKeZHdfXfcMUHax8PeQ7B3ks5aLfjzQ2l&id=100063535514663",
       "specialFeatures": null,
       "indoor": true,
@@ -2033,7 +2005,6 @@
       "cuisines": [
         "Bar"
       ],
-      "email": "chesteryoder@icloud.com",
       "menuUrl": null,
       "indoor": true,
       "costRank": 3
@@ -2097,7 +2068,6 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "email": "drinkanddine@breweryandthebeastmd.com",
       "menuUrl": "https://breweryandthebeastmd.com/brewery-and-the-beast-menu-craft-beer-and-food/",
       "indoor": true,
       "costRank": 3
@@ -2151,7 +2121,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "specialFeatures": null,
       "indoor": false,
       "costRank": 4
@@ -2311,7 +2280,6 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "email": null,
       "menuUrl": "https://cash.app/order/$therootcafeus",
       "specialFeatures": null,
       "indoor": true,
@@ -2419,7 +2387,6 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "email": null,
       "menuUrl": "https://order.toasttab.com/online/mountain-grape-tavern",
       "specialFeatures": null,
       "indoor": true,
@@ -2474,7 +2441,6 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "email": null,
       "menuUrl": "https://www.pennalps.com/menu",
       "specialFeatures": null,
       "indoor": true,
@@ -2524,7 +2490,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "menuUrl": "https://thecasselman.com/wp-content/uploads/LunchDinner-Menu-Feb-2024.pdf",
       "specialFeatures": null,
       "indoor": true,
@@ -2625,7 +2590,6 @@
       "accessibility": {
         "wheelchairParking": true
       },
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null,
@@ -2685,7 +2649,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null,
@@ -2744,7 +2707,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null,
@@ -2806,7 +2768,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "menuUrl": null,
       "businessType": "local",
       "specialFeatures": null,
@@ -2871,7 +2832,6 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "email": "info@wispresort.com",
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": true
@@ -2931,7 +2891,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": "info@bluemoonrising.org",
       "menuUrl": null,
       "specialFeatures": null,
       "businessType": "local",
@@ -2985,7 +2944,6 @@
         "tier": "free"
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "indoor": true
     },
@@ -3045,7 +3003,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null,
       "businessType": "local",
@@ -3103,7 +3060,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": "garrettinndc@gmail.com",
       "menuUrl": null,
       "businessType": "local",
       "specialFeatures": null,
@@ -3162,7 +3118,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "menuUrl": null,
       "businessType": "local",
       "specialFeatures": null,
@@ -3218,7 +3173,6 @@
         "wheelchairParking": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "businessType": "local",
       "specialFeatures": null,
@@ -3271,7 +3225,6 @@
         "wheelchairParking": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "businessType": "local",
       "specialFeatures": null,
@@ -3327,7 +3280,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "menuUrl": null,
       "businessType": "local",
       "specialFeatures": null,
@@ -3386,7 +3338,6 @@
         "wheelchairParking": true
       },
       "facebook": null,
-      "email": null,
       "businessType": "chain",
       "menuUrl": null,
       "specialFeatures": null,
@@ -3488,7 +3439,6 @@
         "wheelchairParking": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "businessType": "local",
       "specialFeatures": " Check-in time: 3:00 PM Check-out time: 11:00 AM",
@@ -3550,7 +3500,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null,
@@ -3611,7 +3560,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null,
@@ -3672,7 +3620,6 @@
         "guess": true
       },
       "imageCredit": null,
-      "email": "info@wispresort.com",
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": false,
@@ -3773,7 +3720,6 @@
         "guess": true
       },
       "imageCredit": null,
-      "email": "info@wispresort.com",
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": false,
@@ -3950,7 +3896,6 @@
         "wheelchairParking": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "indoor": true,
       "businessType": "local",
@@ -3998,7 +3943,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "menuUrl": null,
       "indoor": false,
       "businessType": "local",
@@ -4049,7 +3993,6 @@
       },
       "googleBusiness": "https://maps.google.com/?cid=1005248765917032036",
       "facebook": null,
-      "email": null,
       "accessibility": {
         "wheelchairParking": true,
         "wheelchairRestroom": true
@@ -4122,7 +4065,6 @@
       },
       "googleBusiness": "https://maps.google.com/?cid=5063857673723324900",
       "facebook": null,
-      "email": null,
       "accessibility": {
         "wheelchairParking": true,
         "wheelchairSeating": true
@@ -4191,7 +4133,6 @@
         "wheelchairRestroom": true
       },
       "facebook": "https://www.facebook.com/mountainfreshfarmersmarket",
-      "email": "info@mountainfresh.org",
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null,
@@ -4235,7 +4176,6 @@
       },
       "googleBusiness": "https://maps.google.com/?cid=17216702726897708711",
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": true
@@ -4286,7 +4226,6 @@
         "google": 4.4,
         "googleCount": 909
       },
-      "email": "christa@arrowheadmarket.com",
       "indoor": true,
       "costRank": 3
     },
@@ -4339,7 +4278,6 @@
         "google": 4.7,
         "googleCount": 13
       },
-      "email": "drinkanddine@breweryandthebeastmd.com",
       "menuUrl": "https://breweryandthebeastmd.com/brewery-and-the-beast-menu-craft-beer-and-food/",
       "indoor": true,
       "costRank": 3
@@ -4439,7 +4377,6 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true
       },
-      "email": null,
       "indoor": true,
       "costRank": 1
     },
@@ -4470,7 +4407,6 @@
       "subcategory": "Bakery & Cafe",
       "type": "Restaurant",
       "facebook": "https://www.facebook.com/DeepCreekDonuts/",
-      "email": null,
       "price": 1,
       "menuUrl": null,
       "tags": [],
@@ -4521,7 +4457,6 @@
       "subcategory": "Deli & Sandwiches",
       "type": "Restaurant",
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": "https://deepcreeksandwichshop.cloveronline.com/menu/all",
       "description": null,
@@ -4562,7 +4497,6 @@
       "accessibility": {
         "wheelchairParking": true
       },
-      "email": null,
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
@@ -4600,7 +4534,6 @@
       "subcategory": "Pizza & Italian",
       "type": "Restaurant",
       "facebook": "https://www.facebook.com/foxspizzaDCL",
-      "email": "aaronmullenax@gmail.com",
       "price": null,
       "menuUrl": "https://www.foxspizza.com/menu/sides/",
       "tags": [],
@@ -4651,7 +4584,6 @@
       "subcategory": "Pizza & Italian",
       "type": "Restaurant",
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": "https://www.foxspizza.com/menu/sides/",
       "tags": [],
@@ -4699,7 +4631,6 @@
         ]
       },
       "priceLevel": "$",
-      "email": null,
       "ratings": {
         "google": 4.9,
         "googleCount": 76
@@ -4739,7 +4670,6 @@
       "type": "Ice Cream",
       "phone": "240-442-7605",
       "facebook": "https://www.facebook.com/gogogelato560",
-      "email": null,
       "price": null,
       "multipleLocations": true,
       "menuUrl": null,
@@ -4786,7 +4716,6 @@
         "googleCount": 7,
         "google": 4.4
       },
-      "email": "mullenaxbakery@gmail.com",
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
@@ -4818,7 +4747,6 @@
       "subcategory": "Ice Cream & Treats",
       "type": "Restaurant",
       "facebook": "https://www.facebook.com/profile.php?id=100049262391805",
-      "email": "lakesidecreamerymedia@gmail.com",
       "hours": "Friday-Sunday 10:00am-5:00pm",
       "price": 2,
       "menuUrl": null,
@@ -4865,7 +4793,6 @@
       "type": "Restaurant",
       "website": null,
       "facebook": "https://www.facebook.com/SprinklesSourdough",
-      "email": "sprinklesnsourdough@gmail.com",
       "price": null,
       "menuUrl": "https://www.facebook.com/SprinklesSourdough/posts/pfbid0cnscus7ZWWCJRyWuAvzsuZYaXaDffuMhDmegKs5BCxsi5Bhrk2CiE1c64Lm2DYYMl",
       "description": "Artisan sourdough, sweet treats, and a kitchen boutique - slow-fermented artisan sourdough breads and signature sea salt brown butter sourdough chocolate chip cookies.",
@@ -5068,7 +4995,6 @@
       },
       "imageCredit": null,
       "facebook": "https://www.facebook.com/profile.php?id=100063462526315",
-      "email": "betsy@deepcreekvacations.com",
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": false
@@ -5117,7 +5043,6 @@
         "wheelchairParking": true
       },
       "facebook": "https://www.facebook.com/profile.php?id=100028295545157",
-      "email": "golfshop@golfatoakland.com",
       "menuUrl": null,
       "activity": {
         "cost": "$$",
@@ -5182,7 +5107,6 @@
         "wheelchairParking": true
       },
       "facebook": "https://www.facebook.com/HighMountainSports",
-      "email": "info@highmountainsports.com",
       "menuUrl": null,
       "indoor": true,
       "businessType": "local",
@@ -5296,7 +5220,6 @@
       },
       "imageCredit": null,
       "facebook": "https://www.facebook.com/profile.php?id=100063587110574",
-      "email": "info@precisionrafting.com",
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null,
@@ -5428,7 +5351,6 @@
       },
       "imageCredit": null,
       "facebook": "https://www.facebook.com/WispResort/",
-      "email": "info@wispresort.com",
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": false,
@@ -5483,7 +5405,6 @@
         "wheelchairRestroom": true
       },
       "facebook": "https://www.facebook.com/deepcreekfunzone1/",
-      "email": "info@dcladventures.com",
       "menuUrl": null,
       "activity": {
         "cost": "$$",
@@ -5560,7 +5481,6 @@
       "imageCredit": null,
       "indoor": false,
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null
     },
@@ -5609,7 +5529,6 @@
         "wheelchairParking": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "activity": {
         "cost": "$",
@@ -5671,7 +5590,6 @@
       },
       "indoor": true,
       "facebook": null,
-      "email": null,
       "businessType": "chain",
       "menuUrl": null,
       "specialFeatures": null
@@ -5718,7 +5636,6 @@
       },
       "googleBusiness": "https://maps.google.com/?cid=1902149183798547388",
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "dietary": {
         "glutenFree": "available",
@@ -5772,7 +5689,6 @@
         "wheelchairRestroom": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "indoor": true
     },
@@ -5820,7 +5736,6 @@
         "wheelchairRestroom": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "indoor": true,
       "businessType": "chain",
@@ -5866,7 +5781,6 @@
       "googleBusiness": "https://maps.google.com/?cid=14203583918762331700",
       "indoor": true,
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null
     },
@@ -5911,7 +5825,6 @@
       },
       "indoor": true,
       "facebook": null,
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null
@@ -5960,7 +5873,6 @@
       },
       "facebook": null,
       "indoor": true,
-      "email": null,
       "businessType": "chain",
       "menuUrl": null,
       "specialFeatures": null
@@ -6003,7 +5915,6 @@
       },
       "googleBusiness": "https://maps.app.goo.gl/ewKJYLyKYCk8LWzj8",
       "facebook": null,
-      "email": null,
       "businessType": "chain",
       "menuUrl": null,
       "accessibility": {
@@ -6063,7 +5974,6 @@
       },
       "indoor": true,
       "facebook": null,
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null
@@ -6110,7 +6020,6 @@
         "wheelchairParking": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "indoor": true,
       "businessType": "local",
@@ -6159,7 +6068,6 @@
         "wheelchairParking": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "indoor": true,
       "businessType": "local",
@@ -6276,7 +6184,6 @@
       },
       "googleBusiness": "https://maps.google.com/?cid=9329825532754633525",
       "facebook": null,
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "activity": {
@@ -6359,7 +6266,6 @@
       "imageCredit": null,
       "indoor": true,
       "facebook": null,
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null
@@ -6613,7 +6519,6 @@
         "wheelchairParking": true
       },
       "facebook": null,
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "activity": {
@@ -6679,7 +6584,6 @@
         "wheelchairParking": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "indoor": true,
       "specialFeatures": null
@@ -6743,7 +6647,6 @@
       },
       "imageCredit": null,
       "facebook": "https://www.facebook.com/WispResort/",
-      "email": "info@wispresort.com",
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": false,
@@ -6800,7 +6703,6 @@
         "wheelchairParking": true
       },
       "facebook": null,
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "activity": {
@@ -6867,7 +6769,6 @@
       },
       "indoor": true,
       "facebook": null,
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null
@@ -6915,7 +6816,6 @@
       },
       "indoor": true,
       "facebook": null,
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null
@@ -6966,7 +6866,6 @@
       },
       "indoor": true,
       "facebook": null,
-      "email": null,
       "businessType": "local",
       "menuUrl": null,
       "specialFeatures": null
@@ -6999,7 +6898,6 @@
       "type": "Restaurant",
       "phone": null,
       "facebook": null,
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -7051,7 +6949,6 @@
       "subcategory": "Ice Cream & Treats",
       "type": "Restaurant",
       "facebook": "https://www.facebook.com/profile.php?id=100028543346685#",
-      "email": null,
       "price": 1,
       "menuUrl": null,
       "tags": [],
@@ -7092,7 +6989,6 @@
       "type": "Restaurant",
       "website": null,
       "facebook": "https://www.facebook.com/profile.php?id=100064746247274",
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": "https://www.facebook.com/photo/?fbid=468500588651479&set=a.468500585318146",
@@ -7142,7 +7038,6 @@
       "subcategory": "Bakery & Cafe",
       "type": "Bakery",
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "description": null,
@@ -7189,7 +7084,6 @@
       "subcategory": "Ice Cream & Treats",
       "type": "Restaurant",
       "facebook": null,
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -7230,7 +7124,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "multipleLocations": true,
       "menuUrl": null,
@@ -7270,7 +7163,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "multipleLocations": true,
       "menuUrl": null,
@@ -7302,7 +7194,6 @@
       "subcategory": "Marina & Boat Service",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "description": null,
@@ -7336,7 +7227,6 @@
       "subcategory": "Water Sports",
       "type": "Outdoor",
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "description": null,
@@ -7385,7 +7275,6 @@
       "subcategory": "Marina & Boat Service",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "description": null,
@@ -7418,7 +7307,6 @@
       "subcategory": "Marina & Boat Service",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "description": null,
@@ -7459,7 +7347,6 @@
       "subcategory": "Marina & Boat Service",
       "type": null,
       "facebook": "https://www.facebook.com/AquaticCenterInc",
-      "email": "shop@aquatic-center.com",
       "price": null,
       "menuUrl": null,
       "description": "The Aquatic Center Inc. is an authorized dealer for Yamaha, Kawasaki, and Sea Doo Boats, Watercraft, ATVs, UTVs, and Motorcycles, in McHenry, MD.",
@@ -7521,7 +7408,6 @@
       },
       "type": "Restaurant",
       "facebook": "https://www.facebook.com/acesrun",
-      "email": "brenda@acesrun.com",
       "price": null,
       "menuUrl": "https://www.acesrun.com/menu/food-menu/",
       "description": "A great place to meet friends for great food and fun. Located at the historic Will O' the Wisp!",
@@ -7574,7 +7460,6 @@
       },
       "type": "Restaurant",
       "facebook": "https://www.facebook.com/heidisbakeryandcafe/",
-      "email": null,
       "price": null,
       "menuUrl": "https://www.facebook.com/heidisbakeryandcafe/posts/pfbid0255efPxUcpUPsjfJZvYDPWU4CSrnxTi7NnroS2sHgVQhMpm2CUb1qKZagJRSNfpLsl",
       "description": "Heidi's Bakery & Cafe strives to serve you delicious homemade food in a unique country setting.",
@@ -7612,7 +7497,6 @@
       },
       "type": "Restaurant",
       "facebook": "https://www.facebook.com/TroutsHouseSeafood",
-      "email": "info@troutshouseseafood.com",
       "price": null,
       "menuUrl": "https://www.facebook.com/photo.php?fbid=1872483337733292&set=pb.100049149322399.-2207520000&type=3",
       "description": "Eastern shore seafood brought to Deep Creek Lake.",
@@ -7666,7 +7550,6 @@
       },
       "type": "Restaurant",
       "facebook": "https://www.facebook.com/profile.php?id=100092632871585",
-      "email": null,
       "price": null,
       "menuUrl": "https://order.toasttab.com/online/ftf-garrett-county-206-e-alder-st",
       "description": "Scratch-made food, local ingredients, craft cocktails, local beer, wine, brunch and lunch in historic downtown Oakland, Maryland.",
@@ -7721,7 +7604,6 @@
       "indoor": false,
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -7760,7 +7642,6 @@
       "type": "Grocery",
       "indoor": true,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "chain",
       "menuUrl": null,
@@ -7798,7 +7679,6 @@
       "facebook": "https://www.facebook.com/lakeandlurecountrystore",
       "description": "We have everything you need for days outside! Proudly serving Garrett County and Deep Creek Lake.",
       "indoor": true,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -7846,7 +7726,6 @@
       },
       "type": "Restaurant",
       "facebook": null,
-      "email": null,
       "price": 1,
       "menuUrl": "https://www.mcdonalds.com/us/en-us/full-menu.html",
       "tags": [],
@@ -7900,7 +7779,6 @@
       },
       "type": "Restaurant",
       "facebook": null,
-      "email": null,
       "price": 1,
       "multipleLocations": true,
       "menuUrl": "https://www.mcdonalds.com/us/en-us/full-menu.html",
@@ -7957,7 +7835,6 @@
       },
       "type": "Restaurant",
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": "https://www.bk.com/menu",
       "tags": [],
@@ -8007,7 +7884,6 @@
       "subcategory": "Ice Cream & Treats",
       "type": "Restaurant",
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": "https://www.dairyqueen.com/en-us/menu/",
       "description": null,
@@ -8050,7 +7926,6 @@
       "subcategory": "Brewery & Taproom",
       "type": "Bar",
       "facebook": "https://www.facebook.com/profile.php?id=100063519254996",
-      "email": null,
       "price": null,
       "menuUrl": "https://screech-owl-brewing-bruceton-mills.cloveronline.com/menu/all",
       "description": null,
@@ -8093,7 +7968,6 @@
       "subcategory": "Brewery & Taproom",
       "type": "Bar",
       "facebook": "https://www.facebook.com/highgroundbrewingwv",
-      "email": null,
       "price": 2,
       "menuUrl": "https://www.facebook.com/photo.php?fbid=1833498445451704&set=pb.100063746975146.-2207520000&type=3",
       "description": null,
@@ -8141,7 +8015,6 @@
       "subcategory": "Brewery & Taproom",
       "type": "Bar",
       "facebook": "https://www.facebook.com/shortstorydcl",
-      "email": null,
       "price": null,
       "menuUrl": "https://r2.shortstorybrewing.com/deep-creek-menu.pdf",
       "description": null,
@@ -8179,7 +8052,6 @@
       "type": "Grocery",
       "website": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "description": null,
@@ -8229,7 +8101,6 @@
       "subcategory": "Bar & Grill",
       "type": "Restaurant",
       "facebook": null,
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": "https://www.wispresort.com/lastchair/",
@@ -8267,7 +8138,6 @@
       "type": "Bar",
       "phone": null,
       "facebook": "https://www.facebook.com/blackbearwineandwords",
-      "email": "info@dclprtnersllc.com",
       "price": 2,
       "menuUrl": null,
       "description": "We are the newest addition to the Black Bear Tavern. We are Wine Bar, tasting room and wine shop. We offer off the beaten path wines, free tastings and wine by the glass or bottle in a relaxed, comfortable atmosphere.",
@@ -8318,7 +8188,6 @@
       "subcategory": "Asian",
       "type": "Restaurant",
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": "https://sites.google.com/view/chinawok-oakland-md-21550/menu/main-menu",
       "tags": [],
@@ -8371,7 +8240,6 @@
       "type": "Restaurant",
       "website": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02r3qMh9mmbNKTkahHdTAf3wviUvR77FeAwoB221rvHQXhxQnpYaNLqZvv3U6TG6tel&id=100057149092034",
       "description": null,
@@ -8411,7 +8279,6 @@
       "subcategory": "Family Fun",
       "type": "Indoor",
       "facebook": "https://www.facebook.com/garrett8cinemas",
-      "email": "christa@arrowheadmarket.com",
       "price": null,
       "menuUrl": null,
       "description": "The ONE for Family Entertainment in Deep Creek Lake, MD",
@@ -8488,7 +8355,6 @@
       },
       "type": "Restaurant",
       "facebook": null,
-      "email": null,
       "price": 1,
       "menuUrl": "https://order.dripos.com/Black-Hawk-Coffee-Co.",
       "tags": [],
@@ -8516,7 +8382,6 @@
       "phone": "240-785-2326",
       "website": null,
       "facebook": "https://www.facebook.com/profile.php?id=61575974117388",
-      "email": null,
       "hours": "Monday: 7:00 AM – 4:00 PM | Tuesday: 7:00 AM – 4:00 PM | Wednesday: 7:00 AM – 4:00 PM | Thursday: 7:00 AM – 4:00 PM | Friday: 7:00 AM – 4:00 PM | Saturday: 7:00 AM – 4:00 PM | Sunday: 7:00 AM – 4:00 PM",
       "price": 1,
       "lat": 39.550688699999995,
@@ -8641,7 +8506,6 @@
       "type": "Restaurant",
       "website": null,
       "facebook": "https://www.facebook.com/FriendsvillePublicHouse",
-      "email": "pubfriendsville@gmail.com",
       "price": 2,
       "businessType": "local",
       "menuUrl": "https://www.facebook.com/FriendsvillePublicHouse/posts/pfbid0xwYYE914rmU8pyjnVcer7QJPko3f8rf7Ya9CWQeRQY7GakAqNKAnRa58jDdixqqWl",
@@ -8684,7 +8548,6 @@
       },
       "type": "Bar",
       "facebook": "https://www.facebook.com/tallpinesdistillery",
-      "email": null,
       "price": null,
       "features": {
         "diningOptions": [
@@ -8739,7 +8602,6 @@
       "type": "Bakery",
       "phone": null,
       "facebook": "https://www.facebook.com/wild.ember.bread",
-      "email": "wildemberbread@gmail.com",
       "price": 2,
       "menuUrl": "https://wildemberbread.com/#menu",
       "tags": [],
@@ -8777,7 +8639,6 @@
       "subcategory": "Shopping & Gifts",
       "type": "Retail",
       "facebook": "https://www.facebook.com/schoolhouseearthmd",
-      "email": "stephen@schoolhouseearth.com",
       "price": null,
       "menuUrl": null,
       "tags": [],
@@ -8827,7 +8688,6 @@
       "subcategory": "Seafood & Steak",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": "https://www.henhousewest.com/menus?menu=dinner-menu",
@@ -8877,7 +8737,6 @@
       "subcategory": "Pizza & Italian",
       "facebook": "https://www.facebook.com/arispizzanwings",
       "type": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": "https://order.toasttab.com/online/aris-pizza-wings-446-weber-rd",
@@ -8935,7 +8794,6 @@
       },
       "googleBusiness": "https://maps.google.com/?cid=963814414797346064",
       "facebook": null,
-      "email": null,
       "activity": {
         "cost": "free",
         "time": "1–2 hrs",
@@ -8999,7 +8857,6 @@
       },
       "googleBusiness": "https://maps.google.com/?cid=1241626798693334150",
       "facebook": null,
-      "email": null,
       "activity": {
         "cost": "free",
         "time": "2–3 hrs",
@@ -9068,7 +8925,6 @@
       },
       "googleBusiness": "https://maps.google.com/?cid=5199930003592349574",
       "facebook": null,
-      "email": null,
       "activity": {
         "cost": "$",
         "time": "2–3 hrs",
@@ -9136,7 +8992,6 @@
       },
       "googleBusiness": "https://maps.app.goo.gl/zsn3t2ZWEMx2dYCA6",
       "facebook": null,
-      "email": null,
       "activity": {
         "cost": "free",
         "time": "1–2 hrs",
@@ -9183,7 +9038,6 @@
       "subcategory": null,
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -9227,7 +9081,6 @@
       "subcategory": null,
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": "https://www.facebook.com/photo.php?fbid=1619082723567839&set=pb.100063983795708.-2207520000&type=3",
@@ -9263,7 +9116,6 @@
       "type": null,
       "phone": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -9288,7 +9140,6 @@
       "subcategory": "Horseback Riding",
       "type": "Outdoor",
       "facebook": null,
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=11336758611610183702",
       "hours": null,
       "price": null,
@@ -9327,7 +9178,6 @@
       "subcategory": "Tours & Sightseeing",
       "type": "Outdoor",
       "facebook": null,
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=8365630924954334013",
       "hours": null,
       "price": null,
@@ -9365,7 +9215,6 @@
       "subcategory": "Family Fun",
       "type": "Indoor",
       "facebook": "https://www.facebook.com/playoutloudgc/",
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=922204769461900513",
       "hours": "Monday: 10:00 AM – 5:00 PM | Tuesday: 10:00 AM – 5:00 PM | Wednesday: Closed | Thursday: Closed | Friday: 10:00 AM – 6:00 PM | Saturday: 10:00 AM – 6:00 PM | Sunday: 1:00 – 5:00 PM",
       "price": null,
@@ -9418,7 +9267,6 @@
       "subcategory": "Marina & Boat Service",
       "type": null,
       "facebook": null,
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=7161984006715379865",
       "hours": null,
       "price": null,
@@ -9454,7 +9302,6 @@
       "subcategory": "Family Fun",
       "type": "Indoor",
       "facebook": null,
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=14676210136929195967",
       "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 11:00 AM – 5:00 PM | Thursday: 11:00 AM – 5:00 PM | Friday: 11:00 AM – 5:00 PM | Saturday: 11:00 AM – 5:00 PM | Sunday: 11:00 AM – 5:00 PM",
       "price": null,
@@ -9496,7 +9343,6 @@
       "subcategory": "Fitness",
       "type": null,
       "facebook": null,
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=1970971138664539281",
       "hours": "Monday: 8:00 AM – 6:00 PM | Tuesday: 8:00 AM – 6:00 PM | Wednesday: 8:00 AM – 6:00 PM | Thursday: 8:00 AM – 6:00 PM | Friday: 8:00 AM – 12:00 PM | Saturday: 8:00 AM – 12:00 PM | Sunday: Closed",
       "price": null,
@@ -9534,7 +9380,6 @@
       "subcategory": "Fitness",
       "type": null,
       "facebook": null,
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=5867896831159528743",
       "hours": "Monday: 9:00 AM – 5:00 PM | Tuesday: 9:00 AM – 5:00 PM | Wednesday: 9:00 AM – 5:00 PM | Thursday: 9:00 AM – 5:00 PM | Friday: 9:00 AM – 5:00 PM | Saturday: Closed | Sunday: Closed",
       "price": null,
@@ -9570,7 +9415,6 @@
       "subcategory": "Fitness",
       "type": null,
       "facebook": null,
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=15290070106329042718",
       "hours": "Monday: 9:45 – 11:15 AM, 5:15 – 6:45 PM | Tuesday: 8:45 – 10:15 AM, 5:15 – 6:45 PM | Wednesday: 9:45 – 11:15 AM, 5:15 – 6:45 PM | Thursday: 8:45 – 10:15 AM, 5:15 – 6:45 PM | Friday: 9:45 – 11:15 AM, 4:15 – 5:15 PM | Saturday: 8:15 – 10:45 AM | Sunday: 9:15 – 10:45 AM",
       "price": null,
@@ -9608,7 +9452,6 @@
       "subcategory": "Music & Theater",
       "type": "Indoor",
       "facebook": "https://www.facebook.com/StageWestArtsCollective",
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=478441256930192019",
       "hours": null,
       "price": null,
@@ -9643,7 +9486,6 @@
       "subcategory": "Outdoor Gear & Rentals",
       "type": null,
       "facebook": null,
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=15964768905029883457",
       "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 10:00 AM – 6:00 PM | Thursday: Closed | Friday: 10:00 AM – 6:00 PM | Saturday: 10:00 AM – 6:00 PM | Sunday: Closed",
       "price": null,
@@ -9680,7 +9522,6 @@
       "type": "Outdoor",
       "address": null,
       "facebook": null,
-      "email": "deepcreekpaddleco@gmail.com",
       "googleBusiness": null,
       "hours": null,
       "price": null,
@@ -9714,7 +9555,6 @@
       "subcategory": null,
       "type": null,
       "facebook": null,
-      "email": null,
       "googleBusiness": null,
       "hours": null,
       "price": null,
@@ -9743,7 +9583,6 @@
       "address": "117 Durst Ct, Grantsville, MD 21536, USA",
       "phone": "301-992-0552",
       "facebook": null,
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=1051181860732401523",
       "hours": null,
       "price": null,
@@ -9794,7 +9633,6 @@
       "type": null,
       "website": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -9826,7 +9664,6 @@
       "subcategory": "Marina & Boat Service",
       "type": "Appointment",
       "facebook": "https://www.facebook.com/mountainmarylandmarine",
-      "email": "jes@mountainmarylandmarine.com",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -9851,7 +9688,6 @@
       "type": "Appointment",
       "phone": "301-703-0234",
       "facebook": null,
-      "email": "info@deepcreekshuttle.us",
       "googleBusiness": null,
       "hours": null,
       "price": null,
@@ -9889,7 +9725,6 @@
       "type": null,
       "website": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -9919,7 +9754,6 @@
       "subcategory": null,
       "type": null,
       "facebook": null,
-      "email": "dclcmanage@gmail.com",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -9956,7 +9790,6 @@
       "subcategory": null,
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -9992,7 +9825,6 @@
       "subcategory": null,
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -10028,7 +9860,6 @@
       "subcategory": null,
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -10065,7 +9896,6 @@
       "subcategory": null,
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -10151,7 +9981,6 @@
         "wheelchairParking": true
       },
       "type": "Outdoor",
-      "email": "jointtrainingfacility@gmail.com",
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -10198,7 +10027,6 @@
       },
       "type": "Outdoor",
       "website": null,
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -10239,7 +10067,6 @@
         "wheelchairRestroom": true
       },
       "type": "Indoor",
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -10281,7 +10108,6 @@
       },
       "type": null,
       "facebook": "https://www.facebook.com/profile.php?id=61569486216887",
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -10341,7 +10167,6 @@
         "emoji": "🛷"
       },
       "imageCredit": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": false,
@@ -10399,7 +10224,6 @@
         "emoji": "⛷️"
       },
       "imageCredit": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": false
@@ -10460,7 +10284,6 @@
         "emoji": "🦉"
       },
       "imageCredit": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null,
       "features": {
@@ -10521,7 +10344,6 @@
         "emoji": "🎣"
       },
       "imageCredit": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null,
       "indoor": false
@@ -10585,7 +10407,6 @@
       },
       "type": "Family-Friendly",
       "facebook": "https://www.facebook.com/profile.php?id=61566673931886",
-      "email": "info@19thgreene.com",
       "price": 3,
       "menuUrl": null,
       "specialFeatures": null,
@@ -10664,7 +10485,6 @@
         "wheelchairSeating": true
       },
       "facebook": "https://www.facebook.com/partyatthealley/",
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null
     },
@@ -10708,7 +10528,6 @@
       },
       "googleBusiness": "https://maps.google.com/?cid=9713240964663423098",
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null
     },
@@ -10760,7 +10579,6 @@
         "wheelchairRestroom": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null
     },
@@ -10812,7 +10630,6 @@
         "wheelchairRestroom": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null
     },
@@ -10864,7 +10681,6 @@
         "wheelchairRestroom": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null
     },
@@ -10917,7 +10733,6 @@
         "wheelchairRestroom": true
       },
       "facebook": null,
-      "email": "monkeybusiness@dcladventures.com",
       "menuUrl": null,
       "specialFeatures": null
     },
@@ -10970,7 +10785,6 @@
         "wheelchairSeating": true
       },
       "facebook": "https://www.facebook.com/profile.php?id=61557871494093",
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null
     },
@@ -11023,7 +10837,6 @@
         "wheelchairRestroom": true
       },
       "facebook": null,
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null
     },
@@ -11077,7 +10890,6 @@
         "wheelchairRestroom": true
       },
       "facebook": "https://www.facebook.com/HimalayanSaltCaveBrucetonMillls",
-      "email": null,
       "menuUrl": null,
       "specialFeatures": null
     },
@@ -11159,7 +10971,6 @@
       },
       "type": "Convenience",
       "facebook": "https://www.facebook.com/mttopconvenience/",
-      "email": null,
       "price": 1,
       "businessType": "local",
       "menuUrl": "https://www.mttopconvenience.com/our-story",
@@ -11194,7 +11005,6 @@
       "subcategory": "Public Library / Community Center",
       "type": null,
       "facebook": null,
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -11219,7 +11029,6 @@
       "type": "Outdoor",
       "phone": "(240) 284-4000",
       "facebook": null,
-      "email": null,
       "googleBusiness": "https://maps.google.com/?cid=683630321804550887",
       "hours": "Monday: 4:00 – 9:00 PM | Tuesday: 4:00 – 9:00 PM | Wednesday: 4:00 – 9:00 PM | Thursday: 4:00 – 9:00 PM | Friday: 4:00 – 9:00 PM | Saturday: 12:00 – 10:00 PM | Sunday: 12:00 – 8:00 PM",
       "price": null,
@@ -11262,7 +11071,6 @@
       "subcategory": "Restaurant",
       "type": "Bar",
       "facebook": "https://www.facebook.com/thepurplefiddle/",
-      "email": "thepurplefiddle@gmail.com",
       "googleBusiness": "https://maps.google.com/?cid=4894555833161356667",
       "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 11:00 AM – 8:00 PM | Thursday: 11:00 AM – 8:00 PM | Friday: 11:00 AM – 11:30 PM | Saturday: 11:00 AM – 11:30 PM | Sunday: 11:00 AM – 8:00 PM",
       "price": null,
@@ -11307,7 +11115,6 @@
       "subcategory": "Brewery & Taproom",
       "type": "Bar",
       "facebook": "https://www.facebook.com/1812Brewery/",
-      "email": "cheers@1812brewery.com",
       "googleBusiness": "https://maps.google.com/?cid=5889331312104451662",
       "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 5:00 – 8:00 PM | Thursday: 5:00 – 10:00 PM | Friday: 4:00 – 10:00 PM | Saturday: 12:00 – 10:00 PM | Sunday: 1:00 – 7:00 PM",
       "price": null,
@@ -11361,7 +11168,6 @@
       "subcategory": "Public Library / Community Center",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "indoor": true,
       "businessType": "local",
@@ -11398,7 +11204,6 @@
       "subcategory": "Public Library / Community Center",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -11434,7 +11239,6 @@
       "subcategory": "Public Library / Community Center",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "indoor": true,
       "businessType": "local",
@@ -11471,7 +11275,6 @@
       "subcategory": "Public Library / Community Center",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "indoor": true,
       "businessType": "local",
@@ -11508,7 +11311,6 @@
       "subcategory": "Public Library / Community Center",
       "type": null,
       "facebook": null,
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -11547,7 +11349,6 @@
       },
       "type": "Seasonal",
       "facebook": null,
-      "email": null,
       "hours": "Daily 8am–sunset",
       "price": null,
       "indoor": false,
@@ -11584,7 +11385,6 @@
       "accessibility": null,
       "type": null,
       "facebook": "https://www.facebook.com/deepcreeklions",
-      "email": null,
       "price": null,
       "indoor": false,
       "menuUrl": null,
@@ -11624,7 +11424,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "hours": null,
       "price": null,
       "indoor": true,
@@ -11665,7 +11464,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "indoor": false,
       "businessType": "local",
@@ -11706,7 +11504,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "indoor": true,
       "businessType": "local",
@@ -11746,7 +11543,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "indoor": true,
       "businessType": "local",
@@ -11784,7 +11580,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "indoor": true,
       "businessType": "local",
@@ -11831,7 +11626,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "indoor": true,
       "businessType": "local",
@@ -11869,7 +11663,6 @@
       "subcategory": "Family Fun",
       "type": "Outdoor",
       "facebook": "https://www.facebook.com/canaanvalleyresort/",
-      "email": null,
       "price": null,
       "indoor": false,
       "businessType": "local",
@@ -11921,7 +11714,6 @@
       "subcategory": "Bar & Grill",
       "type": "Restaurant",
       "facebook": "https://www.facebook.com/BlackwaterGalley",
-      "email": null,
       "price": null,
       "outsideArea": true,
       "indoor": true,
@@ -12050,7 +11842,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "chain",
       "menuUrl": null,
@@ -12090,7 +11881,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "chain",
       "menuUrl": null,
@@ -12131,7 +11921,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "chain",
       "menuUrl": null,
@@ -12173,7 +11962,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "chain",
       "menuUrl": null,
@@ -12216,7 +12004,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "chain",
       "menuUrl": null,
@@ -12256,7 +12043,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -12296,7 +12082,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -12336,7 +12121,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "chain",
       "menuUrl": null,
@@ -12376,7 +12160,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "chain",
       "menuUrl": null,
@@ -12446,7 +12229,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -12486,7 +12268,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -12526,7 +12307,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -12583,7 +12363,6 @@
       ],
       "type": null,
       "facebook": null,
-      "email": null,
       "googleBusiness": null,
       "hours": null,
       "price": null,
@@ -12625,7 +12404,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "chain",
       "menuUrl": null,
@@ -12665,7 +12443,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "chain",
       "menuUrl": null,
@@ -12706,7 +12483,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "chain",
       "menuUrl": null,
@@ -12746,7 +12522,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -12787,7 +12562,6 @@
       "type": null,
       "website": null,
       "facebook": "https://www.facebook.com/friendsvillepharmacy/",
-      "email": "jennifer.uphold@gmail.com",
       "price": null,
       "indoor": true,
       "businessType": "local",
@@ -12823,7 +12597,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -12862,7 +12635,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -12901,7 +12673,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -12940,7 +12711,6 @@
       },
       "type": "Appointment",
       "facebook": "https://facebook.com/pages/category/General-Dentist/Mullins-Family-Dentistry-141777532535224/",
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -12979,7 +12749,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -13018,7 +12787,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -13048,7 +12816,6 @@
       "type": null,
       "website": null,
       "facebook": "https://www.facebook.com/profile.php?id=100077176177086",
-      "email": "buddystowing@live.com",
       "googleBusiness": "https://maps.app.goo.gl/TAuQKzU1Lce4zZZf8",
       "price": null,
       "businessType": "local",
@@ -13079,7 +12846,6 @@
       "type": null,
       "website": null,
       "facebook": "https://www.facebook.com/profile.php?id=100054380897336",
-      "email": null,
       "googleBusiness": "https://maps.app.goo.gl/s5EGJZxm3hDUgR4d9",
       "price": null,
       "menuUrl": null,
@@ -13109,7 +12875,6 @@
       "type": null,
       "website": "https://westernmarylandtowing.com",
       "facebook": "https://www.facebook.com/profile.php?id=61550360259569",
-      "email": null,
       "googleBusiness": "https://maps.app.goo.gl/NVj5qwxjsgnesNmp8",
       "price": null,
       "businessType": "local",
@@ -13140,7 +12905,6 @@
       "type": null,
       "website": "http://revivaltowing.com/",
       "facebook": "https://www.facebook.com/profile.php?id=61575256471247",
-      "email": null,
       "googleBusiness": "https://maps.app.goo.gl/dR2nLcB4TpJZ8uQUA",
       "price": null,
       "businessType": "local",
@@ -13171,7 +12935,6 @@
       "type": null,
       "website": null,
       "facebook": null,
-      "email": null,
       "googleBusiness": "https://maps.app.goo.gl/nyJNVF3ea7hvG7fw5",
       "price": null,
       "menuUrl": null,
@@ -13233,7 +12996,6 @@
       },
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -13269,7 +13031,6 @@
       "type": null,
       "website": null,
       "facebook": "https://www.facebook.com/HighlandThriftShop",
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -13396,7 +13157,6 @@
       },
       "type": "Brewery / Restaurant",
       "facebook": "https://www.facebook.com/100041698970037",
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -13429,7 +13189,6 @@
       "indoor": true,
       "type": null,
       "website": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -13458,7 +13217,6 @@
       "indoor": true,
       "type": null,
       "website": "https://deepcreekapparel.com/",
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -13487,7 +13245,6 @@
       "indoor": false,
       "type": null,
       "website": "https://www.visitdeepcreek.com/list/member/mosser-meadow-28594",
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -13538,7 +13295,6 @@
       "indoor": true,
       "type": null,
       "website": "https://www.herbalearthapothecary.com/",
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -13732,7 +13488,6 @@
       "lastVerified": "2026-12-28",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": 1,
       "costRank": 2,
       "indoor": true,
@@ -13770,7 +13525,6 @@
       "type": null,
       "website": null,
       "facebook": "https://www.facebook.com/profile.php?id=100054237620555",
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -13806,7 +13560,6 @@
       "type": "Appointment",
       "website": "https://hairnphernalia.glossgenius.com/",
       "facebook": "https://www.facebook.com/HairnphernaliaLLC",
-      "email": null,
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -13844,7 +13597,6 @@
       "lastVerified": "2026-12-28",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -13879,7 +13631,6 @@
       "type": null,
       "website": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -13916,7 +13667,6 @@
       "lastVerified": "2026-12-28",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -13949,7 +13699,6 @@
       "type": null,
       "website": null,
       "facebook": null,
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -13983,7 +13732,6 @@
       "type": null,
       "website": null,
       "facebook": "https://www.facebook.com/profile.php?id=100063540041440",
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -14021,7 +13769,6 @@
       "lastVerified": "2026-12-28",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -14057,7 +13804,6 @@
       "lastVerified": "2026-12-28",
       "type": null,
       "facebook": null,
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -14094,7 +13840,6 @@
       "type": null,
       "website": null,
       "facebook": "https://www.facebook.com/profile.php?id=100063451548043",
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -14131,7 +13876,6 @@
       "type": null,
       "website": null,
       "facebook": "https://www.facebook.com/deepcreeksalon",
-      "email": "tashdewitt@yahoo.com",
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -14167,7 +13911,6 @@
       "lastVerified": "2026-12-28",
       "type": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -14202,7 +13945,6 @@
       "type": null,
       "website": null,
       "facebook": "https://www.facebook.com/perfectionplus4747",
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -14236,7 +13978,6 @@
       "phone": null,
       "website": null,
       "facebook": "https://www.facebook.com/profile.php?id=100063754316411",
-      "email": null,
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -14273,7 +14014,6 @@
       "type": null,
       "website": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -14466,7 +14206,6 @@
       "type": null,
       "phone": null,
       "facebook": null,
-      "email": null,
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
