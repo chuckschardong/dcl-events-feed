@@ -64,6 +64,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-17"
     },
     {
+      "id": "spc-1d39ec4b0f",
+      "listingId": "din-mch26",
+      "venue": "Black Hawk Coffee + Kitchen",
+      "title": "Delayed opening Mon Dec 28 — both locations open 9 AM (weather)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-28",
+      "validTo": "2026-12-28",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Both Oakland and McHenry locations opening at 9 AM due to road conditions",
+          "time": null,
+          "price": null,
+          "notes": "Delayed opening; staff/customer safety, road crews clearing."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61575974117388/posts/pfbid02xnUnrZjp45bd4hC26bXUh3VwQE5KkxGoQHMPqzmpZnZDBGiuYGggbMABME43AuBNl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-28"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -1113,6 +1140,33 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-54542443e2",
+      "listingId": "din-oak21",
+      "venue": "Traders Coffee House",
+      "title": "Delayed opening Mon Dec 28 — opens 8 AM (weather)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-28",
+      "validTo": "2026-12-28",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Delaying opening today till 8 AM to keep staff safe (winter weather)",
+          "time": null,
+          "price": null,
+          "notes": "Will keep everyone updated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/reel/4569337066661512/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-28"
     },
     {
       "id": "spc-b949395ebc",
