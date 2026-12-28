@@ -13704,6 +13704,59 @@ window.HUB_DATA={
       "menuUrl": null,
       "specialFeatures": null,
       "tags": []
+    },
+    {
+      "id": "svc-oak28",
+      "category": "services",
+      "name": "Simon's Family Hair Center",
+      "status": "open",
+      "town": "Oakland",
+      "address": "116 S 3rd St, Oakland, MD 21550",
+      "phone": "301-334-4905",
+      "description": "tbd",
+      "hours": "Monday: Closed | Tuesday: 8:00 AM – 5:00 PM | Wednesday: 8:00 AM – 4:00 PM | Thursday: 8:00 AM – 5:00 PM | Friday: 8:00 AM – 5:00 PM | Saturday: 8:00 AM – 12:00 PM | Sunday: Closed",
+      "priceLevel": "$",
+      "lat": 39.408138199999996,
+      "lng": -79.40668199999999,
+      "googleBusiness": "https://maps.google.com/?cid=3495444068987852703",
+      "ratings": {
+        "google": 4.7,
+        "googleCount": 74
+      },
+      "accessibility": {
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak29",
+      "category": "services",
+      "name": "Hair N' Phernalia",
+      "status": "open",
+      "town": "Oakland",
+      "address": "104 E Oak St, Oakland, MD 21550",
+      "phone": "301-334-4483",
+      "description": "tbd",
+      "hours": "Monday: 9:00 AM – 5:00 PM | Tuesday: 9:00 AM – 7:00 PM | Wednesday: 9:00 AM – 7:00 PM | Thursday: 9:00 AM – 5:00 PM | Friday: 9:00 AM – 5:00 PM | Saturday: 9:00 AM – 1:00 PM | Sunday: Closed",
+      "priceLevel": "$$$",
+      "lat": 39.4080105,
+      "lng": -79.4097269,
+      "googleBusiness": "https://maps.google.com/?cid=4782225475666095849",
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 71
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
     }
   ]
 };
