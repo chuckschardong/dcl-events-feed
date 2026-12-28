@@ -12754,7 +12754,8 @@
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": null
+      "lastVerified": null,
+      "indoor": true
     },
     {
       "id": "svc-fri05",
@@ -12782,13 +12783,26 @@
         "wheelchairEntrance": true,
         "wheelchairParking": true,
         "wheelchairSeating": true
-      }
+      },
+      "type": null,
+      "website": null,
+      "facebook": "https://www.facebook.com/friendsvillepharmacy/",
+      "email": "jennifer.uphold@gmail.com",
+      "price": null,
+      "indoor": true,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-grn06",
       "category": "services",
       "name": "The Medicine Shoppe of Grantsville",
-      "status": "open",
+      "status": "closed",
       "town": "Grantsville",
       "address": "149 Main St",
       "phone": "301-895-5177",
@@ -12913,7 +12927,7 @@
       "tags": [
         "Dental"
       ],
-      "website": "https://facebook.com/pages/category/General-Dentist/Mullins-Family-Dentistry-141777532535224/",
+      "website": null,
       "googleBusiness": "https://maps.google.com/?cid=7998018637804181046",
       "ratings": {
         "google": 4.5,
@@ -12924,8 +12938,8 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "type": null,
-      "facebook": null,
+      "type": "Appointment",
+      "facebook": "https://facebook.com/pages/category/General-Dentist/Mullins-Family-Dentistry-141777532535224/",
       "email": null,
       "price": null,
       "businessType": "local",
@@ -13032,10 +13046,10 @@
         "24 Hours"
       ],
       "type": null,
-      "website": null,
-      "facebook": null,
+      "website": "buddystowing@live.com",
+      "facebook": "https://www.facebook.com/profile.php?id=100077176177086",
       "email": null,
-      "googleBusiness": null,
+      "googleBusiness": "https://maps.app.goo.gl/TAuQKzU1Lce4zZZf8",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
