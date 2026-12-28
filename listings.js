@@ -380,7 +380,7 @@ window.HUB_DATA={
       "address": "18553 Garrett Hwy",
       "phone": "301-387-6369",
       "website": "https://jgspub.com/",
-      "description": "Casual pub dining.",
+      "description": "JG’s Pub is located in beautiful Deep Creek Lake,MD. Serving locals and tourists since 1988. Enjoy a delicious Cheesesteak Hoagie, Hot Wings or our Famous Crabcakes. Ya just gotta make it a stop when you are at the lake!!!",
       "lat": 39.49317951202178,
       "lng": -79.34296306058646,
       "price": 2,
@@ -431,7 +431,7 @@ window.HUB_DATA={
       "address": "485 Boy Scout Rd",
       "phone": "240-442-5774",
       "website": "http://pawnrun.com/",
-      "description": "Contemporary American cuisine.",
+      "description": "+Handcrafted small plates\n+Craft cocktails\n+Craft/domestic beer\n+Wine\n+Relaxed/casual vibe\n+Kid friendly\n+Deep Creek Lake MD",
       "lat": 39.4752442,
       "lng": -79.3326053,
       "price": 2,
@@ -7193,10 +7193,10 @@ window.HUB_DATA={
       },
       "subcategory": "Marina & Boat Service",
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100090653907492",
       "price": null,
       "menuUrl": null,
-      "description": null,
+      "description": "Looking to help others create memories on the water and make boating more accessible for all.",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -7274,10 +7274,10 @@ window.HUB_DATA={
       },
       "subcategory": "Marina & Boat Service",
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=61577970031375",
       "price": null,
       "menuUrl": null,
-      "description": null,
+      "description": "Patterson Boat Co. – Providing ethanol-free fuel, expert boat repairs, winterization services, secure winter storage, Pontoon Boat Rentals, and dockage. Dedicated to keeping your boat in top shape, season after season.",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -7970,7 +7970,7 @@ window.HUB_DATA={
       "facebook": "https://www.facebook.com/highgroundbrewingwv",
       "price": 2,
       "menuUrl": "https://www.facebook.com/photo.php?fbid=1833498445451704&set=pb.100063746975146.-2207520000&type=3",
-      "description": null,
+      "description": "A veteran owned brewery and taproom located in the mountains of Terra Alta, WV.",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -8100,11 +8100,11 @@ window.HUB_DATA={
       },
       "subcategory": "Bar & Grill",
       "type": "Restaurant",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/WispResort",
       "hours": null,
       "price": null,
       "menuUrl": "https://www.wispresort.com/lastchair/",
-      "description": null,
+      "description": "Wisp Resort's casual bar and bistro, upstairs in the McHenry Lodge at 296 Marsh Hill Rd in McHenry.",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -9414,7 +9414,7 @@ window.HUB_DATA={
       "website": "https://gcjazz.com",
       "subcategory": "Fitness",
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/gcjazz",
       "googleBusiness": "https://maps.google.com/?cid=15290070106329042718",
       "hours": "Monday: 9:45 – 11:15 AM, 5:15 – 6:45 PM | Tuesday: 8:45 – 10:15 AM, 5:15 – 6:45 PM | Wednesday: 9:45 – 11:15 AM, 5:15 – 6:45 PM | Thursday: 8:45 – 10:15 AM, 5:15 – 6:45 PM | Friday: 9:45 – 11:15 AM, 4:15 – 5:15 PM | Saturday: 8:15 – 10:45 AM | Sunday: 9:15 – 10:45 AM",
       "price": null,
@@ -9426,7 +9426,7 @@ window.HUB_DATA={
         "wheelchairRestroom": true
       },
       "menuUrl": null,
-      "description": null,
+      "description": "Jazzercise dance fitness classes combine science-backed cardio and powerful strength training to build muscle, boost confidence, and help you discover what you're capable of.",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -9859,11 +9859,11 @@ window.HUB_DATA={
       "indoor": true,
       "subcategory": null,
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=61557390930970",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
-      "description": null,
+      "description": "Authentic,Handcrafted,Polish Pottery, Gifts,&FOOD Microwave/Dishwasher/Oven Safe. Lead & Cadmium Free. Handmade Pierogis! Kielbasa & Polish Grillng Sausages.",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -9916,7 +9916,7 @@ window.HUB_DATA={
       "town": "Oakland",
       "address": "17730 Garrett Hwy, Oakland, MD 21550",
       "phone": "301-387-9850",
-      "description": "tbd",
+      "description": "Little Sandys Diner is located in Oakland,Md. Just a stones throw away from beautiful Deep Creek Lake. Little Sandys is family friendly. A place to enjoy good food, good company and a comfortable atmosphere. Come for a cup of coffee or an entire meal.",
       "businessType": "local",
       "sponsor": {
         "tier": "free"
@@ -9948,7 +9948,8 @@ window.HUB_DATA={
         "wheelchairSeating": true
       },
       "indoor": true,
-      "costRank": 2
+      "costRank": 2,
+      "facebook": "https://www.facebook.com/profile.php?id=100065365965334"
     },
     {
       "id": "act-grn01",
@@ -13091,7 +13092,7 @@ window.HUB_DATA={
       "town": "Oakland",
       "address": "111 N 3rd St, Oakland, MD 21550",
       "phone": "240-321-9540",
-      "description": "BBQ",
+      "description": "Sweitzer's BBQ is a fast casual food service with limited dine in seating and drive thru service.",
       "sponsor": {
         "tier": "free"
       },
@@ -13121,7 +13122,8 @@ window.HUB_DATA={
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "costRank": 2
+      "costRank": 2,
+      "facebook": "https://www.facebook.com/profile.php?id=100063701792404"
     },
     {
       "id": "din-tw11103",
