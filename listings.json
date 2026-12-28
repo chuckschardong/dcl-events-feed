@@ -733,8 +733,8 @@
       "town": "Oakland",
       "address": "20294 Garrett Hwy",
       "phone": "301-750-6662",
-      "website": null,
-      "description": "Lakefront casual dining.",
+      "website": "https://cabinlodgegrill.com",
+      "description": "The Cabin Lodge Grill serves up local favorites.",
       "lat": 39.5111665,
       "lng": -79.32229149999999,
       "price": 2,
@@ -1026,7 +1026,7 @@
       "address": "32 S 3rd St",
       "phone": "301-334-3300",
       "website": "https://www.facebook.com/3rdstreetdiner",
-      "description": "Classic American diner.",
+      "description": "Our mission is To glorify God by nourishing body and spirit through delicious food, warm hospitality, and a commitment to community.",
       "lat": 39.41325423483143,
       "lng": -79.40474302883489,
       "price": 1,
@@ -2178,7 +2178,7 @@
       "address": "2132 Friendsville Rd",
       "phone": "240-321-7610",
       "website": "https://www.harvesthousedcl.com/",
-      "description": "Full-service restaurant.",
+      "description": "Bistro, Bar, Farm & Cafe featuring locally sourced fresh eats, craft cocktails, beer and wine, coffee, on-site microgreen grow operation, and good vibes.",
       "lat": 39.5947827,
       "lng": -79.3826784,
       "price": 2,
@@ -2294,8 +2294,8 @@
       "town": "Grantsville",
       "address": "158 Main St",
       "phone": "301-895-3777",
-      "website": null,
-      "description": "Pizza restaurant.",
+      "website": "http://heypizza2.placeweb.site/",
+      "description": "The shop offers dine-in, takeout, and delivery for freshly baked pizza and subs.",
       "lat": 39.6966695,
       "lng": -79.1564081,
       "price": 1,
@@ -4343,7 +4343,7 @@
       "subcategory": "Bakery & Cafe",
       "type": "Restaurant",
       "phone": "301-387-5655",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/CopperKettlePopcornFactory",
       "googleBusiness": "https://maps.app.goo.gl/Y34NiJv1Q2ouZqtU9",
       "hours": "Fri–Sun 10am–5pm, closed Mon–Thu",
       "price": null,
@@ -4363,7 +4363,7 @@
         "vegetarianVegan": "available",
         "dairyFree": "available"
       },
-      "description": null,
+      "description": "Deep Creek Lake's favorite popcorn, fudge, and other sweets! Stop in to see our variety of flavors of popcorn and sample some delicious fudge. There's no other place like it!",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -4456,10 +4456,10 @@
       },
       "subcategory": "Deli & Sandwiches",
       "type": "Restaurant",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=61593184945001",
       "price": null,
       "menuUrl": "https://deepcreeksandwichshop.cloveronline.com/menu/all",
-      "description": null,
+      "description": "We’re all about Deep Creek and its rich heritage of family, recreation, and food. Local history with your delicious made to order sandwiches!",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -4481,14 +4481,14 @@
       "type": "Winery & Wine Service",
       "address": "Maryland Hwy, Oakland, MD 21550, USA",
       "phone": "301-712-7698",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/deep.creek.wine.tastings",
       "googleBusiness": "https://maps.google.com/?cid=1867277919689703855",
       "hours": null,
       "price": 3,
       "lat": 39.4011844,
       "lng": -79.3922994,
       "menuUrl": "https://deepcreekwinetastings.com/menu",
-      "description": null,
+      "description": "Specialized wine and food pairings!  Event catering with wine pairing. In home personal chef preparing delicious food paired perfectly with award wining wine.",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -4603,18 +4603,18 @@
       "status": "open",
       "town": "McHenry",
       "address": "24450 Garrett Hwy, McHenry, MD 21541",
-      "website": null,
+      "website": "https://getglazedandconfuzed.com",
       "subcategory": "Bakery & Cafe",
       "type": "Restaurant",
       "phone": "301-387-7134",
       "facebook": "https://www.facebook.com/getsomeglazed/",
       "googleBusiness": "https://maps.google.com/?cid=4632427309759848318",
-      "hours": null,
+      "hours": "Monday CLOSED Tuesday CLOSED Wednesday CLOSED Thursday CLOSED Friday CLOSED Saturday 7:00 AM - 2:00 PM Sunday 7:00 AM - 1:00 PM",
       "price": null,
       "lat": 39.5608718,
       "lng": -79.3542373,
       "menuUrl": null,
-      "description": null,
+      "description": "Glazed & Confuzed is a food truck @ Funland serving stellar fresh made to order donuts! Open May-Oct",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -7037,10 +7037,10 @@
       },
       "subcategory": "Bakery & Cafe",
       "type": "Bakery",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100054372227388",
       "price": null,
       "menuUrl": null,
-      "description": null,
+      "description": "Coffee & Tea, Ice Cream & Frozen Yoghurt, Donuts",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -7215,7 +7215,7 @@
       "town": "Oakland",
       "address": "20294 Garrett Hwy",
       "phone": "301-387-0725",
-      "website": null,
+      "website": "https://funtimewatersports.com",
       "hours": "Monday: 9:00 AM – 5:00 PM | Tuesday: 9:00 AM – 5:00 PM | Wednesday: 9:00 AM – 5:00 PM | Thursday: 9:00 AM – 5:00 PM | Friday: 9:00 AM – 6:00 PM | Saturday: 9:00 AM – 6:00 PM | Sunday: 9:00 AM – 5:00 PM",
       "googleBusiness": "https://maps.google.com/?cid=5077233727230983975",
       "lat": 39.511351499999996,
@@ -7226,10 +7226,10 @@
       },
       "subcategory": "Water Sports",
       "type": "Outdoor",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/FunTimeWaterSports",
       "price": null,
       "menuUrl": null,
-      "description": null,
+      "description": "We offer Sweetwater Pontoon boats and Yamaha VX Sport Waverunners for rental on Deep Creek Lake",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -7886,7 +7886,7 @@
       "facebook": null,
       "price": null,
       "menuUrl": "https://www.dairyqueen.com/en-us/menu/",
-      "description": null,
+      "description": "Soft-serve ice cream & signature shakes top the menu at this classic burger & fries fast-food chain.",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -8159,7 +8159,7 @@
       "town": "Oakland",
       "address": "13227 Garrett Hwy",
       "phone": "301-334-8866",
-      "description": "chinawok.us",
+      "description": "Chinese restaurant featuring a buffet and traditional takeout dishes.",
       "website": "https://sites.google.com/view/chinawok-oakland-md-21550/home",
       "hours": "Monday: Closed | Tuesday: 11:00 AM – 9:00 PM | Wednesday: 11:00 AM – 9:00 PM | Thursday: 11:00 AM – 9:00 PM | Friday: 11:00 AM – 9:00 PM | Saturday: 11:00 AM – 9:00 PM | Sunday: 11:00 AM – 9:00 PM",
       "cuisines": [
@@ -8242,7 +8242,7 @@
       "facebook": null,
       "price": null,
       "menuUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02r3qMh9mmbNKTkahHdTAf3wviUvR77FeAwoB221rvHQXhxQnpYaNLqZvv3U6TG6tel&id=100057149092034",
-      "description": null,
+      "description": "A Mexican restaurant in Oakland, Maryland, is open all week. A happy hour is on. The place also has vegetarian options.",
       "tags": [],
       "sponsor": {
         "tier": "free"
@@ -8470,7 +8470,7 @@
       "address": "246 Maple St, Friendsville, MD 21531",
       "phone": "301-746-4100",
       "googleBusiness": "https://maps.app.goo.gl/BMZZs8XuYiSwXaMt6",
-      "description": "American restaurant",
+      "description": "A local establishment where the community can gather to enjoy food and drink.",
       "lat": 39.66359944013847,
       "lng": -79.40306234558535,
       "features": {
@@ -8687,11 +8687,11 @@
       },
       "subcategory": "Seafood & Steak",
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/henhousefrostburg",
       "price": null,
       "businessType": "local",
       "menuUrl": "https://www.henhousewest.com/menus?menu=dinner-menu",
-      "description": null,
+      "description": "In 1961, Buck and Ginny Warn, with an $800 loan and a lot of courage set out on a life-changing dream",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -8740,7 +8740,7 @@
       "price": null,
       "businessType": "local",
       "menuUrl": "https://order.toasttab.com/online/aris-pizza-wings-446-weber-rd",
-      "description": null,
+      "description": "Ari’s pizza is a locally owned Family business. We take pride in our homemade hand tossed dough.",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -9037,11 +9037,11 @@
       },
       "subcategory": null,
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/blackthornecellars",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
-      "description": null,
+      "description": "We are a family-run winery located near Deep Creek Lake in Maryland, built on a love for good wine and time well spent with friends.  Blackthorne Cellars, where memories are poured daily!",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -9115,11 +9115,11 @@
       "subcategory": "Grocery & Food",
       "type": null,
       "phone": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/deepcreekfarmersmarket",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
-      "description": null,
+      "description": "\"Grow, nourish, and inspire community\"",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -9139,7 +9139,7 @@
       "website": "http://www.deepcreeklakestable.com/",
       "subcategory": "Horseback Riding",
       "type": "Outdoor",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/CircleRRanchDCL",
       "googleBusiness": "https://maps.google.com/?cid=11336758611610183702",
       "hours": null,
       "price": null,
@@ -9150,7 +9150,7 @@
         "wheelchairParking": true
       },
       "menuUrl": null,
-      "description": null,
+      "description": "Deep Creek Lake's family-friendly ranch invites your family to ride with ours. Take the free barn tour! Pony trail rides are available for any age child.",
       "specialFeatures": null,
       "seasons": [],
       "image": null,
@@ -9177,7 +9177,7 @@
       "website": "https://allearthtours.com",
       "subcategory": "Tours & Sightseeing",
       "type": "Outdoor",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/allearthecotours",
       "googleBusiness": "https://maps.google.com/?cid=8365630924954334013",
       "hours": null,
       "price": null,
@@ -9187,7 +9187,7 @@
         "wheelchairParking": true
       },
       "menuUrl": null,
-      "description": null,
+      "description": "All Earth Eco Tours, LLC offers guided nature experiences around Deep Creek Lake, MD. We help you relax, unwind, and enjoy nature without the hassle. Discover tranquility and fun with us. Book your escape today! #Relax #NatureTherapy #DeepCreekLake #Fun",
       "specialFeatures": null,
       "seasons": [],
       "image": null,
@@ -9262,11 +9262,11 @@
       "status": "open",
       "town": "McHenry",
       "address": "1077 Deep Creek Drive",
-      "phone": null,
+      "phone": "301-387-6977",
       "website": "https://carefreeboats.com/maryland/deep-creek-lake/deep-creek-marina",
       "subcategory": "Marina & Boat Service",
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/deepcreekboatclub",
       "googleBusiness": "https://maps.google.com/?cid=7161984006715379865",
       "hours": null,
       "price": null,
@@ -9277,7 +9277,7 @@
         "wheelchairRestroom": true
       },
       "menuUrl": null,
-      "description": null,
+      "description": "Not ready for boat ownership? Not sure what boat is for you? Carefree Boat Club is the way to go!",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -9301,7 +9301,7 @@
       "website": "https://deepcreekpottery.com",
       "subcategory": "Family Fun",
       "type": "Indoor",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/deepcreekpottery",
       "googleBusiness": "https://maps.google.com/?cid=14676210136929195967",
       "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 11:00 AM – 5:00 PM | Thursday: 11:00 AM – 5:00 PM | Friday: 11:00 AM – 5:00 PM | Saturday: 11:00 AM – 5:00 PM | Sunday: 11:00 AM – 5:00 PM",
       "price": null,
@@ -9314,7 +9314,7 @@
         "wheelchairSeating": true
       },
       "menuUrl": null,
-      "description": null,
+      "description": "Hand crafted pottery for sale. Paint your own pottery. Mosaic Tiles. Clay classes & Canvas Painting.",
       "specialFeatures": null,
       "seasons": [],
       "image": null,
@@ -9554,14 +9554,14 @@
       "website": "https://garretttrails.org",
       "subcategory": null,
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/GarrettTrails",
       "googleBusiness": null,
       "hours": null,
       "price": null,
       "lat": null,
       "lng": null,
       "menuUrl": null,
-      "description": null,
+      "description": "Creating awareness of trails in Garrett County, MD, including the Eastern Continental Divide Loop.",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -9582,7 +9582,7 @@
       "type": null,
       "address": "117 Durst Ct, Grantsville, MD 21536, USA",
       "phone": "301-992-0552",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100063789112238",
       "googleBusiness": "https://maps.google.com/?cid=1051181860732401523",
       "hours": null,
       "price": null,
@@ -9594,7 +9594,7 @@
         "wheelchairRestroom": true
       },
       "menuUrl": null,
-      "description": null,
+      "description": "Build strength + fight muscle loss in menopause.  Creator of the Menopause Strength System",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -9632,11 +9632,11 @@
       "subcategory": null,
       "type": null,
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/p/Deep-Creek-Grocery-Gas-Liquor-Swanton-Mall-100083354561833",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
-      "description": null,
+      "description": "\"We have a little bit of everything, Famous Homemade Pepperoni rolls, Pizzas, Legendary Chili dogs, Breakfast sandwiches, Groceries, Gas, Beer, Liquor, wine, Diesel, Fishing Bait, and much more !!!\"",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -9687,15 +9687,15 @@
       "subcategory": "Shuttle / Transportation",
       "type": "Appointment",
       "phone": "301-703-0234",
-      "facebook": null,
-      "googleBusiness": null,
-      "hours": null,
+      "facebook": "https://www.facebook.com/profile.php?id=61557347771982",
+      "googleBusiness": "https://maps.app.goo.gl/MrPSRHCkn6GLxRYCA",
+      "hours": "Monday 8 AM–9 PM  Tuesday 8 AM–10 PM  Wednesday 8 AM–10 PM  Thursday (New Year's Eve) 8 AM–10 PM Hours might differ  Friday (New Year's Day) 8 AM–2 AM Hours might differ  Saturday 8 AM–2 AM  Sunday 8 AM–9 PM",
       "price": null,
       "lat": null,
       "lng": null,
       "businessType": "local",
       "menuUrl": null,
-      "description": null,
+      "description": "Welcome to Deep Creek Shuttle, your premier shuttle service for hassle-free exploration in the area",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -9895,11 +9895,11 @@
       "indoor": true,
       "subcategory": null,
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/deepcreekfireplaceoutdoor",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
-      "description": null,
+      "description": "Fireplaces, fire pits, grills & outdoor kitchens. Design • Install • Service.  Deep Creek Lake’s outdoor living experts.",
       "specialFeatures": null,
       "tags": [],
       "sponsor": {
@@ -11785,7 +11785,7 @@
       "town": "Farmington, PA",
       "address": "412 Fayette Springs Rd, Chalkhill, PA 15421",
       "phone": "724-439-4353",
-      "description": "tbd",
+      "description": "Producing Award-Winning wine in Chalk Hill, PA for 30 years!",
       "features": {
         "diningOptions": [
           "dine-in",
@@ -11809,7 +11809,8 @@
         "wheelchairParking": true
       },
       "costRank": 3,
-      "menuUrl": "https://christianklaywinery.com/shop-the-wines/"
+      "menuUrl": "https://christianklaywinery.com/shop-the-wines/",
+      "facebook": "https://www.facebook.com/ChristianKlayWinery"
     },
     {
       "id": "svc-mch15",
@@ -12954,7 +12955,7 @@
       "address": "1550 Fort Dr, Ste H, McHenry, MD 21541",
       "phone": "240-321-3334",
       "website": "https://cashmereclothingco.net",
-      "description": "Women's clothing",
+      "description": "A designer fashion boutique in the heart of Deep Creek Lake, MD offering casually sophisticated styles in sizes S - 3X.",
       "businessType": "local",
       "sponsor": {
         "tier": "free"
@@ -12966,7 +12967,8 @@
       "ratings": {
         "google": 5,
         "googleCount": 11
-      }
+      },
+      "facebook": "https://www.facebook.com/CashmereClothingCo"
     },
     {
       "id": "svc-oak25",
@@ -12978,7 +12980,7 @@
       "address": "12619 Garrett Hwy, Oakland, MD",
       "phone": "301-334-3855",
       "website": "https://www.greenacresflowerbasket.com",
-      "description": "Nurseries & gardening",
+      "description": "Green Acres Garden Center and The Flower Basket have been serving Garrett County and surrounding areas for over 40 years. We are your source for top quality plants, flowers and supplies.",
       "sponsor": {
         "tier": "free"
       },
@@ -12995,7 +12997,7 @@
         "wheelchairParking": true
       },
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/greenacresflowerbasket",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
