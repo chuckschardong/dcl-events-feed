@@ -18460,41 +18460,6 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-565",
-      "type": "dated",
-      "name": "Mah-Jongg (Dec 29)",
-      "description": "Mah-Jongg game session at the Friendsville Library.",
-      "category": "Community",
-      "location": "Friendsville Library, Friendsville, MD",
-      "address": null,
-      "town": "Deep Creek Lake",
-      "website": null,
-      "phone": null,
-      "lat": null,
-      "lng": null,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2026-12-29",
-          "time": "1:30 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "mah-jongg",
-        "games",
-        "library",
-        "Friendsville"
-      ],
-      "seasons": [],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null
-    },
-    {
       "id": "evt-567",
       "type": "dated",
       "name": "Children's Story Time (Kitzmiller)",
