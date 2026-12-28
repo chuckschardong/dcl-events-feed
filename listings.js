@@ -13729,7 +13729,16 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "lastVerified": "2026-12-28"
+      "lastVerified": "2026-12-28",
+      "subcategory": "Salon",
+      "type": null,
+      "website": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": []
     },
     {
       "id": "svc-oak29",
@@ -13748,6 +13757,376 @@ window.HUB_DATA={
       "ratings": {
         "google": 4.8,
         "googleCount": 71
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28",
+      "subcategory": "Salon",
+      "type": null,
+      "website": null,
+      "facebook": null,
+      "email": null,
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": []
+    },
+    {
+      "id": "svc-oak30",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Nola's Salon",
+      "status": "open",
+      "town": "Oakland",
+      "address": "212 E Alder St, Oakland, MD 21550",
+      "phone": "301-533-0533",
+      "website": "https://mynolassalon.com/",
+      "description": "tbd",
+      "hours": "Monday: Closed | Tuesday: 9:00 AM – 6:00 PM | Wednesday: 9:00 AM – 7:00 PM | Thursday: 9:00 AM – 7:00 PM | Friday: 9:00 AM – 6:00 PM | Saturday: 9:00 AM – 2:00 PM | Sunday: Closed",
+      "priceLevel": "$$",
+      "lat": 39.4082304,
+      "lng": -79.4077762,
+      "googleBusiness": "https://maps.google.com/?cid=18146784378796056290",
+      "ratings": {
+        "google": 4.9,
+        "googleCount": 75
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak31",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Mane Attraction",
+      "status": "open",
+      "town": "Oakland",
+      "address": "237 N 3rd St, Oakland, MD 21550",
+      "phone": "301-334-4247",
+      "description": "tbd",
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "lat": 39.4139299,
+      "lng": -79.4033609,
+      "googleBusiness": "https://maps.google.com/?cid=6480035396473485273",
+      "ratings": {
+        "google": 5,
+        "googleCount": 9
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak32",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "SmartStyle",
+      "status": "open",
+      "town": "Oakland",
+      "address": "13164 Garrett Hwy, Oakland, MD 21550",
+      "phone": "301-533-0540",
+      "website": "https://www.smartstyle.com/locations/nearme/haircut/md/oakland/13164-garrett-hwy/12711",
+      "description": "tbd",
+      "hours": "Monday: 9:00 AM – 7:00 PM | Tuesday: 9:00 AM – 7:00 PM | Wednesday: 9:00 AM – 7:00 PM | Thursday: 9:00 AM – 7:00 PM | Friday: 9:00 AM – 7:00 PM | Saturday: 9:00 AM – 7:00 PM | Sunday: 10:00 AM – 6:00 PM",
+      "priceLevel": "$$",
+      "lat": 39.422556199999995,
+      "lng": -79.3913075,
+      "googleBusiness": "https://maps.google.com/?cid=15451589848163377569",
+      "ratings": {
+        "google": 4.7,
+        "googleCount": 599
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak33",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Crystal's Creations",
+      "status": "open",
+      "town": "Oakland",
+      "address": "13903 Garrett Hwy, Oakland, MD 21550",
+      "phone": "301-334-5900",
+      "description": "tbd",
+      "lat": 39.4343588,
+      "lng": -79.3836209,
+      "googleBusiness": "https://maps.google.com/?cid=4043619161687854218",
+      "ratings": {
+        "google": 5,
+        "googleCount": 1
+      },
+      "accessibility": {
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak34",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Hair & Faces By Tina",
+      "status": "open",
+      "town": "Oakland",
+      "address": "14689 Garrett Hwy Ste 2, Oakland, MD 21550",
+      "phone": "301-334-8462",
+      "description": "tbd",
+      "lat": 39.4448052,
+      "lng": -79.37756739999999,
+      "googleBusiness": "https://maps.google.com/?cid=2959279216161323131",
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 18
+      },
+      "accessibility": {
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak35",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Glamour Ray Salon",
+      "status": "open",
+      "town": "Oakland",
+      "address": "12433 Garrett Hwy, Oakland, MD 21550",
+      "phone": "240-488-1168",
+      "website": "https://www.glamourraysalon.com/",
+      "description": "tbd",
+      "hours": "Monday: 8:00 AM – 6:00 PM | Tuesday: 8:00 AM – 6:00 PM | Wednesday: 8:00 AM – 6:00 PM | Thursday: 8:00 AM – 6:00 PM | Friday: 8:00 AM – 6:00 PM | Saturday: Closed | Sunday: Closed",
+      "priceLevel": "$$",
+      "lat": 39.418431,
+      "lng": -79.4015723,
+      "googleBusiness": "https://maps.google.com/?cid=1793630865932527283",
+      "ratings": {
+        "google": 5,
+        "googleCount": 12
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-fmd02",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Just Teasin' Hair Salon",
+      "status": "open",
+      "town": "Frostburg",
+      "address": "10701 New Georges Creek Rd SW, Frostburg, MD 21532",
+      "phone": "814-233-6553",
+      "website": "https://www.facebook.com/justteasin123/",
+      "description": "tbd",
+      "lat": 39.6477492,
+      "lng": -78.9118586,
+      "googleBusiness": "https://maps.google.com/?cid=5505934915218359977",
+      "ratings": {
+        "google": 4.7,
+        "googleCount": 31
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true,
+        "wheelchairSeating": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak36",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Shear Fantasy",
+      "status": "open",
+      "town": "Oakland",
+      "address": "426 Weber Rd, Oakland, MD 21550",
+      "phone": "301-533-1055",
+      "description": "tbd",
+      "hours": "Monday: Closed | Tuesday: 10:00 AM – 6:00 PM | Wednesday: 10:00 AM – 6:00 PM | Thursday: 10:00 AM – 6:00 PM | Friday: 10:00 AM – 3:00 PM | Saturday: 10:00 AM – 1:00 PM | Sunday: Closed",
+      "lat": 39.4021407,
+      "lng": -79.3917312,
+      "googleBusiness": "https://maps.google.com/?cid=4087758044941683835",
+      "ratings": {
+        "google": 4.2,
+        "googleCount": 23
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-mch20",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Deep Creek Salon",
+      "status": "open",
+      "town": "McHenry",
+      "address": "24586 Garrett Hwy Ste 102, McHenry, MD 21541",
+      "phone": "301-387-5380",
+      "description": "tbd",
+      "hours": "Monday: 9:00 AM – 5:00 PM | Tuesday: Closed | Wednesday: 9:00 AM – 6:00 PM | Thursday: 9:00 AM – 5:00 PM | Friday: 9:00 AM – 5:00 PM | Saturday: 9:00 AM – 3:00 PM | Sunday: Closed",
+      "priceLevel": "$$$",
+      "lat": 39.5629692,
+      "lng": -79.3568572,
+      "googleBusiness": "https://maps.google.com/?cid=14201202202625385409",
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 168
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-mch21",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Marigold Layne Salon",
+      "status": "open",
+      "town": "McHenry",
+      "address": "24449 Garrett Hwy, McHenry, MD 21541",
+      "phone": "301-329-3737",
+      "website": "https://marigoldlaynesalon.com/",
+      "description": "tbd",
+      "hours": "Monday: Closed | Tuesday: 9:00 AM – 7:00 PM | Wednesday: 9:00 AM – 7:00 PM | Thursday: 9:00 AM – 7:00 PM | Friday: 9:00 AM – 7:00 PM | Saturday: 9:00 AM – 2:00 PM | Sunday: Closed",
+      "lat": 39.5596183,
+      "lng": -79.35534369999999,
+      "googleBusiness": "https://maps.google.com/?cid=11058015864392328441",
+      "ratings": {
+        "google": 4.8,
+        "googleCount": 19
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak37",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Perfection Plus Styling Salon",
+      "status": "open",
+      "town": "Oakland",
+      "address": "257 Oakland Dr #1, Oakland, MD 21550",
+      "phone": "301-334-4747",
+      "description": "tbd",
+      "lat": 39.403284899999996,
+      "lng": -79.3918395,
+      "googleBusiness": "https://maps.google.com/?cid=835975039389922973",
+      "ratings": {
+        "google": 4.9,
+        "googleCount": 22
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak38",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Christy's Place Hair Salon",
+      "status": "open",
+      "town": "Oakland",
+      "address": "46 Ollie North Rd, Oakland, MD 21550",
+      "description": "tbd",
+      "lat": 39.4200332,
+      "lng": -79.3415515,
+      "googleBusiness": "https://maps.google.com/?cid=641382583625533656",
+      "ratings": {
+        "google": 5,
+        "googleCount": 5
+      },
+      "accessibility": {
+        "wheelchairParking": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "svc-oak39",
+      "category": "services",
+      "subcategory": "Salon",
+      "name": "Royal Nails",
+      "status": "open",
+      "town": "Oakland",
+      "address": "12743 Garrett Hwy Ste E, Oakland, MD 21550",
+      "phone": "301-334-6441",
+      "description": "tbd",
+      "hours": "Monday: 10:00 AM – 6:00 PM | Tuesday: 10:00 AM – 6:00 PM | Wednesday: 10:00 AM – 6:00 PM | Thursday: 10:00 AM – 6:00 PM | Friday: 10:00 AM – 6:00 PM | Saturday: 10:00 AM – 6:00 PM | Sunday: Closed",
+      "priceLevel": "$$$",
+      "lat": 39.4220816,
+      "lng": -79.3981325,
+      "googleBusiness": "https://maps.google.com/?cid=9322488264139720190",
+      "ratings": {
+        "google": 3.5,
+        "googleCount": 90
       },
       "accessibility": {
         "wheelchairEntrance": true,
