@@ -1251,7 +1251,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var K = window.DCLLake; if (!LAKE.js || !K || !K.line) return '';
     var x = gsLakeInfo(), ice = K.season(gsLakeNow(), x.lake) === 'ice'; if (!ice && !gsAvail('thisweek')) return '';
     var t = K.line({ lake: x.lake, wind: x.wind, now: gsLakeNow() }); if (!t) return '';
-    var to = ice || gsAvail('lake') ? gsLakeSpot() : 'thisweek';
+    var to = ice || gsAvail('lake') ? gsLakeSpot() : 'thisweek/slopes';
     return '<a class="gs-warn' + (ice ? '' : ' gs-slopes') + '" href="#' + to + '" data-gs-link>' + gi(ice ? 'triangle-alert' : 'waves', 16) + '<span>' + gsEsc((x.example && !ice ? 'Example. ' : '') + t) + ' ›</span></a>';
   }
   // Opening day (Dec 27): for the first 10 days Wisp is open the Hub says so at the top and ski plans come first. By itself, from the slopes report.
@@ -1273,12 +1273,12 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function gsFoliageLine(){
     var o = gsFall(); if (!o || !FOL || !window.DCLFoliage || !gsAvail('thisweek')) return '';
-    var t = window.DCLFoliage.line(FOL, o); return t ? '<a class="gs-warn gs-slopes" href="#thisweek" data-gs-link>🍁 <span>' + gsEsc((o.example ? 'Example. ' : '') + t) + ' ›</span></a>' : '';
+    var t = window.DCLFoliage.line(FOL, o); return t ? '<a class="gs-warn gs-slopes" href="#thisweek/slopes" data-gs-link>🍁 <span>' + gsEsc((o.example ? 'Example. ' : '') + t) + ' ›</span></a>' : '';
   }
   function gsSlopesLine(){
     if (!SLOPES || !window.DCLSlopes || !gsAvail('thisweek')) return '';
     var t = window.DCLSlopes.line(SLOPES); if (!t) return '';
-    return '<a class="gs-warn gs-slopes" href="#thisweek" data-gs-link>' + gsEsc(t) + ' ›</a>';
+    return '<a class="gs-warn gs-slopes" href="#thisweek/slopes" data-gs-link>' + gsEsc(t) + ' ›</a>';
   }
 
   /* ---------- MY LIST + GUIDE TRACKING (ROADMAP GA1 step 1, 2026-12-15) ----------
@@ -1902,7 +1902,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (window.EventUtils) go();
     else loadSiteJs('event-utils.js', function(ok){ if (ok && window.EventUtils) go(); else box.innerHTML = EV_FALLBACK; });
   }
-  function shortTime(t){ return String(t).replace(/:00 (AM|PM)/g, ' $1'); }
+  function shortTime(t){ return String(t).replace(/\b([01]\d|2[0-3]):(\d\d)\b(?!\s*[AP]M)/gi, function(m, h, n){ return (h % 12 || 12) + ':' + n + (h < 12 ? ' AM' : ' PM'); }).replace(/:00 (AM|PM)/g, ' $1'); }
   // venue name only: drop the street address ("Last Chair Bar, Wisp Resort, 296 Marsh Hill Rd" -> "Last Chair Bar, Wisp Resort")
   function venue(e){
     var parts = String(e.location || e.town || '').split(/,\s*/), keep = [];
@@ -2098,6 +2098,39 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     $('twDlgBody').innerHTML = evDetail(e, iso, time, false);
     var dl = $('twDlg'); if (dl.showModal) dl.showModal(); else dl.setAttribute('open', '');
   }
+  /* This week, in three tabs (Dec 27): Events, Weather & sky, Slopes & lake. The page had grown to nine phone screens.
+     Links: #thisweek/events, /weather, /sky, /slopes. Any other #thisweek/<heading> opens the tab that heading is in. */
+  var TW = [['ev', 'events', 'Events'], ['wx', 'weather', 'Weather & sky'], ['out', 'slopes', '']];
+  function twTabs(sec){
+    var fc = $('twFc'), box = sec.querySelector('.tw-evbox'), card = fc && fc.closest('.card'); if (!card || !box || $('twOut')) return;
+    var ld = sec.querySelector('.lead'); if (ld) ld.textContent = 'What\'s on, the forecast and lake conditions, updated every day.';
+    card.classList.add('tw-p-wx'); if ($('twSky')) $('twSky').classList.add('tw-p-wx'); box.classList.add('tw-p-ev');
+    card.insertAdjacentHTML('beforebegin', '<div class="tw-tabs" role="group" aria-label="Show">' + TW.map(function(t){ return '<button type="button" data-twt="' + t[0] + '">' + t[2] + '</button>'; }).join('') + '</div>');
+    card.insertAdjacentHTML('afterend', '<div class="tw-p-out" id="twOut"><div id="twSlopes"></div><div id="twFoliage"></div><div id="twLake"></div></div>');
+    twSet('ev'); twOutName();
+    if (window.MutationObserver) new MutationObserver(twOutName).observe($('twOut'), { childList: true, subtree: true });
+    sec.querySelector('.tw-tabs').addEventListener('click', function(e){
+      var b = e.target.closest('[data-twt]'); if (!b) return; var k = b.getAttribute('data-twt'); twSet(k);
+      try { history.replaceState(null, '', '#thisweek/' + TW.filter(function(t){ return t[0] === k; })[0][1]); } catch (x) {} gsSideNav();
+    });
+  }
+  function twOutName(){   // what the third tab holds depends on the season; empty = no tab
+    var b = document.querySelector('[data-twt="out"]'), has = function(id){ return !!($(id) && $(id).childNodes.length); }; if (!b) return;
+    var a = has('twSlopes') ? 'Slopes' : has('twFoliage') ? 'Fall color' : '', n = a && has('twLake') ? a + ' & lake' : a || (has('twLake') ? 'Lake & river' : '');
+    TW[2][2] = n; b.hidden = !n; if (b.textContent !== n) b.textContent = n;
+    if (!n && $('thisweek').getAttribute('data-tw') === 'out' && TW.had) twSet('ev'); if (n) TW.had = true;
+  }
+  function twSet(k){
+    var sec = $('thisweek'), was = sec.getAttribute('data-tw'); sec.setAttribute('data-tw', k);
+    sec.querySelectorAll('[data-twt]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-twt') === k)); });
+    if (k === 'ev' && was && was !== 'ev' && EV.view === 'map') evRender();   // a map drawn while hidden has no size
+  }
+  function twGo(sub){   // true = the whole tab, so stay at the top
+    if (!$('twOut')) return false;
+    var t = TW.filter(function(x){ return x[1] === sub; })[0]; if (t || !sub) { twSet(t ? t[0] : 'ev'); return true; }
+    if (sub === 'sky') twSet('wx'); return false;
+  }
+  function twShow(el){ var p = el.closest('.tw-p-wx,.tw-p-out,.tw-p-ev,#twSpecials'); if (p) twSet(p.classList.contains('tw-p-wx') ? 'wx' : p.classList.contains('tw-p-out') ? 'out' : 'ev'); }
   function evCloseDialog(){ var dl = $('twDlg'); if (dl.close) dl.close(); else dl.removeAttribute('open'); }
   function evMapBtn(){   // GD18 (Dec 16): a Map view for events, added here so every guide gets it
     var v = document.querySelector('#thisweek .tw-views'); if (!v || v.querySelector('[data-tv="map"]')) return;
@@ -2128,6 +2161,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   (function(){
     var sec = $('thisweek'); if (!sec) return;
+    twTabs(sec);
     sec.addEventListener('click', function(ev){
       var t = ev.target, b;
       if ((b = t.closest('[data-ics]'))) { var ie = evById(b.getAttribute('data-ics')); if (ie && window.EventUtils) window.EventUtils.downloadICS([ie], ie.name, { from: window.EventUtils.localISO() }); return; }
@@ -2493,12 +2527,13 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     gsSideNav();
     var back = document.querySelector('.gs-back');
     back.hidden = !topic; back.setAttribute('href', '#' + area.route); back.querySelector('span').textContent = area.label;
+    if (topic === 'thisweek' && twGo(sub)) sub = '';
     if (topic && sub) {
-      var hit = null;
+      var hit = topic === 'thisweek' && sub === 'sky' ? $('twSky') : null;
       gsSec(topic).querySelectorAll('details').forEach(function(d){ var sm = d.querySelector('summary'); if (sm && gsSlug(sm.textContent) === sub) hit = d; });
       if (!hit) gsSec(topic).querySelectorAll('.card, .rule').forEach(function(c){ var t = c.querySelector('h3, b'); if (!hit && t && gsSlug(t.textContent) === sub) hit = c; });
       if (!hit) gsSec(topic).querySelectorAll('h3').forEach(function(h){ if (!hit && gsSlug(h.textContent) === sub) hit = h; });
-      if (hit) { if (hit.tagName === 'DETAILS') hit.open = true; hit.classList.add('gs-flash'); setTimeout(function(){ hit.scrollIntoView({ block: hit.tagName === 'H3' || hit.offsetHeight > innerHeight * .7 ? 'start' : 'center' }); }, 30); setTimeout(function(){ hit.classList.remove('gs-flash'); }, 2200); }
+      if (hit) { if (topic === 'thisweek') twShow(hit); if (hit.tagName === 'DETAILS') hit.open = true; hit.classList.add('gs-flash'); setTimeout(function(){ hit.scrollIntoView({ block: hit.tagName === 'H3' || hit.offsetHeight > innerHeight * .7 ? 'start' : 'center' }); }, 30); setTimeout(function(){ hit.classList.remove('gs-flash'); }, 2200); }
     } else {
       var hp = !topic && sub ? gsHomeParts().filter(function(x){ return x[0] === sub; })[0] : null;   // a Hub section from the left menu
       if (hp) { setTimeout(function(){ hp[2].scrollIntoView({ block:'start' }); }, 30); hp[2].classList.add('gs-flash'); setTimeout(function(){ hp[2].classList.remove('gs-flash'); }, 2200); }
@@ -2607,6 +2642,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function gsParts(topic){
     var sec = gsSec(topic), seen = {}, out = []; if (!sec || sec.hidden) return out;
+    if (topic === 'thisweek' && $('twOut')) return TW.filter(function(t){ return t[2]; }).map(function(t){ return [t[1], t[2]]; });
     sec.querySelectorAll('details > summary, h3').forEach(function(e){
       if (e.tagName === 'H3' ? e.closest('details') : e.parentNode.parentNode.closest('details')) return;
       if (e.closest('[hidden]') || !e.getClientRects().length) return;
@@ -2873,6 +2909,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var el = $('gsReel'); if (!el || el.querySelector('video')) return;
     var r = reelNow(); el.hidden = !r; el.innerHTML = r ? reelHTML(r) : '';
   }
+  var REEL_ALL = false;
+  document.addEventListener('click', function(e){ var b = e.target.closest && e.target.closest('[data-reel-all]'); if (!b) return; REEL_ALL = true; var c = b.parentNode; c.classList.remove('few'); b.remove(); var n = c.children[3], l = n && n.querySelector('a,button'); if (l) l.focus(); });
   function reelHTML(r){
     var at = new Date(r.publishedAt), tm = isNaN(at) ? '' : at.toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' });
     var mins = r.durationSec ? Math.max(1, Math.round(r.durationSec / 60)) : 0;
@@ -2886,7 +2924,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + (r.poster ? '<img src="' + gsEsc(REEL_FEED + r.poster) + '" alt="" loading="lazy">' : '') + '<span class="rl-btn" aria-hidden="true">▶</span>'
       + (mins ? '<span class="rl-dur">' + mins + ' min</span>' : '') + '</button>'
       + '<div class="rl-meta"><b>' + gsEsc(REEL_SLOT[r.slot] || 'Today\'s reel') + '</b><small>' + gsEsc([r.summary, tm ? 'Posted ' + tm : ''].filter(Boolean).join(' · ')) + '</small>'
-      + (chips.length ? '<div class="rl-in">In this reel</div><div class="rl-chips">' + chips.join('') + '</div>' : '') + '</div></div>';
+      + (chips.length ? '<div class="rl-in">In this reel</div><div class="rl-chips' + (REEL_ALL || chips.length < 5 ? '' : ' few') + '">' + chips.join('') + (REEL_ALL || chips.length < 5 ? '' : '<button type="button" class="rl-all" data-reel-all>See all ' + chips.length + '</button>') + '</div>' : '') + '</div></div>';
   }
   document.addEventListener('click', function(e){
     var b = e.target.closest && e.target.closest('[data-reel-play]'); if (!b) return;
@@ -2908,7 +2946,6 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var inner = '<div class="gs-ey">' + gsEsc(GS.eyebrow) + '</div><h1>' + gsEsc(title) + '</h1>' + (GS.tagline ? '<p>' + gsEsc(GS.tagline) + '</p>' : '')
       + '<button type="button" class="gs-dates" data-gs-dates>' + gi('calendar-days', 16) + (stay ? 'Your stay · ' + gsFmt(stay.from) + (stay.to ? ' – ' + gsFmt(stay.to) : '') : 'Set my stay dates') + '</button>';
     var html = sgOn() ? sgHello(inner) : '<section class="gs-hello">' + inner + '</section>';
-    html += '<p class="gs-desc gs-desc-hub"><b>Hub</b> · ' + gsEsc(GS_AREAS[0].desc) + '</p>';
     // The one thing that matters today
     if (stay && today) {
       var co = gsFact('check-out');
@@ -2917,50 +2954,51 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       if (stay.to && today === stay.to && TP.checkout && gsAvail('planner')) html += gsNow('map', 'Heading home? Brunch and last stops', 'Good stops on your road home: east, west or north', '#planner');
       else if (today < stay.from) { var d = Math.round((isoDate(stay.from) - isoDate(today)) / 864e5); html += gsNow('calendar-days', 'See you in ' + d + ' day' + (d === 1 ? '' : 's'), 'Plan ahead: this week\'s events and trip plans', gsAvail('thisweek') ? '#thisweek' : '#explore'); }
     }
-    if (stay && stay.to && today && (today === stay.to || isoDate(stay.to) - isoDate(today) === 864e5)) html += gsComeBack();   // A46: last day
-    var wo = gsJustOpened(); if (wo) html += gsNow('snowflake', wo.title, wo.sub, '#thisweek');
     var ch = mlChanges();
     if (ch.length) html += gsNow('triangle-alert', ch.length === 1 ? 'A change to your list' : ch.length + ' changes to your list', ch[0].it.name + ': ' + ch[0].text + (ch.length > 1 ? ' Plus ' + (ch.length - 1) + ' more.' : ''), '#my-list');
-    else if (ML_PAST.length && !ML.length) html += gsNow('star', 'Welcome back!', 'Your favorite places from last visit are in My list', '#my-list');
-    else if (ML.length) html += gsNow('star', 'My list', ML.length + ' saved: ' + mlSorted().slice(0, 2).map(function(i){ return i.name; }).join(', ') + (ML.length > 2 ? '…' : ''), '#my-list');
-    html += tripHub() + askCard();
     var facts = [];
     document.querySelectorAll('.quick .qc').forEach(function(q){
       var l = q.querySelector('.lbl'), v = q.querySelector('.val'), c = q.querySelector('[data-copy]'); if (!l || !v) return;
-      facts.push('<div class="gs-fact"><span class="gs-bub">' + gi(gsFactIcon(l.textContent), 18) + '</span><div><small>' + gsEsc(gsClean(l.textContent)) + '</small><b>' + gsEsc(gsClean(v.textContent)) + '</b>'
+      facts.push('<div class="gs-fact"><span class="gs-bub">' + gi(gsFactIcon(l.textContent), 18) + '</span><div><small>' + gsEsc(gsClean(l.textContent)) + '</small><b>' + (q.hasAttribute('data-lock') ? '<a href="#arrival" data-unlock>Enter house PIN</a>' : gsEsc(gsClean(v.textContent))) + '</b>'
         + (c ? '<button type="button" class="gs-copy" data-gs-copy="' + gsEsc(c.getAttribute('data-copy')) + '">' + gi('copy', 13) + 'Copy password</button>' : '') + '</div></div>');
     });
     if (facts.length) html += '<div class="gs-facts n' + facts.length + '">' + facts.join('') + '</div>';
+    if (stay && stay.to && today && (today === stay.to || isoDate(stay.to) - isoDate(today) === 864e5)) html += gsComeBack();   // A46: last day
+    var wo = gsJustOpened(); if (wo) html += gsNow('snowflake', wo.title, wo.sub, '#thisweek/slopes');
+    if (ch.length);   // shown above, before the house basics
+    else if (ML_PAST.length && !ML.length) html += gsNow('star', 'Welcome back!', 'Your favorite places from last visit are in My list', '#my-list');
+    else if (ML.length) html += gsNow('star', 'My list', ML.length + ' saved: ' + mlSorted().slice(0, 2).map(function(i){ return i.name; }).join(', ') + (ML.length > 2 ? '…' : ''), '#my-list');
     var rr = reelNow(); reelLoad();
-    var left = '<div id="gsReel"' + (rr ? '' : ' hidden') + '>' + (rr ? reelHTML(rr) : '') + '</div>', right = '';
+    var left = '', right = '<div id="gsReel"' + (rr ? '' : ' hidden') + '>' + (rr ? reelHTML(rr) : '') + '</div>';
     var up = gsUpcoming(2).slice(0, 4);
     if (gsAvail('thisweek') && up.length) {
       left += '<div class="gs-hd"><h2>' + (up[0].when === 'Today' ? 'Happening today' : 'Coming up') + '</h2><a href="#thisweek" data-gs-link>This week ›</a></div><div class="gs-card gs-list">'
         + up.map(function(o){ var m = evDrive(o.e); return '<button type="button" class="gs-ev" data-gs-ev="' + gsEsc(o.e.id) + '" data-iso="' + o.iso + '" data-time="' + gsEsc(o.time || '') + '"><span class="tm">' + (o.now ? '<i>● NOW</i>' : (o.when !== 'Today' ? '<i class="d">' + o.when + '</i>' : '')) + gsEsc(o.time ? shortTime(o.time) : 'All day') + '</span><span class="gs-rt"><b>' + gsEsc(o.e.name) + '</b><small>' + gsEsc([venue(o.e), m ? m + ' min' : ''].filter(Boolean).join(' · ')) + '</small></span></button>'; }).join('') + '</div>';
     }
     if (gsAvail('thisweek') && WX) {
-      right += '<div class="gs-hd"><h2>Weather' + (GS_DEMO.wx ? ' <small style="font:600 12px Inter,system-ui,sans-serif;color:var(--muted)">Example for today and tomorrow</small>' : '') + '</h2><a href="#thisweek" data-gs-link>Forecast ›</a></div><div class="gs-card gs-wx">'
+      left += '<div class="gs-hd"><h2>Weather' + (GS_DEMO.wx ? ' <small style="font:600 12px Inter,system-ui,sans-serif;color:var(--muted)">Example for today and tomorrow</small>' : '') + '</h2><a href="#thisweek/weather" data-gs-link>Forecast ›</a></div><div class="gs-card gs-wx">'
         + WX.map(function(d, i){ var inStay = stay && d.iso >= stay.from && (!stay.to || d.iso <= stay.to); return '<div' + (inStay ? ' class="st"' : '') + '><b>' + dayShort(d.iso, i) + '</b>' + gi(GS_WX(d.code), 22) + '<span><em>' + d.hi + '°</em> / ' + d.lo + '°</span></div>'; }).join('') + '</div>';
       var sn = WX.filter(isSnow)[0];
-      if (sn) right += '<a class="gs-warn" href="#' + (gsAvail('winter') ? 'winter' : 'thisweek') + '" data-gs-link>' + gi('snowflake', 16) + 'Snow ' + (WX.indexOf(sn) === 0 ? 'today' : dayShort(sn.iso, WX.indexOf(sn))) + ' — allow extra time on the hills</a>';
-      right += gsSlopesLine();
+      if (sn) left += '<a class="gs-warn" href="#' + (gsAvail('winter') ? 'winter' : 'thisweek/weather') + '" data-gs-link>' + gi('snowflake', 16) + 'Snow ' + (WX.indexOf(sn) === 0 ? 'today' : dayShort(sn.iso, WX.indexOf(sn))) + ' — allow extra time on the hills</a>';
+      left += gsSlopesLine();
     }
-    right += gsFoliageLine();
-    gsLakeDraw(); right += gsLakeLine();   // GD48
+    left += gsFoliageLine();
+    gsLakeDraw(); left += gsLakeLine();   // GD48
     if (gsAvail('winter') && window.GSRoads && GSRoads.short()) {   // GD37
-      right += '<a class="gs-warn gs-road ' + GSRoads.kind() + '" href="#winter" data-gs-link>' + gi('car', 16) + '<span>' + gsEsc(GSRoads.short()) + ' · Cameras ›</span></a>';
+      left += '<a class="gs-warn gs-road ' + GSRoads.kind() + '" href="#winter" data-gs-link>' + gi('car', 16) + '<span>' + gsEsc(GSRoads.short()) + ' · Cameras ›</span></a>';
     }
+    left += tripHub() + askCard();
     if (gsAvail('thisweek') && SKY && SKY.nights[0]) {   // Night sky (ROADMAP A34)
       var sk = SKY.nights[0], ps = (SKY.passes || []).filter(function(p){ return p.short === 'ISS' && NightSky.etISO(p.start) === sk.date && p.start > new Date(); })[0];
       var skEv = SKY.events.filter(function(x){ return x.date === sk.date; })[0];
-      right += '<div class="gs-hd"><h2>Tonight\'s sky</h2><a href="#thisweek" data-gs-link>Night sky ›</a></div><a class="gs-card gs-now" href="#thisweek" data-gs-link><span class="gs-bub gold" style="font-weight:800">' + (sk.score == null ? '–' : sk.score) + '</span><span class="gs-rt"><b>' + gsEsc(sk.label + ' ' + sk.emoji) + '</b><small>'
+      right += '<div class="gs-hd"><h2>Tonight\'s sky</h2><a href="#thisweek/sky" data-gs-link>Night sky ›</a></div><a class="gs-card gs-now" href="#thisweek/sky" data-gs-link><span class="gs-bub gold" style="font-weight:800">' + (sk.score == null ? '–' : sk.score) + '</span><span class="gs-rt"><b>' + gsEsc(sk.label + ' ' + sk.emoji) + '</b><small>'
         + gsEsc(sk.text) + (ps ? ' 🛰 Space station overhead at ' + NightSky.etTime(ps.start) + '.' : '') + (skEv ? ' ' + gsEsc(skEv.title) + '.' : '') + (SKY.aurora ? ' 🟢 Northern lights possible.' : '') + '</small></span>' + gi('chevron-right', 18) + '</a>' + (gsPremier() ? '<button type="button" class="gs-btn2 gs-skygo" data-gs-sky>' + gi('sparkles', 16) + 'Open the planetarium ↗</button>' : '');
     }
     if (gsAvail('planner') && TP.plans && TP.plans.length) {
       right += '<div class="gs-hd"><h2>Plan your days</h2><a href="#planner" data-gs-link>All plans ›</a></div><div class="gs-card gs-list">'
         + tpHub().slice(0, 2).map(function(p){ return '<a class="gs-row" href="#planner" data-gs-link data-gs-plan="' + gsEsc(p.id) + '"><span class="gs-bub">' + gi(/ski|snow/i.test(p.name) ? 'snowflake' : /rain/i.test(p.name) ? 'cloud-rain' : /famil/i.test(p.name) ? 'users' : 'map', 20) + '</span><span class="gs-rt"><b>' + gsEsc(p.name) + '</b><small>' + gsEsc(p.tagline || p.duration || '') + '</small></span>' + gi('chevron-right', 18) + '</a>'; }).join('') + '</div>';
     }
-    left += gsFactCard();
+    right += gsFactCard();
     right += '<div class="gs-hostwrap">' + gsHostCard() + '</div>';
     right += gsSitePromo();
     html += '<div class="gs-cols"><div>' + left + '</div><div>' + right + '</div></div>';
@@ -3120,8 +3158,22 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var b = document.querySelector('.ask-fab');
     if (!askOn()) { if (b) b.remove(); return; }
     if (b) return;
-    b = document.createElement('button'); b.type = 'button'; b.className = 'ask-fab'; b.setAttribute('data-ask', ''); b.innerHTML = gi('message-circle', 20) + '<span>' + ASK_NAME + '</span>'; document.body.appendChild(b);
+    b = document.createElement('button'); b.type = 'button'; b.className = 'ask-fab'; b.setAttribute('data-ask', ''); b.innerHTML = gi('message-circle', 20) + '<span>' + ASK_NAME + '</span>'; b.setAttribute('aria-label', ASK_NAME); document.body.appendChild(b); askTuck();
   }
+  var ASK_T = 0;
+  function askTuck(){   // phones: a round icon (the Hub has the full card); never parked on a phone number, link or button
+    var b = document.querySelector('.ask-fab'); if (!b) return;
+    b.classList.add('small');
+    clearTimeout(ASK_T); ASK_T = setTimeout(function(){
+      if (!b.isConnected) return; b.style.translate = ''; if (window.innerWidth >= 960) return;
+      var w = b.classList.contains('small') ? 50 : b.offsetWidth, R = window.innerWidth - 16, bot = window.innerHeight - parseFloat(getComputedStyle(b).bottom);
+      var busy = [].filter.call(document.querySelectorAll('main > section.gs-cur a, main > section.gs-cur button, main > section.gs-cur select, main > section.gs-cur input, #gsArea a, #gsArea button, #gsHome .gs-fact a, #gsHome .gs-copy'), function(e){
+        return e.offsetWidth && e.offsetWidth < 260 && e.offsetHeight < 70; }).map(function(e){ return e.getBoundingClientRect(); });
+      var free = [0, 56, 112, 168].filter(function(d){ var y2 = bot - d + 4, y1 = y2 - 58; return !busy.some(function(r){ return r.right > R - w - 4 && r.left < R + 4 && r.bottom > y1 && r.top < y2; }); })[0];
+      if (free) b.style.translate = '0 ' + (-free) + 'px';
+    }, 160);
+  }
+  window.addEventListener('scroll', askTuck, { passive: true }); window.addEventListener('hashchange', function(){ setTimeout(askTuck, 60); });
   function askIdeas(){   // 4 suggestions for right now; the first match wins
     var st = gsStay(), w = WX && WX[0], R = window.GSRoads, n = window.DCLHours ? DCLHours.now().m : new Date().getHours() * 60;
     if (st && st.to && st.to === gsToday()) return ['What do we need to do before check-out?', 'Where can we get brunch today?', 'How are the roads right now?', 'What\'s worth one last stop?'];

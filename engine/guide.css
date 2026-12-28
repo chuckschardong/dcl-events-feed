@@ -1282,3 +1282,39 @@ dialog.trip::backdrop{background:rgba(15,23,32,.5)}
 /* Open-week picture (GD59) */
 .gi-pic:not(:empty){margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.pr-opts{display:flex;flex-wrap:wrap;gap:12px}.pr-opts label{font:600 13.5px Inter,system-ui,sans-serif}.pr-opts select{display:block;margin-top:4px;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
 .pr-ev{border:0;padding:0;margin:12px 0}.pr-ev legend{font:600 13.5px Inter,system-ui,sans-serif;padding:0 0 4px}.pr-ev label{display:block;padding:4px 0;font-weight:500}.pr-ev small{color:var(--muted)}.pr-cv{display:block;width:100%;max-width:420px;height:auto;border:1px solid var(--line);border-radius:12px;margin:8px 0 12px}
+
+/* =========================================================
+   CLEANUP (UX1, Dec 27): shorter Hub, This week in tabs, Ask button out of the way
+   ========================================================= */
+.tw-tabs{display:flex;gap:4px;background:var(--chip-bg);border:1px solid var(--line);border-radius:14px;padding:4px;margin:0 0 14px}
+.tw-tabs button{flex:1 1 auto;min-height:44px;border:0;border-radius:10px;background:none;color:var(--primary);font:600 15px Inter,system-ui,sans-serif;padding:6px 8px;cursor:pointer}
+.tw-tabs button[hidden]{display:none}
+.tw-tabs button[aria-pressed=true]{background:var(--btn-bg);color:var(--btn-ink)}
+@media screen{
+  #thisweek[data-tw=ev] :is(.tw-p-wx,.tw-p-out),#thisweek[data-tw=wx] :is(.tw-p-ev,.tw-p-out,#twSpecials),#thisweek[data-tw=out] :is(.tw-p-ev,.tw-p-wx,#twSpecials){display:none}
+}
+@media print{.tw-tabs{display:none}}
+#twOut>div:not(:empty)~div:not(:empty){margin-top:14px}
+#twOut>div:first-child>*{margin-top:0}
+.gs-reel{padding:12px}
+.gs-reel .rl-chips.few .rl-chip:nth-child(n+4){display:none}
+.gs-reel .rl-all{border:0;background:none;color:var(--primary);font:600 14px Inter,system-ui,sans-serif;text-decoration:underline;padding:8px 6px;min-height:36px;cursor:pointer}
+.gs-fact b a{color:var(--primary)}
+.ml-empty{padding:16px}
+.gs-pinform .btn{border:0;border-radius:10px;background:var(--btn-bg);color:var(--btn-ink);font:600 15px Inter,system-ui,sans-serif;padding:0 18px;cursor:pointer}
+.gs-cols .ask-home{margin-top:12px}
+@media(max-width:959px){
+  .ask-fab{transition:translate .2s}
+  .ask-fab.small{padding:0;width:50px;height:50px;justify-content:center}
+  .ask-fab.small span{display:none}
+}
+@media(prefers-reduced-motion:reduce){.ask-fab{transition:none}}
+@media(max-width:599px){
+  .gs-fact{display:grid;grid-template-columns:auto 1fr;column-gap:8px;row-gap:4px;align-items:center;padding:10px 12px}
+  .gs-fact>div{display:contents}
+  .gs-fact .gs-bub{width:28px;height:28px}
+  .gs-fact b,.gs-fact .gs-copy{grid-column:1/-1;justify-self:start}
+  .tw-ranges:not([hidden]),.tw-picks,.ask-ideas:not([hidden]){flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-14px;padding-right:14px}
+  .ask-ideas:not([hidden]){margin-right:0}
+  .tw-ranges .tw-chip,.tw-picks .tw-chip,.ask-ideas button{flex:none;white-space:nowrap}
+}

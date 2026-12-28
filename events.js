@@ -15772,12 +15772,12 @@ window.HUB_EVENTS = {
         {
           "date": "2026-12-18",
           "notes": null,
-          "time": "19:00"
+          "time": "7:00 PM"
         },
         {
           "date": "2026-12-19",
           "notes": null,
-          "time": "15:00"
+          "time": "3:00 PM"
         }
       ],
       "tags": [],
@@ -15811,7 +15811,7 @@ window.HUB_EVENTS = {
         {
           "date": "2026-12-31",
           "notes": null,
-          "time": "19:00"
+          "time": "7:00 PM"
         }
       ],
       "tags": [],
@@ -15845,7 +15845,7 @@ window.HUB_EVENTS = {
         {
           "date": "2027-01-01",
           "notes": null,
-          "time": "12:00"
+          "time": "12:00 PM"
         }
       ],
       "tags": [],
@@ -15879,7 +15879,7 @@ window.HUB_EVENTS = {
         {
           "date": "2026-12-17",
           "notes": null,
-          "time": "19:00"
+          "time": "7:00 PM"
         }
       ],
       "tags": [],
@@ -15913,7 +15913,7 @@ window.HUB_EVENTS = {
         {
           "date": "2026-12-24",
           "notes": null,
-          "time": "17:30"
+          "time": "5:30 PM"
         }
       ],
       "tags": [],
@@ -15947,7 +15947,7 @@ window.HUB_EVENTS = {
         {
           "date": "2026-12-31",
           "notes": null,
-          "time": "19:00"
+          "time": "7:00 PM"
         }
       ],
       "tags": [],
@@ -15981,7 +15981,7 @@ window.HUB_EVENTS = {
         {
           "date": "2026-12-19",
           "notes": null,
-          "time": "16:30"
+          "time": "4:30 PM"
         }
       ],
       "tags": [],
@@ -16015,7 +16015,7 @@ window.HUB_EVENTS = {
         {
           "date": "2027-05-27",
           "notes": null,
-          "time": "16:00"
+          "time": "4:00 PM"
         },
         {
           "date": "2027-05-28",
@@ -16063,7 +16063,7 @@ window.HUB_EVENTS = {
         {
           "date": "2027-02-02",
           "notes": null,
-          "time": "09:00"
+          "time": "9:00 AM"
         }
       ],
       "tags": [],
@@ -16097,7 +16097,7 @@ window.HUB_EVENTS = {
         {
           "date": "2027-01-31",
           "notes": null,
-          "time": "20:30"
+          "time": "8:30 PM"
         }
       ],
       "tags": [],
@@ -16131,7 +16131,7 @@ window.HUB_EVENTS = {
         {
           "date": "2027-02-11",
           "notes": null,
-          "time": "20:00"
+          "time": "8:00 PM"
         }
       ],
       "tags": [],
@@ -16165,12 +16165,12 @@ window.HUB_EVENTS = {
         {
           "date": "2027-02-12",
           "notes": null,
-          "time": "20:30"
+          "time": "8:30 PM"
         },
         {
           "date": "2027-02-13",
           "notes": null,
-          "time": "20:30"
+          "time": "8:30 PM"
         }
       ],
       "tags": [],
@@ -16204,7 +16204,7 @@ window.HUB_EVENTS = {
         {
           "date": "2027-02-19",
           "notes": null,
-          "time": "20:30"
+          "time": "8:30 PM"
         }
       ],
       "tags": [],
@@ -18775,7 +18775,7 @@ window.HUB_EVENTS = {
         {
           "date": "2026-12-26",
           "notes": null,
-          "time": "20:00"
+          "time": "8:00 PM"
         }
       ],
       "tags": [],
@@ -18809,7 +18809,7 @@ window.HUB_EVENTS = {
         {
           "date": "2026-12-29",
           "notes": null,
-          "time": "19:00"
+          "time": "7:00 PM"
         }
       ],
       "tags": [],
@@ -18843,7 +18843,7 @@ window.HUB_EVENTS = {
         {
           "date": "2027-01-01",
           "notes": null,
-          "time": "19:00"
+          "time": "7:00 PM"
         }
       ],
       "tags": [],
@@ -18877,7 +18877,7 @@ window.HUB_EVENTS = {
         {
           "date": "2026-12-22",
           "notes": null,
-          "time": "10:00"
+          "time": "10:00 AM"
         }
       ],
       "tags": [],
@@ -20013,7 +20013,7 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-27",
-          "time": "13:00",
+          "time": "1:00 PM",
           "notes": "Website events sync Dec 22 (evt-561); no formal found; created group event teal/nobody/disclaimer+Source. Mountain State site Cloudflare-blocked in browser check; verified via Deep Creek Times listing. End/price not stated."
         }
       ],
@@ -20049,7 +20049,7 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-31",
-          "time": "18:30",
+          "time": "6:30 PM",
           "notes": "Website events sync Dec 22 (evt-566 originally read as Team Bingo; corrected Dec 22 browser check: Dec 31 is Team Trivia Thursdays 6:30 PM per Deep Creek Times/weekly pattern, not Bingo). No formal; created group event teal/nobody/disclaimer+Source. End/price not stated."
         }
       ],
@@ -20085,7 +20085,7 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-29",
-          "time": "13:30",
+          "time": "1:30 PM",
           "notes": "Website events sync Dec 22 (evt-565); no formal; created group event teal/nobody/disclaimer+Source. Price/registration not stated."
         }
       ],
@@ -21490,7 +21490,7 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-23",
-          "time": "19:30",
+          "time": "7:30 PM",
           "notes": "no end time stated"
         }
       ],
@@ -21523,7 +21523,7 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-25",
-          "time": "11:00",
+          "time": "11:00 AM",
           "notes": "ends 16:00"
         }
       ],
@@ -21557,7 +21557,7 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-25",
-          "time": "18:00",
+          "time": "6:00 PM",
           "notes": "ends 20:00"
         }
       ],
