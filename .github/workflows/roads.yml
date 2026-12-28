@@ -9,7 +9,7 @@ on:
     - cron: "11,41 * * * *"
   push:
     branches: [main]
-    paths: ["roads/**", ".github/workflows/roads.yml"]
+    paths: ["roads/**", "slopes/update.sh", ".github/workflows/roads.yml"]
   workflow_dispatch:
 
 permissions:
@@ -39,6 +39,7 @@ jobs:
               rm -rf .git && git init -q -b live && git add roads.json && git commit -qm "Live roads $(date -u +%Y-%m-%dT%H:%MZ)"
               git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" live && good=$((good+1)) || echo "::warning::Could not publish this time"
             else echo "::warning::Could not read the state feeds this time"; fi
+            bash "$GITHUB_WORKSPACE/slopes/update.sh" "$i" || true   # Wisp slopes report, every 30 minutes in ski season
             [ "$i" = "$TURNS" ] || sleep 900
           done
           [ "$good" -gt 0 ] || { echo "::error::No refresh worked in this run"; exit 1; }

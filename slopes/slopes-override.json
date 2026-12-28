@@ -1,0 +1,5 @@
+{
+  "_help": "Chuck's corrections to the Wisp slopes report (scripts/fetch_slopes.py applies them on every run). openingDate: \"tbd\" = not announced (hides OnTheSnow's projected date), \"YYYY-MM-DD\" = use this date, null = use the report. Ignored once Wisp is open.",
+  "openingDate": "tbd",
+  "why": "2026-12-15: no snow in the area; OnTheSnow's projected Dec 19 opening isn't real."
+}
