@@ -1338,3 +1338,13 @@ dialog.trip::backdrop{background:rgba(15,23,32,.5)}
 .hc-fold>div{padding:0 16px 14px}
 @media screen{.gi[data-pg=see]>section:not([data-in=see]),.gi[data-pg=do]>section:not([data-in=do]),.gi[data-pg=old]>section:not([data-in=old]){display:none}}
 @media(min-width:960px){.hc-go{grid-template-columns:repeat(4,1fr)}}
+/* Customize panel in steps (UX3, Dec 27) */
+#cfgBuild[data-pg=plan]>[data-cf]:not([data-cf=plan]),#cfgBuild[data-pg=look]>[data-cf]:not([data-cf=look]),#cfgBuild[data-pg=sec]>[data-cf]:not([data-cf=sec]),#cfgBuild[data-pg=demo]>[data-cf]:not([data-cf=demo]){display:none}
+.cfg-nav{position:sticky;top:-8px;z-index:3;margin:8px 0 4px;background:#f3f4f6;border-color:#e5e7eb}
+.cfg-nav button{color:#374151;font-size:14px}.cfg-nav button[aria-pressed=true]{background:#111827;color:#fff}
+#cfgBuild>h3{margin-top:14px}#cfgBuild .cfg-demo{margin-top:12px}
+.cfg-nextrow{margin-top:16px}.cfg-nextrow[hidden]{display:none}
+.cfg-next{width:100%;min-height:46px;border:1px solid #111827;border-radius:10px;background:#fff;color:#111827;font:600 14.5px Inter,sans-serif;cursor:pointer}
+.cfg-more{border:0;background:none;padding:4px 0;min-height:32px;color:#374151;font:600 13px Inter,sans-serif;text-decoration:underline;cursor:pointer}
+.cfg-foot .cfg-total{margin-top:2px}
+#cfgBuild:has(#cfgOpenNote:not([hidden])) #cfgSections .badge.base{display:none}
