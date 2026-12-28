@@ -1,6 +1,6 @@
 /* Host corner (ROADMAP GD19, 2026-12-21): the host's private screen at #for-hosts.
  *
- *  Needs attention · Edit my guide · Guest link · Listing text · Insights · Support
+ *  Start · Edit · Share (guest link, print, listing text) · Insights · Help (messages, rental rules)
  *
  * Hosts sign in with a private link we make in hub-admin (…guide.html#host=KEY). lock.js takes the key out of the
  * address bar and remembers it in that browser. Every read and write goes through the checked database functions in
@@ -37,12 +37,12 @@ window.HostCorner = (function () {
   var KIND = { problem: 'Something is wrong', idea: 'Idea', change: 'Change request', plan: 'Guest trip plan', attention: 'From DCL' };
   var ERR = {
     signin: 'This private link no longer works. Ask us for a new one.', conflict: 'Your guide was changed somewhere else since you opened this screen. Reload the page, then make your change again.',
-    field: 'We haven\'t switched this box on yet. Your other changes will save if you clear it. Please tell us under Support.',
-    readonly: 'Editing is off for this guide. Send us a change request under Support.', code: 'This looks like it has a door, gate or lock-box code. Codes never go in the guide: send them in your Airbnb or Vrbo messages.',
-    toomany: 'That\'s a lot of changes in one day. Please try again tomorrow, or message us under Support.', toolong: 'That text is too long, or something is blank. Please check it and try again.'
+    field: 'We haven\'t switched this box on yet. Your other changes will save if you clear it. Please tell us under Help.',
+    readonly: 'Editing is off for this guide. Send us a change request under Help.', code: 'This looks like it has a door, gate or lock-box code. Codes never go in the guide: send them in your Airbnb or Vrbo messages.',
+    toomany: 'That\'s a lot of changes in one day. Please try again tomorrow, or message us under Help.', toolong: 'That text is too long, or something is blank. Please check it and try again.'
   };
   // Typing that isn't saved yet. Kept in this page's memory while the host looks around the guide (never stored: it can hold Wi-Fi details)
-  var draft = {}, opened = false;
+  var draft = {};
   var X = null, S = null, tab = 'todo', box = null;   // X = what guide.js hands over, S = the host's data
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function when(iso) { var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ', ' + d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }); }
@@ -89,12 +89,14 @@ window.HostCorner = (function () {
 
   // ── screens ──
   function todo() { return S.tickets.filter(function (t) { return t.status === 'host'; }); }
+  // UX2 (Dec 27): five groups, by what a host comes to do. Every page keeps its own id, so links to one still work.
+  var GROUPS = [['start', 'Start', [['todo', '']]], ['edit', 'Edit', [['edit', '']]], ['share', 'Share', [['link', 'Guest link'], ['print', 'Print'], ['text', 'Listing text']]], ['stats', 'Insights', [['stats', '']]], ['help', 'Help', [['help', 'Messages'], ['rules', 'Rental rules']]]];
   function shell() {
-    var n = todo().length, tabs = [['todo', 'Needs attention' + (n ? ' <i>' + n + '</i>' : '')], ['edit', 'Edit my guide'], ['link', 'Guest link & printing'], ['rules', 'Rental rules'], ['text', 'Listing text'], ['stats', 'Insights'], ['help', 'Support']];
     return '<div class="hc-top"><div><h1 class="gs-h1">Host corner</h1><p class="gs-hp">' + (S.demo ? '<b>Demo.</b> Try anything: changes stay in this browser tab and nobody else sees them.' : 'Private to you. Changes you make here go live right away.') + '</p></div>'
       + (S.demo ? '' : '<button type="button" class="gs-btn2" data-hc="out">Sign out</button>') + '</div>'
-      + '<div class="hc-tabs" role="tablist">' + tabs.map(function (t) { return '<button type="button" role="tab" id="hc-t-' + t[0] + '" aria-controls="hc-p-' + t[0] + '" data-hc-tab="' + t[0] + '" aria-selected="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join('') + '</div>'
-      + tabs.map(function (t) { return '<div class="hc-pane" role="tabpanel" id="hc-p-' + t[0] + '" aria-labelledby="hc-t-' + t[0] + '"' + (t[0] === tab ? '' : ' hidden') + '></div>'; }).join('');
+      + '<div class="tw-tabs hc-groups" role="group" aria-label="Host corner">' + GROUPS.map(function (g) { return '<button type="button" id="hc-g-' + g[0] + '" data-hc-tab="' + g[2][0][0] + '">' + g[1] + '</button>'; }).join('') + '</div>'
+      + GROUPS.filter(function (g) { return g[2].length > 1; }).map(function (g) { return '<div class="hc-tabs" data-g="' + g[0] + '" role="group" aria-label="' + g[1] + '" hidden>' + g[2].map(function (t) { return '<button type="button" id="hc-t-' + t[0] + '" data-hc-tab="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div>'; }).join('')
+      + GROUPS.map(function (g) { return g[2].map(function (t) { return '<div class="hc-pane" role="region" id="hc-p-' + t[0] + '" aria-label="' + (t[1] || g[1]) + '" hidden></div>'; }).join(''); }).join('');
   }
   function pane(id) { return document.getElementById('hc-p-' + id); }
   function ticket(t) {
@@ -105,11 +107,12 @@ window.HostCorner = (function () {
       + (t.status !== 'done' ? '<button type="button" class="gs-btn2" data-hc="done">Mark as done</button>' : '') + '<span class="hc-msg" role="status"></span></div></details>';
   }
   function drawTodo() {
-    var l = todo();
-    pane('todo').innerHTML = (l.length ? l.map(ticket).join('') : '<div class="gs-card hc-pad"><b>All clear.</b><p class="gs-hp">Nothing needs you right now. If we spot something in your guide, it shows up here.</p></div>')
-      + '<div class="gs-card hc-pad"><b>Tip: check your posted emergency sheet</b><p class="gs-hp">You may already have one up for your rental license. Make sure it shows the house address, because guests need it when they call 911 and cell service or Wi-Fi can drop. If it doesn\'t, or you don\'t have one, print our card. The Rental rules tab lists what the state and county ask for.</p><button type="button" class="gs-btn2" data-hc-tab="link">Print the card</button> <button type="button" class="gs-btn2" data-hc-tab="rules">Rental rules</button></div>'
-      + '<h2 class="gs-h2">Recent changes</h2><div class="gs-card hc-pad">' + (S.edits.length ? '<ul class="hc-log">' + S.edits.slice(0, 12).map(function (e) {
-        return '<li><b>' + esc(label(e.field)) + '</b> <small>' + esc(when(e.at)) + ' · ' + (e.by === 'host' ? 'you' : 'put back by DCL') + (e.status === 'undone' ? ' · undone' : '') + '</small></li>'; }).join('') + '</ul>' : '<p class="gs-hp">No changes yet.</p>') + '</div>';
+    var l = todo(), go = function (t, b, sm) { return '<button type="button" class="gs-card" data-hc-tab="' + t + '"><b>' + b + '</b><small>' + sm + '</small></button>'; };
+    pane('todo').innerHTML = (l.length ? '<h2 class="gs-h2">Needs your answer</h2>' + l.map(ticket).join('') : '<div class="gs-card hc-pad"><b>All clear.</b><p class="gs-hp">Nothing needs you right now. If we spot something in your guide, it shows up here.</p></div>')
+      + '<h2 class="gs-h2">What would you like to do?</h2><div class="hc-go">' + go('link', 'Send a guest their link', 'With their dates filled in') + go('edit', 'Change something', X.live() ? 'Wi-Fi, house notes, check-out' : 'Tell us and we\'ll do it') + go('stats', 'See how guests use it', 'Places they save and call') + go('help', 'Ask us', 'Problems, ideas, changes') + '</div>'
+      + '<h2 class="gs-h2">Recent changes</h2><div class="gs-card hc-pad">' + (S.edits.length ? '<ul class="hc-log">' + S.edits.slice(0, 8).map(function (e) {
+        return '<li><b>' + esc(label(e.field)) + '</b> <small>' + esc(when(e.at)) + ' · ' + (e.by === 'host' ? 'you' : 'put back by DCL') + (e.status === 'undone' ? ' · undone' : '') + '</small></li>'; }).join('') + '</ul>' : '<p class="gs-hp">No changes yet.</p>') + '</div>'
+      + '<div class="gs-card hc-pad"><b>Tip: check your posted emergency sheet</b><p class="gs-hp">Make sure it shows the house address. Guests need it when they call 911, and cell service or Wi-Fi can drop. No sheet? Print our card.</p><button type="button" class="gs-btn2" data-hc-tab="print">Print the card</button> <button type="button" class="gs-btn2" data-hc-tab="rules">Rental rules</button></div>';
   }
   // ── Rental rules (GD36, Dec 22): the state and county rules as a checklist. Read from the sources below on RULES_AT;
   // read them again before changing a line or the date. Ticks stay in this browser and are never sent.
@@ -149,14 +152,15 @@ window.HostCorner = (function () {
   var rkey = function () { return 'gs-hc-rules:' + location.pathname; };
   function rdone() { try { return JSON.parse(localStorage.getItem(rkey()) || '{}') || {}; } catch (e) { return S.rd || {}; } }
   function rcount(d) { var a = 0, n = 0; RULES.forEach(function (g) { g[2].forEach(function (x) { a++; if (d[x[0]]) n++; }); }); return n + ' of ' + a + ' checked'; }
+  function rgroup(g, d) { return g[2].filter(function (x) { return d[x[0]]; }).length + ' of ' + g[2].length + ' checked'; }
   function drawRules() {
     var d = rdone();
     pane('rules').innerHTML = '<div class="gs-card hc-pad"><h2 class="gs-h2">Rental rules checklist</h2><p class="gs-hp">The main state and Garrett County rules for renting your home, in plain words. Tick what you have done. Your ticks stay in this browser: we don\'t see them, and guests don\'t either.</p>'
       + '<p class="hc-rn"><b id="hcRn" role="status">' + rcount(d) + '</b></p>'
       + '<p class="hc-rnote"><b>This is information, not legal advice.</b> It may not list every rule for your home, and a full checklist doesn\'t mean you passed an inspection. We last read the sources on ' + RULES_AT + '. The county had rental rule changes on its November 17, 2026 agenda, so check with the licensing office before you rely on this: <a href="tel:3013341981">301-334-1981</a>.</p></div>'
       + RULES.map(function (g) {
-        return '<section class="gs-card hc-pad hc-rl"><h3>' + g[0] + '</h3><p class="gs-hp">' + g[1] + '</p>' + g[2].map(function (x) {
-          return '<div class="hc-r"><label><input type="checkbox" data-rule="' + x[0] + '"' + (d[x[0]] ? ' checked' : '') + '><span><b>' + x[1] + '</b><small>' + x[2] + '</small></span></label><p>Source: ' + x[3].map(function (k) { return '<a href="' + RSRC[k][1] + '" target="_blank" rel="noopener">' + RSRC[k][0] + '</a>'; }).join(' · ') + '</p></div>'; }).join('') + '</section>'; }).join('')
+        return '<details class="gs-card hc-fold hc-rl"><summary><b>' + g[0] + '</b><small data-rn="' + g[0] + '">' + rgroup(g, d) + '</small></summary><div><p class="gs-hp">' + g[1] + '</p>' + g[2].map(function (x) {
+          return '<div class="hc-r"><label><input type="checkbox" data-rule="' + x[0] + '"' + (d[x[0]] ? ' checked' : '') + '><span><b>' + x[1] + '</b><small>' + x[2] + '</small></span></label><p>Source: ' + x[3].map(function (k) { return '<a href="' + RSRC[k][1] + '" target="_blank" rel="noopener">' + RSRC[k][0] + '</a>'; }).join(' · ') + '</p></div>'; }).join('') + '</div></details>'; }).join('')
       + '<div class="gs-card hc-pad"><h3>Coming by July 1, 2028</h3><p class="gs-hp">Every Maryland county that allows short-term rentals must have yearly inspections for the state fire safety rules. Homes that pass get paperwork, and the law has booking sites ask hosts for it. <a href="' + RSRC.law[1] + '" target="_blank" rel="noopener">State law</a></p></div>'
       + '<div class="gs-card hc-pad"><h3>Who to ask</h3><p class="gs-hp">County rental licensing: <a href="tel:3013341981">301-334-1981</a><br>County Health Department, for wells, septic and hot tubs: <a href="tel:3013347760">301-334-7760</a></p></div>';
   }
@@ -164,11 +168,12 @@ window.HostCorner = (function () {
     var d = rdone(); if (i.checked) d[i.getAttribute('data-rule')] = 1; else delete d[i.getAttribute('data-rule')];
     S.rd = d; try { localStorage.setItem(rkey(), JSON.stringify(d)); } catch (e) {}
     document.getElementById('hcRn').textContent = rcount(d);
+    RULES.forEach(function (g) { box.querySelector('[data-rn="' + g[0] + '"]').textContent = rgroup(g, d); });
   }
   // ── Text tools (GD25, Dec 22): what a host can type, buttons that type it for them, and a preview ──
   // Same format as tx() and lines() in build-guide.js; change them together.
   function legend() {
-    var hide = false; try { hide = localStorage.getItem('gs-hc-legend') === 'closed'; } catch (e) {}
+    var hide = true; try { hide = localStorage.getItem('gs-hc-legend') !== 'open'; } catch (e) {}
     var row = function (w, t, r) { return '<tr><th scope="row">' + w + '</th><td><code>' + t + '</code></td><td>' + r + '</td></tr>'; };
     return '<details class="gs-card hc-leg"' + (hide ? '' : ' open') + '><summary>How to format your text</summary><div class="hc-legb">'
       + '<p class="gs-hp">The buttons above each box do this for you. Select some words first, then tap a button. <b>Preview</b> shows how it will look before you save.</p>'
@@ -214,7 +219,7 @@ window.HostCorner = (function () {
     var q = x.querySelector('[data-pq]').value.toLowerCase().replace(/['’]/g, '').trim(), all = X.places ? X.places() : [], n = function (p) { return p.name.toLowerCase().replace(/['’]/g, ''); };
     var hit = q.length < 2 ? [] : all.filter(function (p) { return n(p).indexOf(q) !== -1; }).sort(function (a, b) { return (n(a).indexOf(q) === 0 ? 0 : 1) - (n(b).indexOf(q) === 0 ? 0 : 1) || (a.name < b.name ? -1 : 1); }).slice(0, 8);
     x.querySelector('.hc-pl').innerHTML = !all.length ? '<p class="gs-hp">The local directory is still loading. Try again in a moment.</p>' : hit.length ? hit.map(function (p) { return '<button type="button" role="listitem" data-pid="' + esc(p.id) + '" data-pn="' + esc(p.name) + '"><b>' + esc(p.name) + '</b><small>' + esc(p.town) + '</small></button>'; }).join('')
-      : '<p class="gs-hp">' + (q.length < 2 ? 'Type at least two letters.' : 'No match in our directory. Tell us under Support and we\'ll add it, or use Web link.') + '</p>';
+      : '<p class="gs-hp">' + (q.length < 2 ? 'Type at least two letters.' : 'No match in our directory. Tell us under Help and we\'ll add it, or use Web link.') + '</p>';
   }
   function insert(x, text) { var ta = x.closest('.hc-fw').querySelector('textarea'), p = x._at || [ta.value.length, ta.value.length]; x.hidden = true; put2(ta, p[0], p[1], text, text.length, text.length); }
   function addLink(x) {
@@ -251,6 +256,17 @@ window.HostCorner = (function () {
       var v = f[0] in draft ? draft[f[0]] : at(window.GS_LIVE.data, f[0]);
       return '<div class="hc-r"><label><input type="checkbox" data-f="' + f[0] + '"' + (v === 'on' ? ' checked' : '') + '><span><b>' + f[1] + '</b><small>' + f[2] + '</small></span></label></div>'; }).join('') + '</div>';
   }
+  // The boxes, in topics that open one at a time. A topic shows what is in it, and whether it has typing that isn't saved.
+  var TOPICS = [['Welcome', ['welcome.title', 'welcome.text']], ['Check-out time, quiet hours and trash day', ['quick.checkout', 'quick.quiet', 'quick.trash']], ['Check-out list', ['checkout.items']], ['House rules', ['rules.items', 'rules.important']], ['How the house works', ['house.details']],
+    ['Hot tub and outdoors', ['outdoors.lead', 'outdoors.items']], ['Your picks', ['picks.lead', 'picks.items']], ['Community and lake', ['community.lead', 'community.rules', 'lake.lead']], ['Winter', ['winter.text']], ['Pets', ['pets.rules']], ['Webcams', ['cams.items']]], openT = {};
+  function fold(k, title, sub, body) { return '<details class="gs-card hc-fold" data-top="' + esc(k) + '"' + (openT[k] ? ' open' : '') + '><summary><b>' + title + '</b><small>' + esc(sub) + '</small></summary><div class="hc-form">' + body + '</div></details>'; }
+  function peek(keys) {   // the first words of what is there now
+    var d = window.GS_LIVE.data, t = keys.map(function (k) { return k in draft ? draft[k] : at(d, k); }).filter(Boolean).join(' · ').replace(/\*\*|\[|\]\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+    return t ? (t.length > 60 ? t.slice(0, 58).trim() + '…' : t) : 'Nothing here yet';
+  }
+  function marks() {   // "not saved" beside a topic that has typing in it
+    pane('edit').querySelectorAll('.hc-fold').forEach(function (d) { d.classList.toggle('dirty', [].some.call(d.querySelectorAll('[data-f]'), function (i) { return i.getAttribute('data-f') in draft; })); });
+  }
   // What the plan includes when we make the change. Nothing here counts for the host; hub-admin shows Chuck the tally.
   function allowance() {
     var L = X.limits, n = X.premier() ? L.openChanges : X.live() ? L.liveChanges : 0;
@@ -259,16 +275,18 @@ window.HostCorner = (function () {
   function drawEdit() {
     var L = window.GS_LIVE, el = pane('edit'), on = X.sections(), all = X.premier(), has = function (f) { return (!f[1] || on.indexOf(f[1]) !== -1) && (all || BASIC.indexOf(f[0]) !== -1); };
     if (!S.canEdit || !X.live()) { el.innerHTML = '<div class="gs-card hc-pad"><b>We make the changes for you</b><p class="gs-hp">' + (X.live() ? 'Editing is off for this guide right now. ' : 'Editing your guide yourself comes with Live and Premier. ') + 'Send us a change request and we\'ll do it. ' + allowance() + '</p><button type="button" class="gs-btn" data-hc="ask">Request a change</button></div>'; return; }
-    if (!L || !L.data) { el.innerHTML = '<div class="gs-card hc-pad"><p class="gs-hp">This guide has no saved answers to edit yet. Send us a message under Support and we\'ll set it up.</p></div>'; return; }
+    if (!L || !L.data) { el.innerHTML = '<div class="gs-card hc-pad"><p class="gs-hp">This guide has no saved answers to edit yet. Send us a message under Help and we\'ll set it up.</p></div>'; return; }
     var locked = !!document.getElementById('guide-locked'), stale = L.open && L.live && L.live.locked && L.live.locked.rev > (+L.data.hostRev || 0) && !L.priv;
     var priv = !locked ? '<p class="gs-hp">Your guide has no house PIN, so Wi-Fi and check-in details aren\'t edited here. Ask us to add a PIN.</p>'
-      : stale ? '<p class="gs-hp">These were saved with an older house PIN. Send us a message under Support and we\'ll sort it out.</p>'
+      : stale ? '<p class="gs-hp">These were saved with an older house PIN. Send us a message under Help and we\'ll sort it out.</p>'
       : L.open ? '<p class="gs-hp">Locked with your house PIN before they leave this device. We can see that you changed them, not what they say.</p>' + P.filter(has).map(function (f) { return field(f, true); }).join('')
       : '<p class="gs-hp">Unlock your guide with the house PIN on this device to change these.</p><button type="button" class="gs-btn2" data-unlock>Enter the house PIN</button>';
-    el.innerHTML = legend() + (all ? '' : '<div class="gs-card hc-pad"><b>You can change the basics yourself</b><p class="gs-hp">Your welcome, Wi-Fi, house notes and check-out list, as often as you like. For anything else, ask us. ' + allowance() + ' Premier hosts can edit everything.</p><button type="button" class="gs-btn2" data-hc="ask">Request a change</button></div>') + '<div class="gs-card hc-pad hc-form"><p class="gs-hp">Change what you like and save once. Guests see it the next time they open the guide. Look around the guide any time: <b>Host corner</b> in the menu brings you back. <b>Never enter door, gate or lock-box codes.</b></p>'
-      + F.filter(has).map(function (f) { return field(f); }).join('') + '</div><h2 class="gs-h2">Private details</h2><div class="gs-card hc-pad hc-form">' + priv + '</div>' + switches()
+    el.innerHTML = (all ? '' : '<div class="gs-card hc-pad"><b>You can change the basics yourself</b><p class="gs-hp">Your welcome, Wi-Fi, house notes and check-out list, as often as you like. For anything else, ask us. ' + allowance() + ' Premier hosts can edit everything.</p><button type="button" class="gs-btn2" data-hc="ask">Request a change</button></div>') + '<p class="gs-hp">Open a topic, change what you like and save once. Guests see it the next time they open the guide. <b>Never enter door, gate or lock-box codes.</b></p>'
+      + TOPICS.map(function (t) { var l = F.filter(function (f) { return t[1].indexOf(f[0]) !== -1 && has(f); }); return l.length ? fold(t[0], t[0], peek(l.map(function (f) { return f[0]; })), l.map(function (f) { return field(f); }).join('')) : ''; }).join('')
+      + fold('private', '🔒 Wi-Fi, check-in and other private details', L.open ? 'Unlocked on this device' : 'Locked with your house PIN', priv) + switches() + legend()
       + '<div class="hc-save"><button type="button" class="gs-btn" data-hc="save">Save and publish</button><span class="hc-msg" role="status"></span></div>';
     if (unsaved()) el.querySelector('.hc-save .hc-msg').textContent = 'You have changes that aren\'t saved yet.';
+    marks();
   }
   function drawHelp() {
     var l = S.tickets.filter(function (t) { return t.status !== 'host'; });
@@ -285,16 +303,18 @@ window.HostCorner = (function () {
     if (id === 'hcSub' || id === 'hcBody') { draft['#' + id] = e.target.value; return; }
     if (!f) return;
     if (val(e.target) === at(window.GS_LIVE.data, f)) delete draft[f]; else draft[f] = val(e.target);
-    var m = pane('edit').querySelector('.hc-save .hc-msg'); m.className = 'hc-msg'; m.textContent = unsaved() ? 'You have changes that aren\'t saved yet.' : '';
+    var m = pane('edit').querySelector('.hc-save .hc-msg'); m.className = 'hc-msg'; m.textContent = unsaved() ? 'You have changes that aren\'t saved yet.' : ''; marks();
   }
   window.addEventListener('beforeunload', function (e) { if (unsaved()) { e.preventDefault(); e.returnValue = ''; } });
   function show(id) {
     tab = id;
-    box.querySelectorAll('.hc-tabs [data-hc-tab]').forEach(function (b) { b.setAttribute('aria-selected', String(b.getAttribute('data-hc-tab') === id)); });
+    var g = GROUPS.filter(function (x) { return x[2].some(function (t) { return t[0] === id; }); })[0];
+    box.querySelectorAll('.hc-groups button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.id === 'hc-g-' + g[0])); });
+    box.querySelectorAll('.hc-tabs[data-g]').forEach(function (t) { t.hidden = t.getAttribute('data-g') !== g[0]; t.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-hc-tab') === id)); }); });
     box.querySelectorAll('.hc-pane').forEach(function (p) { p.hidden = p.id !== 'hc-p-' + id; });
-    var bar = box.querySelector('.hc-tabs'); if (bar && bar.getBoundingClientRect().top < 0) bar.scrollIntoView({ block: 'start' });   // opened from a button further down
+    var bar = box.querySelector('.hc-groups'); if (bar && bar.getBoundingClientRect().top < 0) bar.scrollIntoView({ block: 'start' });   // opened from a button further down
   }
-  function badge() { var n = todo().length, b = document.getElementById('hc-t-todo'); if (b) b.innerHTML = 'Needs attention' + (n ? ' <i>' + n + '</i>' : ''); }
+  function badge() { var n = todo().length, b = document.getElementById('hc-g-start'); if (b) b.innerHTML = 'Start' + (n ? ' <i>' + n + '</i>' : ''); }
   function put(t) { S.tickets = [t].concat(S.tickets.filter(function (x) { return x.id !== t.id; })); if (S.demo) demoKeep(); drawTodo(); drawHelp(); badge(); }
 
   function save(btn) {
@@ -305,6 +325,7 @@ window.HostCorner = (function () {
       (i.hasAttribute('data-priv') ? pr : ch)[f] = v;
     });
     var pk = Object.keys(pr), ck = Object.keys(ch), say = function (t, k) { msg.className = 'hc-msg ' + (k || ''); msg.textContent = t; };
+    if (bad) { var bf = [].filter.call(pane('edit').querySelectorAll('[data-f]'), function (i) { return label(i.getAttribute('data-f')) === bad; })[0], bd = bf && bf.closest('details'); if (bd) { bd.open = true; bf.focus(); } }
     if (bad) return say('"' + bad + '": ' + ERR.code, 'err');
     if (!pk.length && !ck.length) return say('Nothing changed yet.');
     btn.disabled = true; say('Saving…');
@@ -316,7 +337,7 @@ window.HostCorner = (function () {
       draft = Object.keys(draft).reduce(function (o, k) { if (k.charAt(0) === '#') o[k] = draft[k]; return o; }, {});
       ck.concat(pk).forEach(function (f) { var k = f.split('.'); L.data[k[0]] = L.data[k[0]] || {}; L.data[k[0]][k[1]] = f in ch ? ch[f] : pr[f]; });
       if (!S.demo) { var now = new Date().toISOString(); ck.concat(pk.length ? ['private'] : []).forEach(function (f) { S.edits.unshift({ at: now, field: f, by: 'host', status: 'new' }); }); }
-      drawTodo(); btn.disabled = false;
+      drawTodo(); marks(); btn.disabled = false;
       msg.className = 'hc-msg ok'; msg.innerHTML = 'Live now. <button type="button" class="gs-btn2" data-hc="see">See my guide</button>' + ((r.flags || []).length ? '<small>We\'ll double-check: ' + esc(r.flags.filter(function (x, i, a) { return a.indexOf(x) === i; }).join(', ')) + '.</small>' : '');
     }).catch(function (e) { btn.disabled = false; say(why(e), 'err'); });
   }
@@ -342,18 +363,19 @@ window.HostCorner = (function () {
   function draw() {
     box.innerHTML = shell(); drawTodo(); drawEdit(); drawRules(); drawHelp();
     if (S.extras == null && X.live()) { S.extras = false; X.voting().then(function (ok) { if (ok && (S.extras = true)) drawEdit(); }); }   // typing is kept in draft
-    X.link(pane('link')); X.pack(pane('text')); if (!S.demo && !S.nights) S.nights = call('host_open_nights', {}).catch(function () { return null; });   // GD58; not set up yet = none
+    X.link(pane('link'), pane('print')); X.pack(pane('text')); if (!S.demo && !S.nights) S.nights = call('host_open_nights', {}).catch(function () { return null; });   // GD58; not set up yet = none
     X.insights(pane('stats'), S.insights, !!S.demo, S.nights);
     if (!box._hc) { box._hc = true; box.addEventListener('click', click); box.addEventListener('input', typed);
       box.addEventListener('change', function (e) { if (e.target.hasAttribute('data-rule')) rtick(e.target); });
       box.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.matches('[data-lw],[data-lu]')) { e.preventDefault(); addLink(e.target.closest('.hc-ttx')); } });
-      box.addEventListener('toggle', function (e) { if (e.target.classList.contains('hc-leg')) try { localStorage.setItem('gs-hc-legend', e.target.open ? 'open' : 'closed'); } catch (x) {} }, true); }
+      box.addEventListener('toggle', function (e) { if (e.target.classList.contains('hc-leg')) try { localStorage.setItem('gs-hc-legend', e.target.open ? 'open' : 'closed'); } catch (x) {} var tp = e.target.getAttribute && e.target.getAttribute('data-top'); if (tp) openT[tp] = e.target.open; }, true); }
+    badge(); show(tab);
   }
   function start(x) {
     X = x; box = x.box;
     if (!X.key) { S = demoLoad(); return draw(); }
     box.innerHTML = '<p class="gs-hp">Opening your Host corner…</p>';
-    call('host_load', {}).then(function (j) { S = j; draw(); if (!opened) { opened = true; if (!todo().length) show('edit'); } }).catch(function (e) {
+    call('host_load', {}).then(function (j) { S = j; draw(); }).catch(function (e) {
       if (e.message === 'signin') { try { localStorage.removeItem('gs-host:' + location.pathname); } catch (y) {} window.GS_HOST_KEY = ''; X.key = ''; }
       box.innerHTML = '<div class="gs-card hc-pad"><b>Host corner didn\'t open</b><p class="gs-hp">' + esc(e.message === 'signin' ? ERR.signin : 'Couldn\'t reach the server. Check your connection and reload the page.') + '</p></div>';
     });

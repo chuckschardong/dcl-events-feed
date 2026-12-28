@@ -958,7 +958,8 @@ button.tw-link{background:none;border:0;padding:0;color:var(--primary);font:inhe
 .hc-pane .gs-hprint{padding:16px}
 body.gs-hosts-on:has(#hc-p-edit:not([hidden])) .cfg-fab{display:none}   /* only while the host is editing: it used to stay hidden on every page after (Dec 25) */
 .hc-tabs button{flex:none;min-height:42px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 14px Inter,system-ui,sans-serif;cursor:pointer}
-.hc-tabs button[aria-selected=true]{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}
+.hc-tabs[hidden]{display:none}
+.hc-tabs button[aria-pressed=true]{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}
 .hc-tabs i{font-style:normal;background:#b42318;color:#fff;border-radius:999px;padding:1px 7px;font-size:12px;margin-left:2px}
 .hc-pad{padding:16px;margin-bottom:14px}.hc-pad .gs-hp{margin:4px 0 10px}
 .hc-l{display:block;font:600 14px Inter,system-ui,sans-serif;margin:0 0 14px}
@@ -1138,7 +1139,7 @@ main > section a.gs-pl,.hc-pv a{color:var(--accent);text-decoration:underline;te
    ========================================================= */
 .ask-fab{position:fixed;right:16px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:45;display:flex;gap:8px;align-items:center;border:0;border-radius:999px;padding:12px 17px;background:var(--btn-bg);color:var(--btn-ink);font:600 15px Inter,system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer}
 body:has(.cfg-fab:not([hidden])) .ask-fab{bottom:calc(148px + env(safe-area-inset-bottom))}
-body[data-gs-view=hosts] .ask-fab,body:has(#hc-p-edit:not([hidden])) .ask-fab{display:none}
+body.gs-hosts-on .ask-fab,body:has(#hc-p-edit:not([hidden])) .ask-fab{display:none}
 .ask-home{padding:0;overflow:hidden;margin-bottom:14px}
 .ask-go{display:flex;gap:12px;align-items:center;width:100%;border:0;background:none;padding:14px 16px 10px;font:inherit;color:var(--ink);text-align:left;cursor:pointer}
 .ask-go .gs-rt{flex:1}
@@ -1318,3 +1319,22 @@ dialog.trip::backdrop{background:rgba(15,23,32,.5)}
   .ask-ideas:not([hidden]){margin-right:0}
   .tw-ranges .tw-chip,.tw-picks .tw-chip,.ask-ideas button{flex:none;white-space:nowrap}
 }
+/* Host corner in five groups (UX2, Dec 27) */
+.hc-groups button{padding:6px 4px;font-size:14.5px;white-space:nowrap}
+.hc-groups i{font-style:normal;background:#b42318;color:#fff;border-radius:999px;padding:1px 6px;font-size:12px;margin-left:2px}
+.hc-pane>.gs-h2:first-child{margin-top:4px}
+.hc-pane .gs-pack{padding:16px}
+.hc-pane .gs-hprint>b svg,.hc-pane .gs-pack>h2 svg{display:inline-block;vertical-align:-3px;margin-right:4px}
+.hc-go{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 16px}
+.hc-go button{text-align:left;padding:14px;color:var(--ink);font:inherit;cursor:pointer;min-height:76px}
+.hc-go b{display:block;font-size:15px;line-height:1.3;color:var(--primary)}.hc-go small{display:block;margin-top:3px;font-size:13px;line-height:1.35;color:var(--muted)}
+.hc-fold{margin-bottom:10px}
+.gs-card.hc-fold>summary{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;gap:2px;padding:14px 44px 14px 16px;cursor:pointer;list-style:none;position:relative;min-height:44px;box-sizing:border-box}
+.hc-fold>summary::-webkit-details-marker{display:none}
+.gs-card.hc-fold>summary::after{content:'';display:block;position:absolute;right:20px;top:50%;width:8px;height:8px;border:solid var(--muted);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg)}
+.hc-fold[open]>summary::after{transform:translateY(-30%) rotate(225deg)}
+.hc-fold>summary b{font-size:16px}.hc-fold>summary small{font-size:13.5px;font-weight:400;color:var(--muted);line-height:1.4}
+.hc-fold.dirty>summary small::before{content:'Not saved yet · ';color:#b42318;font-weight:700}
+.hc-fold>div{padding:0 16px 14px}
+@media screen{.gi[data-pg=see]>section:not([data-in=see]),.gi[data-pg=do]>section:not([data-in=do]),.gi[data-pg=old]>section:not([data-in=old]){display:none}}
+@media(min-width:960px){.hc-go{grid-template-columns:repeat(4,1fr)}}

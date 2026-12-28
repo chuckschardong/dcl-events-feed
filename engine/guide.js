@@ -399,7 +399,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     all('[data-dir-chip="special"], .dir-chips [data-dir-chip*="special"]', function(x){ ptPut(x, live); });
     all('#tcCard .tc-head b, .gs-tile[href="#concierge"] .gs-rt b', function(x){ ptPut(x, prem); });
     if (sgOn()) all('.sg-scenecard, #gsHome .sg-hero, .sg-band', function(x){ if (getComputedStyle(x).position === 'static') x.style.position = 'relative'; ptPut(x, add(PRICING.signature).replace('pt-tag ', 'pt-tag pt-over ').replace('data-l="Add-on"', 'data-l="Signature look: add-on"')); });
-    all('#hc-t-edit', function(x){ ptPut(x, live); }); all('#hc-t-text, .gs-skygo, .gi-prem > h2', function(x){ ptPut(x, prem); }); all('#hc-t-stats', function(x){ ptPut(x, add(PRICING.insights, 1)); });
+    all('#hc-p-edit > .gs-hp:first-child', function(x){ ptPut(x, live); }); all('#hc-t-text, .gs-skygo, .gi-prem > h2', function(x){ ptPut(x, prem); }); all('#hc-p-stats .gi-dash > h2', function(x){ ptPut(x, add(PRICING.insights, 1)); });
   }
   function ptSoon(){ if (!GS_DEMO.on || PT.t) return; PT.t = setTimeout(ptPaint, 60); }
   function ptKey(){ return '<span class="pt-key"><span class="pt-tag live" data-l="Live"></span> comes with Live and Premier. <span class="pt-tag prem" data-l="Premier"></span> only with Premier. <span class="pt-tag add" data-l="Add-on"></span> extra, or included with Premier. No label: in every guide.</span>'; }
@@ -2678,13 +2678,14 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     if (!HUB.list) return;
     (root || document).querySelectorAll('a.gs-pl').forEach(function(a){ var id = a.getAttribute('data-gs-explore'); if (!plOpen(HUB.list.filter(function(l){ return l.id === id; })[0])) a.replaceWith(document.createTextNode(a.textContent)); });
   }
-  function gsHostLink(box){
+  function gsHostLink(box, pbox){   // pbox: the printing part goes on its own page
     var L = window.GS_LIVE || {}, pin = L.open && L.pin || '';
     var base = location.origin + location.pathname, t = gsToday();
-    box.innerHTML = '<div class="gs-card gs-hprint"><b>' + gi('printer', 18) + ' Printed guidebook</b><small>Print the whole guide for a binder in the house, or choose "Save as PDF" in the print window to email it. It starts with a contents page; the printed copy notes that the live guide is the up-to-date one.</small><label class="hc-chk"><input type="checkbox" id="ecIn"' + (ecIn() ? ' checked' : '') + '> <span>Include the emergency card as a page</span></label><button type="button" class="gs-btn" onclick="window.print()">Print or save as PDF</button></div>'
+    var pr = '<div class="gs-card gs-hprint"><b>' + gi('printer', 18) + ' Printed guidebook</b><small>Print the whole guide for a binder in the house, or choose "Save as PDF" in the print window to email it. It starts with a contents page; the printed copy notes that the live guide is the up-to-date one.</small><label class="hc-chk"><input type="checkbox" id="ecIn"' + (ecIn() ? ' checked' : '') + '> <span>Include the emergency card as a page</span></label><button type="button" class="gs-btn" onclick="window.print()">Print or save as PDF</button></div>'
       + '<div class="gs-card gs-hprint" id="ecBox"><b>' + gi('siren', 18) + ' Emergency card for the fridge</b><small>If the emergency sheet you already post shows the house address, you may not need this. If not, print this card and put it on the fridge or by the door. It is an extra for guests, not a replacement for anything the county or state requires you to post, such as an evacuation diagram. It has 911, your address, Poison Control, the 988 crisis line, the nearest emergency room and urgent care, and lines to write where the fire extinguisher and water shut-off are.</small>'
-      + '<label class="hc-l">House address (optional)<input type="text" id="ecAddr" maxlength="120" autocomplete="off" placeholder="Leave blank to write it by hand"></label><small>The address is only used for this print. It is not saved, sent to us or shown to guests online.</small><button type="button" class="gs-btn" id="ecGo">' + gi('printer', 16) + 'Print the card</button></div>'
-      + '<span class="gs-tbub">' + gi('key-round', 24) + '</span><h1 class="gs-h1">Guest link with stay dates</h1>'
+      + '<label class="hc-l">House address (optional)<input type="text" id="ecAddr" maxlength="120" autocomplete="off" placeholder="Leave blank to write it by hand"></label><small>The address is only used for this print. It is not saved, sent to us or shown to guests online.</small><button type="button" class="gs-btn" id="ecGo">' + gi('printer', 16) + 'Print the card</button></div>';
+    if (pbox) pbox.innerHTML = pr;
+    box.innerHTML = '<h2 class="gs-h2">Guest link with stay dates</h2>'
       + '<p class="gs-hp">Optional. Send this link in your booking messages and the guide opens with the guest\'s dates already filled in: a countdown before they arrive, check-in steps on arrival day, the stay forecast, and the check-out list on their last morning.</p>'
       + '<div class="gs-card gs-hl"><label>Arriving<input type="date" id="gsHFrom" min="' + t + '"></label><label>Leaving<input type="date" id="gsHTo" min="' + t + '"></label>'
       + '<label>Where did they book?<select id="gsHSrc"><option value="airbnb">Airbnb</option><option value="vrbo">Vrbo</option><option value="direct">Directly with you</option></select></label>'
@@ -2692,9 +2693,9 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       + (pin ? '<label class="hc-chk"><input type="checkbox" id="gsHPin" checked> <span>Open the private parts without typing the PIN<small>For guests who have booked. Anyone with this link can see the Wi-Fi and check-in steps.</small></span></label>' : document.getElementById('guide-locked') ? '<p class="gs-hsrc">Unlock the guide with the house PIN on this device and this link can open the private parts for guests, with no PIN to type.</p>' : '')
       + '<label class="gs-hout">Guest link<input type="text" id="gsHLink" readonly value="' + gsEsc(base) + '"></label>'
       + '<div class="gs-dlgacts"><a class="gs-btn2" id="gsHTry" href="' + gsEsc(base) + '" target="_blank" rel="noopener">Preview</a><button type="button" class="gs-btn" id="gsHCopy" data-gs-copy="' + gsEsc(base) + '">' + gi('copy', 16) + 'Copy link</button></div></div>'
-      + '<div class="gs-card gs-about"><p><b>No dates? No problem.</b> The plain guide link works exactly the same. Guests can tap <i>Set my stay dates</i> themselves, or skip it and Home shows today\'s events and weather.</p>'
+      + '<details class="gs-card hc-fold"><summary><b>More about guest links</b><small>No dates, privacy, typing one by hand</small></summary><div class="gs-about"><p><b>No dates? No problem.</b> The plain guide link works exactly the same. Guests can tap <i>Set my stay dates</i> themselves, or skip it and Home shows today\'s events and weather.</p>'
       + '<p>Dates are saved only on the guest\'s phone, never sent anywhere, and clear themselves after check-out. A new link for the next booking replaces the old dates.</p>'
-      + '<p class="gs-hfmt">Typing a link by hand works too: <code>' + gsEsc(base) + '?stay=2026-12-12..2026-12-15&amp;src=airbnb</code> (12/12/2026 style dates are fine).</p></div>';
+      + '<p class="gs-hfmt">Typing a link by hand works too: <code>' + gsEsc(base) + '?stay=2026-12-12..2026-12-15&amp;src=airbnb</code> (12/12/2026 style dates are fine).</p></div></details>' + (pbox ? '' : pr);
     var upd = function(){
       var f = $('gsHFrom').value, to = $('gsHTo').value;
       if (f && to && to < f) { var x = f; f = to; to = x; }
@@ -2773,7 +2774,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       return gsInsights(box.lastChild, ex ? null : j, ex ? true : 'own', nights);
     }
     if (demo === 'own') demo = false;
-    if (!demo && !j && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">Guest Insights isn\'t part of your plan. Ask us under Support to add it.</p></div>'; return; }
+    if (!demo && !j && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">Guest Insights isn\'t part of your plan. Ask us under Help to add it.</p></div>'; return; }
     if (demo && !state.insights && state.plan !== 'open') { box.innerHTML = '<div class="gs-card gs-ins"><h2 class="gs-h2">' + gi('sparkles', 20) + ' Guest insights</h2><p class="gs-hp">An add-on: see what your guests read, save and call. Included with Premier, which also shows your next 90 days and what to do each month.</p></div>'; return; }
     // GA8 (Dec 22): engine/insights.js draws the screen (actions, next 90 days, trends) and writes the monthly emails too
     box.innerHTML = '<div class="gs-card gs-ins"><p class="gs-hp">Loading…</p></div>';
