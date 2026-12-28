@@ -14489,6 +14489,21 @@
         "tier": "free"
       },
       "lastVerified": "2026-12-28"
+    },
+    {
+      "id": "din-dwv03",
+      "category": "dining",
+      "subcategory": "Mexican",
+      "name": "Hellbender Burritos",
+      "status": "open",
+      "town": "Davis",
+      "address": "457 William Ave, Davis, WV 26260",
+      "phone": "304-259-5557",
+      "description": "Hellbender Burritos",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      }
     }
   ]
 }

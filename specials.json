@@ -180,6 +180,57 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-f6a9984c62",
+      "listingId": "act-dwv01",
+      "venue": "Canaan Valley Resort",
+      "title": "College Days — student/faculty lift ticket discounts",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "any",
+          "date": null,
+          "title": "College Days lift ticket $65; with ski/snowboard rental $90",
+          "time": null,
+          "price": null,
+          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays."
+        },
+        {
+          "day": "mon",
+          "date": null,
+          "title": "College Days lift ticket $55; with rental $70",
+          "time": null,
+          "price": null,
+          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays."
+        },
+        {
+          "day": "fri",
+          "date": null,
+          "title": "College Days lift ticket $55; with rental $70",
+          "time": null,
+          "price": null,
+          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays."
+        },
+        {
+          "day": "sun",
+          "date": null,
+          "title": "College Days lift ticket $55; with rental $70",
+          "time": null,
+          "price": null,
+          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100064563798891/posts/pfbid0w7HNkweMZEZBtbs7Hg4YJKH2hdEQ6wH2C1zTpyrmACttKAKjnCZxQu2YZUBiZszLl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-28"
+    },
+    {
       "id": "spc-ff23966612",
       "listingId": "act-018",
       "venue": "Deep Creek Funzone",
@@ -423,6 +474,33 @@
       "lastVerified": "2026-12-24"
     },
     {
+      "id": "spc-f158731515",
+      "listingId": "svc-009",
+      "venue": "Garrett Regional Medical Center",
+      "title": "Clinic delayed opening Mon Dec 28 — clinics open 9 AM (weather)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-28",
+      "validTo": "2026-12-28",
+      "items": [
+        {
+          "day": "mon",
+          "date": null,
+          "title": "All GRMC primary and specialty care clinics in Oakland and Cumberland open at 9:00 AM today due to inclement weather",
+          "time": null,
+          "price": null,
+          "notes": "Travel safely."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063839509236/posts/pfbid02zEa7cctGtzE9jEBSENG1dRAdQhHnf2AdWBQMgNdbucapDrxxmdjauHSMH3rivjUWl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-28"
+    },
+    {
       "id": "spc-f4abbbbb49",
       "listingId": "din-mch24",
       "venue": "Last Chair Bar + Bistro",
@@ -502,6 +580,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-2534df3696",
+      "listingId": "svc-oak08",
+      "venue": "Mountain Laurel Medical Center",
+      "title": "Two-hour delay Mon Dec 28 — all sites open 9 AM (weather)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-28",
+      "validTo": "2026-12-28",
+      "items": [
+        {
+          "day": "mon",
+          "date": null,
+          "title": "All sites/locations on two-hour delay, open 9:00 AM due to inclement weather",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100040080351825/posts/pfbid0knp4RZLVvquNri8BHvHmNE8ZGriStudfug2KDKDPXQH1yF62nR2mTW4bSKb1C5EWl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-28"
     },
     {
       "id": "spc-80c1846c72",
