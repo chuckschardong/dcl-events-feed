@@ -13655,6 +13655,55 @@ window.HUB_DATA={
       },
       "costRank": 3,
       "menuUrl": "https://shorthornstavern.com/food-menu"
+    },
+    {
+      "id": "din-dwv02",
+      "category": "dining",
+      "subcategory": "Coffee Shop",
+      "name": "Trailhead Coffee Shop",
+      "status": "open",
+      "town": "Davis",
+      "address": "438 William Ave Suite #3, Davis, WV 26260",
+      "phone": "681-435-9025",
+      "website": "https://www.facebook.com/Trailheadcoffeeshop?mibextid=kFxxJD",
+      "description": "Locally roasted beans, shirts, mugs, chocolates, stickers, baked goods. Take out only.",
+      "hours": "Monday: 8:00 AM – 3:00 PM | Tuesday: 8:00 AM – 3:00 PM | Wednesday: 8:00 AM – 3:00 PM | Thursday: 8:00 AM – 3:00 PM | Friday: 8:00 AM – 4:00 PM | Saturday: 8:00 AM – 4:00 PM | Sunday: 8:00 AM – 3:00 PM",
+      "cuisines": [
+        "Coffee"
+      ],
+      "features": {
+        "outdoorSeating": true,
+        "diningOptions": [
+          "takeout"
+        ]
+      },
+      "priceLevel": "$",
+      "lat": 39.1288009,
+      "lng": -79.46574079999999,
+      "googleBusiness": "https://maps.google.com/?cid=13475998057366446290",
+      "ratings": {
+        "google": 4.2,
+        "googleCount": 197
+      },
+      "accessibility": {
+        "wheelchairParking": true,
+        "wheelchairRestroom": true,
+        "wheelchairSeating": true
+      },
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": "2026-12-28",
+      "type": null,
+      "facebook": null,
+      "email": null,
+      "price": 1,
+      "costRank": 2,
+      "indoor": true,
+      "businessType": "local",
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": []
     }
   ]
 };
