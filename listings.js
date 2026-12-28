@@ -6373,7 +6373,7 @@ window.HUB_DATA={
       "town": "Oakland",
       "multipleLocations": false,
       "address": "8 Liberty St, Oakland, MD 21550",
-      "phone": "301-334-2691",
+      "phone": null,
       "website": "https://www.oaklandbandomuseum.org/",
       "description": "Restored 1884 Queen Anne-style B&O Railroad station that once carried Washington D.C. travelers to the Deep Creek Lake resort area. Listed on the National Register of Historic Places. Free to visit.",
       "lat": 39.4098508,
@@ -6532,10 +6532,7 @@ window.HUB_DATA={
       "features": {
         "dogFriendly": true
       },
-      "ratings": {
-        "google": 4.5,
-        "googleCount": 61
-      },
+      "ratings": null,
       "status": "open",
       "hours": null,
       "seasonalDates": null,
@@ -6545,7 +6542,7 @@ window.HUB_DATA={
         "tier": "free"
       },
       "outsideArea": false,
-      "googleBusiness": "https://maps.google.com/?cid=1592365185691639099",
+      "googleBusiness": null,
       "activity": {
         "cost": "free",
         "time": "2–3 hrs",
@@ -8788,44 +8785,6 @@ window.HUB_DATA={
       "indoor": true
     },
     {
-      "id": "svc-mch06",
-      "category": "services",
-      "subcategory": "Fitness",
-      "name": "GC CARC",
-      "status": "open",
-      "town": "McHenry",
-      "address": "695 Mosser Road, McHenry, MD, 21541",
-      "phone": "301-387-3786",
-      "website": "https://www.gccarc.com/",
-      "facebook": "https://www.facebook.com/CARCGC",
-      "description": "The Community Aquatic and Recreation Complex is a member driven facility that is also open to the general public.",
-      "lat": 39.560856099999995,
-      "lng": -79.3399711,
-      "businessType": "local",
-      "sponsor": {
-        "tier": "free"
-      },
-      "type": "Fitness Gyms",
-      "email": "carc@garrettcollege.edu",
-      "googleBusiness": "https://maps.google.com/?cid=8887799470117456362",
-      "hours": "Monday: 6:00 AM – 9:00 PM | Tuesday: 6:00 AM – 9:00 PM | Wednesday: 6:00 AM – 9:00 PM | Thursday: 6:00 AM – 9:00 PM | Friday: 6:00 AM – 9:00 PM | Saturday: 8:00 AM – 8:00 PM | Sunday: 10:00 AM – 6:00 PM",
-      "price": null,
-      "accessibility": {
-        "wheelchairEntrance": true,
-        "wheelchairParking": true,
-        "wheelchairRestroom": true
-      },
-      "menuUrl": null,
-      "specialFeatures": null,
-      "tags": [],
-      "lastVerified": null,
-      "ratings": {
-        "google": 4.7,
-        "googleCount": 147
-      },
-      "indoor": true
-    },
-    {
       "id": "din-fmd01",
       "category": "dining",
       "name": "Hen House",
@@ -9070,7 +9029,7 @@ window.HUB_DATA={
       "type": "Park",
       "town": "Oakland",
       "address": "123 Recreation Ln, Mountain Lake Park, MD 21550, USA",
-      "phone": "(301) 334-2691",
+      "phone": null,
       "website": "https://www.oaklandmd.gov/broadford-lake-park",
       "description": "Town park on Broadford Lake with a measured lakeside walking trail, swimming beach, playground, pavilions, and a summer bath house.",
       "lat": 39.4072017,
@@ -9139,7 +9098,7 @@ window.HUB_DATA={
       "type": "Hiking",
       "town": "McHenry",
       "address": "Fork Run, McHenry, MD 21541, USA",
-      "phone": "301-387-3013",
+      "phone": null,
       "website": "https://www.garretttrails.org/",
       "description": "Quiet wooded trail network on Marsh Mountain, a few minutes from the lake. Hiking and mountain biking with rock outcrops along the way.",
       "lat": 39.5248701,
@@ -9454,7 +9413,7 @@ window.HUB_DATA={
       "status": "open",
       "town": "McHenry",
       "address": "1077 Deep Creek Drive",
-      "phone": "301-387-6977",
+      "phone": null,
       "website": "https://carefreeboats.com/maryland/deep-creek-lake/deep-creek-marina",
       "subcategory": "Marina & Boat Service",
       "type": null,
@@ -14291,34 +14250,6 @@ window.HUB_DATA={
       "ratings": {
         "google": 4.6,
         "googleCount": 51
-      },
-      "accessibility": {
-        "wheelchairEntrance": true,
-        "wheelchairParking": true
-      },
-      "sponsor": {
-        "tier": "free"
-      },
-      "lastVerified": "2026-12-28"
-    },
-    {
-      "id": "svc-oak42",
-      "category": "services",
-      "subcategory": "Shopping & Gifts",
-      "name": "Dollar General",
-      "status": "open",
-      "town": "Oakland",
-      "address": "437 N 3rd St, Oakland, MD 21550",
-      "phone": "240-594-0826",
-      "website": "https://www.dollargeneral.com/store-directory/md/oakland/892",
-      "description": "Bargain retail chain selling a range of household goods, groceries, beauty products & more.",
-      "hours": "Monday: 8:00 AM – 9:00 PM | Tuesday: 8:00 AM – 9:00 PM | Wednesday: 8:00 AM – 9:00 PM | Thursday: 8:00 AM – 9:00 PM | Friday: 8:00 AM – 9:00 PM | Saturday: 8:00 AM – 9:00 PM | Sunday: 8:00 AM – 9:00 PM",
-      "lat": 39.4175548,
-      "lng": -79.4005718,
-      "googleBusiness": "https://maps.google.com/?cid=12111075419961478370",
-      "ratings": {
-        "google": 4.2,
-        "googleCount": 190
       },
       "accessibility": {
         "wheelchairEntrance": true,
