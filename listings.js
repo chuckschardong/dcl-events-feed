@@ -13075,7 +13075,19 @@ window.HUB_DATA={
       "tags": [
         "Towing",
         "24 Hours"
-      ]
+      ],
+      "type": null,
+      "website": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100054380897336",
+      "email": null,
+      "googleBusiness": "https://maps.app.goo.gl/s5EGJZxm3hDUgR4d9",
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-oak23",
@@ -13095,10 +13107,10 @@ window.HUB_DATA={
         "24 Hours"
       ],
       "type": null,
-      "website": null,
-      "facebook": null,
+      "website": "westernmarylandtowing.com",
+      "facebook": "https://www.facebook.com/profile.php?id=61550360259569",
       "email": null,
-      "googleBusiness": null,
+      "googleBusiness": "https://maps.app.goo.gl/NVj5qwxjsgnesNmp8",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -13126,10 +13138,10 @@ window.HUB_DATA={
         "24 Hours"
       ],
       "type": null,
-      "website": null,
-      "facebook": null,
+      "website": "http://revivaltowing.com/",
+      "facebook": "https://www.facebook.com/profile.php?id=61575256471247",
       "email": null,
-      "googleBusiness": null,
+      "googleBusiness": "https://maps.app.goo.gl/dR2nLcB4TpJZ8uQUA",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -13142,7 +13154,7 @@ window.HUB_DATA={
     {
       "id": "svc-swa03",
       "category": "services",
-      "name": "Johnston's Towing",
+      "name": "Johnston's Towing\\Empire ~One Man Band~",
       "status": "open",
       "town": "Swanton",
       "address": "17761 MD-135",
@@ -13155,7 +13167,19 @@ window.HUB_DATA={
       "tags": [
         "Towing",
         "24 Hours"
-      ]
+      ],
+      "type": null,
+      "website": null,
+      "facebook": null,
+      "email": null,
+      "googleBusiness": "https://maps.app.goo.gl/nyJNVF3ea7hvG7fw5",
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "lastVerified": null
     },
     {
       "id": "svc-mch16",
@@ -13229,7 +13253,7 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "phone": "(301) 895-3156",
+      "phone": "301-895-3156",
       "hours": "Monday: 10:00 AM – 4:00 PM | Tuesday: 10:00 AM – 4:00 PM | Wednesday: 10:00 AM – 4:00 PM | Thursday: 10:00 AM – 4:00 PM | Friday: 10:00 AM – 4:00 PM | Saturday: 10:00 AM – 2:00 PM | Sunday: Closed",
       "googleBusiness": "https://maps.google.com/?cid=12007672118354191474",
       "lat": 39.6956558,
@@ -13241,7 +13265,16 @@ window.HUB_DATA={
       "accessibility": {
         "wheelchairEntrance": true,
         "wheelchairParking": true
-      }
+      },
+      "type": null,
+      "website": null,
+      "facebook": "https://www.facebook.com/HighlandThriftShop",
+      "email": null,
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "lastVerified": null
     },
     {
       "id": "din-grn08",
@@ -13393,7 +13426,14 @@ window.HUB_DATA={
       "lat": 39.5630014,
       "lng": -79.3565001,
       "tags": [],
-      "indoor": true
+      "indoor": true,
+      "type": null,
+      "website": null,
+      "email": null,
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "lastVerified": null
     },
     {
       "id": "svc-mch18",
@@ -13415,7 +13455,14 @@ window.HUB_DATA={
       "lat": 39.5494405,
       "lng": -79.3514018,
       "tags": [],
-      "indoor": true
+      "indoor": true,
+      "type": null,
+      "website": "https://deepcreekapparel.com/",
+      "email": null,
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "lastVerified": null
     },
     {
       "id": "svc-mch19",
@@ -13437,7 +13484,14 @@ window.HUB_DATA={
       "lat": 39.5609681,
       "lng": -79.3238576,
       "tags": [],
-      "indoor": false
+      "indoor": false,
+      "type": null,
+      "website": "https://www.visitdeepcreek.com/list/member/mosser-meadow-28594",
+      "email": null,
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "lastVerified": null
     },
     {
       "id": "svc-fri06",
@@ -13481,7 +13535,14 @@ window.HUB_DATA={
       "lat": 39.6632805,
       "lng": -79.4044691,
       "tags": [],
-      "indoor": true
+      "indoor": true,
+      "type": null,
+      "website": "https://www.herbalearthapothecary.com/",
+      "email": null,
+      "price": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "lastVerified": null
     },
     {
       "id": "svc-oak26",
@@ -13708,7 +13769,7 @@ window.HUB_DATA={
       "subcategory": "Salon",
       "type": null,
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100054237620555",
       "email": null,
       "price": null,
       "menuUrl": null,
@@ -13743,8 +13804,8 @@ window.HUB_DATA={
       "lastVerified": "2026-12-28",
       "subcategory": "Salon",
       "type": "Appointment",
-      "website": null,
-      "facebook": null,
+      "website": "https://hairnphernalia.glossgenius.com/",
+      "facebook": "https://www.facebook.com/HairnphernaliaLLC",
       "email": null,
       "price": null,
       "businessType": "local",
@@ -13921,7 +13982,7 @@ window.HUB_DATA={
       "lastVerified": "2026-12-28",
       "type": null,
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100063540041440",
       "email": null,
       "hours": null,
       "price": null,
@@ -14032,7 +14093,7 @@ window.HUB_DATA={
       "lastVerified": "2026-12-28",
       "type": null,
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100063451548043",
       "email": null,
       "price": null,
       "menuUrl": null,
@@ -14069,8 +14130,8 @@ window.HUB_DATA={
       "lastVerified": "2026-12-28",
       "type": null,
       "website": null,
-      "facebook": null,
-      "email": null,
+      "facebook": "https://www.facebook.com/deepcreeksalon",
+      "email": "tashdewitt@yahoo.com",
       "price": null,
       "menuUrl": null,
       "specialFeatures": null,
@@ -14140,7 +14201,7 @@ window.HUB_DATA={
       "lastVerified": "2026-12-28",
       "type": null,
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/perfectionplus4747",
       "email": null,
       "hours": null,
       "price": null,
@@ -14174,7 +14235,7 @@ window.HUB_DATA={
       "type": null,
       "phone": null,
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100063754316411",
       "email": null,
       "hours": null,
       "price": null,
