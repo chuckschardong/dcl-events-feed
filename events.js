@@ -22561,6 +22561,241 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "lod-spc02"
+    },
+    {
+      "id": "evt-690",
+      "type": "dated",
+      "name": "Phil & You Sing Karaoke! — The Green Room Lounge",
+      "description": "Phil & You Sing Karaoke! at The Green Room Lounge, Saturday, January 2, 2027, 6:00 PM. End time/price not stated on formal event.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/groups/dclevents/posts/2652880971806286",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "18:00",
+          "notes": "End time not stated"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-691",
+      "type": "dated",
+      "name": "Pirates, Poets & Scribes — The Green Room Lounge",
+      "description": "Pirates, Poets & Scribes at The Green Room Lounge, Sunday, January 3, 2027, 4:00 PM. Live poetry/open mic per formal event. End time/price not stated.",
+      "category": "Community",
+      "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/groups/dclevents/posts/2652888608472189",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "time": "16:00",
+          "notes": "End time not stated"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-692",
+      "type": "dated",
+      "name": "Open Mic Night — The Green Room Lounge",
+      "description": "Open Mic Night at The Green Room Lounge, Sunday, January 3, 2027, 6:00 PM. End time/price not stated on formal event.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/groups/dclevents/posts/2652889891805394",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "time": "18:00",
+          "notes": "End time not stated"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-693",
+      "type": "dated",
+      "name": "Janice Ray with Ken Nolan — The Black Bear Tavern & Restaurant",
+      "description": "Janice Ray with Ken Nolan at Black Bear Tavern, Friday, January 1, 2027, 6:00–9:00 PM. Classic rock & country to kick off the New Year; Rodney Spiker on sound. Cover not stated.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by The Black Bear Tavern & Restaurant — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/groups/GCHappenings/ (venue flyer shared Dec 27, 2026; original flyer post Dec 1, 2026)",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD 21541",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1174608608620471",
+      "phone": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "18:00",
+          "notes": "Ends 21:00"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
+    },
+    {
+      "id": "evt-694",
+      "type": "dated",
+      "name": "New Year's Eve Trivia — High Ground Brewing",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": "Terra Alta, WV",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-695",
+      "type": "dated",
+      "name": "James Jones New Year's Eve Show — The Greene Turtle",
+      "description": "",
+      "category": "Music",
+      "location": null,
+      "address": "75 Visitors Center Dr, McHenry, MD",
+      "town": "McHenry",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-696",
+      "type": "dated",
+      "name": "Team Trivia — Screech Owl Brewing",
+      "description": "",
+      "category": "Community",
+      "location": null,
+      "address": null,
+      "town": "Bruceton Mills, WV",
+      "website": null,
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": null,
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
     }
   ]
 };
