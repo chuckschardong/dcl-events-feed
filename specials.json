@@ -37,6 +37,137 @@
       "lastVerified": "2026-12-24"
     },
     {
+      "id": "spc-ae27660da5",
+      "listingId": "din-oak18",
+      "venue": "3rd Street Diner",
+      "title": "Weekly specials Dec 28-Jan 3",
+      "kind": "locals",
+      "standing": false,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-03",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Lunch: Beef Vegetable Soup & Half Club",
+          "time": null,
+          "price": null,
+          "notes": "Lunch specials start 11 AM; lunch price not stated."
+        },
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Dinner: Salisbury Steak",
+          "time": "4–8 PM",
+          "price": null,
+          "notes": "Mushroom-onion gravy, mashed potatoes, roasted sweet potatoes. Dinner specials 4–8 PM, all $16."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-29",
+          "title": "Lunch: Buffalo Chicken Wrap",
+          "time": null,
+          "price": null,
+          "notes": "Lunch from 11 AM; price not stated. 15% off Local Night (locals)."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-29",
+          "title": "Dinner: Country-Style BBQ Ribs",
+          "time": "4–8 PM",
+          "price": null,
+          "notes": "Cornbread, baked sweet potato. Dinner 4–8 PM, $16. 15% off Local Night (locals)."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Lunch: Patty Melt with fries",
+          "time": null,
+          "price": null,
+          "notes": "Lunch from 11 AM; price not stated."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Dinner: Chicken Cordon Bleu",
+          "time": "4–8 PM",
+          "price": null,
+          "notes": "Rice pilaf, cinnamon sweet potatoes. Dinner 4–8 PM, $16."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Lunch: Reuben",
+          "time": null,
+          "price": null,
+          "notes": "Lunch from 11 AM; price not stated. 15% off Senior Night."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Dinner: Brown Sugar Glazed Ham",
+          "time": "4–8 PM",
+          "price": null,
+          "notes": "Mashed potatoes, sweet potato casserole. Dinner 4–8 PM, $16. 15% off Senior Night."
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Lunch: Pork & Sauerkraut with mashed potatoes",
+          "time": null,
+          "price": null,
+          "notes": "Lunch from 11 AM; price not stated."
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Dinner: Turkey Tetrazzini with side salad",
+          "time": "4–8 PM",
+          "price": null,
+          "notes": "Dinner 4–8 PM, $16."
+        },
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Lunch: BBQ Pulled Pork Sandwich",
+          "time": null,
+          "price": null,
+          "notes": "Coleslaw, sweet potato fries. Lunch from 11 AM; price not stated."
+        },
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Dinner: Homemade Lasagna",
+          "time": "4–8 PM",
+          "price": null,
+          "notes": "Garlic bread, side salad. Dinner 4–8 PM, $16."
+        },
+        {
+          "day": "sun",
+          "date": "2027-01-03",
+          "title": "Lunch: Chicken Salad Croissant",
+          "time": "8 AM–2 PM",
+          "price": null,
+          "notes": "Cup of soup or chips. Sunday hours 8 AM–2 PM per flyer; price not stated."
+        },
+        {
+          "day": "sun",
+          "date": "2027-01-03",
+          "title": "Dinner: Baked Half Chicken",
+          "time": "8 AM–2 PM",
+          "price": null,
+          "notes": "Mashed potatoes, gravy, roasted sweet potatoes. Flyer lists Sunday 8 AM–2 PM; dinner $16 per flyer header."
+        }
+      ],
+      "priceList": null,
+      "audience": "locals",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/3rdstreetdiner",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-29"
+    },
+    {
       "id": "spc-ab84920414",
       "listingId": "din-mchaces",
       "venue": "Ace's Run Restaurant & Pub",
@@ -62,33 +193,6 @@
       "sourceLabel": "acesrun.com",
       "status": "active",
       "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "spc-1d39ec4b0f",
-      "listingId": "din-mch26",
-      "venue": "Black Hawk Coffee + Kitchen",
-      "title": "Delayed opening Mon Dec 28 — both locations open 9 AM (weather)",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-28",
-      "validTo": "2026-12-28",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-28",
-          "title": "Both Oakland and McHenry locations opening at 9 AM due to road conditions",
-          "time": null,
-          "price": null,
-          "notes": "Delayed opening; staff/customer safety, road crews clearing."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61575974117388/posts/pfbid02xnUnrZjp45bd4hC26bXUh3VwQE5KkxGoQHMPqzmpZnZDBGiuYGggbMABME43AuBNl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-28"
     },
     {
       "id": "spc-7db7fd07fe",
@@ -420,6 +524,108 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-2fe740c7e3",
+      "listingId": "din-oak05",
+      "venue": "El Canelo Mexican Restaurant",
+      "title": "Specials Dec 28–Jan 2 — Another Burrito, El Dorado, Margarita Monday",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Margarita Monday $2.95 lime on rocks/frozen; Another Burrito (shrimp, crab, onion, cheese sauce, pico, rice, beans, guac salad) $16.95; El Dorado steak strips mushrooms/onions rice cheese sauce $16.95",
+          "time": null,
+          "price": null,
+          "notes": "Open regular hours all week."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-29",
+          "title": "Another Burrito $16.95; El Dorado $16.95; Sangria $4.25",
+          "time": null,
+          "price": null,
+          "notes": "Taco Tuesday dish verify separately."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/100063506295461/posts/1832766808850178",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "spc-dad9ab485c",
+      "listingId": "din-oak05",
+      "venue": "El Canelo Mexican Restaurant",
+      "title": "Specials Dec 28–Jan 2 — lunch chimichangas, all-day specials, Margarita Monday",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-02",
+      "items": [
+        {
+          "day": "mon",
+          "date": "2026-12-28",
+          "title": "Lunch 11 AM-3 PM Beef or Chicken Chimichanga $9.50; all day Burrito California $13.99; Margarita Monday $2.95 lime on rocks/frozen; Another Burrito $16.95; El Dorado $16.95; Sangria $4.25",
+          "time": "11 AM–3 PM",
+          "price": null,
+          "notes": "Open regular hours all week."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-29",
+          "title": "Lunch 11 AM-3 PM Any Chimichanga $9.50; all day Tacos Al Pastor (3) $9.99; Another Burrito $16.95; El Dorado $16.95; Sangria $4.25",
+          "time": "11 AM–3 PM",
+          "price": null,
+          "notes": "Taco Tuesday dish verify separately."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Lunch 11 AM-3 PM Any Chimichanga $9.50; all day Chicken or Steak Fajitas $15.99",
+          "time": "11 AM–3 PM",
+          "price": null,
+          "notes": "Open regular hours all week."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Lunch 11 AM-3 PM Beef or Chicken Chimichanga $9.50; all day Burrito California $13.99",
+          "time": "11 AM–3 PM",
+          "price": null,
+          "notes": "New Year's Eve, regular hours."
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Lunch 11 AM-3 PM Chimichanga $9.50; all day Tacos Al Pastor (3) $9.99",
+          "time": "11 AM–3 PM",
+          "price": null,
+          "notes": "New Year's Day, regular hours."
+        },
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Lunch 11 AM-3 PM Beef or Chicken Chimichanga $9.50; all day Chicken or Steak Fajitas $15.99",
+          "time": "11 AM–3 PM",
+          "price": null,
+          "notes": "Open regular hours all week."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/100063506295461/posts/1832766808850178",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-29"
+    },
+    {
       "id": "spc-d6a2f7079c",
       "listingId": "din-fri04",
       "venue": "Friendsville Public House",
@@ -472,33 +678,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
-    },
-    {
-      "id": "spc-f158731515",
-      "listingId": "svc-009",
-      "venue": "Garrett Regional Medical Center",
-      "title": "Clinic delayed opening Mon Dec 28 — clinics open 9 AM (weather)",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-28",
-      "validTo": "2026-12-28",
-      "items": [
-        {
-          "day": "mon",
-          "date": null,
-          "title": "All GRMC primary and specialty care clinics in Oakland and Cumberland open at 9:00 AM today due to inclement weather",
-          "time": null,
-          "price": null,
-          "notes": "Travel safely."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063839509236/posts/pfbid02zEa7cctGtzE9jEBSENG1dRAdQhHnf2AdWBQMgNdbucapDrxxmdjauHSMH3rivjUWl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-28"
     },
     {
       "id": "spc-f4abbbbb49",
@@ -582,33 +761,6 @@
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-2534df3696",
-      "listingId": "svc-oak08",
-      "venue": "Mountain Laurel Medical Center",
-      "title": "Two-hour delay Mon Dec 28 — all sites open 9 AM (weather)",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-28",
-      "validTo": "2026-12-28",
-      "items": [
-        {
-          "day": "mon",
-          "date": null,
-          "title": "All sites/locations on two-hour delay, open 9:00 AM due to inclement weather",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100040080351825/posts/pfbid0knp4RZLVvquNri8BHvHmNE8ZGriStudfug2KDKDPXQH1yF62nR2mTW4bSKb1C5EWl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-28"
-    },
-    {
       "id": "spc-80c1846c72",
       "listingId": "din-tw11103",
       "venue": "Mountain State Brewing Co. in Thomas",
@@ -648,7 +800,7 @@
         {
           "day": "mon",
           "date": "2026-12-28",
-          "title": "Jalapeno Sausage Sub with chips",
+          "title": "Jalapeno Sausage Sub with chips $9.99",
           "time": null,
           "price": null,
           "notes": "Daily lunch special. No price on flyer."
@@ -700,7 +852,7 @@
       "sourceUrl": "https://www.facebook.com/mttopconvenience/posts/pfbid07uAf5evuUQrhVS196GaX2mExFYEwSUCiEoejPVv1KmVBjCztp1ixvatAEE8yr6Qal",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-27"
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "spc-9460a07950",
@@ -1247,31 +1399,63 @@
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-54542443e2",
-      "listingId": "din-oak21",
-      "venue": "Traders Coffee House",
-      "title": "Delayed opening Mon Dec 28 — opens 8 AM (weather)",
-      "kind": "weekly",
+      "id": "spc-7eba88f6ed",
+      "listingId": "din-oak10",
+      "venue": "The Rowdy Rooster Bar & Grille",
+      "title": "Weekly Menu Happenings Dec 28, 2026–Jan 3, 2027",
+      "kind": "locals",
       "standing": false,
       "validFrom": "2026-12-28",
-      "validTo": "2026-12-28",
+      "validTo": "2027-01-03",
       "items": [
         {
           "day": "mon",
           "date": "2026-12-28",
-          "title": "Delaying opening today till 8 AM to keep staff safe (winter weather)",
+          "title": "Lunch (11 AM–2 PM): Monte Cristo Sandwich $11.99",
+          "time": "11 AM–2 PM",
+          "price": null,
+          "notes": "Dinner starts 4 PM. Happy Hour Mon/Wed/Thu/Fri 4–7 PM."
+        },
+        {
+          "day": "tue",
+          "date": "2026-12-29",
+          "title": "Lunch: Sloppy $9.99; Dinner: Stuffed Peppers, Mashed Potatoes $16.99",
           "time": null,
           "price": null,
-          "notes": "Will keep everyone updated."
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Lunch: Sweet Chili Duck Sliders with slaw $12.99; Dinner: Locals Night Wing Night",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Lunch: Chicken Enchiladas, beans, rice $12.99; Dinner: Chicken Parm over Spaghetti, garlic bread $12.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Lunch: Fish & Chips $11.99; Dinner: Chicken Chesapeake Casserole $19.99; Sauerkraut & Sausage $15.99",
+          "time": null,
+          "price": null,
+          "notes": "Weekend special Lobster Parm over Fettuccine listed, day/price unclear on flyer — omitted."
         }
       ],
       "priceList": null,
-      "audience": "everyone",
+      "audience": "locals",
       "condition": null,
-      "sourceUrl": "https://facebook.com/reel/4569337066661512/",
+      "sourceUrl": "https://facebook.com/groups/369033986531566/permalink/28716111161397136/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-28"
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "spc-b949395ebc",
@@ -1326,6 +1510,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "spc-b2583f8903",
+      "listingId": "din-mchtrou",
+      "venue": "Trout's House Seafood",
+      "title": "New Year's Eve seafood orders — call ahead Tue & Wed",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-28",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "NYE orders call ahead 240-488-4920 Tue & Wed; crab cakes $17.99 each, Gulf shrimp 26/30 $15.99/lb, 16/20 $17.99/lb, snow crab legs $24.99/lb, scallops $34.99/lb, oysters in shell",
+          "time": "10 AM–5 PM",
+          "price": null,
+          "notes": "Open Wed–Sat 10 AM–5 PM, Sun 11 AM–4 PM per flyer."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/TroutsHouseSeafood/posts/1880689993579293",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "spc-a64471dd12",
@@ -1484,16 +1695,6 @@
         "why": "New Year's Day"
       }
     ],
-    "svc-fri07": [
-      {
-        "date": "2026-12-24",
-        "why": "Christmas Eve / holiday break"
-      },
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
     "din-oak28": [
       {
         "date": "2026-12-25",
@@ -1528,6 +1729,28 @@
       {
         "date": "2027-01-01",
         "why": "New Year's Day"
+      }
+    ],
+    "din-oak30": [
+      {
+        "date": "2026-12-28",
+        "why": "Mon Dec 28"
+      },
+      {
+        "date": "2026-12-29",
+        "why": "Tue Dec 29"
+      },
+      {
+        "date": "2027-01-01",
+        "why": "Fri Jan 1"
+      },
+      {
+        "date": "2027-01-02",
+        "why": "Sat Jan 2"
+      },
+      {
+        "date": "2027-01-03",
+        "why": "Sun Jan 3"
       }
     ],
     "svc-oak26": [
@@ -1581,20 +1804,6 @@
       },
       {
         "date": "2027-01-01",
-        "why": ""
-      }
-    ],
-    "svc-oak27": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      },
-      {
-        "date": "2026-12-26",
-        "why": ""
-      },
-      {
-        "date": "2026-12-27",
         "why": ""
       }
     ],

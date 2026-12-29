@@ -3286,6 +3286,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-27"
     },
     {
+      "listingId": "din-oak30",
+      "venue": "Sprinkles & Sourdough",
+      "town": "Oakland",
+      "date": "2026-12-30",
+      "status": "open",
+      "open": "8:30 AM",
+      "close": "4:30 PM",
+      "sourceUrl": "https://www.facebook.com/SprinklesSourdough/posts/pfbid02VbhovSskFbrpVyhd4LW9cgktHShffga2tBzeqooZns3z2EsCJKXHp7UFShjpHg7Yl",
+      "verified": "2026-12-28"
+    },
+    {
       "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
@@ -3363,6 +3374,18 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-6688",
       "sourceUrl": "https://www.facebook.com/acesrun/posts/pfbid02Eeu8FX9XPVaR1KL8T1ZLYPmSeZig1UQyW9TuLF5CsU2CwZZMZBf5EsKfcZgBUzcDl",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "din-mch07",
+      "venue": "Black Bear Tavern",
+      "town": "McHenry",
+      "date": "2026-12-31",
+      "status": "open",
+      "hoursText": "NEW YEARS BASH from 7:00 PM; opening/closing hours not posted",
+      "note": "Venue formal event Dec 31 7 PM. Page checked Dec 28, 2026: no posted Dec 31 opening/closing hours and no Jan 1 status posted.",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://www.facebook.com/events/3210937635758563/",
+      "verified": "2026-12-28"
     },
     {
       "listingId": "din-mch26",
@@ -3679,6 +3702,31 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
+      "listingId": "din-oak30",
+      "venue": "Sprinkles & Sourdough",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "8:30 AM",
+      "close": "2:30 PM",
+      "sourceUrl": "https://www.facebook.com/SprinklesSourdough/posts/pfbid02VbhovSskFbrpVyhd4LW9cgktHShffga2tBzeqooZns3z2EsCJKXHp7UFShjpHg7Yl",
+      "verified": "2026-12-28"
+    },
+    {
+      "listingId": null,
+      "venue": "Stop N Save Foods",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "9:00 AM",
+      "close": "3:00 PM",
+      "hoursText": "Open 9:00 AM-3:00 PM",
+      "note": "Venue website Holiday Hours: closing at 3:00 PM on 12/31 (regular Thursday hours 9 AM-7 PM). Checked Dec 28, 2026.",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://stopnsavefoodsinc.com/",
+      "verified": "2026-12-28"
+    },
+    {
       "listingId": "svc-oak26",
       "venue": "Tees Me T's",
       "town": "Oakland",
@@ -3697,11 +3745,11 @@ window.HUB_HOLIDAY = {
       "date": "2026-12-31",
       "status": "open",
       "open": "4:00 PM",
-      "hoursText": "Open from 4 PM; close shown as 12 PM in reel",
-      "note": "Closing shown as 12 PM, likely midnight but not confirmed - flagged, do not guess",
+      "hoursText": "Open from 4:00 PM; Pickin' Empty Pockets 7-9 PM; free dance party 10:00 PM-midnight",
+      "note": "Correction Dec 28, 2026: venue's own New Year's Eve event (posted ~Dec 27) says dance party 10 PM-12 AM / cover 10PM-MIDNIGHT, resolving earlier reel's ambiguous '12 PM'. No explicit venue closing statement beyond party ",
       "why": "New Year's Eve",
-      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
-      "verified": "2026-12-23"
+      "sourceUrl": "https://www.facebook.com/events/1220110463904786/",
+      "verified": "2026-12-28"
     },
     {
       "listingId": "din-mch05",
@@ -4033,6 +4081,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-27"
     },
     {
+      "listingId": "din-oak22",
+      "venue": "Honi Honi Bar",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "open",
+      "hoursText": "Campfire Gypsies 8:00 PM; opening/closing hours not posted",
+      "note": "Venue holiday-week flyer posted Dec 21, 2026 lists Campfire Gypsies Jan 1 8 PM. Page rechecked Dec 28, 2026: no Jan 1 opening/closing hours posted; Dec 31 open 12 PM, closing not posted.",
+      "why": "New Year's Day",
+      "sourceUrl": "https://www.facebook.com/honihonibar",
+      "verified": "2026-12-28"
+    },
+    {
       "listingId": "att-oak04",
       "venue": "Jazzercise Oakland MD",
       "town": "Oakland",
@@ -4133,6 +4193,18 @@ window.HUB_HOLIDAY = {
       "why": "New Year's Day",
       "sourceUrl": "https://sheetz.com/newsroom/article/sheetz-announces-expansion-of-midwest-footprint-with-indiana-entry",
       "verified": "2026-12-24"
+    },
+    {
+      "listingId": null,
+      "venue": "Stop N Save Foods",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "closed",
+      "hoursText": "Closed",
+      "note": "Venue website Holiday Hours: closed 1/1. Checked Dec 28, 2026.",
+      "why": "New Year's Day",
+      "sourceUrl": "https://stopnsavefoodsinc.com/",
+      "verified": "2026-12-28"
     },
     {
       "listingId": "svc-oak26",
