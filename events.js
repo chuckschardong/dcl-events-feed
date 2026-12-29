@@ -321,15 +321,14 @@ window.HUB_EVENTS = {
       "lastVerified": null
     },
     {
-      "id": "evt-014",
       "type": "dated",
-      "name": "New Year's Eve Party at Wisp Resort",
-      "description": "Ringing in the New Year in the mountains — Wisp Resort typically hosts special New Year's Eve events with fireworks, live entertainment, and late-night skiing. A popular alternative to city celebrations for lake area visitors.",
-      "category": "Holiday",
+      "name": "New Year's Eve Party With Surrender Dorothy at Wisp Resort",
+      "description": "Ring in the new year at Wisp Resort! After getting your runs in on the slopes, join Wisp Resort for a free, family-friendly New Year’s Eve party on Thursday, December 31, from 8 p.m. to midnight, with live music by Surrender Dorothy and activities for kids and families. Food and beverages will be available a la carte. No outside food or alcohol is permitted.  More info: wispresort.com",
+      "category": "Music",
       "location": "Wisp Resort",
-      "address": "296 Marsh Hill Rd, McHenry, MD 21541",
+      "address": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD, 21541, United States",
       "town": "McHenry",
-      "website": "https://wispresort.com",
+      "website": "https://deepcreektimes.com/event/new-years-eve-party-with-surrender-dorothy-at-wisp-resort/",
       "phone": "301-387-4911",
       "lat": 39.55703727284126,
       "lng": -79.36340368466048,
@@ -337,7 +336,7 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-31",
-          "time": "8:00 PM – 1:00 AM",
+          "time": "8:00 PM – 12:00 AM",
           "notes": "Check wispresort.com for specific programming"
         }
       ],
@@ -350,7 +349,8 @@ window.HUB_EVENTS = {
         "Music",
         "New Year's Eve",
         "party",
-        "Wisp"
+        "Wisp",
+        "Entertainment"
       ],
       "seasons": [
         "Winter"
@@ -361,6 +361,9 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
+      "id": "evt-014",
+      "sourceUrl": "https://deepcreektimes.com/event/new-years-eve-party-with-surrender-dorothy-at-wisp-resort/",
+      "sourceLabel": "Deep Creek Times",
       "venueId": "lod-spc02"
     },
     {
@@ -10692,15 +10695,14 @@ window.HUB_EVENTS = {
       "venueId": "din-oak22"
     },
     {
-      "id": "evt-331",
       "type": "dated",
-      "name": "UNDERCOVER at Honi Honi Bar",
+      "name": "Undercover New Year's Eve Party at Honi-Honi Bar",
       "description": "UNDERCOVER performs live at Honi Honi Bar, Oakland, MD.",
-      "category": "Music",
-      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
-      "address": null,
+      "category": "Community",
+      "location": "Honi-Honi Bar",
+      "address": "Honi-Honi Bar, 19745 Garrett Hwy, Oakland, Maryland, 21550, United States",
       "town": "Oakland",
-      "website": "https://www.facebook.com/events/2450243689115157/",
+      "website": "https://deepcreektimes.com/event/undercover-new-years-eve-party-at-honi-honi-bar/",
       "phone": null,
       "lat": 39.504602,
       "lng": -79.324923,
@@ -10713,7 +10715,9 @@ window.HUB_EVENTS = {
         }
       ],
       "tags": [
-        "live music"
+        "live music",
+        "Community",
+        "Entertainment"
       ],
       "seasons": [
         "Winter"
@@ -10724,7 +10728,9 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
+      "id": "evt-331",
+      "sourceUrl": "https://deepcreektimes.com/event/undercover-new-years-eve-party-at-honi-honi-bar/",
+      "sourceLabel": "Deep Creek Times",
       "venueId": "din-oak22"
     },
     {
@@ -19830,15 +19836,14 @@ window.HUB_EVENTS = {
       "venueId": "din-mch07"
     },
     {
-      "id": "evt-606",
       "type": "dated",
       "name": "HABATAT NYE Party @ Moonshadow",
-      "description": "HABATAT New Year's Eve Party at MoonShadow Cafe. Note: the venue's post listed a 10 PM show time; the formal event lists 6:00 PM.",
+      "description": "Original band Habatat takes the stage at MoonShadow Restaurant & Bar in McHenry on New Year’s Eve, Thursday, December 31 at 10:00 PM. Real food, real music, real people.  Call (240) 442-5542 for reservations.",
       "category": "Music",
-      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
-      "address": null,
+      "location": "MoonShadow",
+      "address": "MoonShadow, 145 Bumblebee Road, McHenry, MD, 21520, United States",
       "town": "McHenry",
-      "website": "https://www.facebook.com/events/2452193205319146/",
+      "website": "https://deepcreektimes.com/event/habatat-at-moonshadow/",
       "phone": null,
       "lat": 39.560603199999996,
       "lng": -79.3460509,
@@ -19846,13 +19851,14 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-31",
-          "time": "6:00 PM",
+          "time": "10:00 PM – 1:00 AM",
           "notes": null
         }
       ],
       "tags": [
         "new year's eve",
-        "live music"
+        "live music",
+        "Entertainment"
       ],
       "seasons": [
         "Winter"
@@ -19863,7 +19869,9 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
+      "id": "evt-606",
+      "sourceUrl": "https://deepcreektimes.com/event/habatat-at-moonshadow/",
+      "sourceLabel": "Deep Creek Times",
       "venueId": "din-acc01"
     },
     {
@@ -22832,6 +22840,43 @@ window.HUB_EVENTS = {
       "id": "evt-697",
       "sourceUrl": "https://deepcreektimes.com/event/girls-basketball-deep-creek-classic-at-carc-2/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "id": "evt-701",
+      "type": "dated",
+      "name": "Live music with Gary Antol — The Green Room Lounge",
+      "description": "Gary Antol live at The Green Room Lounge, Oakland — country, rock and pop.",
+      "category": "Music",
+      "location": "The Green Room Lounge, 119 S 2nd St",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1695311445393191",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "6:00 PM",
+          "notes": "No end time stated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "Oakland"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
     }
   ]
 };
