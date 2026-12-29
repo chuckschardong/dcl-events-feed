@@ -362,6 +362,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-21"
     },
     {
+      "id": "spc-0f7969b31a",
+      "listingId": "act-018",
+      "venue": "Deep Creek Funzone",
+      "title": "Holiday bonus hours Dec 28-Jan 1 — open Mon-Wed this week 11 AM-9 PM",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-29",
+          "title": "Open 11 AM-9 PM (bonus hours, usually closed Mon-Wed)",
+          "time": "11 AM–9 PM",
+          "price": null,
+          "notes": "Thu Dec 31 11 AM-9 PM; Fri Jan 1 11 AM-10 PM"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/deepcreekfunzone1/posts/pfbid0SX9UWJnPoQ9ArV6EWNe6jvYnNMgMnWCQ7cXaicBGtTizKAs6RJRyzXfQ8VzGKbEhl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-29"
+    },
+    {
       "id": "spc-da2d857c26",
       "listingId": "att-fri02",
       "venue": "Deep Creek Pottery",
@@ -678,6 +705,41 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-24"
+    },
+    {
+      "id": "spc-976f670e42",
+      "listingId": "din-fmd01",
+      "venue": "Hen House Restaurant",
+      "title": "New Year's Eve specials Dec 31 — Surf & Turf and ultimate seafood plate",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-31",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Surf & Turf — 65 (price as posted, no dollar sign)",
+          "time": "5–9 PM",
+          "price": null,
+          "notes": "New Year's Eve serving 5-9 PM."
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Ultimate seafood plate — 75 (price as posted, no dollar sign)",
+          "time": "5–9 PM",
+          "price": null,
+          "notes": "Snow crab legs, shrimp, oysters, clams, mussels, scallops and a lobster tail, as posted. Serving 5-9 PM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/henhousefrostburg/posts/pfbid0JVhCRmk2vt7wPV6cgaBkUN8SRERpdZiTHmTcJKaWjKRZKWVNCKyrCeiJqg2xqs7zl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "spc-f4abbbbb49",
@@ -1004,6 +1066,33 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "spc-7f2b4a511e",
+      "listingId": "din-twv01",
+      "venue": "Shorthorns Tavern & Grill",
+      "title": "Taco Night Tue Dec 29, 11 AM-9 PM",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-29",
+      "validTo": "2026-12-29",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-29",
+          "title": "Taco Night 11:00 AM-9:00 PM — beef, pork, fish, and shrimp tacos",
+          "time": "11:00 AM–9:00 PM",
+          "price": null,
+          "notes": "No prices posted."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02LuhZiNQwfdEVkkh8GDao2vd2WXP5LGwKGvRB6hJ1vYFCtbbttW9f4dusHNh4pNKbl&id=61573405748786",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "spc-37bd5a2cf5",
@@ -1815,6 +1904,12 @@ window.HUB_SPECIALS = {
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
+      }
+    ],
+    "din-fri02": [
+      {
+        "date": "2027-01-01",
+        "why": "New Year's Day"
       }
     ],
     "din-grn08": [

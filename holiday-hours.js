@@ -3610,6 +3610,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-acc01",
+      "venue": "MoonShadow",
+      "town": "McHenry",
+      "date": "2026-12-31",
+      "status": "open",
+      "hoursText": "HABATAT NYE show 10:00 PM; opening/closing hours not posted",
+      "note": "Correction Dec 29, 2026: venue latest post (approx Dec 28) says join the show at 10 pm, superseding formal event 6 PM. No Jan 1 hours posted. Checked Dec 29.",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://www.facebook.com/moonshadow145",
+      "verified": "2026-12-29"
+    },
+    {
       "listingId": "din-mch03",
       "venue": "Mountain State Brewing Co. in Deep Creek Lake",
       "town": "McHenry",
@@ -3669,11 +3681,11 @@ window.HUB_HOLIDAY = {
       "date": "2026-12-31",
       "status": "open",
       "open": "3:00 PM",
-      "hoursText": "Open 15:00 (closing time not stated/legible in graphic)",
-      "note": "Holiday Week Hours graphic, venue post Dec 26, 2026, 8:10 AM ET. NYE close shown '?' in graphic.",
+      "hoursText": "Open 3:00 PM - ? (venue graphic lists close as ?)",
+      "note": "Venue Holiday Week Hours graphic approx Dec 27, rechecked Dec 29. Jan 1 3-10 PM confirmed unchanged.",
       "why": "New Year's Eve",
-      "sourceUrl": "https://facebook.com/100063485563649/posts/pfbid02xBCmuQ3Jfkzvvf8QAGEHgFb2s4nnDqkKvUjsHuFqNJhRFMgKj6WYSs2RGkZAw8val/",
-      "verified": "2026-12-26"
+      "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1",
+      "verified": "2026-12-29"
     },
     {
       "listingId": "svc-oak03",
@@ -4037,10 +4049,11 @@ window.HUB_HOLIDAY = {
       "town": "Friendsville",
       "date": "2027-01-01",
       "status": "closed",
-      "note": "Closed New Year's Day",
+      "hoursText": "Closed",
+      "note": "Venue post approx Dec 25: closed Jan 1 so staff can enjoy holiday. Dec 31 Surf & Turf $40, serving time still not stated. Rechecked Dec 29.",
       "why": "New Year's Day",
-      "sourceUrl": "https://facebook.com/groups/33324373623/permalink/10165588144983624/",
-      "verified": "2026-12-24"
+      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse",
+      "verified": "2026-12-29"
     },
     {
       "listingId": "din-oakheid",
@@ -4086,11 +4099,11 @@ window.HUB_HOLIDAY = {
       "town": "Oakland",
       "date": "2027-01-01",
       "status": "open",
-      "hoursText": "Campfire Gypsies 8:00 PM; opening/closing hours not posted",
-      "note": "Venue holiday-week flyer posted Dec 21, 2026 lists Campfire Gypsies Jan 1 8 PM. Page rechecked Dec 28, 2026: no Jan 1 opening/closing hours posted; Dec 31 open 12 PM, closing not posted.",
+      "hoursText": "Campfire Gypsies 8:00 PM; venue says back to regular business hours, no specific Jan 1 tim",
+      "note": "Venue holiday hours post approx Dec 25, rechecked Dec 29: NYE open 12 PM no closing stated; Jan 1 regular hours wording only, times not guessed.",
       "why": "New Year's Day",
       "sourceUrl": "https://www.facebook.com/honihonibar",
-      "verified": "2026-12-28"
+      "verified": "2026-12-29"
     },
     {
       "listingId": "att-oak04",
@@ -4162,11 +4175,11 @@ window.HUB_HOLIDAY = {
       "status": "open",
       "open": "3:00 PM",
       "close": "10:00 PM",
-      "hoursText": "Open 15:00-22:00",
-      "note": "Holiday Week Hours graphic, venue post Dec 26, 2026, 8:10 AM ET.",
+      "hoursText": "Open 3:00-10:00 PM",
+      "note": "Venue Holiday Week Hours graphic approx Dec 27, rechecked Dec 29, unchanged.",
       "why": "New Year's Day",
-      "sourceUrl": "https://facebook.com/100063485563649/posts/pfbid02xBCmuQ3Jfkzvvf8QAGEHgFb2s4nnDqkKvUjsHuFqNJhRFMgKj6WYSs2RGkZAw8val/",
-      "verified": "2026-12-26"
+      "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1",
+      "verified": "2026-12-29"
     },
     {
       "listingId": "svc-oak03",
