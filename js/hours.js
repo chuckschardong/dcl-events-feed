@@ -212,9 +212,11 @@
   // Hours typed in words, made readable: "Open 15:00 (closing time not stated)" → "from 3 PM, closing time not posted"
   function words(t) {
     const c = x => { const m = /^(\d\d?):(\d\d)$/.exec(x); return fmt(+m[1] * 60 + +m[2]); };
-    t = String(t).trim().replace(/\s*\((closing time )?not stated[^)]*\)/i, '; closing not stated').replace(/\s*\(clos[^)]*not stated[^)]*\)/i, '; closing not stated').replace(/;?\s*close shown as [^;]*/i, '; closing not stated')
+    t = String(t).trim().replace(/\s*\([^)]*\b(venue|graphic|flyer|lists?)\b[^)]*\)/ig, m => /not stated|legible/i.test(m) ? '; closing not stated' : '').replace(/\s*([-–]|\btil+\b|\buntil\b|\bto\b)\s*\?+/i, '; closing not stated')
+      .replace(/^open (\d\d?):(\d\d)\s*[-–]\s*(\d\d?)((?::\d\d)?)\s*([ap])m/i, (m, a, am, b, bm, x) => { const late = /p/i.test(x), same = +a % 12 < +b % 12; return (+a) + ':' + am + ' ' + ((same ? late : !late) ? 'PM' : 'AM') + ' - ' + b + bm + ' ' + x.toUpperCase() + 'M'; })   // "3:00-10:00 PM" is 3 PM, never 3 AM; "11:00-2:00 PM" is 11 AM (Dec 29)
+      .replace(/[;,]\s*(venue|post|page|flyer) (says|states|lists)[^;]*/i, '').replace(/\s*\((closing time )?not stated[^)]*\)/i, '; closing not stated').replace(/\s*\(clos[^)]*not stated[^)]*\)/i, '; closing not stated').replace(/;?\s*close shown as [^;]*/i, '; closing not stated')
       .replace(/;\s*serving hours not stated/i, '').replace(/[;,]\s*clos\w*( time)? not (re)?stated/i, ', closing time not posted').replace(/[;,]\s*hours not stated/i, ', hours not posted')
-      .replace(/^open (\d\d?:\d\d)\s*[-–]\s*(\d\d?:\d\d)(?!\s*[ap]m)/i, (m, a, b) => c(a) + ' – ' + c(b)).replace(/^open (\d\d?:\d\d)(?!\s*[ap]m)\b/i, (m, a) => 'from ' + c(a)).replace(/^open (at|from) /i, 'from ')
+      .replace(/^open (\d\d?:\d\d)\s*[-–]\s*(\d\d?:\d\d)(?!\s*[ap]m)/i, (m, a, b) => c(a) + ' – ' + c(b)).replace(/^open (\d\d?:\d\d)(?!\s*[ap]m)\b/i, (m, a) => 'from ' + c(a)).replace(/^open (at|from) /i, 'from ').replace(/^open (?=\d[^;,]*, closing time not posted)/i, 'from ')
       .replace(/\b12 ?noon\b/i, 'noon').replace(/:00(?= ?[AP]M)/g, '').replace(/(\d ?[AP]M|noon|midnight)\s*-\s*(?=\d)/g, '$1 – ');
     return t;
   }
@@ -225,7 +227,7 @@
     return (r.status === 'pickup' ? 'pickup only, ' : '') + t;
   }
   // Notes come from the person who read the post. Only the parts a guest can use are shown, never how we know
-  const INNER = /\b(posts?|posted|graphic|flyer|corrections?|supersed\w*|listing_?id|listings|rows?|verified|hours_?text|statement|invented|guess|confirmed|restated|company|store page|not stated|does not specify|not listed|location|otherwise|listed hours)\b/i;
+  const INNER = /\b(posts?|posted|graphic|flyer|corrections?|supersed\w*|listing_?id|listings|rows?|verified|hours_?text|statement|invented|guess|confirmed|restated|company|store page|not stated|does not specify|not listed|location|otherwise|listed hours|(re)?checked|guessed|venue|wording|unchanged)\b/i;
   const noteOf = r => String((r && r.note) || '').split(/;\s+|\.\s+(?=[A-Z])/).map(x => x.trim().replace(/\.$/, '')).filter(x => x && !INNER.test(x) && !/^(extended )?(regular|holiday) hours\b/i.test(x)).map(x => x.charAt(0).toUpperCase() + x.slice(1)).join('. ');
   const dayName = r => r.why || holiday(r.date) || '';
   function week(id, h, n) {                             // the usual week with the posted days put in
