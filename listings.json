@@ -14328,6 +14328,21 @@
       "businessType": "local",
       "sponsor": {
         "tier": "free"
+      },
+      "website": "https://stopnsavefoodsinc.com/",
+      "hours": "Monday: 9:00 AM – 5:30 PM | Tuesday: 9:00 AM – 7:00 PM | Wednesday: 9:00 AM – 5:30 PM | Thursday: 9:00 AM – 7:00 PM | Friday: 9:00 AM – 5:30 PM | Saturday: 9:00 AM – 3:00 PM | Sunday: Closed",
+      "features": {},
+      "googleBusiness": "https://maps.google.com/?cid=13677537667166789527",
+      "lat": 39.423034799999996,
+      "lng": -79.3390307,
+      "ratings": {
+        "google": 4.7,
+        "googleCount": 110
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
       }
     }
   ]
