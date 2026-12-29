@@ -14307,6 +14307,27 @@
       "businessType": "local",
       "sponsor": {
         "tier": "free"
+      },
+      "website": "https://www.hellbenderburritos.com/",
+      "facebook": "https://www.facebook.com/HellbenderBurritos",
+      "googleBusiness": "https://maps.app.goo.gl/Y7fgijQwwfzBvQNn9",
+      "hours": "Mon & Tues: Closed Wednesday: 4-8 PM  Thursday: 4-9 PM Friday & Saturday: 12–9 PM  Sunday: 12–8 PM",
+      "lat": 39.128694047134786,
+      "lng": -79.46580277116512
+    },
+    {
+      "id": "svc-oak50",
+      "category": "services",
+      "subcategory": "Grocery & Food",
+      "name": "Stop N Save Foods",
+      "status": "open",
+      "town": "Oakland",
+      "address": "4137 Maryland Hwy #135, Oakland, MD 21550",
+      "phone": "301-334-6005",
+      "description": "Local business on Maryland Highway in Oakland.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
       }
     }
   ]
