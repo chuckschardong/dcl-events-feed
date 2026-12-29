@@ -22796,6 +22796,42 @@
       "status": "active",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Girls Basketball – Deep Creek Classic – at CARC",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/girls-basketball-deep-creek-classic-at-carc-2/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "time": "5:00 PM – 9:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-697",
+      "sourceUrl": "https://deepcreektimes.com/event/girls-basketball-deep-creek-classic-at-carc-2/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 }
