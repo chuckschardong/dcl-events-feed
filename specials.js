@@ -238,6 +238,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-30"
     },
     {
+      "id": "spc-ad93800c38",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Wednesday chicken sandwich $9.09 — Dec 30",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-30",
+      "validTo": "2026-12-30",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Chicken sandwich special — $9.09",
+          "time": null,
+          "price": null,
+          "notes": "Serving hours not stated in verified text."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/arrowheadmarket/posts/pfbid0n1ywX6Dmx7j3Hkk2VpN3R6Meo2NmJzcPuY3ZK2nH9X9xkbVrQXaWXTcKfNVN3ael",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-30"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -325,6 +352,41 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-7a6fb2a0bb",
+      "listingId": "din-oak14",
+      "venue": "Caddyshack Bar & Grill",
+      "title": "NYE specialty burger menu all day; Jan 1 Good Luck Dinner pork & sauerkraut $16.99",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-31",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Specialty Burger Menu available all day — New Year's Eve",
+          "time": null,
+          "price": null,
+          "notes": "Reuben Sandwich $16 verified on flyer; other burger prices not transcribed. Hours beyond 'all day' not stated."
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Good Luck Dinner: Slow-Roasted Pork & Sauerkraut — $16.99",
+          "time": null,
+          "price": null,
+          "notes": "Serving time not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02uv9u9cCMfNsECZLBDeR5wEJXSw2pLKngQpnKSE5mQ4ie1YudhYBsPjoNpzV414C3l&id=100089754998935",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-30"
     },
     {
       "id": "spc-f6a9984c62",
@@ -511,6 +573,33 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-1f1682ec72",
+      "listingId": "din-mch11",
+      "venue": "Deep Creek UNO",
+      "title": "Kids Eat Free Tuesday (standing)",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "tue",
+          "date": null,
+          "title": "Kids Eat Free Tuesday",
+          "time": null,
+          "price": null,
+          "notes": "Conditions/hours not stated in verified text."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/deepcreekuno/posts/pfbid0gb4EJugqL61Go1DsMQNp7dLmWWyRejSMX8y4zvhCtZtyLeamrqeGJHi9fyGoFPSal",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-30"
     },
     {
       "id": "spc-7744f84982",
@@ -960,6 +1049,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-29"
     },
     {
+      "id": "spc-ec7a6ef8d1",
+      "listingId": "din-mul04",
+      "venue": "Mt Top Convenience",
+      "title": "Wednesday lunch price correction — Hot Pastrami Sandwich $12.99 Dec 30",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-30",
+      "validTo": "2026-12-30",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Hot Pastrami Sandwich with Curly Fries — $12.99",
+          "time": null,
+          "price": null,
+          "notes": "Price correction: Dec 27 weekly entry (Dec 28-Jan 1) listed this Wednesday lunch with no price; venue flyer Dec 30 states $12.99, ask about soup of the day. Serving time not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/mttopconvenience/posts/pfbid0YouhwgsrEYgorQytTNXzYFLC7AR7z1o7RfpWJAK9bvoioqae8ftrPcSvLpsZCMHUl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-30"
+    },
+    {
       "id": "spc-9460a07950",
       "listingId": "din-oak08",
       "venue": "Pawn Run Bar + Kitchen",
@@ -1138,6 +1254,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-30"
     },
     {
+      "id": "spc-cb2059019f",
+      "listingId": "din-mch04",
+      "venue": "Pine Lodge Steakhouse",
+      "title": "Features correction — Wed Dec 30 (Sweet Teriyaki Salmon etc.)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-30",
+      "validTo": "2026-12-30",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Features: Sweet Teriyaki Salmon (supper); Chicken Alfredo (pasta); 14oz Blackened Ribeye (steak); Cream of Crab soup; S'mores Cheesecake",
+          "time": null,
+          "price": null,
+          "notes": "Correction/completion of Dec 30 'Teriyaki chicken features' entry: venue post Dec 30 ~8:52 AM ET lists Sweet Teriyaki Salmon, not chicken. Prices not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1/posts/pfbid02WkDQMaRo9YzyjXKZCz7fyFXwZ2iidMNEwkJeymZ7sXvLEsQarKbAjAHE6FWs7EAel",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-30"
+    },
+    {
       "id": "spc-684fe3cf71",
       "listingId": "att-oak02",
       "venue": "Play Out Loud",
@@ -1163,6 +1306,49 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "spc-669a2526fd",
+      "listingId": "din-oak217",
+      "venue": "Rolling Racks BBQ",
+      "title": "Wednesday Lunch Specials — Dec 30, 11 AM-2 PM",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-30",
+      "validTo": "2026-12-30",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Chili + Grilled Ham and Cheese Sandwich — $13.95",
+          "time": "11 AM–2 PM",
+          "price": null,
+          "notes": "Wednesday lunch, serving 11 AM-2 PM, dine in or carry out. Venue post Dec 29 evening."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Chicken Quesadilla — $13.95",
+          "time": "11 AM–2 PM",
+          "price": null,
+          "notes": "Wednesday lunch, serving 11 AM-2 PM, dine in or carry out."
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Cheeseburger with one side — $12.95",
+          "time": "11 AM–2 PM",
+          "price": null,
+          "notes": "Wednesday lunch, serving 11 AM-2 PM, dine in or carry out."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid08qmrDvrd1rzWQgFtpR9gRN9SP87f7sAomWRgiBx9vjequxn5AP5vTmThbmTQC1i1l&id=100063701792404",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-30"
     },
     {
       "id": "spc-37bd5a2cf5",
@@ -1642,6 +1828,41 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "spc-41a907f1e9",
+      "listingId": "din-oak10",
+      "venue": "The Rowdy Rooster Bar & Grille",
+      "title": "Wednesday Dec 30: duck sliders lunch $12.99; chicken parmesan dinner $12.99",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-30",
+      "validTo": "2026-12-30",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Lunch 11 AM-2 PM: 2 sweet chili duck sliders with parmesan fries and slaw — $12.99",
+          "time": "11 AM–2 PM",
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Dinner: chicken parmesan over spaghetti with garlic bread — $12.99",
+          "time": null,
+          "price": null,
+          "notes": "Dinner serving hours not stated in verified text."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02A1Ng9Pn45w9fdphaKyD951KxTcBJ9KGWi3takDqVLepXJDR8hC49fiBG3dHgEUhfl&id=61574083756889",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-30"
     },
     {
       "id": "spc-b949395ebc",

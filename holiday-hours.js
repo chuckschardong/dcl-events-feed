@@ -3610,6 +3610,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "svc-swall01",
+      "venue": "Lake&Lure Country Store",
+      "town": "Swanton",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "6:00 PM",
+      "sourceUrl": "https://www.facebook.com/lakeandlurecountrystore/posts/pfbid0AkjP9qfeEvryoYzNFbJcap6tAKijHHnaE32HGcsNpmzgiE8bY5ffhcNEiLH9LM5jl",
+      "verified": "2026-12-30"
+    },
+    {
       "listingId": "din-acc01",
       "venue": "MoonShadow",
       "town": "McHenry",
@@ -4132,6 +4143,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23"
     },
     {
+      "listingId": "svc-swall01",
+      "venue": "Lake&Lure Country Store",
+      "town": "Swanton",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "4:00 PM",
+      "sourceUrl": "https://www.facebook.com/lakeandlurecountrystore/posts/pfbid0AkjP9qfeEvryoYzNFbJcap6tAKijHHnaE32HGcsNpmzgiE8bY5ffhcNEiLH9LM5jl",
+      "verified": "2026-12-30"
+    },
+    {
       "listingId": "din-mch03",
       "venue": "Mountain State Brewing Co. in Deep Creek Lake",
       "town": "McHenry",
@@ -4474,6 +4496,17 @@ window.HUB_HOLIDAY = {
       "phone": "301-689-5001",
       "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0rtRxTv3wGmuM9nFMJkyzcngRXtvDPj88tCbs5qdtJo42YPrNvm46wzULWDxGPoPxl/",
       "verified": "2026-12-22"
+    },
+    {
+      "listingId": "svc-swall01",
+      "venue": "Lake&Lure Country Store",
+      "town": "Swanton",
+      "date": "2027-01-02",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "8:00 PM",
+      "sourceUrl": "https://www.facebook.com/lakeandlurecountrystore/posts/pfbid0AkjP9qfeEvryoYzNFbJcap6tAKijHHnaE32HGcsNpmzgiE8bY5ffhcNEiLH9LM5jl",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "din-tw11103",
