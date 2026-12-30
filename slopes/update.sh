@@ -22,7 +22,8 @@ P
   git add slopes.json slopes.js; [ -f ski-nearby.json ] && git add ski-nearby.json; git commit -qm "Slopes report $(date -u +%Y-%m-%dT%H:%MZ)"
   printf '{"sha":"%s","at":"%s"}\n' "$(git rev-parse HEAD)" "$(date -u +%Y-%m-%dT%H:%MZ)" > version.json; git add version.json; git commit -qm "Newest version"
   if git push -q origin main; then
-    echo "Slopes report published"; for f in slopes.js slopes.json ski-nearby.json version.json; do curl -s -m 15 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f" >/dev/null || true; done; exit 0
+    # twice: right after a push jsDelivr can still pick up the old copy and keep it for hours (Dec 30)
+    echo "Slopes report published"; for wait in 0 75; do sleep $wait; for f in slopes.js slopes.json ski-nearby.json version.json; do curl -s -m 15 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f" >/dev/null || true; done; done; exit 0
   fi
   sleep 5   # someone else published in between: start again from theirs
 done
