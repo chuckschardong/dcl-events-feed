@@ -323,7 +323,7 @@ window.HUB_EVENTS = {
     {
       "type": "dated",
       "name": "New Year's Eve Party With Surrender Dorothy at Wisp Resort",
-      "description": "Ring in the new year at Wisp Resort! After getting your runs in on the slopes, join Wisp Resort for a free, family-friendly New Year’s Eve party on Thursday, December 31, from 8 p.m. to midnight, with live music by Surrender Dorothy and activities for kids and families. Food and beverages will be available a la carte. No outside food or alcohol is permitted.  More info: wispresort.com",
+      "description": "Ring in the new year at Wisp Resort! After getting your runs in on the slopes, join Wisp Resort for a free, family-friendly New Year’s Eve party on Thursday, December 31, from 8 p.m. to 12:30 a.m., with live music by Surrender Dorothy and activities for kids and families. Food and beverages will be available a la carte. No outside food or alcohol is permitted.  More info: wispresort.com",
       "category": "Music",
       "location": "Wisp Resort",
       "address": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD, 21541, United States",
@@ -336,7 +336,7 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2026-12-31",
-          "time": "8:00 PM – 12:00 AM",
+          "time": "8:00 PM – 12:30 AM",
           "notes": "Check wispresort.com for specific programming"
         }
       ],
@@ -9674,7 +9674,7 @@ window.HUB_EVENTS = {
         },
         {
           "date": "2026-12-31",
-          "notes": null,
+          "notes": "Open 4–8 PM",
           "time": "6:30 PM"
         }
       ],
@@ -22706,7 +22706,7 @@ window.HUB_EVENTS = {
       "sponsor": {
         "tier": "free"
       },
-      "status": "active",
+      "status": "removed",
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)"
     },
@@ -22714,20 +22714,20 @@ window.HUB_EVENTS = {
       "id": "evt-695",
       "type": "dated",
       "name": "James Jones New Year's Eve Show — The Greene Turtle",
-      "description": "",
+      "description": "James Jones live at The Greene Turtle on New Year's Eve, Thursday, December 31, 9:00 PM to midnight.",
       "category": "Music",
-      "location": null,
-      "address": "75 Visitors Center Dr, McHenry, MD",
+      "location": "The Greene Turtle, 75 Visitors Center Dr, McHenry, MD",
+      "address": null,
       "town": "McHenry",
-      "website": null,
+      "website": "https://www.facebook.com/events/30023992850552212/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.5606,
+      "lng": -79.35857,
       "schedule": null,
       "dates": [
         {
           "date": "2026-12-31",
-          "time": null,
+          "time": "9:00 PM – 12:00 AM",
           "notes": null
         }
       ],
@@ -22741,7 +22741,8 @@ window.HUB_EVENTS = {
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch05"
     },
     {
       "id": "evt-696",
