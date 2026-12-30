@@ -7887,7 +7887,8 @@
           "dine-in",
           "takeout",
           "delivery"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=6189977430658769221",
@@ -7911,7 +7912,10 @@
       "multipleLocations": true,
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 1,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-oak207",
@@ -7994,7 +7998,8 @@
           "dine-in",
           "takeout",
           "delivery"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=11761978498184094700",
@@ -8019,7 +8024,10 @@
       "businessType": "chain",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 1,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-oak209",
@@ -14798,9 +14806,13 @@
           "dine-in",
           "takeout",
           "delivery"
-        ]
+        ],
+        "kidFriendly": true
       },
-      "priceLevel": "$"
+      "priceLevel": "$",
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-grn11",
@@ -14832,9 +14844,13 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
-      "priceLevel": "$"
+      "priceLevel": "$",
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-oak220",
