@@ -2035,6 +2035,29 @@ window.HUB_FACTS = {
       ],
       "status": "active",
       "verified": "2026-12-10"
+    },
+    {
+      "id": "fact-108",
+      "title": "Movies under the stars:",
+      "text": "the 219 Drive-In north of Oakland opened in 1954 and showed films into the late 1980s. In August 1962, The Absent-Minded Professor and Gidget Goes Hawaiian were on the bill.",
+      "topic": "Oakland",
+      "places": [
+        "Oakland"
+      ],
+      "listingId": null,
+      "seasons": [],
+      "sources": [
+        {
+          "label": "The Garrett Chronicles",
+          "url": "https://www.facebook.com/share/p/1G7xZqVhLu/"
+        },
+        {
+          "label": "DriveIns.org",
+          "url": "http://www.driveins.org/md-oakland-219.htm"
+        }
+      ],
+      "status": "active",
+      "verified": "2026-12-30"
     }
   ]
 };
