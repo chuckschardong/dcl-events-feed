@@ -1226,14 +1226,25 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   var SLOPES = null;
   function loadSlopes(){
     if (!$('twRoad')) return;
-    function go(){ window.DCLSlopes.load().then(function(s){ SLOPES = s || null; renderSlopes(); if (SLOPES) { tpFirst(); gsData(); } }).catch(function(){}); }
+    function go(){ window.DCLSlopes.load().then(function(s){ SLOPES = s || null; renderSlopes(); if (SLOPES) { tpFirst(); gsData(); } loadSkiNear(); }).catch(function(){}); }
     if (window.DCLSlopes) go(); else loadSiteJs('slopes.js', function(ok){ if (ok && window.DCLSlopes) go(); });
   }
   function renderSlopes(){
     var road = $('twRoad'); if (!road || !SLOPES || !window.DCLSlopes) return;
     var box = $('twSlopes');
     if (!box) { box = document.createElement('div'); box.id = 'twSlopes'; road.parentNode.insertBefore(box, road.nextSibling); }
-    box.innerHTML = window.DCLSlopes.html(SLOPES);
+    box.innerHTML = window.DCLSlopes.html(SLOPES); skiHours();
+  }
+  /* More skiing within a day trip (A66, Dec 30): always on, under the Wisp card. js/ski-nearby.js from the free feed; miles from this home. Fails quietly. */
+  var SKIN = null;
+  function skiHours(){ if (SKIN && $('twSlopes')) window.DCLSkiNearby.wispHours($('twSlopes').querySelector('.slopes-card'), SKIN, SLOPES && SLOPES.status === 'open'); }
+  function loadSkiNear(){
+    var go = function(){ window.DCLSkiNearby.load().then(function(d){
+      var at = $('twSlopes') || $('twRoad'), box = $('twSkiNear'); if (!d || !at) return; SKIN = d; skiHours();
+      if (!box) { box = document.createElement('div'); box.id = 'twSkiNear'; at.parentNode.insertBefore(box, at.nextSibling); }
+      window.DCLSkiNearby.mount(box, d, null, GUIDE_CONFIG.rental);
+    }).catch(function(){}); };
+    if (window.DCLSkiNearby) go(); else loadSiteJs('ski-nearby.js', function(ok){ if (ok && window.DCLSkiNearby) go(); });
   }
   /* ---------- LAKE & RIVER (ROADMAP A52) ----------
      Live lake level + water temperature (USGS gauge) and the next Upper Yough whitewater release, in the
@@ -2139,7 +2150,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   function twOutName(){   // what the third tab holds depends on the season; empty = no tab
     var b = document.querySelector('[data-twt="out"]'), has = function(id){ return !!($(id) && $(id).childNodes.length); }; if (!b) return;
-    var a = has('twSlopes') ? 'Slopes' : has('twFoliage') ? 'Fall color' : '', n = a && has('twLake') ? a + ' & lake' : a || (has('twLake') ? 'Lake & river' : '');
+    var a = has('twSlopes') || has('twSkiNear') ? 'Slopes' : has('twFoliage') ? 'Fall color' : '', n = a && has('twLake') ? a + ' & lake' : a || (has('twLake') ? 'Lake & river' : '');
     TW[2][2] = n; b.hidden = !n; if (b.textContent !== n) b.textContent = n;
     if (!n && $('thisweek').getAttribute('data-tw') === 'out' && TW.had) twSet('ev'); if (n) TW.had = true;
   }

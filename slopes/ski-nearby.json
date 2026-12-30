@@ -12,7 +12,7 @@
   },
   "resorts": [
     {
-      "id": "timberline", "name": "Timberline Mountain", "place": "West Virginia", "miles": 49,
+      "id": "timberline", "name": "Timberline Mountain", "place": "West Virginia", "miles": 49, "lat": 39.042, "lng": -79.401,
       "address": "254 Four Seasons Drive, Davis, WV 26260",
       "report": "https://timberlinemountain.com/snow-report/", "onTheSnow": "west-virginia/timberline-four-seasons",
       "hoursFrom": "https://timberlinemountain.com/hours/", "checked": "2026-12-30", "note": "Summit closes 4:30 PM",
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "id": "seven-springs", "name": "Seven Springs", "place": "Pennsylvania", "miles": 49,
+      "id": "seven-springs", "name": "Seven Springs", "place": "Pennsylvania", "miles": 49, "lat": 40.023, "lng": -79.2977,
       "address": "Seven Springs Mountain Resort, 777 Waterwheel Drive, Seven Springs, PA 15622",
       "report": "https://www.7springs.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx", "onTheSnow": "pennsylvania/seven-springs",
       "hoursFrom": "https://www.7springs.com/explore-the-resort/about-the-resort/hours-of-operation.aspx", "checked": "2026-12-30",
@@ -34,7 +34,7 @@
       ]
     },
     {
-      "id": "canaan-valley", "name": "Canaan Valley Resort", "place": "West Virginia", "miles": 50,
+      "id": "canaan-valley", "name": "Canaan Valley Resort", "place": "West Virginia", "miles": 50, "lat": 39.023, "lng": -79.464,
       "address": "Canaan Valley Resort Ski Area, Davis, WV 26260",
       "report": "https://www.canaanresort.com/trail-report", "onTheSnow": "west-virginia/canaan-valley-resort",
       "hoursFrom": "https://www.canaanresort.com/trail-report", "checked": "2026-12-30",
@@ -42,7 +42,7 @@
       "schedule": []
     },
     {
-      "id": "hidden-valley", "name": "Hidden Valley", "place": "Pennsylvania", "miles": 59,
+      "id": "hidden-valley", "name": "Hidden Valley", "place": "Pennsylvania", "miles": 59, "lat": 40.058, "lng": -79.2583,
       "address": "Hidden Valley Resort, 1 Craighead Drive, Hidden Valley, PA 15502",
       "report": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx", "onTheSnow": "pennsylvania/hidden-valley-resort",
       "hoursFrom": "https://www.hiddenvalleyresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx", "checked": "2026-12-30",
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "id": "laurel-mountain", "name": "Laurel Mountain", "place": "Pennsylvania", "miles": 67,
+      "id": "laurel-mountain", "name": "Laurel Mountain", "place": "Pennsylvania", "miles": 67, "lat": 40.16, "lng": -79.1658,
       "address": "Laurel Mountain Ski Resort, 347 Summit Ski Road, Boswell, PA 15531",
       "report": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx", "opened": "2026-12-30",
       "hoursFrom": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx", "checked": "2026-12-30",
