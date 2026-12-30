@@ -1,9 +1,16 @@
 {
-  "_help": "Ski areas within a day trip (ROADMAP A66). Hand-kept facts: names, links, miles from McHenry and each resort's own posted hours. scripts/fetch_ski_nearby.py adds the daily report. schedule: the first row whose dates hold today wins; week = Sunday to Saturday, \"open-close\" on a 24-hour clock, \"\" = closed that day. No row = the site says \"See resort for hours\".",
+  "_help": "Ski areas within a day trip (ROADMAP A66). Hand-kept facts: names, links, miles from McHenry and each resort's own posted hours. scripts/fetch_ski_nearby.py adds the daily report. schedule: the first row whose dates hold today wins; week = Sunday to Saturday, \"open-close\" on a 24-hour clock, \"\" = closed that day. tubing: the same, for snow tubing; only resorts whose own page posts it. No row = the site says \"See resort for hours\".",
   "schemaVersion": 1,
   "wisp": {
     "hoursFrom": "https://www.wispresort.com/hours/",
     "checked": "2026-12-30",
+    "tubing": {
+      "schedule": [
+        { "from": "2026-12-28", "to": "2027-01-03", "week": ["10:00-16:00", "10:00-19:00", "10:00-19:00", "10:00-19:00", "10:00-19:00", "10:00-19:00", "10:00-19:00"] },
+        { "from": "2027-01-04", "to": "2027-01-10", "week": ["10:00-16:00", "", "", "16:00-20:00", "16:00-20:00", "16:00-20:00", "10:00-19:00"] },
+        { "from": "2027-01-11", "to": "2027-01-17", "week": ["10:00-19:00", "", "", "16:00-20:00", "16:00-20:00", "16:00-20:00", "10:00-19:00"] }
+      ]
+    },
     "schedule": [
       { "from": "2026-12-28", "to": "2027-01-03", "week": ["9:00-17:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00"] },
       { "from": "2027-01-04", "to": "2027-01-10", "week": ["9:00-17:00", "9:00-17:00", "9:00-17:00", "9:00-20:30", "9:00-20:30", "9:00-21:00", "9:00-21:00"] },
@@ -28,6 +35,16 @@
       "id": "seven-springs", "name": "Seven Springs", "place": "Pennsylvania", "miles": 49, "lat": 40.023, "lng": -79.2977,
       "address": "Seven Springs Mountain Resort, 777 Waterwheel Drive, Seven Springs, PA 15622",
       "report": "https://www.7springs.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx", "onTheSnow": "pennsylvania/seven-springs",
+      "tubing": {
+        "from": "https://www.7springs.com/explore-the-resort/activities-and-events/winter-activities/snow-tubing.aspx",
+        "note": "Two-hour sessions",
+        "verify": true,
+        "schedule": [
+          { "from": "2026-12-29", "to": "2026-12-31", "week": ["", "", "13:00-20:00", "13:00-20:00", "13:00-20:00", "", ""] },
+          { "from": "2027-01-01", "to": "2027-01-03", "week": ["11:00-20:00", "", "", "", "", "11:00-20:00", "11:00-20:00"] },
+          { "from": "2027-01-04", "to": "2027-03-14", "week": ["9:00-20:00", "", "", "", "16:00-20:00", "13:00-20:00", "9:00-20:00"] }
+        ]
+      },
       "hoursFrom": "https://www.7springs.com/explore-the-resort/about-the-resort/hours-of-operation.aspx", "checked": "2026-12-30",
       "schedule": [
         { "from": "2026-12-27", "to": "2027-04-15", "week": ["8:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "8:00-21:00"] }
@@ -38,6 +55,13 @@
       "address": "Canaan Valley Resort Ski Area, Davis, WV 26260",
       "report": "https://www.canaanresort.com/trail-report", "onTheSnow": "west-virginia/canaan-valley-resort",
       "hoursFrom": "https://www.canaanresort.com/trail-report", "checked": "2026-12-30",
+      "tubing": {
+        "from": "https://www.canaanresort.com/trail-report",
+        "note": "Two-hour sessions, tickets online only",
+        "schedule": [
+          { "from": "2026-12-26", "to": "2027-03-07", "week": ["10:00-17:00", "10:00-17:00", "", "10:00-17:00", "10:00-17:00", "10:00-22:00", "10:00-22:00"] }
+        ]
+      },
       "_hours": "Dec 30: the resort's own page gave both 4:00 PM and 4:30 PM closing. Chuck chose 4:00 with a note to verify. No night skiing listed.",
       "verify": true,
       "schedule": [

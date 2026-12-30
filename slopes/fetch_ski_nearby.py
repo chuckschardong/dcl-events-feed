@@ -19,9 +19,16 @@ def get(url):
         return r.read().decode('utf-8', errors='replace')
 
 
+def tube_status(html):
+    """Canaan Valley's trail report lists each tubing lift, then Open or Closed."""
+    words = [w.strip() for w in re.sub(r'<[^>]+>', '\n', re.sub(r'<(script|style)[\s\S]*?</\1>', '', html)).split('\n') if w.strip()]
+    said = [words[i + 1].lower() for i in range(len(words) - 1) if words[i].lower() == 'tubing lift' and words[i + 1].lower() in ('open', 'closed')]
+    return None if not said else 'open' if 'open' in said else 'closed'
+
+
 def build(cfg, old, read=get):
     was = {r['id']: r.get('now') for r in (old or {}).get('resorts', [])}
-    out = {'schemaVersion': 1, 'sourceLabel': 'OnTheSnow', 'wisp': {'schedule': cfg['wisp']['schedule'], 'hoursFrom': cfg['wisp']['hoursFrom']}, 'resorts': []}
+    out = {'schemaVersion': 1, 'sourceLabel': 'OnTheSnow', 'wisp': {'schedule': cfg['wisp']['schedule'], 'hoursFrom': cfg['wisp']['hoursFrom'], 'tubing': cfg['wisp'].get('tubing')}, 'resorts': []}
     for c in cfg['resorts']:
         r = {k: v for k, v in c.items() if not k.startswith('_') and k != 'onTheSnow'}
         if c.get('onTheSnow'):
@@ -32,6 +39,10 @@ def build(cfg, old, read=get):
             except (SystemExit, Exception) as e:
                 print(f"::warning::{c['name']}: {e}")
                 if was.get(c['id']): r['now'] = was[c['id']]
+        if c['id'] == 'canaan-valley' and c.get('tubing'):   # its own page says whether the tube park is running
+            try: said = tube_status(read(c['tubing']['from']))
+            except Exception as e: said = None; print(f"::warning::{c['name']} tubing: {e}")
+            if said: r['tubing'] = {**c['tubing'], 'status': said}
         out['resorts'].append(r)
     return out
 
