@@ -195,6 +195,49 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-17"
     },
     {
+      "id": "spc-98299de489",
+      "listingId": "din-oak214",
+      "venue": "Aris Pizza & Wings",
+      "title": "Tue 2 large 2-topping $20 4-8; Wed $9.99 wedgies; Thu senior 10%",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "tue",
+          "date": null,
+          "title": "Tue 2 large 2-topping $20 4-8",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": null,
+          "title": "Wed $9.99 wedgies",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "thu",
+          "date": null,
+          "title": "Thu senior 10%",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://m.facebook.com/groups/GCHappenings/permalink/29596310946644234/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-30"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -680,7 +723,7 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-19"
     },
     {
-      "id": "spc-fdb7319885",
+      "id": "spc-549683e4b3",
       "listingId": "din-fri04",
       "venue": "Friendsville Public House",
       "title": "New Year's Eve Surf & Turf Dinner Special — Dec 31, 2026",
@@ -692,19 +735,19 @@ window.HUB_SPECIALS = {
         {
           "day": "thu",
           "date": "2026-12-31",
-          "title": "Surf & Turf New Year's Eve Special — $40",
+          "title": "Surf & Turf New Year's Eve Special — $40, starts 4 PM",
           "time": null,
           "price": null,
-          "notes": "5oz filet mignon, crab hollandaise sauce, lobster tail, roasted baby potatoes, grilled asparagus. Serving times not stated. No Wing Thursday Dec 31."
+          "notes": "New York strip and jumbo lump crab cake with baked potato, green beans and house salad. Starts 4 PM; end time not stated. No wing special Thu Dec 31."
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://facebook.com/groups/33324373623/permalink/10165588144983624/",
+      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-24"
+      "lastVerified": "2026-12-30"
     },
     {
       "id": "spc-976f670e42",
@@ -944,6 +987,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-603ac26318",
+      "listingId": "din-grn04",
+      "venue": "Penn Alps",
+      "title": "Deep fried shrimp $11.99",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-30",
+      "validTo": "2026-12-30",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Deep fried shrimp $11.99",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://m.facebook.com/story.php?story_fbid=1802883701838577&id=100063508933491",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-30"
+    },
+    {
       "id": "spc-4e3be546b4",
       "listingId": "din-mch04",
       "venue": "Pine Lodge Steakhouse",
@@ -1041,6 +1111,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-26"
     },
     {
+      "id": "spc-952bc249ab",
+      "listingId": "din-mch04",
+      "venue": "Pine Lodge Steakhouse",
+      "title": "Teriyaki chicken features",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-30",
+      "validTo": "2026-12-30",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Teriyaki chicken features",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://m.facebook.com/story.php?story_fbid=1830928619033306&id=100063485563649",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-30"
+    },
+    {
       "id": "spc-684fe3cf71",
       "listingId": "att-oak02",
       "venue": "Play Out Loud",
@@ -1101,6 +1198,33 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-a851939db3",
+      "listingId": "din-oak30",
+      "venue": "Sprinkles & Sourdough",
+      "title": "40% off Christmas merch, 20% aprons",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-30",
+      "validTo": "2026-12-30",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "40% off Christmas merch, 20% aprons",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/SprinklesSourdough/posts/pfbid0N13UeNhVPcY1SpZedS5Piadf7xTUW3789p36aQfJYBE5QyrrMjwLSRDqNMRZx8Ccl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-30"
     },
     {
       "id": "spc-857553cb18",

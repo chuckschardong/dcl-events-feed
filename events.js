@@ -22991,6 +22991,74 @@ window.HUB_EVENTS = {
       "lastVerified": "2026-12-30",
       "sourceLabel": "Maryland DNR First Day Hikes 2027",
       "venueId": "att-oak08"
+    },
+    {
+      "id": "evt-705",
+      "type": "dated",
+      "name": "Adam Wakefield & Jenny Leigh at Pawn Run Bar + Kitchen",
+      "description": "Adam Wakefield & Jenny Leigh live at Pawn Run Bar + Kitchen, Wednesday, December 30, 2026, 7:00–9:00 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Pawn Run Bar + Kitchen — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "Pawn Run Bar + Kitchen",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.pawnrun.com/events/adam-wakefield-jenny-leigh-7",
+      "phone": null,
+      "lat": 39.4752442,
+      "lng": -79.3326053,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2026-12-30",
+          "time": "7:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2026-12-30",
+      "sourceLabel": "Pawn Run Bar + Kitchen",
+      "venueId": "din-oak08"
+    },
+    {
+      "id": "evt-706",
+      "type": "dated",
+      "name": "Nick Savage at Black Bear Tavern",
+      "description": "Nick Savage live at The Black Bear Tavern & Restaurant, Saturday, January 2, 2027, 6:00–9:00 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by The Black Bear Tavern & Restaurant — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://m.facebook.com/story.php?story_fbid=1231962772503685&id=100070699223588",
+      "phone": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2026-12-30",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
     }
   ]
 };
