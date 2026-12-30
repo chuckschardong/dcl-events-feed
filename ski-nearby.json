@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "sourceLabel": "OnTheSnow",
+  "wisp": {
+    "schedule": [
+      {
+        "from": "2026-12-28",
+        "to": "2027-01-03",
+        "week": [
+          "9:00-17:00",
+          "9:00-21:00",
+          "9:00-21:00",
+          "9:00-21:00",
+          "9:00-21:00",
+          "9:00-21:00",
+          "9:00-21:00"
+        ]
+      },
+      {
+        "from": "2027-01-04",
+        "to": "2027-01-10",
+        "week": [
+          "9:00-17:00",
+          "9:00-17:00",
+          "9:00-17:00",
+          "9:00-20:30",
+          "9:00-20:30",
+          "9:00-21:00",
+          "9:00-21:00"
+        ]
+      },
+      {
+        "from": "2027-01-11",
+        "to": "2027-01-17",
+        "week": [
+          "9:00-21:00",
+          "9:00-17:00",
+          "9:00-17:00",
+          "9:00-20:30",
+          "9:00-20:30",
+          "9:00-21:00",
+          "9:00-21:00"
+        ]
+      }
+    ],
+    "hoursFrom": "https://www.wispresort.com/hours/"
+  },
+  "resorts": [
+    {
+      "id": "timberline",
+      "name": "Timberline Mountain",
+      "place": "West Virginia",
+      "miles": 49,
+      "address": "254 Four Seasons Drive, Davis, WV 26260",
+      "report": "https://timberlinemountain.com/snow-report/",
+      "hoursFrom": "https://timberlinemountain.com/hours/",
+      "checked": "2026-12-30",
+      "note": "Summit closes 4:30 PM",
+      "schedule": [
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31",
+          "week": [
+            "",
+            "",
+            "",
+            "",
+            "9:00-22:45",
+            "",
+            ""
+          ]
+        },
+        {
+          "from": "2026-12-26",
+          "to": "2027-01-02",
+          "week": [
+            "9:00-20:00",
+            "9:00-20:00",
+            "9:00-20:00",
+            "9:00-20:00",
+            "9:00-20:00",
+            "9:00-20:00",
+            "9:00-20:00"
+          ]
+        },
+        {
+          "from": "2027-01-17",
+          "to": "2027-01-17",
+          "week": [
+            "9:00-20:00",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "from": "2027-01-03",
+          "to": "2027-03-07",
+          "week": [
+            "9:00-16:30",
+            "9:00-16:30",
+            "9:00-16:30",
+            "9:00-16:30",
+            "9:00-20:00",
+            "9:00-20:00",
+            "9:00-20:00"
+          ]
+        },
+        {
+          "from": "2027-03-08",
+          "to": "2027-04-15",
+          "week": [
+            "9:00-16:30",
+            "9:00-16:30",
+            "9:00-16:30",
+            "9:00-16:30",
+            "9:00-16:30",
+            "9:00-16:30",
+            "9:00-16:30"
+          ]
+        }
+      ],
+      "source": "https://www.onthesnow.com/west-virginia/timberline-four-seasons/skireport",
+      "now": {
+        "status": "open",
+        "reportedAt": "2026-12-30T14:26:06+00:00",
+        "runs": {
+          "open": 15,
+          "total": 20
+        },
+        "lifts": {
+          "open": 4,
+          "total": 4
+        },
+        "snow": {
+          "last24": 3,
+          "base": 18
+        }
+      }
+    },
+    {
+      "id": "seven-springs",
+      "name": "Seven Springs",
+      "place": "Pennsylvania",
+      "miles": 49,
+      "address": "Seven Springs Mountain Resort, 777 Waterwheel Drive, Seven Springs, PA 15622",
+      "report": "https://www.7springs.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+      "hoursFrom": "https://www.7springs.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+      "checked": "2026-12-30",
+      "schedule": [
+        {
+          "from": "2026-12-27",
+          "to": "2027-04-15",
+          "week": [
+            "8:00-21:00",
+            "9:00-21:00",
+            "9:00-21:00",
+            "9:00-21:00",
+            "9:00-21:00",
+            "9:00-21:00",
+            "8:00-21:00"
+          ]
+        }
+      ],
+      "source": "https://www.onthesnow.com/pennsylvania/seven-springs/skireport",
+      "now": {
+        "status": "open",
+        "reportedAt": "2026-12-30T14:33:54+00:00",
+        "runs": {
+          "open": 4,
+          "total": 42
+        },
+        "lifts": {
+          "open": 3,
+          "total": 14
+        },
+        "snow": {
+          "last24": 1,
+          "base": null
+        }
+      }
+    },
+    {
+      "id": "canaan-valley",
+      "name": "Canaan Valley Resort",
+      "place": "West Virginia",
+      "miles": 50,
+      "address": "Canaan Valley Resort Ski Area, Davis, WV 26260",
+      "report": "https://www.canaanresort.com/trail-report",
+      "hoursFrom": "https://www.canaanresort.com/trail-report",
+      "checked": "2026-12-30",
+      "schedule": [],
+      "source": "https://www.onthesnow.com/west-virginia/canaan-valley-resort/skireport",
+      "now": {
+        "status": "open",
+        "reportedAt": "2026-12-30T14:23:13+00:00",
+        "runs": {
+          "open": 9,
+          "total": 26
+        },
+        "lifts": {
+          "open": 3,
+          "total": 6
+        },
+        "snow": {
+          "last24": 0,
+          "base": 12
+        }
+      }
+    },
+    {
+      "id": "hidden-valley",
+      "name": "Hidden Valley",
+      "place": "Pennsylvania",
+      "miles": 59,
+      "address": "Hidden Valley Resort, 1 Craighead Drive, Hidden Valley, PA 15502",
+      "report": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+      "hoursFrom": "https://www.hiddenvalleyresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+      "checked": "2026-12-30",
+      "schedule": [
+        {
+          "from": "2026-12-27",
+          "to": "2027-01-02",
+          "week": [
+            "9:00-21:00",
+            "9:00-21:00",
+            "9:00-21:00",
+            "9:00-21:00",
+            "9:00-21:00",
+            "9:00-21:00",
+            "9:00-21:00"
+          ]
+        },
+        {
+          "from": "2027-01-17",
+          "to": "2027-01-18",
+          "week": [
+            "9:00-21:00",
+            "9:00-19:00",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "from": "2027-02-14",
+          "to": "2027-02-15",
+          "week": [
+            "9:00-21:00",
+            "9:00-19:00",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "from": "2027-01-03",
+          "to": "2027-04-15",
+          "week": [
+            "9:00-19:00",
+            "10:00-16:00",
+            "10:00-16:00",
+            "10:00-16:00",
+            "10:00-21:00",
+            "10:00-21:00",
+            "9:00-21:00"
+          ]
+        }
+      ],
+      "source": "https://www.onthesnow.com/pennsylvania/hidden-valley-resort/skireport",
+      "now": {
+        "status": "open",
+        "reportedAt": "2026-12-30T14:27:40+00:00",
+        "runs": {
+          "open": 4,
+          "total": 30
+        },
+        "lifts": {
+          "open": 2,
+          "total": 6
+        },
+        "snow": {
+          "last24": 1,
+          "base": null
+        }
+      }
+    },
+    {
+      "id": "laurel-mountain",
+      "name": "Laurel Mountain",
+      "place": "Pennsylvania",
+      "miles": 67,
+      "address": "Laurel Mountain Ski Resort, 347 Summit Ski Road, Boswell, PA 15531",
+      "report": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "opened": "2026-12-30",
+      "hoursFrom": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "checked": "2026-12-30",
+      "schedule": [
+        {
+          "from": "2026-12-30",
+          "to": "2027-01-02",
+          "week": [
+            "",
+            "",
+            "",
+            "12:00-20:00",
+            "12:00-20:00",
+            "10:00-21:00",
+            "9:00-21:00"
+          ]
+        },
+        {
+          "from": "2027-01-03",
+          "to": "2027-01-04",
+          "week": [
+            "9:00-19:00",
+            "12:00-20:00",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}
