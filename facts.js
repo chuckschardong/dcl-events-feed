@@ -1920,8 +1920,8 @@ window.HUB_FACTS = {
     },
     {
       "id": "fact-102",
-      "title": "The flood of 1924 wiped out nearby Shallmar",
-      "text": ", washing out the valley and ending its coal-mining days.",
+      "title": "The Christmas the country helped Shallmar:",
+      "text": "the coal town's mine shut in March 1949, and by December families were going hungry. Newsman Edward R. Murrow told the nation, and truckloads of food, clothing and toys arrived before Christmas.",
       "topic": "Kitzmiller & the upper Potomac",
       "places": [
         "Kitzmiller"
@@ -1930,12 +1930,16 @@ window.HUB_FACTS = {
       "seasons": [],
       "sources": [
         {
-          "label": "STQRY: Kitzmiller Coal & Lumber Town tour",
-          "url": "https://stqry.app/projects/1674/tour/12419"
+          "label": "James Rada Jr.",
+          "url": "https://www.goodreads.com/author_blog_posts/8259802-a-coal-town-collapse-part-2?page=1"
+        },
+        {
+          "label": "CoalCampUSA (1949 AP story)",
+          "url": "https://coalcampusa.com/nowv/potomac/shallmar-md-coal-mine/shallmar-md-coal-mine.htm"
         }
       ],
       "status": "active",
-      "verified": "2026-12-10"
+      "verified": "2026-12-30"
     },
     {
       "id": "fact-103",
