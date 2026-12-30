@@ -1,0 +1,27 @@
+name: Refresh cached copies
+# Right after a push jsDelivr can still pick up the old copy and keep it for hours (seen Dec 30, 2026: listings and the ski report).
+# The site's publish step refreshes once at once; this refreshes the changed files again after a short wait. Public repo: free minutes.
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Refresh the changed files, twice
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          files=$(gh api "repos/$REPO/compare/$BEFORE...$AFTER" --jq '.files[] | select(.status != "removed") | .filename' 2>/dev/null | grep -vE '^\.github/' || true)
+          [ -z "$files" ] && files="listings.json listings.js events.json events.js version.json"
+          for wait in 60 120; do
+            sleep "$wait"
+            for f in $files; do curl -s -m 15 "https://purge.jsdelivr.net/gh/$REPO@main/$f" > /dev/null || true; done
+          done
+          echo "$files"
