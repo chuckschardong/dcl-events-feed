@@ -6618,7 +6618,7 @@
       "town": "Grantsville",
       "address": "349 Headquarters Ln, Grantsville, MD 21536",
       "phone": "301-895-5453",
-      "website": "https://dnr.maryland.gov",
+      "website": "https://dnr.maryland.gov/publiclands/Pages/western/newgermany.aspx",
       "description": "Hidden gem state park featuring a serene 13-acre lake, sandy beach, picnic pavilions, and 10+ miles of hiking trails through old-growth forest. Cross-country ski trails in winter. Less crowded than Deep Creek Lake State Park.",
       "lat": 39.630052704785456,
       "lng": -79.12941320021368,
@@ -15088,6 +15088,291 @@
         "googleCount": 191
       },
       "hours": "Monday: 6:00 AM – 12:00 AM | Tuesday: 6:00 AM – 12:00 AM | Wednesday: 6:00 AM – 12:00 AM | Thursday: 6:00 AM – 12:00 AM | Friday: 6:00 AM – 12:00 AM | Saturday: 6:00 AM – 12:00 AM | Sunday: 6:00 AM – 10:00 PM"
+    },
+    {
+      "id": "act-grn03",
+      "category": "activities",
+      "subcategory": "Skiing & Snow",
+      "name": "Snowmobile Trails — Savage River & Potomac-Garrett State Forests",
+      "type": "Snowmobiling",
+      "town": "Grantsville",
+      "address": "127 Headquarters Ln, Grantsville, MD 21536",
+      "phone": "301-895-5759",
+      "website": "https://dnr.maryland.gov/forests/Pages/publiclands/SavageRiver/recreation-trails.aspx#srsf-winter",
+      "description": "Bring your own snowmobile. Marked state forest trails include Meadow Mountain, Bowman Hill North and Margraff, plus Snaggy Mountain, Piney Mountain, Backbone Mountain and Wallman/Laurel Run. The season runs from mid-December until the snow melts, usually March or April; some trails switch to other vehicles on March 15, so call the forest office before a late-season ride. Savage River asks for at least 6 inches of snow, and a $10 yearly state permit is required. Permits are sold at Deep Creek Lake, New Germany and Herrington Manor state parks. Trails close during deer firearms season.",
+      "lat": 39.630056,
+      "lng": -79.1339062,
+      "price": null,
+      "rate": null,
+      "tags": [
+        "Snowmobile",
+        "Snow",
+        "Winter",
+        "State Forest"
+      ],
+      "vibes": [],
+      "amenities": [],
+      "seasons": [
+        "Winter"
+      ],
+      "ratings": null,
+      "status": "open",
+      "hours": null,
+      "seasonalDates": null,
+      "image": null,
+      "lastVerified": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "facebook": null,
+      "googleBusiness": null,
+      "activity": {
+        "guess": true,
+        "setting": "outdoor",
+        "cost": "$",
+        "time": "Half day",
+        "ages": "All ages",
+        "moods": [
+          "snow",
+          "thrill",
+          "trails"
+        ],
+        "emoji": "❄️"
+      },
+      "imageCredit": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "indoor": false,
+      "businessType": "local"
+    },
+    {
+      "id": "act-grn04",
+      "category": "activities",
+      "subcategory": "Skiing & Snow",
+      "name": "Savage River State Forest — Mt. Aetna Cross-Country Trails",
+      "type": "Cross-Country Ski / Snowshoe",
+      "town": "Frostburg",
+      "address": "Mt Aetna Rd, Frostburg, MD 21532",
+      "phone": "301-895-5759",
+      "website": "https://dnr.maryland.gov/forests/Pages/publiclands/SavageRiver/recreation-trails.aspx#srsf-winter",
+      "description": "About nine miles of free cross-country ski trails in the state forest, off I-68 Exit 29: follow the signs for Savage River Lodge. Plan to bring your own gear. Snowshoers are welcome but should walk beside the ski tracks, not on them. Call the forest office for trail conditions.",
+      "lat": 39.6550539,
+      "lng": -79.0215155,
+      "price": null,
+      "rate": null,
+      "tags": [
+        "Cross-Country Ski",
+        "Snowshoe",
+        "Snow",
+        "Winter",
+        "Free"
+      ],
+      "vibes": [],
+      "amenities": [],
+      "seasons": [
+        "Winter"
+      ],
+      "ratings": null,
+      "status": "open",
+      "hours": null,
+      "seasonalDates": null,
+      "image": null,
+      "lastVerified": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "facebook": null,
+      "googleBusiness": null,
+      "activity": {
+        "guess": true,
+        "setting": "outdoor",
+        "cost": "free",
+        "time": "2–4 hrs",
+        "ages": "All ages",
+        "moods": [
+          "snow",
+          "trails",
+          "free"
+        ],
+        "emoji": "🎿"
+      },
+      "imageCredit": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "indoor": false,
+      "businessType": "local"
+    },
+    {
+      "id": "act-dwv02",
+      "category": "activities",
+      "subcategory": "Skiing & Snow",
+      "name": "White Grass Ski Touring Center",
+      "type": "Cross-Country Ski / Snowshoe",
+      "town": "Davis",
+      "address": "643 Weiss Knob Ski Rd, Davis, WV 26260",
+      "phone": "304-866-4114",
+      "website": "https://www.whitegrass.com",
+      "description": "Cross-country ski and snowshoe center in Canaan Valley with more than 50 km of maintained trails, gear rentals, lessons and a café. Open daily from 9 AM to dark, December through March, depending on snow. Trail fee $25, or $8 for ages 12 and under; adult ski rentals $30 and snowshoes $20. No reservations needed. It relies on natural snow, so check its daily report before the drive.",
+      "lat": 39.0190365,
+      "lng": -79.4217469,
+      "price": null,
+      "rate": null,
+      "tags": [
+        "Cross-Country Ski",
+        "Snowshoe",
+        "Snow",
+        "Winter",
+        "Rentals",
+        "Family"
+      ],
+      "vibes": [],
+      "amenities": [],
+      "seasons": [
+        "Winter"
+      ],
+      "ratings": null,
+      "status": "open",
+      "hours": null,
+      "seasonalDates": null,
+      "image": null,
+      "lastVerified": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "facebook": null,
+      "googleBusiness": null,
+      "activity": {
+        "guess": true,
+        "setting": "outdoor",
+        "cost": "$$",
+        "time": "Half day",
+        "ages": "All ages",
+        "moods": [
+          "snow",
+          "trails",
+          "kids"
+        ],
+        "emoji": "🎿",
+        "reservation": false
+      },
+      "imageCredit": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "indoor": false,
+      "businessType": "local"
+    },
+    {
+      "id": "act-dwv03",
+      "category": "activities",
+      "subcategory": "Skiing & Snow",
+      "name": "Blackwater Falls Sled Run",
+      "type": "Sledding",
+      "town": "Davis",
+      "address": "Blackwater Falls State Park, 1584 Blackwater Lodge Rd, Davis, WV 26260",
+      "phone": "304-259-5216",
+      "website": "https://wvstateparks.com/parks/blackwater-falls-state-park/activities/sled-run/",
+      "description": "A quarter-mile sled run with a conveyor that carries you and your sled back to the top, plus a warming hut. Open Thursday through Sunday through March 7, 2027, weather permitting. Tickets for a two-hour session are $29 on weekdays and $35 on weekends and holidays; book ahead because sessions sell out. The park also rents cross-country skis and snowshoes.",
+      "lat": 39.1059156,
+      "lng": -79.51258,
+      "price": null,
+      "rate": null,
+      "tags": [
+        "Sledding",
+        "Snow",
+        "Family",
+        "Winter",
+        "Cross-Country Ski",
+        "Snowshoe"
+      ],
+      "vibes": [],
+      "amenities": [],
+      "seasons": [
+        "Winter"
+      ],
+      "ratings": null,
+      "status": "open",
+      "hours": null,
+      "seasonalDates": null,
+      "image": null,
+      "lastVerified": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "facebook": null,
+      "googleBusiness": null,
+      "activity": {
+        "guess": true,
+        "setting": "outdoor",
+        "cost": "$$",
+        "time": "2 hrs",
+        "ages": "All ages",
+        "moods": [
+          "snow",
+          "kids",
+          "thrill"
+        ],
+        "emoji": "🛷",
+        "reservation": true
+      },
+      "imageCredit": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "indoor": false,
+      "businessType": "local"
+    },
+    {
+      "id": "act-dwv04",
+      "category": "activities",
+      "subcategory": "Skiing & Snow",
+      "name": "Canaan Valley Resort — Ice Skating",
+      "type": "Ice Skating",
+      "town": "Davis",
+      "address": "230 Main Lodge Rd, Davis, WV 26260",
+      "phone": "304-866-4121",
+      "website": "https://www.canaanresort.com/winter-activities/ice-skating",
+      "description": "Outdoor covered ice rink behind the main lodge, with an outdoor fireplace. Two-hour sessions with skates are $15 for adults and $12 for juniors and seniors, plus tax. Open daily through January 2, 2027, then Saturdays and Sundays. Hours change, so check the resort's page before you go.",
+      "lat": 39.0251134,
+      "lng": -79.4641221,
+      "price": null,
+      "rate": null,
+      "tags": [
+        "Ice Skating",
+        "Family",
+        "Winter"
+      ],
+      "vibes": [],
+      "amenities": [],
+      "seasons": [
+        "Winter"
+      ],
+      "ratings": null,
+      "status": "open",
+      "hours": null,
+      "seasonalDates": null,
+      "image": null,
+      "lastVerified": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "facebook": null,
+      "googleBusiness": null,
+      "activity": {
+        "guess": true,
+        "setting": "outdoor",
+        "cost": "$$",
+        "time": "2 hrs",
+        "ages": "All ages",
+        "moods": [
+          "snow",
+          "kids"
+        ],
+        "emoji": "⛸️"
+      },
+      "imageCredit": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "indoor": false,
+      "businessType": "local"
     }
   ]
 }

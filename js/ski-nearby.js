@@ -62,10 +62,25 @@
       + (r.tubing ? `<div class="sn-t"><b>${esc(tube(r.tubing, now))}</b>${/today: /.test(tube(r.tubing, now)) ? `<small>${esc([r.tubing.note, r.tubing.verify ? 'verify with resort' : ''].filter(Boolean).join(', '))}</small>` : ''}</div>` : '')
       + `<div class="sn-d"><a href="${esc(r.report)}" target="_blank" rel="noopener" aria-label="${esc(r.name)} full report">Full report ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent(r.address)}" target="_blank" rel="noopener" aria-label="Directions to ${esc(r.name)}">Directions ↗</a>${r.when ? `<small>${esc(r.when)}</small>` : ''}</div></li>`).join('');
   }
+  // Snow trails (A69, Dec 30): the two state parks' own cross-country and sledding reports. Older than 3 days: not shown as current.
+  function trail(t, now) {
+    const n = t.now, ok = !!n && (new Date(lake(now || new Date())) - new Date(n.reportedAt)) / 864e5 <= 3; if (!ok) return { ...t, head: 'No recent report', facts: ['Call the park before you go'], when: '' };
+    const on = n.groomedOn ? ' ' + nice(n.groomedOn) : '';
+    const head = n.groomed ? 'Ski trails groomed' + on : n.snow === 0 ? 'No snow on the trails' : n.groomed === false ? 'Ski trails not groomed' : 'See the park\u2019s report';
+    return { ...t, head, good: !!n.groomed, when: 'Reported ' + nice(n.reportedAt), facts: [n.groomed && n.groomedTrails ? n.groomedTrails + ' trails' : '', n.snow ? n.snow + '\u2033 of snow' : '', n.thin ? 'Thin snow in places' : '',
+      n.rentals === true ? 'Ski and snowshoe rentals' + (n.rentalHours ? ' ' + n.rentalHours : ' available') : n.rentals === false ? 'No ski rentals right now' : '', n.sledding === true ? 'Sledding open' : n.sledding === false ? 'Sledding closed' : ''].filter(Boolean) };
+  }
+  function trailsHTML(d, now) {
+    const T = ((d && d.trails) || []).map(t => trail(t, now)); if (!T.length || !season(now)) return '';
+    return `<section class="snt" id="snowTrails" aria-labelledby="sntH"><h3 id="sntH">Snow trails</h3><p>Cross-country skiing, snowshoeing and sledding at the state parks</p><ul>`
+      + T.map(t => `<li><h4>${esc(t.name)}</h4><small>${esc(t.place)}</small><b class="${t.good ? 'on' : ''}">${esc(t.head)}</b><span>${t.facts.map(esc).join(' · ')}</span><div><a href="${esc(t.report)}" target="_blank" rel="noopener" aria-label="${esc(t.name)} report">Park report ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent(t.address)}" target="_blank" rel="noopener" aria-label="Directions to ${esc(t.name)}">Directions ↗</a><a href="tel:${esc(t.phone)}" aria-label="Call ${esc(t.name)}">${esc(t.phone)}</a>${t.when ? `<small>${esc(t.when)}</small>` : ''}</div></li>`).join('')
+      + `</ul><p>Snow changes fast, so check before you drive. Snowshoers and walkers: please stay off the ski tracks.</p></section>`;
+  }
   function mount(el, d, now, from) {
-    const L = list(d, 'near', now, from); if (!el || !L.length || !season(now)) return false;
+    const L = list(d, 'near', now, from), T0 = trailsHTML(d, now); if (!el || !(L.length || T0) || !season(now)) return false;
+    if (!L.length) { styles(); el.innerHTML = T0; el.hidden = false; return true; }
     styles(); const n = L.filter(r => r.open).length, T = L.filter(r => r.tubing).length;
-    el.innerHTML = `<details class="sn" id="skiNearby"><summary><span><b>More skiing &amp; tubing within a day trip</b><small>${L.length} ski areas in West Virginia and Pennsylvania${n ? `, ${n} open` : ''}${T ? `. ${T} with snow tubing` : ''}</small></span></summary><div class="sn-in">`
+    el.innerHTML = T0 + `<details class="sn" id="skiNearby"><summary><span><b>More skiing &amp; tubing within a day trip</b><small>${L.length} ski areas in West Virginia and Pennsylvania${n ? `, ${n} open` : ''}${T ? `. ${T} with snow tubing` : ''}</small></span></summary><div class="sn-in">`
       + `<div class="sn-sort" role="group" aria-label="Sort by"><span>Sort by</span>${[['near', 'Closest'], ['open', 'Most trails open'], ['snow', 'Most new snow']].map(([k, t], i) => `<button type="button" data-s="${k}" aria-pressed="${!i}">${t}</button>`).join('')}${T ? '<button type="button" data-t aria-pressed="false">With tubing</button>' : ''}</div>`
       + `<ul>${rows(L, now)}</ul><p>These are mountain drives, usually an hour or more in good weather.${from ? ' Miles are from this home.' : ''} Check the roads (<a href="https://chart.maryland.gov/" target="_blank" rel="noopener">MD</a>, <a href="https://wv511.org/" target="_blank" rel="noopener">WV</a>, <a href="https://www.511pa.com/" target="_blank" rel="noopener">PA</a>) and the resort's own report before you go. Trail and lift counts come from OnTheSnow; hours come from each resort and can change.</p></div></details>`;
     el.hidden = false;
@@ -73,7 +88,7 @@
       const b = e.target.closest('button'), all = q => [...el.querySelectorAll('.sn-sort ' + q)]; if (!b) return;
       if (b.hasAttribute('data-t')) b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); else all('[data-s]').forEach(x => x.setAttribute('aria-pressed', x === b));
       const by = all('[aria-pressed=true][data-s]')[0].dataset.s, only = all('[data-t][aria-pressed=true]').length;
-      el.querySelector('ul').innerHTML = rows(list(d, by, now, from).filter(r => !only || r.tubing), now);
+      el.querySelector('.sn ul').innerHTML = rows(list(d, by, now, from).filter(r => !only || r.tubing), now);
     });
     const box = el.querySelector('details'), jump = () => { if (location.hash === '#skiNearby') { box.open = true; box.scrollIntoView(); } }; addEventListener('hashchange', jump); jump();
     box.addEventListener('toggle', () => { if (box.open && w.gtag) gtag('event', 'ski_nearby_open'); });
@@ -81,9 +96,13 @@
   }
   function styles() {
     if (styled) return; styled = true; const st = document.createElement('style');
-    st.textContent = `.sn{--sn-card:#fff;--sn-line:#d5e2ea;--sn-ink:#1a3a5c;--sn-muted:#4b5c69;--sn-link:#1f6f7e;--sn-on:#12395a;--sn-onink:#fff}
-#twSkiNear .sn{--sn-card:var(--card,#fff);--sn-line:var(--line,#d5e2ea);--sn-ink:var(--ink,#1a3a5c);--sn-muted:var(--muted,#4b5c69);--sn-link:var(--primary,#1f6f7e);--sn-on:var(--btn-bg,#12395a);--sn-onink:var(--btn-ink,#fff)}
+    st.textContent = `.sn,.snt{--sn-card:#fff;--sn-line:#d5e2ea;--sn-ink:#1a3a5c;--sn-muted:#4b5c69;--sn-link:#1f6f7e;--sn-on:#12395a;--sn-onink:#fff}
+#twSkiNear :is(.sn,.snt){--sn-card:var(--card,#fff);--sn-line:var(--line,#d5e2ea);--sn-ink:var(--ink,#1a3a5c);--sn-muted:var(--muted,#4b5c69);--sn-link:var(--primary,#1f6f7e);--sn-on:var(--btn-bg,#12395a);--sn-onink:var(--btn-ink,#fff)}
 .sn{background:var(--sn-card);border:1px solid var(--sn-line);border-radius:12px;color:var(--sn-ink);line-height:1.45;margin-top:.9rem;scroll-margin-top:90px}
+.snt{background:var(--sn-card);border:1px solid var(--sn-line);border-radius:12px;color:var(--sn-ink);line-height:1.45;margin-top:.9rem;padding:.9rem 1.1rem;scroll-margin-top:90px}
+.snt h3{margin:0;font-size:1.12rem;color:var(--sn-ink)}.snt p{margin:0;font-size:.86rem;color:var(--sn-muted)}.snt ul{list-style:none;margin:.7rem 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:.9rem 1.6rem}
+.snt li{border-top:1px solid var(--sn-line);padding-top:.7rem}.snt h4{margin:0;font-size:1.02rem;color:var(--sn-ink)}.snt small{font-size:.86rem;color:var(--sn-muted)}.snt li>b{display:block;margin-top:.3rem}.snt b.on::before{content:"\\2713\\00a0"}.snt span{display:block;font-size:.92rem}
+.snt li div{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.1rem}.snt a{display:inline-flex;align-items:center;min-height:44px;color:var(--sn-link);font-weight:600;font-size:.88rem}.snt a:focus-visible{outline:3px solid #2a7f8f;outline-offset:2px}
 .sn small{display:block;font-size:.86rem;color:var(--sn-muted);font-weight:400}
 .sn summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 1.1rem;cursor:pointer;list-style:none;border-radius:12px}
 .sn summary::-webkit-details-marker{display:none}.sn summary b{font-size:1.12rem}
@@ -108,5 +127,5 @@
     const say = [h && (h === 'Closed today' ? 'Skiing: closed today' : 'Skiing today: ' + h), t].filter(Boolean); if (!say.length) return;
     const p = document.createElement('div'); p.className = 'slopes-sub sn-wisp'; p.textContent = say.join(' · '); card.querySelector('.slopes-h').after(p);
   }
-  w.DCLSkiNearby = { tube, wispHours, load, list, view, line, hours, season, mount };
+  w.DCLSkiNearby = { trail, trailsHTML, tube, wispHours, load, list, view, line, hours, season, mount };
 })(window);
