@@ -43,7 +43,50 @@
         ]
       }
     ],
-    "hoursFrom": "https://www.wispresort.com/hours/"
+    "hoursFrom": "https://www.wispresort.com/hours/",
+    "tubing": {
+      "schedule": [
+        {
+          "from": "2026-12-28",
+          "to": "2027-01-03",
+          "week": [
+            "10:00-16:00",
+            "10:00-19:00",
+            "10:00-19:00",
+            "10:00-19:00",
+            "10:00-19:00",
+            "10:00-19:00",
+            "10:00-19:00"
+          ]
+        },
+        {
+          "from": "2027-01-04",
+          "to": "2027-01-10",
+          "week": [
+            "10:00-16:00",
+            "",
+            "",
+            "16:00-20:00",
+            "16:00-20:00",
+            "16:00-20:00",
+            "10:00-19:00"
+          ]
+        },
+        {
+          "from": "2027-01-11",
+          "to": "2027-01-17",
+          "week": [
+            "10:00-19:00",
+            "",
+            "",
+            "16:00-20:00",
+            "16:00-20:00",
+            "16:00-20:00",
+            "10:00-19:00"
+          ]
+        }
+      ]
+    }
   },
   "resorts": [
     {
@@ -152,6 +195,52 @@
       "lng": -79.2977,
       "address": "Seven Springs Mountain Resort, 777 Waterwheel Drive, Seven Springs, PA 15622",
       "report": "https://www.7springs.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+      "tubing": {
+        "from": "https://www.7springs.com/explore-the-resort/activities-and-events/winter-activities/snow-tubing.aspx",
+        "note": "Two-hour sessions",
+        "verify": true,
+        "schedule": [
+          {
+            "from": "2026-12-29",
+            "to": "2026-12-31",
+            "week": [
+              "",
+              "",
+              "13:00-20:00",
+              "13:00-20:00",
+              "13:00-20:00",
+              "",
+              ""
+            ]
+          },
+          {
+            "from": "2027-01-01",
+            "to": "2027-01-03",
+            "week": [
+              "11:00-20:00",
+              "",
+              "",
+              "",
+              "",
+              "11:00-20:00",
+              "11:00-20:00"
+            ]
+          },
+          {
+            "from": "2027-01-04",
+            "to": "2027-03-14",
+            "week": [
+              "9:00-20:00",
+              "",
+              "",
+              "",
+              "16:00-20:00",
+              "13:00-20:00",
+              "9:00-20:00"
+            ]
+          }
+        ]
+      },
       "hoursFrom": "https://www.7springs.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
       "checked": "2026-12-30",
       "schedule": [
@@ -198,6 +287,26 @@
       "report": "https://www.canaanresort.com/trail-report",
       "hoursFrom": "https://www.canaanresort.com/trail-report",
       "checked": "2026-12-30",
+      "tubing": {
+        "from": "https://www.canaanresort.com/trail-report",
+        "note": "Two-hour sessions, tickets online only",
+        "schedule": [
+          {
+            "from": "2026-12-26",
+            "to": "2027-03-07",
+            "week": [
+              "10:00-17:00",
+              "10:00-17:00",
+              "",
+              "10:00-17:00",
+              "10:00-17:00",
+              "10:00-22:00",
+              "10:00-22:00"
+            ]
+          }
+        ],
+        "status": "open"
+      },
       "verify": true,
       "schedule": [
         {
