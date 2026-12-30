@@ -23059,6 +23059,44 @@
       "lastVerified": "2026-12-30",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-mch07"
+    },
+    {
+      "id": "evt-707",
+      "type": "dated",
+      "name": "First Day Hike with Tableland Trails – Get Snowy!",
+      "description": "First Day Hike with Tableland Trails at McHenry Community Park; snowshoes and cross-country ski equipment available free, first come, first served.",
+      "category": "Outdoors & Nature",
+      "location": "1249 Bumble Bee Rd, Accident, MD 21520",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/1860963662311977/",
+      "phone": null,
+      "lat": 39.57320161959696,
+      "lng": -79.33566400325871,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "9:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "first day hike",
+        "hiking",
+        "outdoors"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-acc01"
     }
   ]
 }
