@@ -1,0 +1,67 @@
+{
+  "_help": "Ski areas within a day trip (ROADMAP A66). Hand-kept facts: names, links, miles from McHenry and each resort's own posted hours. scripts/fetch_ski_nearby.py adds the daily report. schedule: the first row whose dates hold today wins; week = Sunday to Saturday, \"open-close\" on a 24-hour clock, \"\" = closed that day. No row = the site says \"See resort for hours\".",
+  "schemaVersion": 1,
+  "wisp": {
+    "hoursFrom": "https://www.wispresort.com/hours/",
+    "checked": "2026-12-30",
+    "schedule": [
+      { "from": "2026-12-28", "to": "2027-01-03", "week": ["9:00-17:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00"] },
+      { "from": "2027-01-04", "to": "2027-01-10", "week": ["9:00-17:00", "9:00-17:00", "9:00-17:00", "9:00-20:30", "9:00-20:30", "9:00-21:00", "9:00-21:00"] },
+      { "from": "2027-01-11", "to": "2027-01-17", "week": ["9:00-21:00", "9:00-17:00", "9:00-17:00", "9:00-20:30", "9:00-20:30", "9:00-21:00", "9:00-21:00"] }
+    ]
+  },
+  "resorts": [
+    {
+      "id": "timberline", "name": "Timberline Mountain", "place": "West Virginia", "miles": 49,
+      "address": "254 Four Seasons Drive, Davis, WV 26260",
+      "report": "https://timberlinemountain.com/snow-report/", "onTheSnow": "west-virginia/timberline-four-seasons",
+      "hoursFrom": "https://timberlinemountain.com/hours/", "checked": "2026-12-30", "note": "Summit closes 4:30 PM",
+      "schedule": [
+        { "from": "2026-12-31", "to": "2026-12-31", "week": ["", "", "", "", "9:00-22:45", "", ""] },
+        { "from": "2026-12-26", "to": "2027-01-02", "week": ["9:00-20:00", "9:00-20:00", "9:00-20:00", "9:00-20:00", "9:00-20:00", "9:00-20:00", "9:00-20:00"] },
+        { "from": "2027-01-17", "to": "2027-01-17", "week": ["9:00-20:00", "", "", "", "", "", ""] },
+        { "from": "2027-01-03", "to": "2027-03-07", "week": ["9:00-16:30", "9:00-16:30", "9:00-16:30", "9:00-16:30", "9:00-20:00", "9:00-20:00", "9:00-20:00"] },
+        { "from": "2027-03-08", "to": "2027-04-15", "week": ["9:00-16:30", "9:00-16:30", "9:00-16:30", "9:00-16:30", "9:00-16:30", "9:00-16:30", "9:00-16:30"] }
+      ]
+    },
+    {
+      "id": "seven-springs", "name": "Seven Springs", "place": "Pennsylvania", "miles": 49,
+      "address": "Seven Springs Mountain Resort, 777 Waterwheel Drive, Seven Springs, PA 15622",
+      "report": "https://www.7springs.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx", "onTheSnow": "pennsylvania/seven-springs",
+      "hoursFrom": "https://www.7springs.com/explore-the-resort/about-the-resort/hours-of-operation.aspx", "checked": "2026-12-30",
+      "schedule": [
+        { "from": "2026-12-27", "to": "2027-04-15", "week": ["8:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "8:00-21:00"] }
+      ]
+    },
+    {
+      "id": "canaan-valley", "name": "Canaan Valley Resort", "place": "West Virginia", "miles": 50,
+      "address": "Canaan Valley Resort Ski Area, Davis, WV 26260",
+      "report": "https://www.canaanresort.com/trail-report", "onTheSnow": "west-virginia/canaan-valley-resort",
+      "hoursFrom": "https://www.canaanresort.com/trail-report", "checked": "2026-12-30",
+      "_hours": "Left out: the resort's own page gave both 4:00 PM and 4:30 PM closing on Dec 28. Waiting for Chuck.",
+      "schedule": []
+    },
+    {
+      "id": "hidden-valley", "name": "Hidden Valley", "place": "Pennsylvania", "miles": 59,
+      "address": "Hidden Valley Resort, 1 Craighead Drive, Hidden Valley, PA 15502",
+      "report": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx", "onTheSnow": "pennsylvania/hidden-valley-resort",
+      "hoursFrom": "https://www.hiddenvalleyresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx", "checked": "2026-12-30",
+      "schedule": [
+        { "from": "2026-12-27", "to": "2027-01-02", "week": ["9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00"] },
+        { "from": "2027-01-17", "to": "2027-01-18", "week": ["9:00-21:00", "9:00-19:00", "", "", "", "", ""] },
+        { "from": "2027-02-14", "to": "2027-02-15", "week": ["9:00-21:00", "9:00-19:00", "", "", "", "", ""] },
+        { "from": "2027-01-03", "to": "2027-04-15", "week": ["9:00-19:00", "10:00-16:00", "10:00-16:00", "10:00-16:00", "10:00-21:00", "10:00-21:00", "9:00-21:00"] }
+      ]
+    },
+    {
+      "id": "laurel-mountain", "name": "Laurel Mountain", "place": "Pennsylvania", "miles": 67,
+      "address": "Laurel Mountain Ski Resort, 347 Summit Ski Road, Boswell, PA 15531",
+      "report": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx", "opened": "2026-12-30",
+      "hoursFrom": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx", "checked": "2026-12-30",
+      "schedule": [
+        { "from": "2026-12-30", "to": "2027-01-02", "week": ["", "", "", "12:00-20:00", "12:00-20:00", "10:00-21:00", "9:00-21:00"] },
+        { "from": "2027-01-03", "to": "2027-01-04", "week": ["9:00-19:00", "12:00-20:00", "", "", "", "", ""] }
+      ]
+    }
+  ]
+}
