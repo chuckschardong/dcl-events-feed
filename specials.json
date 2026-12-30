@@ -1068,33 +1068,6 @@
       "lastVerified": "2026-12-23"
     },
     {
-      "id": "spc-7f2b4a511e",
-      "listingId": "din-twv01",
-      "venue": "Shorthorns Tavern & Grill",
-      "title": "Taco Night Tue Dec 29, 11 AM-9 PM",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-29",
-      "validTo": "2026-12-29",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-29",
-          "title": "Taco Night 11:00 AM-9:00 PM — beef, pork, fish, and shrimp tacos",
-          "time": "11:00 AM–9:00 PM",
-          "price": null,
-          "notes": "No prices posted."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02LuhZiNQwfdEVkkh8GDao2vd2WXP5LGwKGvRB6hJ1vYFCtbbttW9f4dusHNh4pNKbl&id=61573405748786",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-29"
-    },
-    {
       "id": "spc-37bd5a2cf5",
       "listingId": "din-oak30",
       "venue": "Sprinkles & Sourdough",
