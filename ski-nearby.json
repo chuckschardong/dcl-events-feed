@@ -465,5 +465,43 @@
         }
       ]
     }
+  ],
+  "trails": [
+    {
+      "id": "new-germany",
+      "name": "New Germany State Park",
+      "place": "near Grantsville, MD",
+      "lat": 39.63005,
+      "lng": -79.12941,
+      "address": "403 McAndrews Hill Rd, Grantsville, MD 21536",
+      "report": "https://dnr.maryland.gov/publiclands/Pages/western/newgermany.aspx",
+      "phone": "301-895-5453",
+      "now": {
+        "reportedAt": "2026-12-30",
+        "groomed": true,
+        "groomedTrails": "Green, Purple, and Orange",
+        "groomedOn": "2026-12-29",
+        "thin": true,
+        "rentals": true,
+        "rentalHours": "9 AM to 4 PM"
+      }
+    },
+    {
+      "id": "herrington-manor",
+      "name": "Herrington Manor State Park",
+      "place": "near Oakland, MD",
+      "lat": 39.4553,
+      "lng": -79.4564,
+      "address": "222 Herrington Lane, Oakland, MD 21550",
+      "report": "https://dnr.maryland.gov/publiclands/pages/western/herrington.aspx",
+      "phone": "301-334-9180",
+      "now": {
+        "reportedAt": "2026-12-30",
+        "snow": 9,
+        "groomed": false,
+        "sledding": true,
+        "rentals": true
+      }
+    }
   ]
 }
