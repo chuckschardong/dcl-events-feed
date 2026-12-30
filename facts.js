@@ -2190,7 +2190,7 @@ window.HUB_FACTS = {
     {
       "id": "fact-114",
       "title": "Did George Washington drink here?",
-      "text": "Local tradition says he stopped at Oakland's Washington Spring on September 26, 1784. His diary doesn't mention the spring, but it does say he had only boiled corn to eat that day.",
+      "text": "Local tradition says he stopped at Oakland's Washington Spring on September 26, 1784. His diary doesn't mention the spring, but it does say boiled corn was all he could get at Charles Friend's house that day.",
       "topic": "Oakland",
       "places": [
         "Oakland"
