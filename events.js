@@ -18812,12 +18812,12 @@ window.HUB_EVENTS = {
       "id": "evt-578",
       "type": "dated",
       "name": "Campfire Gypsies at Honi Honi Bar",
-      "description": "Campfire Gypsies live at Honi Honi Bar, Friday, January 1, 2027 at 8:00 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "description": "Campfire Gypsies live at Honi Honi Bar, Friday, January 15, 2027 at 8:00 PM. Acoustic duo playing favorites from America to Pearl Jam.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://facebook.com/100063648154706/posts/pfbid02vAtnurL2SHQuCxDSv7ohnbQpfMqxD1DqE7MyAk4jv6xXmdrHPJvqBQUDXLaU7jJcl/",
       "category": "Music",
-      "location": "Honi Honi Bar",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy",
       "address": null,
       "town": "Oakland",
-      "website": "https://www.facebook.com/honihonibar/",
+      "website": "https://www.facebook.com/events/2419292255572874/",
       "phone": null,
       "lat": 39.504602,
       "lng": -79.324923,
@@ -18827,9 +18827,18 @@ window.HUB_EVENTS = {
           "date": "2027-01-01",
           "time": "8:00 PM",
           "notes": null
+        },
+        {
+          "date": "2027-01-15",
+          "time": "8:00 PM",
+          "notes": "Acoustic duo playing favorites from America to Pearl Jam. End time/price not stated."
         }
       ],
-      "tags": [],
+      "tags": [
+        "live music",
+        "Campfire Gypsies",
+        "Honi Honi Bar"
+      ],
       "seasons": [
         "Winter"
       ],
@@ -21741,44 +21750,6 @@ window.HUB_EVENTS = {
       "venueId": "din-mch03"
     },
     {
-      "id": "evt-669",
-      "type": "dated",
-      "name": "Campfire Gypsies at Honi Honi Bar",
-      "description": "Campfire Gypsies live at Honi Honi Bar, Friday, January 15, 2027 at 8:00 PM. Acoustic duo playing favorites from America to Pearl Jam.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://facebook.com/100063648154706/posts/pfbid02vAtnurL2SHQuCxDSv7ohnbQpfMqxD1DqE7MyAk4jv6xXmdrHPJvqBQUDXLaU7jJcl/",
-      "category": "Music",
-      "location": "Honi Honi Bar, 19745 Garrett Hwy",
-      "address": null,
-      "town": "Oakland",
-      "website": "https://www.facebook.com/events/2419292255572874/",
-      "phone": null,
-      "lat": 39.504602,
-      "lng": -79.324923,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-15",
-          "time": "8:00 PM",
-          "notes": "Acoustic duo playing favorites from America to Pearl Jam. End time/price not stated."
-        }
-      ],
-      "tags": [
-        "live music",
-        "Campfire Gypsies",
-        "Honi Honi Bar"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "din-oak22"
-    },
-    {
       "id": "evt-670",
       "type": "dated",
       "name": "Winter Crafts — Canaan Valley Resort",
@@ -23097,6 +23068,187 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "att-acc01"
+    },
+    {
+      "id": "evt-708",
+      "type": "dated",
+      "name": "$6 Movie of the Week: Dune: Part 3 — Garrett 8 Cinemas",
+      "description": "$6 Movie of the Week at Garrett 8 Cinemas: Dune: Part 3 (PG-13), Thursday, January 7, 2027 at 5:30 PM. All showings only $6.00.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Garrett 8 Cinemas — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/garrett8cinemas/posts/pfbid031zFGSYBZ3hZnFarsLVdqzaR5E3cZ6JKjVu1Q5fB4Gq7GuMqxwL89WB5ZBr9Dpb3Xl",
+      "category": "Community",
+      "location": "Garrett 8 Cinemas, 19741 Garrett Hwy, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/garrett8cinemas/posts/pfbid031zFGSYBZ3hZnFarsLVdqzaR5E3cZ6JKjVu1Q5fB4Gq7GuMqxwL89WB5ZBr9Dpb3Xl",
+      "phone": null,
+      "lat": 39.5037346,
+      "lng": -79.3274002,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-07",
+          "time": "5:30 PM",
+          "notes": "$6.00 all showings; PG-13; end not stated"
+        }
+      ],
+      "tags": [
+        "movie",
+        "garrett-8-cinemas"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "act-oak02"
+    },
+    {
+      "id": "evt-709",
+      "type": "dated",
+      "name": "Yoga & Sip — The Green Room Lounge",
+      "description": "Yoga and sip session at The Green Room Lounge in Oakland.",
+      "category": "Community",
+      "location": "119 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1514765420640381/",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "11:30 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-710",
+      "type": "dated",
+      "name": "Power of Possibilities: Information Sessions — Grantsville",
+      "description": "Information session for the 2027 Power of Possibilities Entrepreneur Workshop and Pitch Series at the Ruth Enlow Library Grantsville branch.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, Grantsville, MD",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://www.facebook.com/events/1743645944038970/",
+      "phone": null,
+      "lat": 39.700525999999996,
+      "lng": -79.1564695,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-13",
+          "time": "4:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-grn02"
+    },
+    {
+      "id": "evt-711",
+      "type": "dated",
+      "name": "Power of Possibilities: Information Sessions — Friendsville",
+      "description": "Information session for the 2027 Power of Possibilities Entrepreneur Workshop and Pitch Series at the Ruth Enlow Library Friendsville branch.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, Friendsville, MD",
+      "address": null,
+      "town": "Friendsville",
+      "website": "https://www.facebook.com/events/2429727317862517/",
+      "phone": null,
+      "lat": 39.6623161,
+      "lng": -79.4050188,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-20",
+          "time": "4:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-fri03"
+    },
+    {
+      "id": "evt-712",
+      "type": "dated",
+      "name": "Power of Possibilities: Information Sessions — Accident",
+      "description": "Information session for the 2027 Power of Possibilities Entrepreneur Workshop and Pitch Series at the Ruth Enlow Library Accident branch.",
+      "category": "Community",
+      "location": "Ruth Enlow Library, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/1821317588953604/",
+      "phone": null,
+      "lat": 39.6287137,
+      "lng": -79.3211398,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-27",
+          "time": "4:00 PM – 5:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "svc-acc02"
     }
   ]
 };
