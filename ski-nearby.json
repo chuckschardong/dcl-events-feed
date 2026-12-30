@@ -198,7 +198,22 @@
       "report": "https://www.canaanresort.com/trail-report",
       "hoursFrom": "https://www.canaanresort.com/trail-report",
       "checked": "2026-12-30",
-      "schedule": [],
+      "verify": true,
+      "schedule": [
+        {
+          "from": "2026-12-26",
+          "to": "2027-03-07",
+          "week": [
+            "9:00-16:00",
+            "9:00-16:00",
+            "9:00-16:00",
+            "9:00-16:00",
+            "9:00-16:00",
+            "9:00-16:00",
+            "9:00-16:00"
+          ]
+        }
+      ],
       "source": "https://www.onthesnow.com/west-virginia/canaan-valley-resort/skireport",
       "now": {
         "status": "open",
