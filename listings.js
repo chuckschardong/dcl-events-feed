@@ -14844,7 +14844,7 @@ window.HUB_DATA={
       "status": "open",
       "town": "Oakland",
       "address": "376 Weber Rd, Oakland, MD 21550",
-      "phone": null,
+      "phone": "301-387-1504",
       "website": "https://locations.arbys.com/md/oakland/376-weber-road.html",
       "facebook": null,
       "description": "Roast beef sandwiches, curly fries and shakes, with a drive-through.",
@@ -14868,7 +14868,8 @@ window.HUB_DATA={
           "delivery"
         ]
       },
-      "priceLevel": "$"
+      "priceLevel": "$",
+      "hours": "Monday: 10:00 AM – 11:00 PM | Tuesday: 10:00 AM – 11:00 PM | Wednesday: 10:00 AM – 11:00 PM | Thursday: 10:00 AM – 11:00 PM | Friday: 10:00 AM – 12:00 AM | Saturday: 10:00 AM – 12:00 AM | Sunday: 10:00 AM – 11:00 PM"
     },
     {
       "id": "din-grn12",
@@ -14934,7 +14935,8 @@ window.HUB_DATA={
           "takeout"
         ]
       },
-      "priceLevel": "$"
+      "priceLevel": "$",
+      "hours": "Monday: 10:30 AM – 10:00 PM | Tuesday: 10:30 AM – 10:00 PM | Wednesday: 10:30 AM – 10:00 PM | Thursday: 10:30 AM – 10:00 PM | Friday: 10:30 AM – 10:00 PM (call to confirm) | Saturday: 10:30 AM – 10:00 PM | Sunday: 10:30 AM – 10:00 PM"
     },
     {
       "id": "svc-oak51",
