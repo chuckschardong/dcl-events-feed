@@ -20,7 +20,8 @@
       "tags": [],
       "vibes": [
         "lakeside",
-        "craft-beer"
+        "craft-beer",
+        "family"
       ],
       "amenities": [],
       "seasons": [],
@@ -36,7 +37,8 @@
         "liveMusic": true,
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true
       },
       "ratings": {
         "google": 4.4,
@@ -157,7 +159,8 @@
           "dine-in",
           "takeout",
           "delivery"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "menuUrl": "https://dennys.com/menu",
@@ -192,7 +195,8 @@
       "tags": [],
       "vibes": [
         "lakeside",
-        "upscale"
+        "upscale",
+        "family"
       ],
       "amenities": [],
       "seasons": [],
@@ -209,7 +213,8 @@
         "outdoorSeating": true,
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true
       },
       "ratings": {
         "google": 4.6,
@@ -292,7 +297,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "menuUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid024ZY5u6tL3NjkKrbHtYUAgauKBXA9Muhcosakers2ksVHm8iTSc6ZXhUdGQNNUNqGl&id=100063506295461",
@@ -353,7 +359,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "menuUrl": null,
@@ -419,7 +426,10 @@
       "priceLevel": "$",
       "menuUrl": "https://jgspub.com/menu/",
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-oak08",
@@ -479,7 +489,10 @@
       "menuUrl": "https://www.pawnrun.com/menu",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 4
+      "costRank": 4,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-oak09",
@@ -549,7 +562,9 @@
       "price": 2,
       "rate": null,
       "tags": [],
-      "vibes": [],
+      "vibes": [
+        "family"
+      ],
       "amenities": [],
       "seasons": [],
       "ratings": {
@@ -577,7 +592,8 @@
         "dogFriendly": true,
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true
       },
       "cuisines": [
         "Bar"
@@ -641,7 +657,9 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true,
+        "catering": true
       },
       "priceLevel": "$",
       "accessibility": {
@@ -653,7 +671,10 @@
       "menuUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0k2N2BqX8F7dGeyxQSEqba4LyrHzn2LUZZzeBcAWsZHxHxdT12d4tEPTAY4rkgTykl&id=100063508003950",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-oak12",
@@ -687,7 +708,9 @@
         "dogFriendly": true,
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true,
+        "catering": true
       },
       "ratings": {
         "googleCount": 1848,
@@ -860,7 +883,8 @@
       "rate": null,
       "tags": [],
       "vibes": [
-        "breakfast"
+        "breakfast",
+        "family"
       ],
       "amenities": [],
       "seasons": [],
@@ -887,7 +911,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "accessibility": {
@@ -1003,7 +1028,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "accessibility": {
@@ -1023,12 +1049,12 @@
       "name": "3rd Street Diner",
       "type": "Diner",
       "town": "Oakland",
-      "address": "32 S 3rd St",
+      "address": "208 N 3rd St, Oakland, MD 21550",
       "phone": "301-334-3300",
       "website": "https://www.facebook.com/3rdstreetdiner",
       "description": "Our mission is To glorify God by nourishing body and spirit through delicious food, warm hospitality, and a commitment to community.",
-      "lat": 39.41325423483143,
-      "lng": -79.40474302883489,
+      "lat": 39.4130926,
+      "lng": -79.4047323,
       "price": 1,
       "rate": null,
       "tags": [],
@@ -1056,7 +1082,8 @@
       "features": {
         "diningOptions": [
           "dine-in"
-        ]
+        ],
+        "kidFriendly": true
       },
       "cuisines": [
         "Diner"
@@ -1064,7 +1091,8 @@
       "priceLevel": "$",
       "menuUrl": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 2,
+      "pinFixed": "2026-12-30"
     },
     {
       "id": "din-oak19",
@@ -1107,7 +1135,8 @@
           "dine-in",
           "takeout"
         ],
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true
       },
       "menuUrl": "https://order.toasttab.com/online/baja-street-tacos-wings-1527-maryland-highway",
       "cuisines": [
@@ -1139,7 +1168,8 @@
       "rate": null,
       "tags": [],
       "vibes": [
-        "breakfast"
+        "breakfast",
+        "family"
       ],
       "amenities": [],
       "seasons": [],
@@ -1151,7 +1181,8 @@
           "takeout"
         ],
         "dogFriendly": true,
-        "outdoorSeating": true
+        "outdoorSeating": true,
+        "kidFriendly": true
       },
       "ratings": {
         "googleCount": 631,
@@ -1181,7 +1212,10 @@
       },
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 2,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-mch01",
@@ -1229,7 +1263,8 @@
           "dine-in",
           "takeout",
           "delivery"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "accessibility": {
@@ -1283,7 +1318,8 @@
         ],
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true
       },
       "cuisines": [
         "Pizza",
@@ -1299,7 +1335,10 @@
       },
       "indoor": true,
       "costRank": 2,
-      "menuUrl": "https://order.ledopizza.com/menu/ledo-pizza-deep-creek-lake"
+      "menuUrl": "https://order.ledopizza.com/menu/ledo-pizza-deep-creek-lake",
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-mch03",
@@ -1318,7 +1357,8 @@
       "rate": null,
       "tags": [],
       "vibes": [
-        "craft-beer"
+        "craft-beer",
+        "family"
       ],
       "amenities": [],
       "seasons": [],
@@ -1348,7 +1388,8 @@
         "outdoorSeating": true,
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true
       },
       "menuUrl": "https://www.msbcdeepcreek.com/menu",
       "dietary": {
@@ -1388,7 +1429,8 @@
       "rate": null,
       "tags": [],
       "vibes": [
-        "upscale"
+        "upscale",
+        "family"
       ],
       "amenities": [],
       "seasons": [],
@@ -1401,7 +1443,9 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "dogFriendly": true,
+        "kidFriendly": true
       },
       "ratings": {
         "google": 4.1,
@@ -1435,7 +1479,10 @@
       },
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 5
+      "costRank": 5,
+      "dietary": {
+        "glutenFree": "menu"
+      }
     },
     {
       "id": "din-mch05",
@@ -1483,7 +1530,8 @@
         "liveMusic": true,
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true
       },
       "cuisines": [
         "Bar"
@@ -1497,7 +1545,10 @@
       "menuUrl": "https://www.thegreeneturtle.com/menu/",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-mch06",
@@ -1539,11 +1590,12 @@
         "dogFriendly": true,
         "diningOptions": [
           "dine-in",
-          "takeout",
-          "delivery"
+          "takeout"
         ],
         "outdoorSeating": true,
-        "servesBeer": true
+        "servesBeer": true,
+        "kidFriendly": true,
+        "catering": true
       },
       "cuisines": [
         "BBQ"
@@ -1552,7 +1604,10 @@
       "menuUrl": "https://archiesbbq.com/menu/",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-mch07",
@@ -1607,7 +1662,10 @@
       "priceLevel": "$",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-mch08",
@@ -1627,7 +1685,8 @@
       "tags": [],
       "vibes": [
         "lakeside",
-        "breakfast"
+        "breakfast",
+        "family"
       ],
       "amenities": [],
       "seasons": [],
@@ -1653,7 +1712,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "menuUrl": null,
@@ -1717,8 +1777,8 @@
       "subcategory": "Pizza & Italian",
       "name": "Deep Creek UNO",
       "type": "Pizza / Italian",
-      "town": "McHenry",
-      "address": "20294 Garrett Hwy",
+      "town": "Oakland",
+      "address": "19814 Garrett Hwy, Oakland, MD 21550",
       "phone": "301-387-4866",
       "website": "https://unos.com",
       "description": "Chicago-style deep dish pizza and Italian dining.",
@@ -1743,7 +1803,9 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "liveMusic": true,
+        "kidFriendly": true
       },
       "ratings": {
         "googleCount": 1784,
@@ -1775,7 +1837,10 @@
       "menuUrl": "https://unos.com/menus/craft-pizza/",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-mch12",
@@ -1824,7 +1889,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "menuUrl": "https://perkinsrestaurants.com/locations/md/mc-henry/perkins-family-restaurant-2576-53370873",
@@ -1842,7 +1908,7 @@
       "id": "din-acc01",
       "category": "dining",
       "subcategory": "Restaurant",
-      "name": "MoonShadow Cafe",
+      "name": "MoonShadow",
       "type": "American / Organic",
       "town": "McHenry",
       "address": "145 Bumblebee Rd",
@@ -1856,7 +1922,8 @@
       "tags": [],
       "vibes": [
         "craft-beer",
-        "live-music"
+        "live-music",
+        "family"
       ],
       "amenities": [],
       "seasons": [],
@@ -1887,7 +1954,8 @@
         "outdoorSeating": true,
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true
       },
       "priceLevel": "$$",
       "cuisines": [
@@ -2040,7 +2108,8 @@
         "outdoorSeating": true,
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "catering": true
       },
       "ratings": {
         "google": 4.6,
@@ -2070,7 +2139,10 @@
       },
       "menuUrl": "https://breweryandthebeastmd.com/brewery-and-the-beast-menu-craft-beer-and-food/",
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-acc05",
@@ -2115,7 +2187,8 @@
       "features": {
         "diningOptions": [
           "delivery"
-        ]
+        ],
+        "kidFriendly": true
       },
       "accessibility": {
         "wheelchairEntrance": true,
@@ -2184,7 +2257,9 @@
       "price": 2,
       "rate": null,
       "tags": [],
-      "vibes": [],
+      "vibes": [
+        "family"
+      ],
       "amenities": [],
       "seasons": [],
       "ratings": {
@@ -2210,7 +2285,8 @@
         "outdoorSeating": true,
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true
       },
       "cuisines": [
         "Bar"
@@ -2224,7 +2300,10 @@
       },
       "indoor": true,
       "menuUrl": "https://www.harvesthousedcl.com/dinner/",
-      "costRank": 3
+      "costRank": 3,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-fri02",
@@ -2243,7 +2322,8 @@
       "rate": null,
       "tags": [],
       "vibes": [
-        "breakfast"
+        "breakfast",
+        "family"
       ],
       "amenities": [],
       "seasons": [],
@@ -2271,7 +2351,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "accessibility": {
@@ -2330,7 +2411,8 @@
           "dine-in",
           "takeout",
           "delivery"
-        ]
+        ],
+        "kidFriendly": true
       },
       "indoor": true,
       "costRank": 2
@@ -2351,7 +2433,9 @@
       "price": 2,
       "rate": null,
       "tags": [],
-      "vibes": [],
+      "vibes": [
+        "family"
+      ],
       "amenities": [],
       "seasons": [],
       "ratings": {
@@ -2378,7 +2462,9 @@
         "outdoorSeating": true,
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true,
+        "catering": true
       },
       "priceLevel": "$$",
       "accessibility": {
@@ -2390,7 +2476,10 @@
       "menuUrl": "https://order.toasttab.com/online/mountain-grape-tavern",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-grn04",
@@ -2432,7 +2521,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$$",
       "accessibility": {
@@ -2454,7 +2544,7 @@
       "type": "American / Bakery",
       "town": "Grantsville",
       "address": "113 E Main St",
-      "phone": "301-895-5266",
+      "phone": "301-895-5055",
       "website": "https://www.thecasselman.com/",
       "description": "Pennsylvania Dutch–influenced home cooking with a homemade bakery.",
       "lat": 39.696197,
@@ -2493,7 +2583,13 @@
       "menuUrl": "https://thecasselman.com/wp-content/uploads/LunchDinner-Menu-Feb-2024.pdf",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "dietary": {
+        "glutenFree": "available"
+      },
+      "features": {
+        "kidFriendly": true
+      }
     },
     {
       "id": "din-swa02",
@@ -4330,7 +4426,10 @@
         "googleCount": 226
       },
       "indoor": false,
-      "costRank": 2
+      "costRank": 2,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-oak24",
@@ -4354,7 +4453,8 @@
           "dine-in",
           "takeout"
         ],
-        "waterfront": true
+        "waterfront": true,
+        "boatAccessible": true
       },
       "businessType": "local",
       "menuUrl": "https://copperkettlepopcornfactory.com/popcorn/",
@@ -4385,7 +4485,7 @@
       "category": "dining",
       "name": "Deep Creek Donuts",
       "status": "open",
-      "town": "McHenry",
+      "town": "Oakland",
       "address": "20294 Garrett Hwy, Oakland, MD 21550",
       "phone": "301-387-5655",
       "website": "https://deepcreekdonuts.com/",
@@ -4500,7 +4600,10 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 4
+      "costRank": 4,
+      "features": {
+        "catering": true
+      }
     },
     {
       "id": "din-mch16",
@@ -4517,7 +4620,9 @@
         "diningOptions": [
           "takeout",
           "delivery"
-        ]
+        ],
+        "kidFriendly": true,
+        "catering": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=5418148391597061228",
@@ -4544,7 +4649,13 @@
       "specialFeatures": null,
       "businessType": "chain",
       "indoor": false,
-      "costRank": 2
+      "costRank": 2,
+      "dietary": {
+        "glutenFree": "available"
+      },
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-oak27",
@@ -4566,7 +4677,9 @@
           "dine-in",
           "takeout",
           "delivery"
-        ]
+        ],
+        "kidFriendly": true,
+        "catering": true
       },
       "googleBusiness": "https://maps.google.com/?cid=9126165085808630502",
       "lat": 39.4147511,
@@ -4594,7 +4707,10 @@
       "specialFeatures": null,
       "businessType": "chain",
       "indoor": true,
-      "costRank": 2
+      "costRank": 2,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-mch17",
@@ -4628,7 +4744,8 @@
           "dine-in",
           "takeout",
           "delivery"
-        ]
+        ],
+        "catering": true
       },
       "priceLevel": "$",
       "ratings": {
@@ -4682,7 +4799,13 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 1,
+      "features": {
+        "kidFriendly": true
+      },
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-oak28",
@@ -4719,7 +4842,12 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 1,
+      "features": {
+        "diningOptions": [
+          "takeout"
+        ]
+      }
     },
     {
       "id": "din-oak29",
@@ -4739,7 +4867,8 @@
           "takeout"
         ],
         "boatAccessible": true,
-        "waterfront": true
+        "waterfront": true,
+        "kidFriendly": true
       },
       "googleBusiness": "https://maps.google.com/?cid=7689324500232256976",
       "lat": 39.510942299999996,
@@ -4772,7 +4901,10 @@
       "specialFeatures": "Deep Creek Lake's favorite homemade ice cream for 30 years!",
       "indoor": true,
       "seasonalDates": "Apr–Oct",
-      "costRank": 3
+      "costRank": 3,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-oak30",
@@ -5420,7 +5552,17 @@
       },
       "imageCredit": null,
       "indoor": true,
-      "specialFeatures": null
+      "specialFeatures": null,
+      "alsoIn": {
+        "dining": "Restaurant"
+      },
+      "features": {
+        "diningOptions": [
+          "dine-in",
+          "takeout"
+        ],
+        "kidFriendly": true
+      }
     },
     {
       "id": "act-019",
@@ -6885,7 +7027,8 @@
       "features": {
         "diningOptions": [
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "googleBusiness": "https://maps.google.com/?cid=12385527750917757899",
       "lat": 39.3536031,
@@ -6909,7 +7052,10 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": false,
-      "costRank": 1
+      "costRank": 1,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-grn06",
@@ -6930,7 +7076,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$$",
       "googleBusiness": "https://maps.app.goo.gl/DeHXs5rmksY1B22u9",
@@ -6959,7 +7106,10 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 1
+      "costRank": 1,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-oak32",
@@ -6974,9 +7124,9 @@
       ],
       "features": {
         "diningOptions": [
-          "takeout",
-          "delivery"
-        ]
+          "takeout"
+        ],
+        "kidFriendly": true
       },
       "googleBusiness": "https://maps.google.com/?cid=12269286911005737360",
       "lat": 39.4081569,
@@ -7001,7 +7151,10 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": false,
-      "costRank": 1
+      "costRank": 1,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-mch19",
@@ -7020,7 +7173,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "googleBusiness": "https://maps.google.com/?cid=11933174299520213116",
       "lat": 39.5630392,
@@ -7049,7 +7203,10 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 2,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-grn07",
@@ -7365,7 +7522,7 @@
       "subcategory": "Restaurant",
       "name": "Ace's Run Restaurant & Pub",
       "status": "open",
-      "town": "McHenry",
+      "town": "Oakland",
       "address": "20160 Garrett Hwy, Oakland, MD 21550, USA",
       "phone": "301-387-6688",
       "website": "http://acesrun.com/",
@@ -7397,7 +7554,9 @@
         ],
         "boatAccessible": true,
         "dogFriendly": true,
-        "waterfront": true
+        "waterfront": true,
+        "kidFriendly": true,
+        "catering": true
       },
       "priceLevel": "$$",
       "accessibility": {
@@ -7416,7 +7575,13 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 4
+      "costRank": 4,
+      "dietary": {
+        "glutenFree": "available"
+      },
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-oakheid",
@@ -7449,7 +7614,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "accessibility": {
@@ -7468,7 +7634,10 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 2,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-mchtrou",
@@ -7540,7 +7709,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "liveMusic": true
       },
       "priceLevel": "$",
       "accessibility": {
@@ -7558,7 +7728,10 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "act-west01",
@@ -7767,7 +7940,8 @@
           "dine-in",
           "takeout",
           "delivery"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "lat": 39.410984,
@@ -7792,7 +7966,10 @@
         "google": 3.7,
         "googleCount": 752
       },
-      "costRank": 1
+      "costRank": 1,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-oak208",
@@ -7866,7 +8043,8 @@
           "takeout",
           "delivery"
         ],
-        "dogFriendly": true
+        "dogFriendly": true,
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=363761286114934438",
@@ -7895,7 +8073,10 @@
       "businessType": "chain",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 2,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-mul01",
@@ -8082,9 +8263,11 @@
         "servesWine": true,
         "servesCocktails": true,
         "diningOptions": [
-          "dine-in"
+          "dine-in",
+          "takeout"
         ],
-        "liveMusic": true
+        "liveMusic": true,
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=4622206017045430330",
@@ -8112,7 +8295,10 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-mch25",
@@ -8169,7 +8355,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=12588355234332822562",
@@ -8198,12 +8385,15 @@
       "businessType": "local",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 2,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-oak212",
       "category": "dining",
-      "name": "Don Petron Oakland",
+      "name": "Don Patron",
       "status": "open",
       "town": "Oakland",
       "address": "13107 Garrett Hwy",
@@ -8220,7 +8410,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=9142527652457666696",
@@ -8251,7 +8442,13 @@
       "businessType": "chain",
       "specialFeatures": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 2,
+      "dietary": {
+        "glutenFree": "available"
+      },
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "act-oak02",
@@ -8441,7 +8638,8 @@
           "dine-in",
           "takeout",
           "delivery"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "lat": 39.556334799999995,
@@ -8458,7 +8656,10 @@
       },
       "indoor": true,
       "costRank": 1,
-      "menuUrl": "https://www.bk.com/menu"
+      "menuUrl": "https://www.bk.com/menu",
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-fri04",
@@ -8483,7 +8684,8 @@
         "liveMusic": true,
         "servesBeer": true,
         "servesWine": true,
-        "servesCocktails": true
+        "servesCocktails": true,
+        "kidFriendly": true
       },
       "sponsor": {
         "tier": "free"
@@ -8512,7 +8714,10 @@
       "tags": [],
       "lastVerified": null,
       "indoor": true,
-      "costRank": 3
+      "costRank": 3,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-mul03",
@@ -8720,7 +8925,8 @@
           "dine-in",
           "takeout",
           "delivery"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=626278873100468562",
@@ -8748,7 +8954,13 @@
       },
       "lastVerified": null,
       "indoor": true,
-      "costRank": 2
+      "costRank": 2,
+      "dietary": {
+        "glutenFree": "available"
+      },
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "att-016",
@@ -9021,7 +9233,9 @@
       "website": "https://blackthornecellars.com",
       "hours": "Monday: 12:00 – 5:00 PM | Tuesday: 12:00 – 5:00 PM | Wednesday: 12:00 – 5:00 PM | Thursday: 12:00 – 5:00 PM | Friday: 12:00 – 5:00 PM | Saturday: 12:00 – 6:00 PM | Sunday: 12:00 – 5:00 PM",
       "features": {
-        "dogFriendly": true
+        "dogFriendly": true,
+        "liveMusic": true,
+        "kidFriendly": true
       },
       "googleBusiness": "https://maps.google.com/?cid=11471474939344248900",
       "lat": 39.4606825,
@@ -9049,7 +9263,10 @@
       },
       "lastVerified": null,
       "indoor": true,
-      "costRank": 4
+      "costRank": 4,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-fri06",
@@ -9065,7 +9282,8 @@
       "features": {
         "diningOptions": [
           "delivery"
-        ]
+        ],
+        "catering": true
       },
       "googleBusiness": "https://maps.google.com/?cid=13919707953553449177",
       "lat": 39.663646,
@@ -9078,7 +9296,7 @@
       "accessibility": {
         "wheelchairParking": true
       },
-      "subcategory": null,
+      "subcategory": "Catering",
       "type": null,
       "facebook": null,
       "price": null,
@@ -9931,7 +10149,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=12102613216680084186",
@@ -9949,7 +10168,10 @@
       },
       "indoor": true,
       "costRank": 2,
-      "facebook": "https://www.facebook.com/profile.php?id=100065365965334"
+      "facebook": "https://www.facebook.com/profile.php?id=100065365965334",
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "act-grn01",
@@ -10487,7 +10709,15 @@
       },
       "facebook": "https://www.facebook.com/partyatthealley/",
       "menuUrl": null,
-      "specialFeatures": null
+      "specialFeatures": null,
+      "alsoIn": {
+        "dining": "Restaurant"
+      },
+      "features": {
+        "diningOptions": [
+          "dine-in"
+        ]
+      }
     },
     {
       "id": "act-ind02",
@@ -11101,7 +11331,13 @@
         "google": 4.6,
         "googleCount": 1302
       },
-      "costRank": 3
+      "costRank": 3,
+      "features": {
+        "kidFriendly": true
+      },
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-cmd01",
@@ -11759,7 +11995,9 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "dogFriendly": true,
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=16615482976288883963",
@@ -11775,7 +12013,10 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "costRank": 3
+      "costRank": 3,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-fpa01",
@@ -13065,7 +13306,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=8960583550145004275",
@@ -13081,7 +13323,10 @@
         "wheelchairRestroom": true,
         "wheelchairSeating": true
       },
-      "costRank": 1
+      "costRank": 1,
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-oak217",
@@ -13106,7 +13351,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=13993060599870227364",
@@ -13123,7 +13369,10 @@
         "wheelchairSeating": true
       },
       "costRank": 2,
-      "facebook": "https://www.facebook.com/profile.php?id=100063701792404"
+      "facebook": "https://www.facebook.com/profile.php?id=100063701792404",
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-tw11103",
@@ -13433,7 +13682,8 @@
         "diningOptions": [
           "dine-in",
           "takeout"
-        ]
+        ],
+        "kidFriendly": true
       },
       "priceLevel": "$",
       "googleBusiness": "https://maps.google.com/?cid=2114288962247798019",
@@ -13450,7 +13700,10 @@
         "wheelchairSeating": true
       },
       "costRank": 3,
-      "menuUrl": "https://shorthornstavern.com/food-menu"
+      "menuUrl": "https://shorthornstavern.com/food-menu",
+      "vibes": [
+        "family"
+      ]
     },
     {
       "id": "din-dwv02",
@@ -14344,6 +14597,479 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       }
+    },
+    {
+      "id": "din-oak219",
+      "category": "dining",
+      "subcategory": "Bar & Grill",
+      "name": "Evelyn's",
+      "status": "open",
+      "town": "Oakland",
+      "address": "20160 Garrett Hwy, Oakland, MD 21550",
+      "phone": "301-387-6688",
+      "website": "https://www.acesrun.com/evelyns/",
+      "facebook": null,
+      "description": "Hidden cocktail lounge inside Ace's Run. Classic martinis, rare spirits and small plates, by reservation only, Thursday through Saturday. Check in at the Ace's Run host stand.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.5089341,
+      "lng": -79.3230997,
+      "tags": [],
+      "indoor": true,
+      "features": {
+        "servesCocktails": true,
+        "diningOptions": [
+          "dine-in"
+        ]
+      },
+      "type": "Bar"
+    },
+    {
+      "id": "din-grn09",
+      "category": "dining",
+      "subcategory": "Breakfast & Diner",
+      "name": "Little Sandy's at The Ridge",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "4008 National Pike, Grantsville, MD 21536",
+      "phone": "301-746-8087",
+      "website": null,
+      "facebook": null,
+      "description": "Homestyle diner at Keysers Ridge, right off I-68. Breakfast, hot dinners, homemade bread and milkshakes.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.6942459,
+      "lng": -79.2490448,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=17965071369572316216",
+      "ratings": {
+        "google": 4.7,
+        "googleCount": 125
+      },
+      "hours": "Monday: 6:00 AM – 9:00 PM | Tuesday: 6:00 AM – 9:00 PM | Wednesday: 6:00 AM – 9:00 PM | Thursday: 6:00 AM – 9:00 PM | Friday: 6:00 AM – 10:00 PM | Saturday: 6:00 AM – 10:00 PM | Sunday: 6:00 AM – 9:00 PM",
+      "features": {
+        "diningOptions": [
+          "dine-in",
+          "takeout"
+        ]
+      },
+      "priceLevel": "$"
+    },
+    {
+      "id": "din-mch30",
+      "category": "dining",
+      "subcategory": "Bakery & Cafe",
+      "name": "Mountain Flour Bakery",
+      "status": "open",
+      "town": "McHenry",
+      "address": "24586 Garrett Hwy, McHenry, MD 21541",
+      "phone": "240-442-5354",
+      "website": null,
+      "facebook": null,
+      "description": "Bakery inside Shop 'n Save in McHenry. Muffins, cookies and pepperoni rolls, plus custom and wedding cakes made to order.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.5630118,
+      "lng": -79.3567846,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=10694237855500557735",
+      "ratings": {
+        "google": 4.2,
+        "googleCount": 37
+      },
+      "hours": "Monday: 7:30 AM – 9:00 PM | Tuesday: 7:30 AM – 9:00 PM | Wednesday: 7:30 AM – 9:00 PM | Thursday: 7:30 AM – 9:00 PM | Friday: 7:30 AM – 10:00 PM | Saturday: 7:30 AM – 10:00 PM | Sunday: 7:30 AM – 9:00 PM",
+      "features": {
+        "diningOptions": [
+          "takeout"
+        ]
+      }
+    },
+    {
+      "id": "din-mul05",
+      "category": "dining",
+      "subcategory": "Brewery & Taproom",
+      "name": "Big Sandy Brews",
+      "status": "open",
+      "town": "Bruceton Mills",
+      "address": "207 Morgantown St #2, Bruceton Mills, WV 26525",
+      "phone": "304-413-2739",
+      "website": null,
+      "facebook": null,
+      "description": "Pub and winery with West Virginia craft beer, house-made wine, live music and a full menu, including beef on weck. Families and pets welcome.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.6590984,
+      "lng": -79.6389351,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=9428608873316037360",
+      "ratings": {
+        "google": 4.4,
+        "googleCount": 47
+      },
+      "hours": "Monday: Closed | Tuesday: 12:00 – 10:00 PM | Wednesday: 12:00 – 10:00 PM | Thursday: 12:00 – 10:00 PM | Friday: 12:00 – 10:00 PM | Saturday: 12:00 – 10:00 PM | Sunday: 12:00 – 10:00 PM",
+      "features": {
+        "dogFriendly": true,
+        "liveMusic": true,
+        "kidFriendly": true,
+        "servesBeer": true,
+        "servesWine": true,
+        "diningOptions": [
+          "dine-in",
+          "takeout"
+        ]
+      },
+      "priceLevel": "$",
+      "outsideArea": true,
+      "vibes": [
+        "family"
+      ]
+    },
+    {
+      "id": "din-acc08",
+      "category": "dining",
+      "subcategory": "Catering",
+      "name": "Huckleberry's Catering",
+      "status": "open",
+      "town": "Accident",
+      "address": "203 N Main St, Accident, MD 21520",
+      "phone": "301-750-5650",
+      "website": null,
+      "facebook": null,
+      "description": "Full-service caterer for weddings, parties and private dinners around Deep Creek Lake. Custom menus; no dining room.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.6301881,
+      "lng": -79.3185428,
+      "tags": [],
+      "indoor": false,
+      "googleBusiness": "https://maps.google.com/?cid=3649786366227175558",
+      "ratings": {
+        "google": 5,
+        "googleCount": 4
+      },
+      "features": {
+        "catering": true,
+        "diningOptions": [
+          "takeout"
+        ]
+      }
+    },
+    {
+      "id": "din-grn10",
+      "category": "dining",
+      "subcategory": "Breakfast & Diner",
+      "name": "IHOP",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "2815 Chestnut Ridge Rd, Grantsville, MD 21536",
+      "phone": "301-895-8135",
+      "website": "https://restaurants.ihop.com/md/grantsville/breakfast-2815-chestnut-ridge-rd-3562",
+      "facebook": null,
+      "description": "Pancakes, breakfast all day, burgers and dinners, just off I-68.",
+      "businessType": "chain",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.6914438,
+      "lng": -79.1038682,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=11187871360955877914",
+      "ratings": {
+        "google": 4.1,
+        "googleCount": 1580
+      },
+      "hours": "Monday: 6:00 AM – 10:00 PM | Tuesday: 6:00 AM – 10:00 PM | Wednesday: 6:00 AM – 10:00 PM | Thursday: 6:00 AM – 10:00 PM | Friday: 6:00 AM – 12:00 AM | Saturday: 6:00 AM – 12:00 AM | Sunday: 6:00 AM – 10:00 PM",
+      "features": {
+        "diningOptions": [
+          "dine-in",
+          "takeout",
+          "delivery"
+        ]
+      },
+      "priceLevel": "$"
+    },
+    {
+      "id": "din-grn11",
+      "category": "dining",
+      "subcategory": "Fast Food",
+      "name": "McDonald's (Grantsville)",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "4098 National Pike, Grantsville, MD 21536",
+      "phone": "301-746-6027",
+      "website": null,
+      "facebook": null,
+      "description": "Burgers, breakfast and coffee at Keysers Ridge, off I-68.",
+      "businessType": "chain",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.6944167,
+      "lng": -79.2473228,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=32847767734085888",
+      "ratings": {
+        "google": 3.9,
+        "googleCount": 1514
+      },
+      "hours": "Monday: 5:00 AM – 11:00 PM | Tuesday: 5:00 AM – 11:00 PM | Wednesday: 5:00 AM – 11:00 PM | Thursday: 5:00 AM – 11:00 PM | Friday: 5:00 AM – 12:00 AM | Saturday: 5:00 AM – 12:00 AM | Sunday: 5:00 AM – 11:00 PM",
+      "features": {
+        "diningOptions": [
+          "dine-in",
+          "takeout"
+        ]
+      },
+      "priceLevel": "$"
+    },
+    {
+      "id": "din-oak220",
+      "category": "dining",
+      "subcategory": "Fast Food",
+      "name": "Arby's (Oakland)",
+      "status": "open",
+      "town": "Oakland",
+      "address": "376 Weber Rd, Oakland, MD 21550",
+      "phone": null,
+      "website": "https://locations.arbys.com/md/oakland/376-weber-road.html",
+      "facebook": null,
+      "description": "Roast beef sandwiches, curly fries and shakes, with a drive-through.",
+      "businessType": "chain",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.4013369,
+      "lng": -79.3920777,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=13832571877068594567",
+      "ratings": {
+        "google": 4.1,
+        "googleCount": 484
+      },
+      "features": {
+        "diningOptions": [
+          "dine-in",
+          "takeout",
+          "delivery"
+        ]
+      },
+      "priceLevel": "$"
+    },
+    {
+      "id": "din-grn12",
+      "category": "dining",
+      "subcategory": "Fast Food",
+      "name": "Arby's (Grantsville)",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "3000 Chestnut Ridge Rd, Grantsville, MD 21536",
+      "phone": "301-895-4543",
+      "website": null,
+      "facebook": null,
+      "description": "Roast beef sandwiches and curly fries inside the Pilot travel center off I-68.",
+      "businessType": "chain",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.6922426,
+      "lng": -79.1002133,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=9998446091427205132",
+      "ratings": {
+        "google": 3.5,
+        "googleCount": 306
+      },
+      "hours": "Monday: Open 24 hours | Tuesday: Open 24 hours | Wednesday: Open 24 hours | Thursday: Open 24 hours | Friday: Open 24 hours | Saturday: Open 24 hours | Sunday: Open 24 hours",
+      "features": {
+        "diningOptions": [
+          "dine-in",
+          "takeout"
+        ]
+      },
+      "priceLevel": "$"
+    },
+    {
+      "id": "din-grn13",
+      "category": "dining",
+      "subcategory": "Pizza & Italian",
+      "name": "Little Caesars",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "2815 Chestnut Ridge Rd, Grantsville, MD 21536",
+      "phone": "301-895-8166",
+      "website": null,
+      "facebook": null,
+      "description": "Carry-out pizza next to I-68.",
+      "businessType": "chain",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.6916462,
+      "lng": -79.1036872,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=2152270756392136389",
+      "ratings": {
+        "google": 3.6,
+        "googleCount": 225
+      },
+      "features": {
+        "diningOptions": [
+          "takeout"
+        ]
+      },
+      "priceLevel": "$"
+    },
+    {
+      "id": "svc-oak51",
+      "category": "services",
+      "subcategory": "Grocery & Food",
+      "name": "Schrock's Country Store",
+      "status": "open",
+      "town": "Oakland",
+      "address": "3356 Underwood Rd, Oakland, MD 21550",
+      "phone": "301-334-3170",
+      "website": "https://schrockscountrystore.com",
+      "facebook": "https://www.facebook.com/Schrocks-Country-Store-1587762361345051/",
+      "description": "Family-owned country store south of Oakland. Made-to-order sandwiches on homemade bread, soft serve, bulk foods, deli meats and cheeses, and handcrafted furniture.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.3768951,
+      "lng": -79.430693,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=11520252644416926450",
+      "ratings": {
+        "google": 4.9,
+        "googleCount": 226
+      },
+      "hours": "Monday: 9:00 AM – 5:00 PM | Tuesday: 9:00 AM – 5:00 PM | Wednesday: 9:00 AM – 5:00 PM | Thursday: 9:00 AM – 5:00 PM | Friday: 9:00 AM – 5:00 PM | Saturday: 9:00 AM – 4:00 PM | Sunday: Closed"
+    },
+    {
+      "id": "svc-grn09",
+      "category": "services",
+      "subcategory": "Grocery & Food",
+      "name": "Maple & Vine Market",
+      "status": "open",
+      "town": "Grantsville",
+      "address": "146 Casselman Rd, Grantsville, MD 21536",
+      "phone": "240-522-8778",
+      "website": null,
+      "facebook": null,
+      "description": "Market beside The Mountain Grape Tavern with wine, prepared meals, olive oil and honey.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.6969182,
+      "lng": -79.1414626,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=3232218154572072264",
+      "ratings": {
+        "google": 5,
+        "googleCount": 1
+      },
+      "hours": "Monday: 11:00 AM – 4:00 PM | Tuesday: 11:00 AM – 4:00 PM | Wednesday: 11:00 AM – 4:00 PM | Thursday: 11:00 AM – 4:00 PM | Friday: 11:00 AM – 4:00 PM | Saturday: 11:00 AM – 4:00 PM | Sunday: 11:00 AM – 4:00 PM"
+    },
+    {
+      "id": "svc-fri08",
+      "category": "services",
+      "subcategory": "Gas & Convenience",
+      "name": "Good To Go",
+      "status": "open",
+      "town": "Friendsville",
+      "address": "8025 Friendsville Rd, Friendsville, MD 21531",
+      "phone": "301-746-5677",
+      "website": null,
+      "facebook": null,
+      "description": "Gas, hot food and a big selection of Bigfoot souvenirs, just off I-68.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.6633929,
+      "lng": -79.4198391,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=15817113782597302824",
+      "ratings": {
+        "google": 4.1,
+        "googleCount": 42
+      },
+      "hours": "Monday: 5:30 AM – 9:00 PM | Tuesday: 5:30 AM – 9:00 PM | Wednesday: 5:30 AM – 9:00 PM | Thursday: 5:30 AM – 9:00 PM | Friday: 5:30 AM – 9:00 PM | Saturday: 6:00 AM – 9:00 PM | Sunday: 7:00 AM – 9:00 PM"
+    },
+    {
+      "id": "svc-fri09",
+      "category": "services",
+      "subcategory": "Grocery & Food",
+      "name": "Friendsville Discount Liquors",
+      "status": "open",
+      "town": "Friendsville",
+      "address": "277 Maple St, Friendsville, MD 21531",
+      "phone": "301-746-5639",
+      "website": null,
+      "facebook": null,
+      "description": "Beer, wine and liquor on Maple Street in Friendsville.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.6640239,
+      "lng": -79.4082529,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=906026411667353355",
+      "ratings": {
+        "google": 4.4,
+        "googleCount": 61
+      },
+      "hours": "Monday: 9:00 AM – 7:00 PM | Tuesday: 9:00 AM – 7:00 PM | Wednesday: 9:00 AM – 7:00 PM | Thursday: 9:00 AM – 7:00 PM | Friday: 9:00 AM – 8:00 PM | Saturday: 9:00 AM – 8:00 PM | Sunday: Closed"
+    },
+    {
+      "id": "svc-oak52",
+      "category": "services",
+      "subcategory": "Gas & Convenience",
+      "name": "Luke's Liquors",
+      "status": "open",
+      "town": "Oakland",
+      "address": "435 N 3rd St, Oakland, MD 21550",
+      "phone": "301-334-1199",
+      "website": null,
+      "facebook": null,
+      "description": "Beer, wine and liquor with gas and a convenience store in Oakland.",
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": 39.4170678,
+      "lng": -79.4009061,
+      "tags": [],
+      "indoor": true,
+      "googleBusiness": "https://maps.google.com/?cid=2998947083104960791",
+      "ratings": {
+        "google": 4.5,
+        "googleCount": 191
+      },
+      "hours": "Monday: 6:00 AM – 12:00 AM | Tuesday: 6:00 AM – 12:00 AM | Wednesday: 6:00 AM – 12:00 AM | Thursday: 6:00 AM – 12:00 AM | Friday: 6:00 AM – 12:00 AM | Saturday: 6:00 AM – 12:00 AM | Sunday: 6:00 AM – 10:00 PM"
     }
   ]
 }
