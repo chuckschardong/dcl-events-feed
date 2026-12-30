@@ -53,7 +53,7 @@
   function rows(L) {
     return L.map(r => `<li><div class="sn-a"><h3>${esc(r.name)}</h3><small>${esc(r.place)} · about ${+r.miles} mi</small></div>`
       + `<div class="sn-b"><b>${esc(r.trails)}</b>${r.bar == null ? '' : `<i aria-hidden="true"><s style="width:${r.bar}%"></s></i>`}${r.lifts ? `<small>${esc(r.lifts)}</small>` : ''}</div>`
-      + `<div class="sn-c">${r.hours ? `<b>${esc(r.hours)}</b>` : ''}${r.note && /^Today .*[5-9](:\d\d)? PM|^Today .*1[01](:\d\d)? PM/.test(r.hours) ? `<small>${esc(r.note)}</small>` : ''}${r.snow ? `<small>${esc(r.snow)}</small>` : ''}</div>`
+      + `<div class="sn-c">${r.hours ? `<b>${esc(r.hours)}</b>` : ''}${r.note && /^Today .*[5-9](:\d\d)? PM|^Today .*1[01](:\d\d)? PM/.test(r.hours) ? `<small>${esc(r.note)}</small>` : ''}${r.verify && /^Today/.test(r.hours) ? '<small>Verify hours with resort</small>' : ''}${r.snow ? `<small>${esc(r.snow)}</small>` : ''}</div>`
       + `<div class="sn-d"><a href="${esc(r.report)}" target="_blank" rel="noopener" aria-label="${esc(r.name)} full report">Full report ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent(r.address)}" target="_blank" rel="noopener" aria-label="Directions to ${esc(r.name)}">Directions ↗</a>${r.when ? `<small>${esc(r.when)}</small>` : ''}</div></li>`).join('');
   }
   function mount(el, d, now, from) {

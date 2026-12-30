@@ -38,8 +38,11 @@
       "address": "Canaan Valley Resort Ski Area, Davis, WV 26260",
       "report": "https://www.canaanresort.com/trail-report", "onTheSnow": "west-virginia/canaan-valley-resort",
       "hoursFrom": "https://www.canaanresort.com/trail-report", "checked": "2026-12-30",
-      "_hours": "Left out: the resort's own page gave both 4:00 PM and 4:30 PM closing on Dec 28. Waiting for Chuck.",
-      "schedule": []
+      "_hours": "Dec 30: the resort's own page gave both 4:00 PM and 4:30 PM closing. Chuck chose 4:00 with a note to verify. No night skiing listed.",
+      "verify": true,
+      "schedule": [
+        { "from": "2026-12-26", "to": "2027-03-07", "week": ["9:00-16:00", "9:00-16:00", "9:00-16:00", "9:00-16:00", "9:00-16:00", "9:00-16:00", "9:00-16:00"] }
+      ]
     },
     {
       "id": "hidden-valley", "name": "Hidden Valley", "place": "Pennsylvania", "miles": 59, "lat": 40.058, "lng": -79.2583,
