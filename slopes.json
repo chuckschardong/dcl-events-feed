@@ -4,7 +4,7 @@
   "sourceLabel": "OnTheSnow (reported by Wisp Resort)",
   "details": "https://www.wispresort.com/mountain-report-cams/",
   "status": "open",
-  "reportedAt": "2026-12-29T12:40:49+00:00",
+  "reportedAt": "2026-12-30T12:22:28+00:00",
   "openingDate": "2026-12-27",
   "closingDate": "2027-03-14",
   "runs": {
@@ -64,8 +64,8 @@
   },
   "snow": {
     "last24": 1,
-    "last48": 7,
-    "last72": 7,
+    "last48": 2,
+    "last72": 8,
     "base": 13,
     "summit": null
   },
