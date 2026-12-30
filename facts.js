@@ -2058,6 +2058,209 @@ window.HUB_FACTS = {
       ],
       "status": "active",
       "verified": "2026-12-30"
+    },
+    {
+      "id": "fact-109",
+      "title": "The bridge the county wouldn't give up:",
+      "text": "when the lake was being built, the power company wanted to close part of Glendale Road. County commissioners said no unless it paid for a new steel bridge. That one-lane bridge carried traffic until 1997.",
+      "topic": "The lake",
+      "places": [
+        "Oakland",
+        "Swanton"
+      ],
+      "listingId": null,
+      "seasons": [],
+      "sources": [
+        {
+          "label": "The Garrett Chronicles",
+          "url": "https://www.facebook.com/photo/?fbid=122120283249559682"
+        },
+        {
+          "label": "Garrett College",
+          "url": "https://www.garrettcollege.edu/news-nichols-discusses-pre-lake-deep-creek.php"
+        },
+        {
+          "label": "HMDB",
+          "url": "https://www.hmdb.org/m.asp?m=275457"
+        }
+      ],
+      "status": "active",
+      "verified": "2026-12-30"
+    },
+    {
+      "id": "fact-110",
+      "title": "One week's notice:",
+      "text": "the coal town of Kempton, in the county's southwest corner, had nearly 900 people in the 1930s. In April 1950 a note in the company store window said the mine would close in a week, and most families moved away.",
+      "topic": "Kitzmiller & the upper Potomac",
+      "places": [],
+      "listingId": null,
+      "seasons": [],
+      "sources": [
+        {
+          "label": "The Garrett Chronicles",
+          "url": "https://www.facebook.com/photo/?fbid=122119132635559682"
+        },
+        {
+          "label": "Kempton Historical Archaeology Project",
+          "url": "https://kemptonarchaeology.com/"
+        },
+        {
+          "label": "Frostburg State University",
+          "url": "https://www.frostburg.edu/news/2019/09/ghost-town.php"
+        }
+      ],
+      "status": "active",
+      "verified": "2026-12-30"
+    },
+    {
+      "id": "fact-111",
+      "title": "The church that rode the rails:",
+      "text": "in 1913 a small Garrett County chapel was taken apart, sent 240 miles by train and rebuilt in Baltimore. It held its first service there that Christmas and is still a church today.",
+      "topic": "Towns & names",
+      "places": [],
+      "listingId": null,
+      "seasons": [],
+      "sources": [
+        {
+          "label": "The Garrett Chronicles",
+          "url": "https://www.facebook.com/photo/?fbid=122119402905559682"
+        },
+        {
+          "label": "Church of the Nativity and Holy Comforter",
+          "url": "https://nativitycomforter.org/about-us/"
+        }
+      ],
+      "status": "active",
+      "verified": "2026-12-30"
+    },
+    {
+      "id": "fact-112",
+      "title": "Garrett County's tree at the U.S. Capitol:",
+      "text": "the 1978 Capitol Christmas Tree was a 60-foot Norway spruce from Savage River State Forest, the tallest used there up to that time.",
+      "topic": "Savage River, Big Run & Bloomington",
+      "places": [
+        "Grantsville",
+        "Swanton"
+      ],
+      "listingId": "att-017",
+      "seasons": [
+        "Winter"
+      ],
+      "sources": [
+        {
+          "label": "The Garrett Chronicles",
+          "url": "https://www.facebook.com/photo/?fbid=122116267545559682"
+        },
+        {
+          "label": "Architect of the Capitol",
+          "url": "https://aoc.gov/christmas"
+        }
+      ],
+      "status": "active",
+      "verified": "2026-12-30"
+    },
+    {
+      "id": "fact-113",
+      "title": "They walked for the vote:",
+      "text": "in June 1914, seven women from Baltimore hiked through 14 Garrett County towns, Sang Run among them, to campaign for women's suffrage. They signed up 820 new members.",
+      "topic": "Sang Run",
+      "places": [
+        "Sang Run",
+        "Oakland"
+      ],
+      "listingId": "att-014",
+      "seasons": [],
+      "sources": [
+        {
+          "label": "The Garrett Chronicles",
+          "url": "https://www.facebook.com/photo/?fbid=122110952763559682"
+        },
+        {
+          "label": "HMDB",
+          "url": "https://www.hmdb.org/m.asp?m=152754"
+        },
+        {
+          "label": "Preservation Maryland",
+          "url": "https://preservationmaryland.org/?p=28699"
+        }
+      ],
+      "status": "active",
+      "verified": "2026-12-30"
+    },
+    {
+      "id": "fact-114",
+      "title": "Did George Washington drink here?",
+      "text": "Local tradition says he stopped at Oakland's Washington Spring on September 26, 1784. His diary doesn't mention the spring, but it does say he had only boiled corn to eat that day.",
+      "topic": "Oakland",
+      "places": [
+        "Oakland"
+      ],
+      "listingId": null,
+      "seasons": [],
+      "sources": [
+        {
+          "label": "The Garrett Chronicles",
+          "url": "https://www.facebook.com/photo/?fbid=122110494063559682"
+        },
+        {
+          "label": "Founders Online (Washington's diary)",
+          "url": "https://founders.archives.gov/documents/Washington/01-04-02-0001-0001-0025"
+        },
+        {
+          "label": "HMDB",
+          "url": "https://www.hmdb.org/m.asp?m=68806"
+        }
+      ],
+      "status": "active",
+      "verified": "2026-12-30"
+    },
+    {
+      "id": "fact-115",
+      "title": "Before the National Road, there was Nemacolin's Path.",
+      "text": "A Lenape (Delaware) man named Nemacolin helped mark a route through the Grantsville area. Parts of it later became Braddock's Road and then the National Road.",
+      "topic": "Grantsville & Little Crossings",
+      "places": [
+        "Grantsville"
+      ],
+      "listingId": null,
+      "seasons": [],
+      "sources": [
+        {
+          "label": "The Garrett Chronicles",
+          "url": "https://www.facebook.com/reel/1726577112372747/"
+        },
+        {
+          "label": "HMDB",
+          "url": "https://www.hmdb.org/m.asp?m=310836"
+        }
+      ],
+      "status": "active",
+      "verified": "2026-12-30"
+    },
+    {
+      "id": "fact-116",
+      "title": "Chicken and waffles for Christmas breakfast:",
+      "text": "that's what a guest at Oakland's Commercial Hotel wrote home about in 1911. Dinner was turkey, plum pudding and frozen custard.",
+      "topic": "Oakland",
+      "places": [
+        "Oakland"
+      ],
+      "listingId": null,
+      "seasons": [
+        "Winter"
+      ],
+      "sources": [
+        {
+          "label": "The Garrett Chronicles",
+          "url": "https://www.facebook.com/photo/?fbid=122116720005559682"
+        },
+        {
+          "label": "HMDB",
+          "url": "https://www.hmdb.org/m.asp?m=139001"
+        }
+      ],
+      "status": "active",
+      "verified": "2026-12-30"
     }
   ]
 };
