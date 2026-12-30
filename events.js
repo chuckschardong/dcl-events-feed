@@ -15191,7 +15191,7 @@ window.HUB_EVENTS = {
     {
       "id": "evt-464",
       "type": "dated",
-      "name": "First Day Hike (1-mile) — Deep Creek Lake State Park",
+      "name": "Lake Facts Hike (1-mile First Day Hike) — Deep Creek Lake State Park",
       "description": "First Day Hike at Deep Creek Lake State Park. Join the MCC team for a 1-mile scenic hike and learn about the history of Maryland's largest freshwater lake while enjoying the beautiful view of Deep Creek Lake. Meet at the Discovery Center prior to the 10:00 AM start on Friday, January 1. Dress for the weather. Restrooms and refreshments, including hot cocoa, at the Discovery Center, which will be open January 1.",
       "category": "Outdoors & Nature",
       "location": "Discovery Center, Deep Creek Lake State Park, 898 State Park Rd, Swanton, MD",
@@ -15228,7 +15228,7 @@ window.HUB_EVENTS = {
     {
       "id": "evt-465",
       "type": "dated",
-      "name": "First Day Hike (3-mile) — Deep Creek Lake State Park",
+      "name": "Brant Mine Hike (3-mile First Day Hike) — Deep Creek Lake State Park",
       "description": "First Day Hike at Deep Creek Lake State Park. Three-mile guided hike through Beckman's Trail, learning the history of the Brant Coal mine, led by the MCC team. Meet at the Discovery Center before the 12:00 PM start on Friday, January 1. Warm refreshments at the Discovery Center afterwards. Winter clothing and sturdy footwear; leashed pets welcome. Trail is not accessible for wheelchairs or strollers; restrooms at the Discovery Center.",
       "category": "Outdoors & Nature",
       "location": "Discovery Center, Deep Creek Lake State Park, 898 State Park Rd, Swanton, MD",
@@ -15242,8 +15242,8 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2027-01-01",
-          "notes": "3-mile Beckman's Trail hike, meet at Discovery Center",
-          "time": "12:00 PM"
+          "time": "12:00 PM",
+          "notes": "About 3 miles on Beckman's Trail, meet at the Discovery Center"
         }
       ],
       "tags": [
@@ -18811,13 +18811,13 @@ window.HUB_EVENTS = {
     {
       "id": "evt-578",
       "type": "dated",
-      "name": "The Remedy at Honi Honi Bar",
-      "description": "The Remedy live at Honi Honi Bar, Friday, January 1, 2027 at 7:00 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "name": "Campfire Gypsies at Honi Honi Bar",
+      "description": "Campfire Gypsies live at Honi Honi Bar, Friday, January 1, 2027 at 8:00 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
       "category": "Music",
       "location": "Honi Honi Bar",
       "address": null,
       "town": "Oakland",
-      "website": "https://www.facebook.com/events/1167296692758370/",
+      "website": "https://www.facebook.com/honihonibar/",
       "phone": null,
       "lat": 39.504602,
       "lng": -79.324923,
@@ -18825,8 +18825,8 @@ window.HUB_EVENTS = {
       "dates": [
         {
           "date": "2027-01-01",
-          "notes": null,
-          "time": "7:00 PM"
+          "time": "8:00 PM",
+          "notes": null
         }
       ],
       "tags": [],
@@ -22877,6 +22877,120 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-702",
+      "type": "dated",
+      "name": "A New Year's Novice Hike — New Germany State Park (11 AM)",
+      "description": "1-mile First Day Hike at New Germany State Park for beginners, meeting at the Lake House.",
+      "category": "Outdoors & Nature",
+      "location": "New Germany State Park, 403 McAndrews Hill Rd, Grantsville, MD 21536",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://dnr.maryland.gov/publiclands/Pages/firstdayhikes.aspx",
+      "phone": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "11:00 AM",
+          "notes": "1 mile, meet at the Lake House"
+        }
+      ],
+      "tags": [
+        "first day hike",
+        "hiking",
+        "state park"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2026-12-30",
+      "sourceLabel": "Maryland DNR First Day Hikes 2027",
+      "venueId": "att-010"
+    },
+    {
+      "id": "evt-703",
+      "type": "dated",
+      "name": "New Germany Evening Hike — New Germany State Park (4:30 PM)",
+      "description": "1.1-mile evening First Day Hike at New Germany State Park, meeting at the Lake House.",
+      "category": "Outdoors & Nature",
+      "location": "New Germany State Park, 403 McAndrews Hill Rd, Grantsville, MD 21536",
+      "address": null,
+      "town": "Grantsville",
+      "website": "https://dnr.maryland.gov/publiclands/Pages/firstdayhikes.aspx",
+      "phone": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "4:30 PM",
+          "notes": "1.1 miles, meet at the Lake House"
+        }
+      ],
+      "tags": [
+        "first day hike",
+        "hiking",
+        "state park"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2026-12-30",
+      "sourceLabel": "Maryland DNR First Day Hikes 2027",
+      "venueId": "att-010"
+    },
+    {
+      "id": "evt-704",
+      "type": "dated",
+      "name": "Herrington Manor First Day Hike — Herrington Manor State Park",
+      "description": "Ranger-led First Day Hike of about 3 miles at Herrington Manor State Park, meeting at the Lake House. No registration needed.",
+      "category": "Outdoors & Nature",
+      "location": "Herrington Manor State Park, 222 Herrington Ln, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://dnr.maryland.gov/publiclands/Pages/firstdayhikes.aspx",
+      "phone": null,
+      "lat": 39.4537994,
+      "lng": -79.4481708,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "1:00 PM",
+          "notes": "About 3 miles, meet at the Lake House"
+        }
+      ],
+      "tags": [
+        "first day hike",
+        "hiking",
+        "state park"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2026-12-30",
+      "sourceLabel": "Maryland DNR First Day Hikes 2027",
+      "venueId": "att-oak08"
     }
   ]
 };
