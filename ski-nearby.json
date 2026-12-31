@@ -171,9 +171,9 @@
       "source": "https://www.onthesnow.com/west-virginia/timberline-four-seasons/skireport",
       "now": {
         "status": "open",
-        "reportedAt": "2026-12-30T20:31:19+00:00",
+        "reportedAt": "2026-12-31T15:10:16+00:00",
         "runs": {
-          "open": 15,
+          "open": 18,
           "total": 20
         },
         "lifts": {
@@ -181,7 +181,7 @@
           "total": 4
         },
         "snow": {
-          "last24": 3,
+          "last24": 0,
           "base": 18
         }
       }
@@ -261,7 +261,7 @@
       "source": "https://www.onthesnow.com/pennsylvania/seven-springs/skireport",
       "now": {
         "status": "open",
-        "reportedAt": "2026-12-30T20:23:17+00:00",
+        "reportedAt": "2026-12-31T14:59:26+00:00",
         "runs": {
           "open": 4,
           "total": 42
@@ -271,7 +271,7 @@
           "total": 14
         },
         "snow": {
-          "last24": 1,
+          "last24": 0,
           "base": null
         }
       }
@@ -326,7 +326,7 @@
       "source": "https://www.onthesnow.com/west-virginia/canaan-valley-resort/skireport",
       "now": {
         "status": "open",
-        "reportedAt": "2026-12-30T20:35:28+00:00",
+        "reportedAt": "2026-12-31T15:07:47+00:00",
         "runs": {
           "open": 9,
           "total": 26
@@ -336,7 +336,7 @@
           "total": 6
         },
         "snow": {
-          "last24": 3,
+          "last24": 0,
           "base": 12
         }
       }
@@ -409,7 +409,7 @@
       "source": "https://www.onthesnow.com/pennsylvania/hidden-valley-resort/skireport",
       "now": {
         "status": "open",
-        "reportedAt": "2026-12-30T20:26:34+00:00",
+        "reportedAt": "2026-12-31T14:57:39+00:00",
         "runs": {
           "open": 4,
           "total": 30
@@ -419,7 +419,7 @@
           "total": 6
         },
         "snow": {
-          "last24": 1,
+          "last24": 0,
           "base": null
         }
       }
