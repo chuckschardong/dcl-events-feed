@@ -244,6 +244,33 @@
       "lastVerified": "2026-12-30"
     },
     {
+      "id": "spc-87df981939",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Cheeseburger Thursday",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-31",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Cheeseburger, fries, drink",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid02Cn8bdikJeSdaqVuQuus5BsWKr79X6iTkZuYiqczGVPaxogy1jTeZp2vMKYjwgaDdl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-31"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -1086,6 +1113,33 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-2e699c18ea",
+      "listingId": "din-grn04",
+      "venue": "Penn Alps Restaurant & Craft Shop",
+      "title": "New Year's Eve roast pork and sauerkraut $11.99",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2026-12-31",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Roast pork and sauerkraut, choice of potato $11.99",
+          "time": "11:00 AM – 7:00 PM",
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063508933491/posts/pfbid036c96mPU1rmbHEpLE5imwPfK8RKJSCRxiyCXW5BLF8doqYKbKmfghX4jpNLS9oA62l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-31"
+    },
+    {
       "id": "spc-4e3be546b4",
       "listingId": "din-mch04",
       "venue": "Pine Lodge Steakhouse",
@@ -1201,6 +1255,52 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "spc-6bd31b8333",
+      "listingId": "din-twv01",
+      "venue": "Shorthorns Tavern & Grill",
+      "title": "Thursday Wing Special",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "thu",
+          "date": null,
+          "title": "Bone-in wings $1 each",
+          "time": "11:00 AM – 9:00 PM",
+          "price": "$1 each",
+          "notes": null,
+          "theme": "wings"
+        },
+        {
+          "day": "thu",
+          "date": null,
+          "title": "Boneless wing deals",
+          "time": "11:00 AM – 9:00 PM",
+          "price": null,
+          "notes": null,
+          "theme": "wings"
+        },
+        {
+          "day": "thu",
+          "date": null,
+          "title": "Wing & pizza combo",
+          "time": "11:00 AM – 9:00 PM",
+          "price": null,
+          "notes": null,
+          "theme": "wings"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61573405748786/posts/pfbid02uxEGrhBB9FHaHE7hxKmMAECBKD4swNkr6rYobnVtvydKhznabSBpqN3JZ6M6cQ7ol/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-31"
     },
     {
       "id": "spc-37bd5a2cf5",
@@ -1876,52 +1976,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-27"
-    },
-    {
-      "id": "spc-6bd31b8333",
-      "listingId": "din-twv01",
-      "venue": "Shorthorns Tavern & Grill",
-      "title": "Thursday Wing Special",
-      "kind": "weekly",
-      "standing": true,
-      "validFrom": null,
-      "validTo": null,
-      "items": [
-        {
-          "day": "thu",
-          "date": null,
-          "title": "Bone-in wings $1 each",
-          "time": "11:00 AM – 9:00 PM",
-          "price": "$1 each",
-          "notes": null,
-          "theme": "wings"
-        },
-        {
-          "day": "thu",
-          "date": null,
-          "title": "Boneless wing deals",
-          "time": "11:00 AM – 9:00 PM",
-          "price": null,
-          "notes": null,
-          "theme": "wings"
-        },
-        {
-          "day": "thu",
-          "date": null,
-          "title": "Wing & pizza combo",
-          "time": "11:00 AM – 9:00 PM",
-          "price": null,
-          "notes": null,
-          "theme": "wings"
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61573405748786/posts/pfbid02uxEGrhBB9FHaHE7hxKmMAECBKD4swNkr6rYobnVtvydKhznabSBpqN3JZ6M6cQ7ol/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-31"
     }
   ],
   "closedDays": {
