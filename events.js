@@ -23250,6 +23250,42 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "svc-acc02"
+    },
+    {
+      "id": "evt-713",
+      "type": "dated",
+      "name": "SuGO Sunday — Play Out Loud",
+      "description": "SuGO Sunday at Play Out Loud in Oakland.",
+      "category": "Community",
+      "location": "Play Out Loud, 115 S 2nd St, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/3692342147597736/",
+      "phone": null,
+      "lat": 39.4086898,
+      "lng": -79.4084489,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "time": "2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "att-oak02"
     }
   ]
 };
