@@ -1498,7 +1498,7 @@ window.HUB_SPECIALS = {
     },
     {
       "id": "spc-3437ce9c45",
-      "listingId": "act-mch03",
+      "listingId": "din-mch05",
       "venue": "The Greene Turtle",
       "title": "Tuesday Wings",
       "kind": "weekly",
