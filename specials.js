@@ -855,7 +855,7 @@ window.HUB_SPECIALS = {
         {
           "day": "thu",
           "date": "2026-12-31",
-          "title": "Surf & Turf — 65 (price as posted, no dollar sign)",
+          "title": "Surf & Turf — 65",
           "time": "5–9 PM",
           "price": null,
           "notes": "New Year's Eve serving 5-9 PM.",
@@ -864,7 +864,7 @@ window.HUB_SPECIALS = {
         {
           "day": "thu",
           "date": "2026-12-31",
-          "title": "Ultimate seafood plate — 75 (price as posted, no dollar sign)",
+          "title": "Ultimate seafood plate — 75",
           "time": "5–9 PM",
           "price": null,
           "notes": "Snow crab legs, shrimp, oysters, clams, mussels, scallops and a lobster tail, as posted. Serving 5-9 PM.",
