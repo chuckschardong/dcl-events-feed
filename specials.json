@@ -238,33 +238,6 @@
       "lastVerified": "2026-12-30"
     },
     {
-      "id": "spc-ad93800c38",
-      "listingId": "svc-004",
-      "venue": "Arrowhead Market",
-      "title": "Wednesday chicken sandwich $9.09 — Dec 30",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-30",
-      "validTo": "2026-12-30",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Chicken sandwich special — $9.09",
-          "time": null,
-          "price": null,
-          "notes": "Serving hours not stated in verified text."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/arrowheadmarket/posts/pfbid0n1ywX6Dmx7j3Hkk2VpN3R6Meo2NmJzcPuY3ZK2nH9X9xkbVrQXaWXTcKfNVN3ael",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-30"
-    },
-    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -901,33 +874,6 @@
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-5ff00aecf6",
-      "listingId": "din-acc01",
-      "venue": "MoonShadow",
-      "title": "Wednesday Wing Night",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-11-25",
-      "validTo": "2026-12-30",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-11-25",
-          "title": "10 wings for $10, 4-9 PM",
-          "time": "4–9 PM",
-          "price": null,
-          "notes": "Every Wednesday Nov 25-Dec 30"
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/events/1689627346280913/1689627349614246/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-14"
-    },
-    {
       "id": "spc-fbf2d82394",
       "listingId": "din-acc01",
       "venue": "MoonShadow",
@@ -953,6 +899,33 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "spc-d4e0e5d5db",
+      "listingId": "din-grn02",
+      "venue": "Mountain Grape Tavern",
+      "title": "NYE Dec 31 seating update: only 5 PM or 9 PM slots remain (correction)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-31",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "NYE dinner seating nearly full — only 5 PM or 9 PM slots remain, very few tables, no groups over 4; last food seating 9 PM; DJ Duo Harmony 7-9 PM, karaoke 9-11 PM, sparkling wine toast at midnight",
+          "time": "7–9 PM",
+          "price": null,
+          "notes": "Update to Dec 29 NYE entry (dinner 5-9). Price not stated on Dec 30 flyer."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/mountaingrapetavern",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-31"
     },
     {
       "id": "spc-80c1846c72",
@@ -1049,33 +1022,6 @@
       "lastVerified": "2026-12-29"
     },
     {
-      "id": "spc-ec7a6ef8d1",
-      "listingId": "din-mul04",
-      "venue": "Mt Top Convenience",
-      "title": "Wednesday lunch price correction — Hot Pastrami Sandwich $12.99 Dec 30",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-30",
-      "validTo": "2026-12-30",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Hot Pastrami Sandwich with Curly Fries — $12.99",
-          "time": null,
-          "price": null,
-          "notes": "Price correction: Dec 27 weekly entry (Dec 28-Jan 1) listed this Wednesday lunch with no price; venue flyer Dec 30 states $12.99, ask about soup of the day. Serving time not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/mttopconvenience/posts/pfbid0YouhwgsrEYgorQytTNXzYFLC7AR7z1o7RfpWJAK9bvoioqae8ftrPcSvLpsZCMHUl",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-30"
-    },
-    {
       "id": "spc-9460a07950",
       "listingId": "din-oak08",
       "venue": "Pawn Run Bar + Kitchen",
@@ -1101,33 +1047,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-603ac26318",
-      "listingId": "din-grn04",
-      "venue": "Penn Alps",
-      "title": "Deep fried shrimp $11.99",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-30",
-      "validTo": "2026-12-30",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Deep fried shrimp $11.99",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://m.facebook.com/story.php?story_fbid=1802883701838577&id=100063508933491",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-30"
     },
     {
       "id": "spc-4e3be546b4",
@@ -1227,60 +1146,6 @@
       "lastVerified": "2026-12-26"
     },
     {
-      "id": "spc-952bc249ab",
-      "listingId": "din-mch04",
-      "venue": "Pine Lodge Steakhouse",
-      "title": "Teriyaki chicken features",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-30",
-      "validTo": "2026-12-30",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Teriyaki chicken features",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://m.facebook.com/story.php?story_fbid=1830928619033306&id=100063485563649",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-30"
-    },
-    {
-      "id": "spc-cb2059019f",
-      "listingId": "din-mch04",
-      "venue": "Pine Lodge Steakhouse",
-      "title": "Features correction — Wed Dec 30 (Sweet Teriyaki Salmon etc.)",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-30",
-      "validTo": "2026-12-30",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Features: Sweet Teriyaki Salmon (supper); Chicken Alfredo (pasta); 14oz Blackened Ribeye (steak); Cream of Crab soup; S'mores Cheesecake",
-          "time": null,
-          "price": null,
-          "notes": "Correction/completion of Dec 30 'Teriyaki chicken features' entry: venue post Dec 30 ~8:52 AM ET lists Sweet Teriyaki Salmon, not chicken. Prices not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1/posts/pfbid02WkDQMaRo9YzyjXKZCz7fyFXwZ2iidMNEwkJeymZ7sXvLEsQarKbAjAHE6FWs7EAel",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-30"
-    },
-    {
       "id": "spc-684fe3cf71",
       "listingId": "att-oak02",
       "venue": "Play Out Loud",
@@ -1306,49 +1171,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "spc-669a2526fd",
-      "listingId": "din-oak217",
-      "venue": "Rolling Racks BBQ",
-      "title": "Wednesday Lunch Specials — Dec 30, 11 AM-2 PM",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-30",
-      "validTo": "2026-12-30",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Chili + Grilled Ham and Cheese Sandwich — $13.95",
-          "time": "11 AM–2 PM",
-          "price": null,
-          "notes": "Wednesday lunch, serving 11 AM-2 PM, dine in or carry out. Venue post Dec 29 evening."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Chicken Quesadilla — $13.95",
-          "time": "11 AM–2 PM",
-          "price": null,
-          "notes": "Wednesday lunch, serving 11 AM-2 PM, dine in or carry out."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Cheeseburger with one side — $12.95",
-          "time": "11 AM–2 PM",
-          "price": null,
-          "notes": "Wednesday lunch, serving 11 AM-2 PM, dine in or carry out."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid08qmrDvrd1rzWQgFtpR9gRN9SP87f7sAomWRgiBx9vjequxn5AP5vTmThbmTQC1i1l&id=100063701792404",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-30"
     },
     {
       "id": "spc-37bd5a2cf5",
@@ -1384,33 +1206,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-a851939db3",
-      "listingId": "din-oak30",
-      "venue": "Sprinkles & Sourdough",
-      "title": "40% off Christmas merch, 20% aprons",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-30",
-      "validTo": "2026-12-30",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "40% off Christmas merch, 20% aprons",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/SprinklesSourdough/posts/pfbid0N13UeNhVPcY1SpZedS5Piadf7xTUW3789p36aQfJYBE5QyrrMjwLSRDqNMRZx8Ccl",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-30"
     },
     {
       "id": "spc-857553cb18",
@@ -1830,41 +1625,6 @@
       "lastVerified": "2026-12-29"
     },
     {
-      "id": "spc-41a907f1e9",
-      "listingId": "din-oak10",
-      "venue": "The Rowdy Rooster Bar & Grille",
-      "title": "Wednesday Dec 30: duck sliders lunch $12.99; chicken parmesan dinner $12.99",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-30",
-      "validTo": "2026-12-30",
-      "items": [
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Lunch 11 AM-2 PM: 2 sweet chili duck sliders with parmesan fries and slaw — $12.99",
-          "time": "11 AM–2 PM",
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Dinner: chicken parmesan over spaghetti with garlic bread — $12.99",
-          "time": null,
-          "price": null,
-          "notes": "Dinner serving hours not stated in verified text."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02A1Ng9Pn45w9fdphaKyD951KxTcBJ9KGWi3takDqVLepXJDR8hC49fiBG3dHgEUhfl&id=61574083756889",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-30"
-    },
-    {
       "id": "spc-b949395ebc",
       "listingId": "din-mchtrou",
       "venue": "Trout's House Seafood",
@@ -2102,12 +1862,6 @@
         "why": "New Year's Day"
       }
     ],
-    "din-oak28": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day through Tue Dec 29 (holiday break)"
-      }
-    ],
     "din-oak22": [
       {
         "date": "2026-12-25",
@@ -2228,6 +1982,14 @@
       {
         "date": "2027-01-01",
         "why": "New Year's Day"
+      },
+      {
+        "date": "2026-12-30",
+        "why": ""
+      },
+      {
+        "date": "2026-12-31",
+        "why": "New Year's Eve"
       }
     ],
     "din-grn08": [
@@ -2244,6 +2006,12 @@
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
+      }
+    ],
+    "din-con01": [
+      {
+        "date": "2027-01-01",
+        "why": "New Year's Day"
       }
     ]
   }

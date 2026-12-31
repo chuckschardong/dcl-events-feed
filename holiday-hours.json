@@ -4586,6 +4586,17 @@
       "verified": "2026-12-23"
     },
     {
+      "listingId": "din-con01",
+      "venue": "Trailhead Brewing Company (Confluence)",
+      "town": "Confluence, PA",
+      "date": "2027-01-02",
+      "status": "open",
+      "open": "12:00 PM",
+      "close": "10:00 PM",
+      "sourceUrl": "https://www.facebook.com/TrailheadBrewingCompany",
+      "verified": "2026-12-30"
+    },
+    {
       "listingId": "svc-mch13",
       "venue": "Deep Creek Fitness",
       "town": "McHenry",
@@ -4651,6 +4662,17 @@
       "why": "Holiday closure Dec 24-Jan 11",
       "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
       "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-con01",
+      "venue": "Trailhead Brewing Company (Confluence)",
+      "town": "Confluence, PA",
+      "date": "2027-01-03",
+      "status": "open",
+      "open": "12:00 PM",
+      "close": "7:00 PM",
+      "sourceUrl": "https://www.facebook.com/TrailheadBrewingCompany",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "svc-oak26",
