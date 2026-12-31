@@ -3582,11 +3582,10 @@ window.HUB_HOLIDAY = {
       "town": "Friendsville",
       "date": "2026-12-31",
       "status": "open",
-      "hoursText": "Surf & Turf special $40 starts 4:00 PM; whole-business opening/closing hours not posted",
-      "note": "Venue latest post Tue Dec 29 evening: $40 Surf & Turf is New York Strip & Jumbo Lump Crab Cake with baked potato, green beans, house salad, starts 4 PM; no wing special Thu. Supersedes Dec 24 filet/crab hollandaise/lobst",
+      "hoursText": "Surf & Turf special (5oz filet and lobster tail, $40) starts 4:00 PM; no wings tonight; opening and closing hours not posted",
       "why": "New Year's Eve",
-      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse",
-      "verified": "2026-12-30"
+      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse/posts/pfbid0uRS4wXbnw626kqswfTXBqwPaFhJ3HDHARapUeqqtLkNE3mpyK78wT1GmahEP1JGDl",
+      "verified": "2026-12-31"
     },
     {
       "listingId": "din-oakheid",
@@ -3733,13 +3732,12 @@ window.HUB_HOLIDAY = {
       "town": "McHenry",
       "date": "2026-12-31",
       "status": "open",
-      "open": "4:00 PM",
-      "close": "10:00 PM",
-      "hoursText": "4:00-10:00 PM",
-      "note": "Venue holiday-week flyer; resolves earlier unposted NYE close.",
+      "open": "3:00 PM",
+      "hoursText": "Opens 3:00 PM; closing time not posted",
+      "note": "Venue holiday-week flyer.",
       "why": "New Year's Eve",
       "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1/posts/pfbid02wptmK7Vq2nf95tp97iVkuMdedtVp6Guohch9ay42pif8fEutipBAuzFV2Uwt4cVHl",
-      "verified": "2026-12-30"
+      "verified": "2026-12-31"
     },
     {
       "listingId": "svc-oak03",
@@ -4322,13 +4320,13 @@ window.HUB_HOLIDAY = {
       "town": "McHenry",
       "date": "2027-01-01",
       "status": "open",
-      "open": "12:00 PM",
+      "open": "3:00 PM",
       "close": "10:00 PM",
-      "hoursText": "12:00-10:00 PM",
+      "hoursText": "3:00-10:00 PM",
       "note": "Venue holiday-week flyer.",
       "why": "New Year's Day",
       "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1/posts/pfbid02wptmK7Vq2nf95tp97iVkuMdedtVp6Guohch9ay42pif8fEutipBAuzFV2Uwt4cVHl",
-      "verified": "2026-12-30"
+      "verified": "2026-12-31"
     },
     {
       "listingId": "svc-oak03",

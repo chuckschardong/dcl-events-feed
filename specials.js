@@ -443,7 +443,7 @@ window.HUB_SPECIALS = {
           "title": "10% off food with same-day Wisp lift ticket or current Wisp employee ID",
           "time": null,
           "price": null,
-          "notes": "Starts once Wisp opens for the season.",
+          "notes": null,
           "theme": "ski"
         }
       ],
@@ -792,9 +792,9 @@ window.HUB_SPECIALS = {
       "venue": "Friendsville Public House",
       "title": "Wing Thursday",
       "kind": "weekly",
-      "standing": true,
-      "validFrom": null,
-      "validTo": null,
+      "standing": false,
+      "validFrom": "2027-01-07",
+      "validTo": "2027-12-31",
       "items": [
         {
           "day": "thu",
@@ -815,7 +815,7 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-19"
     },
     {
-      "id": "spc-549683e4b3",
+      "id": "spc-9e1244229a",
       "listingId": "din-fri04",
       "venue": "Friendsville Public House",
       "title": "New Year's Eve Surf & Turf Dinner Special — Dec 31, 2026",
@@ -830,17 +830,17 @@ window.HUB_SPECIALS = {
           "title": "Surf & Turf New Year's Eve Special — $40, starts 4 PM",
           "time": null,
           "price": null,
-          "notes": "New York strip and jumbo lump crab cake with baked potato, green beans and house salad. Starts 4 PM. No wing special Thu Dec 31.",
+          "notes": "5oz filet and lobster tail with crab hollandaise, baby potatoes and grilled asparagus. No wings tonight.",
           "theme": "steak"
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse",
+      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse/posts/pfbid0uRS4wXbnw626kqswfTXBqwPaFhJ3HDHARapUeqqtLkNE3mpyK78wT1GmahEP1JGDl",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-30"
+      "lastVerified": "2026-12-31"
     },
     {
       "id": "spc-976f670e42",
@@ -949,7 +949,7 @@ window.HUB_SPECIALS = {
           "day": "thu",
           "date": "2026-12-31",
           "title": "NYE dinner seating nearly full — only 5 PM or 9 PM slots remain, very few tables, no groups over 4; last food seating 9 PM; DJ Duo Harmony 7-9 PM, karaoke 9-11 PM, sparkling wine toast at midnight",
-          "time": "7–9 PM",
+          "time": "5–9 PM",
           "price": null,
           "notes": "Dinner 5-9 PM."
         }
