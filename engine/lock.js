@@ -15,12 +15,30 @@
 (function () {
   'use strict';
   var me = document.currentScript, next = me && me.getAttribute('data-next') || 'engine/guide.js';
+  // ── Test first, then release (GD62, Dec 31) ──
+  // Host guides run the version Chuck released. Our sample runs the newest one, and so does any guide opened with ?preview
+  // (this tab only). The newest program sits beside the released one in the feed, under next/. If it can't load, the released
+  // one runs. Data is the same for both.
+  var NEXT = '';
+  if (window.GS_FEED) try {
+    if (/[?&]preview\b/.test(location.search)) sessionStorage.setItem('gs-preview', '1');
+    var pv = sessionStorage.getItem('gs-preview') === '1', src = document.getElementById('guide-source');
+    if (pv || src && JSON.parse(src.textContent).sample === true) NEXT = 'next/';
+    if (NEXT && !window.GS_NEXT_TRIED) {
+      window.GS_NEXT_TRIED = true; var hop = document.createElement('script'); hop.src = window.GS_FEED + NEXT + 'engine/lock.js' + (window.GS_V || ''); if (me && me.getAttribute('data-next')) hop.setAttribute('data-next', next);
+      hop.onerror = function () { var s = document.createElement('script'); window.GS_NEXT_OFF = true; s.src = me.src; if (me.getAttribute('data-next')) s.setAttribute('data-next', next); document.body.appendChild(s); };
+      document.body.appendChild(hop); return;
+    }
+    if (window.GS_NEXT_OFF) NEXT = '';
+    if (NEXT && pv) { var tag = document.createElement('div'); tag.textContent = 'Preview: not released to hosts yet'; tag.style.cssText = 'position:fixed;left:50%;transform:translateX(-50%);top:6px;white-space:nowrap;z-index:9999;background:#5b2a86;color:#fff;font:600 12px system-ui,sans-serif;padding:5px 10px;border-radius:99px;pointer-events:none'; document.body.appendChild(tag); }
+  } catch (e) { NEXT = ''; }
+  window.GS_NEXT = NEXT;
   var KEY = 'gs-pin:' + location.pathname, el = document.getElementById('guide-locked');
   var box = null; try { box = el && JSON.parse(el.textContent); } catch (e) {}
   var C = window.crypto;
   function start() {   // the newest published engine, then the feed's main copy, then the copy deployed with the page
     var engine = /^engine\//.test(next), tries = [];
-    if (engine && window.GS_FEED) { tries.push(window.GS_FEED + next + (window.GS_V || '')); if (window.GS_FEED !== FEED) tries.push(FEED + next + V0); }
+    if (engine && window.GS_FEED) { if (NEXT) tries.push(window.GS_FEED + NEXT + next + (window.GS_V || '')); tries.push(window.GS_FEED + next + (window.GS_V || '')); if (window.GS_FEED !== FEED) tries.push(FEED + next + V0); }
     tries.push(next);
     (function load() {
       var u = tries.shift(), s = document.createElement('script'); s.src = u;
@@ -47,7 +65,7 @@
       window.GS_FEED = FEED.replace('@main/', '@' + v + '/'); window.GS_V = '';
       var old = document.getElementById('gsCss'); if (!old) return;
       return new Promise(function (done) {   // the matching styles, swapped in once loaded so nothing flashes
-        var l = document.createElement('link'), t = setTimeout(done, 1500); l.rel = 'stylesheet'; l.href = window.GS_FEED + 'engine/guide.css';
+        var l = document.createElement('link'), t = setTimeout(done, 1500); l.rel = 'stylesheet'; l.href = window.GS_FEED + NEXT + 'engine/guide.css';
         l.onload = function () { old.remove(); l.id = 'gsCss'; clearTimeout(t); done(); }; l.onerror = function () { l.remove(); clearTimeout(t); done(); };
         old.parentNode.insertBefore(l, old.nextSibling);
       });
@@ -144,7 +162,7 @@
   function loadBuilder() {
     if (window.GuideBuilder) return Promise.resolve();
     return new Promise(function (ok, no) {
-      var s = document.createElement('script'); s.src = (window.GS_FEED || '') + 'engine/build-guide.js' + (window.GS_V || '');
+      var s = document.createElement('script'); s.src = (window.GS_FEED ? window.GS_FEED + NEXT : '') + 'engine/build-guide.js' + (window.GS_V || '');
       s.onload = ok; s.onerror = function () { var t = document.createElement('script'); t.src = 'engine/build-guide.js'; t.onload = ok; t.onerror = no; document.head.appendChild(t); };
       document.head.appendChild(s);
     });

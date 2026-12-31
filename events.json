@@ -23322,6 +23322,141 @@
       "lastVerified": "2026-12-31",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak215"
+    },
+    {
+      "id": "evt-715",
+      "type": "dated",
+      "name": "First Day Hike at Canaan Valley Resort State Park",
+      "description": "First Day Hike at Canaan Valley Resort State Park.",
+      "category": "Outdoors & Nature",
+      "location": "Canaan Valley Resort, Pro Shop Parking Lot, Davis, WV",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/1158470046412558",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "9:00 AM",
+          "notes": "Meet at the Pro Shop Parking Lot"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)"
+    },
+    {
+      "id": "evt-716",
+      "type": "dated",
+      "name": "The Pro's From Dover",
+      "description": "The Pro's From Dover live at 1812 Brewery.",
+      "category": "Music",
+      "location": "1812 Brewery, 311 Industrial Blvd, Cumberland, MD 21502",
+      "address": null,
+      "town": "Cumberland",
+      "website": "https://www.facebook.com/events/1394426249222524",
+      "phone": null,
+      "lat": 39.702147499999995,
+      "lng": -78.70085279999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "6:30 PM – 9:30 PM",
+          "notes": "Music 6:30-9:30 PM per event cover"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-cmd01"
+    },
+    {
+      "id": "evt-717",
+      "type": "dated",
+      "name": "Domenic Cicala & Thensome at Honi-Honi Bar",
+      "description": "Domenic Cicala & Thensome at Honi Honi Bar.",
+      "category": "Music",
+      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1578863266539544",
+      "phone": null,
+      "lat": 39.504602,
+      "lng": -79.324923,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-23",
+          "time": "8:00 PM – 11:00 PM",
+          "notes": "One night only"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
+    },
+    {
+      "id": "evt-718",
+      "type": "dated",
+      "name": "Decades Dance w/ The Jason Shaw Band",
+      "description": "Decades Dance with The Jason Shaw Band at Wisp Resort.",
+      "category": "Music",
+      "location": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD 21541",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1962293148123888",
+      "phone": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "6:00 PM – 8:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "lod-spc02"
     }
   ]
 }

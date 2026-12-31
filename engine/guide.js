@@ -1483,6 +1483,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      the phone from the same live data the guide already loads; nothing is sent anywhere. A note stays until the guest taps OK. */
   function mlNews(it){
     var U = window.EventUtils, H = window.DCLHours, t = gsToday(), text = '';
+    if (!U) return null;   // the calendar is still loading; asked again when it's in
     if (GS_DEMO.season || (it.iso && it.iso < t)) return null;
     if (it.k === 'event' && U && EV.all.length) {
       var e = evById(it.id), ds = it.iso ? U.addDays(it.iso, 0) : '';
@@ -1935,7 +1936,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   function loadSiteJs(name, cb){
     var site = (SITE || 'https://deepcreeklake-tourism.netlify.app') + '/js/' + name;
     if (!window.GS_FEED) return loadScript(site, cb);
-    loadScript(window.GS_FEED + 'js/' + name + (window.GS_V || ''), function(ok){ if (ok) cb(true); else loadScript(site, cb); });
+    loadScript(window.GS_FEED + (window.GS_NEXT || '') + 'js/' + name + (window.GS_V || ''), function(ok){ if (ok) cb(true); else loadScript(site, cb); });
   }
   function loadEvents(){
     var box = $('twEvents'); if (!box) return;
