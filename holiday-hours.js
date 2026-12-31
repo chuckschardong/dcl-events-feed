@@ -3363,17 +3363,29 @@ window.HUB_HOLIDAY = {
     },
     {
       "listingId": "din-mchaces",
-      "venue": "Ace's Run Restaurant & Pub",
-      "town": "McHenry",
+      "venue": "Ace's Run",
+      "town": "Oakland",
       "date": "2026-12-31",
       "status": "open",
       "open": "11:00 AM",
       "close": "10:00 PM",
-      "note": "Extended holiday hours Dec 26-Jan 2, 11 AM-10 PM daily",
+      "hoursText": "11:00 AM-10:00 PM (extended hours Dec 26-Jan 2)",
+      "note": "Venue Page post.",
       "why": "New Year's Eve",
-      "phone": "301-387-6688",
-      "sourceUrl": "https://www.facebook.com/acesrun/posts/pfbid02Eeu8FX9XPVaR1KL8T1ZLYPmSeZig1UQyW9TuLF5CsU2CwZZMZBf5EsKfcZgBUzcDl",
-      "verified": "2026-12-21"
+      "sourceUrl": "https://www.facebook.com/acesrun/posts/pfbid0AtbSiS1R5h3PwRUmy7T3gVVU4PeRGXioX95rKjXArBdkYs7SjRyGk2UPE4BNgy8xl",
+      "verified": "2026-12-30"
+    },
+    {
+      "listingId": "din-mul05",
+      "venue": "Big Sandy Brews",
+      "town": "Bruceton Mills",
+      "date": "2026-12-31",
+      "status": "closed",
+      "hoursText": "Closed Dec 31 and Jan 1; reopen Jan 2",
+      "note": "Venue Page post.",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://www.facebook.com/BigSandyBrews/posts/pfbid02gHoNMfYHDKpcKi2tAT8YS8P9njqo21y9ruQMCPcVFmEt1Li5syTNGYFGoz22PinAl",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "din-mch07",
@@ -3408,10 +3420,11 @@ window.HUB_HOLIDAY = {
       "status": "open",
       "open": "7:00 AM",
       "close": "2:00 PM",
-      "note": "Venue post Dec 24, 6:35 AM ET; Oakland location; normal hours otherwise",
+      "hoursText": "7:00 AM-2:00 PM",
+      "note": "Venue Page post.",
       "why": "New Year's Eve",
-      "sourceUrl": "https://facebook.com/100092709127921/posts/pfbid0WGufmnFJ6L96q4XFrPSpZ7Xgtut2ShybbzFoEUFwdWChWkbApe1NYS6Sax911K5Vl/",
-      "verified": "2026-12-24"
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02dP55Mn7ainipt9HxiemNvSNR27FxsoqmURaXZGa2Yf55krKEkWUzhYb9ihWnLsyZl&id=100092709127921",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "din-oak12",
@@ -3421,11 +3434,25 @@ window.HUB_HOLIDAY = {
       "status": "open",
       "open": "11:00 AM",
       "close": "10:00 PM",
-      "note": "Extended holiday hours Dec 26-Jan 2, 11 AM-10 PM daily",
+      "hoursText": "11:00 AM-10:00 PM (extended hours Dec 26-Jan 2)",
+      "note": "Venue Page post.",
       "why": "New Year's Eve",
-      "phone": "301-387-1007",
-      "sourceUrl": "https://www.facebook.com/brendaspizzeria/posts/pfbid0td1k2aANJSbEnnRtVqPCWrWiZxoWvNNDxnTAQkk6HrQLsTc7HjSL38DtVd83bUEdl",
-      "verified": "2026-12-21"
+      "sourceUrl": "https://www.facebook.com/brendaspizzeria/posts/pfbid02xjkV9y9eXGW7yN6VmgkKZxDXrRUMnhkentM8Qd9MEuRM1pioNAcLrPA1qkgVLppcl",
+      "verified": "2026-12-30"
+    },
+    {
+      "listingId": "din-oak24",
+      "venue": "Copper Kettle Popcorn Factory",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "5:00 PM",
+      "hoursText": "10:00 AM-5:00 PM (open every day Dec 28-Jan 3)",
+      "note": "Venue Page post.",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://www.facebook.com/CopperKettlePopcornFactory/posts/pfbid021Rp863CrS9JTKam2dwhAGz2d3GhchuY2KNL8NF4MaAhsSWVHSJE4iMxfwemAdDcsl",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "svc-mch13",
@@ -3490,10 +3517,11 @@ window.HUB_HOLIDAY = {
       "status": "open",
       "open": "10:00 AM",
       "close": "4:00 PM",
+      "hoursText": "10:00 AM-4:00 PM",
+      "note": "Venue Page post.",
       "why": "New Year's Eve",
-      "phone": "301-746-8188",
-      "sourceUrl": "https://www.facebook.com/FireFlyMarketDeepCreek/posts/pfbid0DYFPyEXJuFSqBj1PysQpnuVg2KMaBbt6hr8Ueu76SYQLDTudjcQmZHz3F2gEuYdGl",
-      "verified": "2026-12-22"
+      "sourceUrl": "https://www.facebook.com/FireFlyMarketDeepCreek/posts/pfbid0DoYRuxamGgUqfTBjsD9NW6oeurLRJ5LuGguXAqgyHQZ3u9pBdRZfT5URWuDZAFWMl",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "din-oak01",
@@ -3521,6 +3549,20 @@ window.HUB_HOLIDAY = {
       "phone": "301-334-2290",
       "sourceUrl": "https://www.facebook.com/flipsidesounds/posts/pfbid0eMXYDFciXgThpvAwQzDFRCDv2rZvXHfkd3vn3FqAH2QVFT5E4pvm4g2eKC3zcrRal",
       "verified": "2026-12-19"
+    },
+    {
+      "listingId": null,
+      "venue": "Fox's Pizza Den",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "9:00 PM",
+      "hoursText": "11:00 AM-9:00 PM",
+      "note": "Venue Page post, overnight read-once Dec 30.",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://www.facebook.com/foxspizzaoakland/posts/pfbid02ZwDVPfJuy1Tj5HgHfn78V1AountocoQAD2T31Uhmky9SWCrmRRUuvoT94nTxVgCkl",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "din-mch16",
@@ -3591,10 +3633,10 @@ window.HUB_HOLIDAY = {
       "date": "2026-12-31",
       "status": "open",
       "open": "12:00 PM",
-      "hoursText": "Open 12:00 PM; UNDERCOVER NYE Party 8:30 PM-12:30 AM (event end; bar closing not stated)",
-      "note": "Venue post Tue Dec 29 afternoon shares UNDERCOVER NYE Party 8:30 PM-12:30 AM. Opening noon from venue holiday post approx Dec 25. Bar closing time still not stated; Jan 1 regular-hours wording only, no times.",
+      "hoursText": "Opens at noon NYE; UNDERCOVER NYE Party 8:30 PM-12:30 AM; bar close not posted",
+      "note": "Venue Page post Dec 30.",
       "why": "New Year's Eve",
-      "sourceUrl": "https://www.facebook.com/honihonibar",
+      "sourceUrl": "https://www.facebook.com/honihonibar/posts/pfbid02wbZzcPRKmZ2dtHkP4iKae8XkPqgAEqyvo99WMd2dEmfsSTTu85x8nQ74Go4U8zUAl",
       "verified": "2026-12-30"
     },
     {
@@ -3691,12 +3733,13 @@ window.HUB_HOLIDAY = {
       "town": "McHenry",
       "date": "2026-12-31",
       "status": "open",
-      "open": "3:00 PM",
-      "hoursText": "Open from 3 PM, closing time not stated",
-      "note": "Venue Holiday Week Hours graphic approx Dec 27, rechecked Dec 29. Jan 1 3-10 PM confirmed unchanged.",
+      "open": "4:00 PM",
+      "close": "10:00 PM",
+      "hoursText": "4:00-10:00 PM",
+      "note": "Venue holiday-week flyer; resolves earlier unposted NYE close.",
       "why": "New Year's Eve",
-      "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1",
-      "verified": "2026-12-29"
+      "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1/posts/pfbid02wptmK7Vq2nf95tp97iVkuMdedtVp6Guohch9ay42pif8fEutipBAuzFV2Uwt4cVHl",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "svc-oak03",
@@ -3750,6 +3793,20 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-28"
     },
     {
+      "listingId": "din-dwv01",
+      "venue": "Stumptown Ales",
+      "town": "Davis",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "3:00 PM",
+      "close": "12:00 AM",
+      "hoursText": "3:00 PM-midnight",
+      "note": "Venue Page featured post.",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02FBNgi82xKH4YYHFgg3H2MBFmkNnt1PVv3mv7FBt3sthhgy8jnoGWBBW2qpZ1kBjTl&id=100063577391498",
+      "verified": "2026-12-30"
+    },
+    {
       "listingId": "din-oak218",
       "venue": "Taco Bell",
       "town": "Oakland",
@@ -3774,6 +3831,20 @@ window.HUB_HOLIDAY = {
       "phone": "240-321-7872",
       "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
       "verified": "2026-12-24"
+    },
+    {
+      "listingId": "act-ind01",
+      "venue": "The Alley",
+      "town": "Oakland",
+      "date": "2026-12-31",
+      "status": "open",
+      "open": "3:00 PM",
+      "close": "10:00 PM",
+      "hoursText": "Open bowling 3:00-10:00 PM",
+      "note": "Venue Page post Dec 26.",
+      "why": "New Year's Eve",
+      "sourceUrl": "https://www.facebook.com/partyatthealley/posts/pfbid0YT3uGDMzkkXJN289pLcQD7CxcGHZm8AHf21rGg46cSZ133fjvbgstmt7iY1m4LX5l",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "din-oak16",
@@ -3831,13 +3902,12 @@ window.HUB_HOLIDAY = {
       "venue": "The Root Cafe",
       "town": "Friendsville",
       "date": "2026-12-31",
-      "status": "open",
-      "open": "8:00 AM",
-      "close": "2:00 PM",
+      "status": "closed",
+      "hoursText": "Closed Dec 30-Jan 1; reopen Jan 2",
+      "note": "Venue Page post.",
       "why": "New Year's Eve",
-      "phone": "301-746-5111",
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02nCc4KnLXTEUZv37PeFMDrC5Zh31jBP1pwwARdQNUvXpXyQrbPGC9Hsvti7TkRkkfl&id=61550231191703",
-      "verified": "2026-12-20"
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02mQdiFkYpMvQ3oEKibU9bRcZBcoE9cZDX6ykoYwerDgszbnNiEBfWYpi4prZDaHgBl&id=61550231191703",
+      "verified": "2026-12-30"
     },
     {
       "listingId": null,
@@ -3915,17 +3985,29 @@ window.HUB_HOLIDAY = {
     },
     {
       "listingId": "din-mchaces",
-      "venue": "Ace's Run Restaurant & Pub",
-      "town": "McHenry",
+      "venue": "Ace's Run",
+      "town": "Oakland",
       "date": "2027-01-01",
       "status": "open",
       "open": "11:00 AM",
       "close": "10:00 PM",
-      "note": "Extended holiday hours Dec 26-Jan 2, 11 AM-10 PM daily; Rise & Dine brunch 11 AM-2 PM",
+      "hoursText": "11:00 AM-10:00 PM (extended hours Dec 26-Jan 2)",
+      "note": "Venue Page post.",
       "why": "New Year's Day",
-      "phone": "301-387-6688",
-      "sourceUrl": "https://www.facebook.com/acesrun/posts/pfbid02Eeu8FX9XPVaR1KL8T1ZLYPmSeZig1UQyW9TuLF5CsU2CwZZMZBf5EsKfcZgBUzcDl",
-      "verified": "2026-12-21"
+      "sourceUrl": "https://www.facebook.com/acesrun/posts/pfbid0AtbSiS1R5h3PwRUmy7T3gVVU4PeRGXioX95rKjXArBdkYs7SjRyGk2UPE4BNgy8xl",
+      "verified": "2026-12-30"
+    },
+    {
+      "listingId": "din-mul05",
+      "venue": "Big Sandy Brews",
+      "town": "Bruceton Mills",
+      "date": "2027-01-01",
+      "status": "closed",
+      "hoursText": "Closed Dec 31 and Jan 1; reopen Jan 2",
+      "note": "Venue Page post.",
+      "why": "New Year's Day",
+      "sourceUrl": "https://www.facebook.com/BigSandyBrews/posts/pfbid02gHoNMfYHDKpcKi2tAT8YS8P9njqo21y9ruQMCPcVFmEt1Li5syTNGYFGoz22PinAl",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "din-mch26",
@@ -3946,10 +4028,11 @@ window.HUB_HOLIDAY = {
       "town": "Oakland",
       "date": "2027-01-01",
       "status": "closed",
-      "note": "Venue post Dec 24, 6:35 AM ET; Oakland location; normal hours otherwise",
+      "hoursText": "Closed New Year's Day",
+      "note": "Venue Page post.",
       "why": "New Year's Day",
-      "sourceUrl": "https://facebook.com/100092709127921/posts/pfbid0WGufmnFJ6L96q4XFrPSpZ7Xgtut2ShybbzFoEUFwdWChWkbApe1NYS6Sax911K5Vl/",
-      "verified": "2026-12-24"
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02dP55Mn7ainipt9HxiemNvSNR27FxsoqmURaXZGa2Yf55krKEkWUzhYb9ihWnLsyZl&id=100092709127921",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "din-oak12",
@@ -3959,11 +4042,25 @@ window.HUB_HOLIDAY = {
       "status": "open",
       "open": "11:00 AM",
       "close": "10:00 PM",
-      "note": "Extended holiday hours Dec 26-Jan 2, 11 AM-10 PM daily",
+      "hoursText": "11:00 AM-10:00 PM (extended hours Dec 26-Jan 2)",
+      "note": "Venue Page post.",
       "why": "New Year's Day",
-      "phone": "301-387-1007",
-      "sourceUrl": "https://www.facebook.com/brendaspizzeria/posts/pfbid0td1k2aANJSbEnnRtVqPCWrWiZxoWvNNDxnTAQkk6HrQLsTc7HjSL38DtVd83bUEdl",
-      "verified": "2026-12-21"
+      "sourceUrl": "https://www.facebook.com/brendaspizzeria/posts/pfbid02xjkV9y9eXGW7yN6VmgkKZxDXrRUMnhkentM8Qd9MEuRM1pioNAcLrPA1qkgVLppcl",
+      "verified": "2026-12-30"
+    },
+    {
+      "listingId": "din-oak24",
+      "venue": "Copper Kettle Popcorn Factory",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "5:00 PM",
+      "hoursText": "10:00 AM-5:00 PM (open every day Dec 28-Jan 3)",
+      "note": "Venue Page post.",
+      "why": "New Year's Day",
+      "sourceUrl": "https://www.facebook.com/CopperKettlePopcornFactory/posts/pfbid021Rp863CrS9JTKam2dwhAGz2d3GhchuY2KNL8NF4MaAhsSWVHSJE4iMxfwemAdDcsl",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "svc-mch13",
@@ -4026,10 +4123,11 @@ window.HUB_HOLIDAY = {
       "town": "Accident",
       "date": "2027-01-01",
       "status": "closed",
+      "hoursText": "Closed New Year's Day",
+      "note": "Venue Page post.",
       "why": "New Year's Day",
-      "phone": "301-746-8188",
-      "sourceUrl": "https://www.facebook.com/FireFlyMarketDeepCreek/posts/pfbid0DYFPyEXJuFSqBj1PysQpnuVg2KMaBbt6hr8Ueu76SYQLDTudjcQmZHz3F2gEuYdGl",
-      "verified": "2026-12-22"
+      "sourceUrl": "https://www.facebook.com/FireFlyMarketDeepCreek/posts/pfbid0DoYRuxamGgUqfTBjsD9NW6oeurLRJ5LuGguXAqgyHQZ3u9pBdRZfT5URWuDZAFWMl",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "din-oak01",
@@ -4055,6 +4153,20 @@ window.HUB_HOLIDAY = {
       "phone": "301-334-2290",
       "sourceUrl": "https://www.facebook.com/flipsidesounds/posts/pfbid0eMXYDFciXgThpvAwQzDFRCDv2rZvXHfkd3vn3FqAH2QVFT5E4pvm4g2eKC3zcrRal",
       "verified": "2026-12-19"
+    },
+    {
+      "listingId": null,
+      "venue": "Fox's Pizza Den",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "11:00 AM",
+      "close": "10:00 PM",
+      "hoursText": "11:00 AM-10:00 PM",
+      "note": "Venue Page post, overnight read-once Dec 30.",
+      "why": "New Year's Day",
+      "sourceUrl": "https://www.facebook.com/foxspizzaoakland/posts/pfbid02ZwDVPfJuy1Tj5HgHfn78V1AountocoQAD2T31Uhmky9SWCrmRRUuvoT94nTxVgCkl",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "din-mch16",
@@ -4209,13 +4321,13 @@ window.HUB_HOLIDAY = {
       "town": "McHenry",
       "date": "2027-01-01",
       "status": "open",
-      "open": "3:00 PM",
+      "open": "12:00 PM",
       "close": "10:00 PM",
-      "hoursText": "Open 3 PM - 10 PM",
-      "note": "Venue Holiday Week Hours graphic approx Dec 27, rechecked Dec 29, unchanged.",
+      "hoursText": "12:00-10:00 PM",
+      "note": "Venue holiday-week flyer.",
       "why": "New Year's Day",
-      "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1",
-      "verified": "2026-12-29"
+      "sourceUrl": "https://www.facebook.com/PineLodgeSteakhouse1/posts/pfbid02wptmK7Vq2nf95tp97iVkuMdedtVp6Guohch9ay42pif8fEutipBAuzFV2Uwt4cVHl",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "svc-oak03",
@@ -4256,6 +4368,20 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-28"
     },
     {
+      "listingId": "din-dwv01",
+      "venue": "Stumptown Ales",
+      "town": "Davis",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "2:00 PM",
+      "close": "10:00 PM",
+      "hoursText": "2:00-10:00 PM",
+      "note": "Venue Page featured post.",
+      "why": "New Year's Day",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02FBNgi82xKH4YYHFgg3H2MBFmkNnt1PVv3mv7FBt3sthhgy8jnoGWBBW2qpZ1kBjTl&id=100063577391498",
+      "verified": "2026-12-30"
+    },
+    {
       "listingId": "din-oak218",
       "venue": "Taco Bell",
       "town": "Oakland",
@@ -4280,6 +4406,20 @@ window.HUB_HOLIDAY = {
       "phone": "240-321-7872",
       "sourceUrl": "https://facebook.com/100064083879839/posts/pfbid023UrARq7HoVMqpbw1Xi18waq9GNivYE294wjHZT5i7FhrietMeNGtAG2bR6ULSAZTl/",
       "verified": "2026-12-24"
+    },
+    {
+      "listingId": "act-ind01",
+      "venue": "The Alley",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "open",
+      "open": "3:00 PM",
+      "close": "10:00 PM",
+      "hoursText": "Open bowling 3:00-10:00 PM",
+      "note": "Venue Page post Dec 26.",
+      "why": "New Year's Day",
+      "sourceUrl": "https://www.facebook.com/partyatthealley/posts/pfbid0YT3uGDMzkkXJN289pLcQD7CxcGHZm8AHf21rGg46cSZ133fjvbgstmt7iY1m4LX5l",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "din-oak16",
@@ -4334,10 +4474,11 @@ window.HUB_HOLIDAY = {
       "town": "Friendsville",
       "date": "2027-01-01",
       "status": "closed",
+      "hoursText": "Closed Dec 30-Jan 1; reopen Jan 2",
+      "note": "Venue Page post.",
       "why": "New Year's Day",
-      "phone": "301-746-5111",
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02nCc4KnLXTEUZv37PeFMDrC5Zh31jBP1pwwARdQNUvXpXyQrbPGC9Hsvti7TkRkkfl&id=61550231191703",
-      "verified": "2026-12-20"
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02mQdiFkYpMvQ3oEKibU9bRcZBcoE9cZDX6ykoYwerDgszbnNiEBfWYpi4prZDaHgBl&id=61550231191703",
+      "verified": "2026-12-30"
     },
     {
       "listingId": null,
@@ -4386,6 +4527,18 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-9246",
       "sourceUrl": "https://facebook.com/100050330210453/posts/pfbid0DtftZ8fAWUDMebh4JCY4e5SWo1fLdwdRMwCdLivuPn6z33Drd7Zvcw24huDauozcl/",
       "verified": "2026-12-23"
+    },
+    {
+      "listingId": "din-con01",
+      "venue": "Trailhead Brewing Company",
+      "town": "Confluence",
+      "date": "2027-01-01",
+      "status": "closed",
+      "hoursText": "Closed Jan 1; Jan 2 12-10 PM, Jan 3 12-7 PM",
+      "note": "Venue Page post Dec 29.",
+      "why": "New Year's Day",
+      "sourceUrl": "https://www.facebook.com/TrailheadBrewingCompany",
+      "verified": "2026-12-30"
     },
     {
       "listingId": "svc-006",
