@@ -15378,6 +15378,58 @@
       "specialFeatures": null,
       "indoor": false,
       "businessType": "local"
+    },
+    {
+      "id": "svc-oak53",
+      "category": "services",
+      "subcategory": "Shuttle / Transportation",
+      "name": "County Caravan",
+      "type": "Appointment",
+      "status": "open",
+      "town": "Oakland",
+      "address": "Oakland, MD 21550",
+      "phone": "240-442-5374",
+      "website": "https://www.countycaravan.com",
+      "description": "Local rides around Deep Creek Lake and Garrett County, plus airport shuttles, weddings and group trips. Call ahead to book.",
+      "facebook": null,
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": null,
+      "lng": null,
+      "tags": [],
+      "indoor": false,
+      "googleBusiness": null,
+      "ratings": null,
+      "hours": null,
+      "lastVerified": null
+    },
+    {
+      "id": "svc-mch24",
+      "category": "services",
+      "subcategory": "Childcare & Kids Gear",
+      "name": "Deep Creek Kids Co.",
+      "type": "Appointment",
+      "status": "open",
+      "town": "McHenry",
+      "address": "Deep Creek Lake, MD",
+      "phone": null,
+      "website": "https://deepcreekkids.com",
+      "description": "Background-checked nannies for date nights, daytime care and events, plus toy rentals delivered to your vacation rental.",
+      "facebook": null,
+      "businessType": "local",
+      "sponsor": {
+        "tier": "free"
+      },
+      "lat": null,
+      "lng": null,
+      "tags": [],
+      "indoor": false,
+      "googleBusiness": null,
+      "ratings": null,
+      "hours": null,
+      "lastVerified": null
     }
   ]
 }
