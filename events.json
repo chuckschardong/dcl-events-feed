@@ -23286,6 +23286,42 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "att-oak02"
+    },
+    {
+      "id": "evt-714",
+      "type": "dated",
+      "name": "Jeff Grable at Blackthorne Cellars",
+      "description": "Live music with Jeff Grable at Blackthorne Cellars.",
+      "category": "Music",
+      "location": "Blackthorne Cellars, 2781 Sand Flat Rd, Oakland, MD",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://facebook.com/61574834211139/posts/pfbid02ffDSZ1Lt3tnDBgqmPsajLw647t29gyGYqbNyh6Q3qnMWv8qX5s6ovUJM3jvEWUipl/",
+      "phone": null,
+      "lat": 39.4606825,
+      "lng": -79.3393212,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "notes": null,
+          "time": "2:00 PM – 5:00 PM"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2026-12-31",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak215"
     }
   ]
 }

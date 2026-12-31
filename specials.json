@@ -1876,6 +1876,52 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "spc-6bd31b8333",
+      "listingId": "din-twv01",
+      "venue": "Shorthorns Tavern & Grill",
+      "title": "Thursday Wing Special",
+      "kind": "weekly",
+      "standing": true,
+      "validFrom": null,
+      "validTo": null,
+      "items": [
+        {
+          "day": "thu",
+          "date": null,
+          "title": "Bone-in wings $1 each",
+          "time": "11:00 AM – 9:00 PM",
+          "price": "$1 each",
+          "notes": null,
+          "theme": "wings"
+        },
+        {
+          "day": "thu",
+          "date": null,
+          "title": "Boneless wing deals",
+          "time": "11:00 AM – 9:00 PM",
+          "price": null,
+          "notes": null,
+          "theme": "wings"
+        },
+        {
+          "day": "thu",
+          "date": null,
+          "title": "Wing & pizza combo",
+          "time": "11:00 AM – 9:00 PM",
+          "price": null,
+          "notes": null,
+          "theme": "wings"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61573405748786/posts/pfbid02uxEGrhBB9FHaHE7hxKmMAECBKD4swNkr6rYobnVtvydKhznabSBpqN3JZ6M6cQ7ol/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-31"
     }
   ],
   "closedDays": {
