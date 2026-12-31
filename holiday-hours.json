@@ -4940,6 +4940,36 @@
       "why": "Reopening after holiday closure",
       "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
       "verified": "2026-12-24"
+    },
+    {
+      "listingId": "din-oak15",
+      "venue": "Casselman Bakery & Cafe",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "closed",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid086xsbie4wCGoRZd1tAaG8hWGsvPriFuwiV1TVzjKrB1MA6rJq5YkJjV3Se1WhxD3l/",
+      "verified": "2026-12-31"
+    },
+    {
+      "listingId": "din-oak15",
+      "venue": "Casselman Bakery & Cafe",
+      "town": "Oakland",
+      "date": "2027-01-02",
+      "status": "closed",
+      "why": "Holiday closure",
+      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid086xsbie4wCGoRZd1tAaG8hWGsvPriFuwiV1TVzjKrB1MA6rJq5YkJjV3Se1WhxD3l/",
+      "verified": "2026-12-31"
+    },
+    {
+      "listingId": "din-grn05",
+      "venue": "The Casselman Inn",
+      "town": "Grantsville",
+      "date": "2027-01-01",
+      "status": "closed",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/100063505242517/posts/pfbid0exhPps39riMgab9bdmytAZwjLAA4NPAuh6rWqszRV5ZtzTof9iyquDURVawGwKA6l/",
+      "verified": "2026-12-31"
     }
   ]
 }

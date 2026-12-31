@@ -271,6 +271,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-31"
     },
     {
+      "id": "spc-c1b5fe3ea5",
+      "listingId": "din-oak215",
+      "venue": "Blackthorne Cellars",
+      "title": "Wine Club Pick-Up Weekend Dec 30-Jan 3; closed New Year's Day",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-30",
+      "validTo": "2027-01-03",
+      "items": [
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Wine Club Pick-Up Weekend Dec 30-Jan 3",
+          "time": "12–5 PM",
+          "price": null,
+          "notes": "Exclusive first taste of the 2024 Boxer Cabernet Franc; public release MLK Jr. Day weekend. Open daily 12-5 PM, Saturday 12-6 PM."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/reel/4611733715782261",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-31"
+    },
+    {
       "id": "spc-7db7fd07fe",
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
@@ -379,7 +406,7 @@ window.HUB_SPECIALS = {
           "title": "Specialty Burger Menu available all day — New Year's Eve",
           "time": null,
           "price": null,
-          "notes": "Reuben Sandwich $16.",
+          "notes": "Reuben Sandwich with homemade chips $16; $2 beers, $5 mixers.",
           "theme": "burgers"
         },
         {
@@ -388,16 +415,16 @@ window.HUB_SPECIALS = {
           "title": "Good Luck Dinner: Slow-Roasted Pork & Sauerkraut — $16.99",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": "Mashed potatoes, applesauce, dinner roll."
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02uv9u9cCMfNsECZLBDeR5wEJXSw2pLKngQpnKSE5mQ4ie1YudhYBsPjoNpzV414C3l&id=100089754998935",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02HtXaZm6eEw35iP69CUcDQ8j5DApEW5LG5f7YXFiLqF54jKSwbMBZRFqouJgcBUdQl&id=100089754998935",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-30"
+      "lastVerified": "2026-12-31"
     },
     {
       "id": "spc-f6a9984c62",
@@ -1481,8 +1508,63 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-27"
     },
     {
-      "id": "spc-6ba1fc5e3c",
+      "id": "spc-d14b952d6b",
+      "listingId": "din-mch07",
+      "venue": "The Black Bear Tavern & Restaurant",
+      "title": "$8 Burger Night — Thu Dec 31",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-31",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "$8 Burger Night from 4:00 PM",
+          "time": null,
+          "price": null,
+          "notes": null,
+          "theme": "burgers"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/events/1124719267034499",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "spc-9d2b29b5fa",
       "listingId": "din-oak15",
+      "venue": "The Casselman Bakery & Cafe",
+      "title": "Rachel on rye special",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2026-12-31",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Rachel on rye with chips, cookie and drink",
+          "time": null,
+          "price": null,
+          "notes": "Soups: Maryland crab, chicken noodle or tangy stuffed pepper."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid086xsbie4wCGoRZd1tAaG8hWGsvPriFuwiV1TVzjKrB1MA6rJq5YkJjV3Se1WhxD3l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "spc-6ba1fc5e3c",
+      "listingId": "din-grn05",
       "venue": "The Casselman Inn and Restaurant",
       "title": "Weekly specials Dec 28–Jan 1 (closed Fri Jan 1)",
       "kind": "weekly",
@@ -1979,6 +2061,20 @@ window.HUB_SPECIALS = {
     }
   ],
   "closedDays": {
+    "din-cmd01": [
+      {
+        "date": "2026-12-31",
+        "why": "New Year's Eve"
+      },
+      {
+        "date": "2027-01-01",
+        "why": "New Year's Day"
+      },
+      {
+        "date": "2027-01-03",
+        "why": "Staff Appreciation Day"
+      }
+    ],
     "din-oak206": [
       {
         "date": "2027-01-01",
@@ -1996,6 +2092,12 @@ window.HUB_SPECIALS = {
         "date": "2026-12-25",
         "why": "Christmas Day"
       },
+      {
+        "date": "2027-01-01",
+        "why": "New Year's Day"
+      }
+    ],
+    "din-oak215": [
       {
         "date": "2027-01-01",
         "why": "New Year's Day"
@@ -2099,7 +2201,7 @@ window.HUB_SPECIALS = {
         "why": "New Year's Day / holiday break"
       }
     ],
-    "din-oak15": [
+    "din-grn05": [
       {
         "date": "2027-01-01",
         "why": ""
