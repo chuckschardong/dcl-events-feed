@@ -103,7 +103,7 @@ window.HUB_SPECIALS = {
           "title": "Lunch: Reuben",
           "time": null,
           "price": null,
-          "notes": "Lunch from 11 AM; price not stated. 15% off Senior Night."
+          "notes": "Lunch from 11 AM. 15% off Senior Night."
         },
         {
           "day": "thu",
@@ -119,7 +119,7 @@ window.HUB_SPECIALS = {
           "title": "Lunch: Pork & Sauerkraut with mashed potatoes",
           "time": null,
           "price": null,
-          "notes": "Lunch from 11 AM; price not stated."
+          "notes": "Lunch from 11 AM."
         },
         {
           "day": "fri",
@@ -135,7 +135,7 @@ window.HUB_SPECIALS = {
           "title": "Lunch: BBQ Pulled Pork Sandwich",
           "time": null,
           "price": null,
-          "notes": "Coleslaw, sweet potato fries. Lunch from 11 AM; price not stated."
+          "notes": "Coleslaw, sweet potato fries. Lunch from 11 AM."
         },
         {
           "day": "sat",
@@ -152,7 +152,7 @@ window.HUB_SPECIALS = {
           "title": "Lunch: Chicken Salad Croissant",
           "time": "8 AM–2 PM",
           "price": null,
-          "notes": "Cup of soup or chips. Sunday hours 8 AM–2 PM per flyer; price not stated."
+          "notes": "Cup of soup or chips. Sunday hours 8 AM–2 PM."
         },
         {
           "day": "sun",
@@ -160,7 +160,7 @@ window.HUB_SPECIALS = {
           "title": "Dinner: Baked Half Chicken",
           "time": "8 AM–2 PM",
           "price": null,
-          "notes": "Mashed potatoes, gravy, roasted sweet potatoes. Flyer lists Sunday 8 AM–2 PM; dinner $16 per flyer header."
+          "notes": "Mashed potatoes, gravy, roasted sweet potatoes. Sunday 8 AM–2 PM; dinner $16."
         }
       ],
       "priceList": null,
@@ -296,7 +296,7 @@ window.HUB_SPECIALS = {
           "title": "Pizza Monday returns",
           "time": null,
           "price": null,
-          "notes": "First Pizza Monday of 2027 per venue reel.",
+          "notes": "First Pizza Monday of 2027.",
           "theme": "pizza"
         }
       ],
@@ -352,7 +352,7 @@ window.HUB_SPECIALS = {
           "title": "Specialty Burger Menu available all day — New Year's Eve",
           "time": null,
           "price": null,
-          "notes": "Reuben Sandwich $16 verified on flyer; other burger prices not transcribed. Hours beyond 'all day' not stated.",
+          "notes": "Reuben Sandwich $16.",
           "theme": "burgers"
         },
         {
@@ -361,7 +361,7 @@ window.HUB_SPECIALS = {
           "title": "Good Luck Dinner: Slow-Roasted Pork & Sauerkraut — $16.99",
           "time": null,
           "price": null,
-          "notes": "Serving time not stated."
+          "notes": null
         }
       ],
       "priceList": null,
@@ -443,7 +443,7 @@ window.HUB_SPECIALS = {
           "title": "10% off food with same-day Wisp lift ticket or current Wisp employee ID",
           "time": null,
           "price": null,
-          "notes": "Starts once Wisp opens for the season — this post is NOT a Wisp opening announcement. Per venue post/flyer Dec 17.",
+          "notes": "Starts once Wisp opens for the season.",
           "theme": "ski"
         }
       ],
@@ -526,7 +526,7 @@ window.HUB_SPECIALS = {
           "title": "Pottery Wheel for 2 — $150.00 per couple, 1-hour lesson",
           "time": null,
           "price": null,
-          "notes": "February special; a $50 savings. Call 301-501-1619 or email deepcreekpottery@gmail.com to schedule. Specific February dates/times not stated."
+          "notes": "February special; a $50 savings. Call 301-501-1619 or email deepcreekpottery@gmail.com to schedule."
         }
       ],
       "priceList": null,
@@ -568,7 +568,7 @@ window.HUB_SPECIALS = {
       "id": "spc-1f1682ec72",
       "listingId": "din-mch11",
       "venue": "Deep Creek UNO",
-      "title": "Kids Eat Free Tuesday (standing)",
+      "title": "Kids Eat Free Tuesday",
       "kind": "weekly",
       "standing": true,
       "validFrom": null,
@@ -580,7 +580,7 @@ window.HUB_SPECIALS = {
           "title": "Kids Eat Free Tuesday",
           "time": null,
           "price": null,
-          "notes": "Conditions/hours not stated in verified text.",
+          "notes": null,
           "theme": "kids"
         }
       ],
@@ -802,7 +802,7 @@ window.HUB_SPECIALS = {
           "title": "Wing Thursday: $9 lunch special 6 wings & fries; Wing Night wings, fries & drafts; $5 Yuengling & Sam Adams pints; $7 double smash burgers & fries",
           "time": null,
           "price": null,
-          "notes": "Recurring-named Thursday deal per venue post Thu Dec 17, 2026. No per-wing price stated beyond $9 lunch.",
+          "notes": null,
           "theme": "wings"
         }
       ],
@@ -830,7 +830,7 @@ window.HUB_SPECIALS = {
           "title": "Surf & Turf New Year's Eve Special — $40, starts 4 PM",
           "time": null,
           "price": null,
-          "notes": "New York strip and jumbo lump crab cake with baked potato, green beans and house salad. Starts 4 PM; end time not stated. No wing special Thu Dec 31.",
+          "notes": "New York strip and jumbo lump crab cake with baked potato, green beans and house salad. Starts 4 PM. No wing special Thu Dec 31.",
           "theme": "steak"
         }
       ],
@@ -855,7 +855,7 @@ window.HUB_SPECIALS = {
         {
           "day": "thu",
           "date": "2026-12-31",
-          "title": "Surf & Turf — 65",
+          "title": "Surf & Turf — $65",
           "time": "5–9 PM",
           "price": null,
           "notes": "New Year's Eve serving 5-9 PM.",
@@ -864,10 +864,10 @@ window.HUB_SPECIALS = {
         {
           "day": "thu",
           "date": "2026-12-31",
-          "title": "Ultimate seafood plate — 75",
+          "title": "Ultimate seafood plate — $75",
           "time": "5–9 PM",
           "price": null,
-          "notes": "Snow crab legs, shrimp, oysters, clams, mussels, scallops and a lobster tail, as posted. Serving 5-9 PM.",
+          "notes": "Snow crab legs, shrimp, oysters, clams, mussels, scallops and a lobster tail. Serving 5-9 PM.",
           "theme": "seafood"
         }
       ],
@@ -895,7 +895,7 @@ window.HUB_SPECIALS = {
           "title": "Tuesday Burger & Beers, 12-8 PM",
           "time": "12–8 PM",
           "price": null,
-          "notes": "Burgers and beers — no price stated on the site listing",
+          "notes": "Burgers and beers.",
           "theme": "burgers"
         }
       ],
@@ -923,7 +923,7 @@ window.HUB_SPECIALS = {
           "title": "Saffron 75 brunch drink (twist on a French 75)",
           "time": "10 AM–2 PM",
           "price": null,
-          "notes": "Sundays only at brunch (Page Sunday hours 10 AM–2 PM). No price stated.",
+          "notes": "Sundays only at brunch (10 AM–2 PM).",
           "theme": "breakfast"
         }
       ],
@@ -939,7 +939,7 @@ window.HUB_SPECIALS = {
       "id": "spc-d4e0e5d5db",
       "listingId": "din-grn02",
       "venue": "Mountain Grape Tavern",
-      "title": "NYE Dec 31 seating update: only 5 PM or 9 PM slots remain (correction)",
+      "title": "NYE Dec 31 seating update: only 5 PM or 9 PM slots remain",
       "kind": "weekly",
       "standing": false,
       "validFrom": "2026-12-31",
@@ -951,7 +951,7 @@ window.HUB_SPECIALS = {
           "title": "NYE dinner seating nearly full — only 5 PM or 9 PM slots remain, very few tables, no groups over 4; last food seating 9 PM; DJ Duo Harmony 7-9 PM, karaoke 9-11 PM, sparkling wine toast at midnight",
           "time": "7–9 PM",
           "price": null,
-          "notes": "Update to Dec 29 NYE entry (dinner 5-9). Price not stated on Dec 30 flyer."
+          "notes": "Dinner 5-9 PM."
         }
       ],
       "priceList": null,
@@ -1030,7 +1030,7 @@ window.HUB_SPECIALS = {
           "title": "Meatball Sub OR Grilled Cheese and Soup",
           "time": null,
           "price": null,
-          "notes": "Daily lunch special. No price on flyer."
+          "notes": "Daily lunch special."
         },
         {
           "day": "fri",
@@ -1038,7 +1038,7 @@ window.HUB_SPECIALS = {
           "title": "Happy New Year",
           "time": null,
           "price": null,
-          "notes": "Flyer shows Happy New Year for Friday; no lunch special named."
+          "notes": "No lunch special listed for Friday."
         },
         {
           "day": "any",
@@ -1046,7 +1046,7 @@ window.HUB_SPECIALS = {
           "title": "Roll of the Week: The Reuben Roll — corned beef, sauerkraut, Swiss, Thousand Island",
           "time": null,
           "price": null,
-          "notes": "Ask about daily homemade soups. Subject to change. Call to order. No price/hours on flyer."
+          "notes": "Ask about daily homemade soups. Subject to change. Call to order."
         }
       ],
       "priceList": null,
@@ -1073,7 +1073,7 @@ window.HUB_SPECIALS = {
           "title": "Local Night, 4-9 PM",
           "time": "4–9 PM",
           "price": null,
-          "notes": "No specific deal stated — ask about tonight's special",
+          "notes": "Ask about tonight's special.",
           "theme": "locals"
         }
       ],
@@ -1165,14 +1165,6 @@ window.HUB_SPECIALS = {
           "time": null,
           "price": null,
           "notes": "Holiday Week Hours graphic, venue post Dec 26, 2026, 8:10 AM ET."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "New Year's Eve — open from 3 PM, closing shown as '?' in graphic",
-          "time": null,
-          "price": null,
-          "notes": "Holiday Week Hours graphic, venue post Dec 26, 2026, 8:10 AM ET."
         }
       ],
       "priceList": null,
@@ -1249,7 +1241,7 @@ window.HUB_SPECIALS = {
       "id": "spc-857553cb18",
       "listingId": "din-dwv01",
       "venue": "Stumptown Ales",
-      "title": "Wednesday Pizza Night (standing); no tacos Tue Dec 15",
+      "title": "Wednesday Pizza Night",
       "kind": "weekly",
       "standing": true,
       "validFrom": null,
@@ -1261,7 +1253,7 @@ window.HUB_SPECIALS = {
           "title": "Pizza Wednesday / Wednesday Pizza Night",
           "time": null,
           "price": null,
-          "notes": "No price or times stated. Post Dec 15, 2026 12:23 PM ET said no tacos Tue Dec 15, pizza Wednesday Dec 16; pinned What's Happening post lists Wednesday Pizza Night.",
+          "notes": null,
           "theme": "pizza"
         },
         {
@@ -1312,7 +1304,7 @@ window.HUB_SPECIALS = {
       "id": "spc-394085ed39",
       "listingId": "din-mch07",
       "venue": "The Black Bear Tavern & Restaurant",
-      "title": "Weekly Specials — standing weekly lineup",
+      "title": "Weekly Specials",
       "kind": "weekly",
       "standing": true,
       "validFrom": null,
@@ -1324,7 +1316,7 @@ window.HUB_SPECIALS = {
           "title": "Game-Day Menu",
           "time": null,
           "price": null,
-          "notes": "Price/times not stated in flyer."
+          "notes": null
         },
         {
           "day": "mon",
@@ -1350,7 +1342,7 @@ window.HUB_SPECIALS = {
           "title": "Surf & Turf — Ribeye with Fried Shrimp, Baked Potato and Green Beans — $30",
           "time": null,
           "price": null,
-          "notes": "Ribeye size not legible in flyer OCR (fragment '10'); not stated here.",
+          "notes": null,
           "theme": "steak"
         },
         {
@@ -1367,7 +1359,7 @@ window.HUB_SPECIALS = {
           "title": "Full English Breakfast — $20",
           "time": null,
           "price": null,
-          "notes": "Serving times not stated.",
+          "notes": null,
           "theme": "breakfast"
         },
         {
@@ -1376,7 +1368,7 @@ window.HUB_SPECIALS = {
           "title": "Prime Rib",
           "time": null,
           "price": null,
-          "notes": "Price/sizes not stated in this flyer.",
+          "notes": null,
           "theme": "steak"
         }
       ],
@@ -1457,7 +1449,7 @@ window.HUB_SPECIALS = {
           "title": "Locals Night, 4-9 PM",
           "time": "4–9 PM",
           "price": null,
-          "notes": "No specific deal stated — ask about tonight's special",
+          "notes": "Ask about tonight's special.",
           "theme": "locals"
         }
       ],
@@ -1540,7 +1532,7 @@ window.HUB_SPECIALS = {
           "title": "That's Amore Ravioli Night — build-your-own fresh ravioli",
           "time": null,
           "price": null,
-          "notes": "Choice of fresh ravioli (mushroom, lobster, four cheese, hearty meat) with housemade sauce (creamy pesto, creamy vodka, tavern marinara, classic alfredo), served with house salad; optional protein add-ons and kids cheese ravioli. No current price stated in latest venue posts; none invented.",
+          "notes": "Choice of fresh ravioli (mushroom, lobster, four cheese, hearty meat) with housemade sauce (creamy pesto, creamy vodka, tavern marinara, classic alfredo), served with house salad; optional protein add-ons and kids cheese ravioli.",
           "theme": "pasta"
         }
       ],
@@ -1578,7 +1570,7 @@ window.HUB_SPECIALS = {
       "sourceUrl": "https://www.facebook.com/events/1139240295638202/1139240332304865/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-31"
     },
     {
       "id": "spc-829291eb36",
@@ -1604,7 +1596,7 @@ window.HUB_SPECIALS = {
           "title": "10% discount on the menu every day",
           "time": null,
           "price": null,
-          "notes": "As stated in the Dec 11, 2026 post; eligibility not specified in the post."
+          "notes": null
         }
       ],
       "priceList": null,
@@ -1665,7 +1657,7 @@ window.HUB_SPECIALS = {
           "title": "Lunch: Fish & Chips $11.99; Dinner: Chicken Chesapeake Casserole $19.99; Sauerkraut & Sausage $15.99",
           "time": null,
           "price": null,
-          "notes": "Weekend special Lobster Parm over Fettuccine listed, day/price unclear on flyer — omitted.",
+          "notes": null,
           "theme": "seafood"
         }
       ],
@@ -1747,7 +1739,7 @@ window.HUB_SPECIALS = {
           "title": "NYE orders call ahead 240-488-4920 Tue & Wed; crab cakes $17.99 each, Gulf shrimp 26/30 $15.99/lb, 16/20 $17.99/lb, snow crab legs $24.99/lb, scallops $34.99/lb, oysters in shell",
           "time": "10 AM–5 PM",
           "price": null,
-          "notes": "Open Wed–Sat 10 AM–5 PM, Sun 11 AM–4 PM per flyer.",
+          "notes": "Open Wed–Sat 10 AM–5 PM, Sun 11 AM–4 PM.",
           "theme": "seafood"
         }
       ],
@@ -1784,7 +1776,7 @@ window.HUB_SPECIALS = {
           "title": "Yuengs & Wings — 50% off wings + $2.49 Yuengling",
           "time": null,
           "price": null,
-          "notes": "Wings $7.99 as shown on flyer.",
+          "notes": "Wings $7.99.",
           "theme": "wings"
         },
         {
