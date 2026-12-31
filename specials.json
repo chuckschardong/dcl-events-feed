@@ -391,6 +391,34 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-b780fb4260",
+      "listingId": "din-acc04",
+      "venue": "Brewery and the Beast",
+      "title": "Blackened Alligator $24, 25% off apps",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2026-12-31",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "any",
+          "date": "2026-12-31",
+          "title": "Blackened alligator cheesy grits asparagus $24, 25% off apps",
+          "time": null,
+          "price": null,
+          "notes": null,
+          "theme": "apps"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid0X2hx4dw2c3Frb7RQcuy4zjh3nyzWpRsdX6yLw16TGFAXJp9DCBxmrLeCCxXtNEpol/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-31"
+    },
+    {
       "id": "spc-7a6fb2a0bb",
       "listingId": "din-oak14",
       "venue": "Caddyshack Bar & Grill",
@@ -1284,6 +1312,33 @@
       "lastVerified": "2026-12-23"
     },
     {
+      "id": "spc-ace8fc2f14",
+      "listingId": "din-mch23",
+      "venue": "Short Story Brewing at Deep Creek Lake",
+      "title": "NYE open noon-7 PM, closed Jan 1",
+      "kind": "daily",
+      "standing": false,
+      "validFrom": "2026-12-31",
+      "validTo": "2026-12-31",
+      "items": [
+        {
+          "day": "any",
+          "date": "2026-12-31",
+          "title": "Taproom noon-7 PM, closed Jan 1",
+          "time": null,
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063798420804/posts/pfbid02WmCSEdrsLm3amBz4V7LKLVGzaUjLWq55MjCTDFzJur9v1M6u3koXDhxvF9tkfyDvl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-31"
+    },
+    {
       "id": "spc-6bd31b8333",
       "listingId": "din-twv01",
       "venue": "Shorthorns Tavern & Grill",
@@ -1850,6 +1905,68 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "spc-95cf0ef06a",
+      "listingId": "din-oak11",
+      "venue": "Tomanetti's Pizzeria and Italian Eatery",
+      "title": "Weekly specials Dec 29-Jan 2",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2026-12-29",
+      "validTo": "2027-01-02",
+      "items": [
+        {
+          "day": "tue",
+          "date": "2026-12-29",
+          "title": "Cheese Tortellini",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "wed",
+          "date": "2026-12-30",
+          "title": "Spicy Italian Wedge",
+          "time": null,
+          "price": null,
+          "notes": null
+        },
+        {
+          "day": "thu",
+          "date": "2026-12-31",
+          "title": "Bang Bang Shrimp Pasta",
+          "time": null,
+          "price": null,
+          "notes": null,
+          "theme": "pasta"
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Lasagna",
+          "time": null,
+          "price": null,
+          "notes": null,
+          "theme": "pasta"
+        },
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Hot Honey Chicken Pizza",
+          "time": null,
+          "price": null,
+          "notes": null,
+          "theme": "pizza"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063508003950/posts/pfbid0UzKcoEt2jUmCQrg5bJHQbyMeWdyTdSGgmFqeH5vKPyt2FcwgySAPPMR3MN6doxtCl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2026-12-31"
     },
     {
       "id": "spc-b949395ebc",
