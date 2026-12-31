@@ -17,7 +17,8 @@
           "title": "Locals Day — 15% off for locals",
           "time": "10 AM–3 PM",
           "price": null,
-          "notes": "Locals Day; 15% off for locals. Christmas Eve open normal hours 10 AM-3 PM."
+          "notes": "Locals Day; 15% off for locals. Christmas Eve open normal hours 10 AM-3 PM.",
+          "theme": "locals"
         },
         {
           "day": "thu",
@@ -25,7 +26,8 @@
           "title": "Locals Day — 15% off for locals",
           "time": "10 AM–3 PM",
           "price": null,
-          "notes": "Locals Day; 15% off entire check for locals. New Year's Eve open 10 AM-3 PM. Brunch, bloodies & mimosas."
+          "notes": "Locals Day; 15% off entire check for locals. New Year's Eve open 10 AM-3 PM. Brunch, bloodies & mimosas.",
+          "theme": "locals"
         }
       ],
       "priceList": null,
@@ -60,7 +62,8 @@
           "title": "Dinner: Salisbury Steak",
           "time": "4–8 PM",
           "price": null,
-          "notes": "Mushroom-onion gravy, mashed potatoes, roasted sweet potatoes. Dinner specials 4–8 PM, all $16."
+          "notes": "Mushroom-onion gravy, mashed potatoes, roasted sweet potatoes. Dinner specials 4–8 PM, all $16.",
+          "theme": "steak"
         },
         {
           "day": "tue",
@@ -140,7 +143,8 @@
           "title": "Dinner: Homemade Lasagna",
           "time": "4–8 PM",
           "price": null,
-          "notes": "Garlic bread, side salad. Dinner 4–8 PM, $16."
+          "notes": "Garlic bread, side salad. Dinner 4–8 PM, $16.",
+          "theme": "pasta"
         },
         {
           "day": "sun",
@@ -183,7 +187,8 @@
           "title": "Pasta Night $25, Wednesdays 4:00-8:30 PM",
           "time": "4:00–8:30 PM",
           "price": null,
-          "notes": "Every Wednesday 4:00-8:30 PM. Build your own pasta dish and watch chefs prepare it. $25; children under 10 pay their age; limited to two trips. Add shrimp $8 or scallops $10."
+          "notes": "Every Wednesday 4:00-8:30 PM. Build your own pasta dish and watch chefs prepare it. $25; children under 10 pay their age; limited to two trips. Add shrimp $8 or scallops $10.",
+          "theme": "pasta"
         }
       ],
       "priceList": null,
@@ -210,7 +215,8 @@
           "title": "Tue 2 large 2-topping $20 4-8",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": null,
+          "theme": "pizza"
         },
         {
           "day": "wed",
@@ -253,7 +259,8 @@
           "title": "Pizza Monday — 16\" Cheese $9; 20\" Cheese $10; 25% off Specialty Pizzas",
           "time": null,
           "price": null,
-          "notes": "Every Monday. Call, stop by, or order online. Toppings additional on specialty pizzas."
+          "notes": "Every Monday. Call, stop by, or order online. Toppings additional on specialty pizzas.",
+          "theme": "pizza"
         }
       ],
       "priceList": null,
@@ -280,7 +287,8 @@
           "title": "Pizza Monday today, then holiday break",
           "time": null,
           "price": null,
-          "notes": "Reel Dec 21: get your pizza fix today before Pizza Monday takes a holiday break; back January 4 for the first Pizza Monday of 2027. Standing Pizza Monday prices in earlier log entry; no price in this reel."
+          "notes": "Reel Dec 21: get your pizza fix today before Pizza Monday takes a holiday break; back January 4 for the first Pizza Monday of 2027. Standing Pizza Monday prices in earlier log entry; no price in this reel.",
+          "theme": "pizza"
         },
         {
           "day": "mon",
@@ -288,7 +296,8 @@
           "title": "Pizza Monday returns",
           "time": null,
           "price": null,
-          "notes": "First Pizza Monday of 2027 per venue reel."
+          "notes": "First Pizza Monday of 2027 per venue reel.",
+          "theme": "pizza"
         }
       ],
       "priceList": null,
@@ -315,7 +324,8 @@
           "title": "25% Off Apps (dine in)",
           "time": null,
           "price": null,
-          "notes": "All about the Apps on Thursdays!"
+          "notes": "All about the Apps on Thursdays!",
+          "theme": "apps"
         }
       ],
       "priceList": null,
@@ -342,7 +352,8 @@
           "title": "Specialty Burger Menu available all day — New Year's Eve",
           "time": null,
           "price": null,
-          "notes": "Reuben Sandwich $16 verified on flyer; other burger prices not transcribed. Hours beyond 'all day' not stated."
+          "notes": "Reuben Sandwich $16 verified on flyer; other burger prices not transcribed. Hours beyond 'all day' not stated.",
+          "theme": "burgers"
         },
         {
           "day": "fri",
@@ -377,7 +388,8 @@
           "title": "College Days lift ticket $65; with ski/snowboard rental $90",
           "time": null,
           "price": null,
-          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays."
+          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays.",
+          "theme": "ski"
         },
         {
           "day": "mon",
@@ -385,7 +397,8 @@
           "title": "College Days lift ticket $55; with rental $70",
           "time": null,
           "price": null,
-          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays."
+          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays.",
+          "theme": "ski"
         },
         {
           "day": "fri",
@@ -393,7 +406,8 @@
           "title": "College Days lift ticket $55; with rental $70",
           "time": null,
           "price": null,
-          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays."
+          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays.",
+          "theme": "ski"
         },
         {
           "day": "sun",
@@ -401,7 +415,8 @@
           "title": "College Days lift ticket $55; with rental $70",
           "time": null,
           "price": null,
-          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays."
+          "notes": "College students and faculty with valid ID. Must be purchased at ticket window. Not available on holidays.",
+          "theme": "ski"
         }
       ],
       "priceList": null,
@@ -428,7 +443,8 @@
           "title": "10% off food with same-day Wisp lift ticket or current Wisp employee ID",
           "time": null,
           "price": null,
-          "notes": "Starts once Wisp opens for the season — this post is NOT a Wisp opening announcement. Per venue post/flyer Dec 17."
+          "notes": "Starts once Wisp opens for the season — this post is NOT a Wisp opening announcement. Per venue post/flyer Dec 17.",
+          "theme": "ski"
         }
       ],
       "priceList": null,
@@ -482,7 +498,8 @@
           "title": "Local's Day — 20% off all paint-your-own pottery and mosaic tile creations",
           "time": null,
           "price": null,
-          "notes": "Standing weekly Sunday special; \"Local's day is back!!!\""
+          "notes": "Standing weekly Sunday special; \"Local's day is back!!!\"",
+          "theme": "locals"
         }
       ],
       "priceList": null,
@@ -563,7 +580,8 @@
           "title": "Kids Eat Free Tuesday",
           "time": null,
           "price": null,
-          "notes": "Conditions/hours not stated in verified text."
+          "notes": "Conditions/hours not stated in verified text.",
+          "theme": "kids"
         }
       ],
       "priceList": null,
@@ -590,7 +608,8 @@
           "title": "Local Night, 4-9 PM — 20% gift-card back",
           "time": "4–9 PM",
           "price": null,
-          "notes": "Bring your dinner receipt to the hostess stand and get a gift card back for 20% of your subtotal, to use on your next visit"
+          "notes": "Bring your dinner receipt to the hostess stand and get a gift card back for 20% of your subtotal, to use on your next visit",
+          "theme": "locals"
         }
       ],
       "priceList": null,
@@ -617,7 +636,8 @@
           "title": "$7 appetizers all day",
           "time": null,
           "price": null,
-          "notes": "All day Sundays. Hot & spicy shrimp, blackened shrimp quesadilla, spinach dip, BBQ meatballs, fried zucchini, fried chicken bites, fried cheese bites."
+          "notes": "All day Sundays. Hot & spicy shrimp, blackened shrimp quesadilla, spinach dip, BBQ meatballs, fried zucchini, fried chicken bites, fried cheese bites.",
+          "theme": "apps"
         }
       ],
       "priceList": null,
@@ -644,7 +664,8 @@
           "title": "BBQ pork tacos with cheese, cilantro and onion, choice of tortilla — 3 for $7.95",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": null,
+          "theme": "tacos"
         }
       ],
       "priceList": null,
@@ -671,7 +692,8 @@
           "title": "Margarita Monday $2.95 lime on rocks/frozen; Another Burrito (shrimp, crab, onion, cheese sauce, pico, rice, beans, guac salad) $16.95; El Dorado steak strips mushrooms/onions rice cheese sauce $16.95",
           "time": null,
           "price": null,
-          "notes": "Open regular hours all week."
+          "notes": "Open regular hours all week.",
+          "theme": "tacos"
         },
         {
           "day": "tue",
@@ -679,7 +701,8 @@
           "title": "Another Burrito $16.95; El Dorado $16.95; Sangria $4.25",
           "time": null,
           "price": null,
-          "notes": "Taco Tuesday dish verify separately."
+          "notes": "Taco Tuesday dish verify separately.",
+          "theme": "tacos"
         }
       ],
       "priceList": null,
@@ -706,7 +729,8 @@
           "title": "Lunch 11 AM-3 PM Beef or Chicken Chimichanga $9.50; all day Burrito California $13.99; Margarita Monday $2.95 lime on rocks/frozen; Another Burrito $16.95; El Dorado $16.95; Sangria $4.25",
           "time": "11 AM–3 PM",
           "price": null,
-          "notes": "Open regular hours all week."
+          "notes": "Open regular hours all week.",
+          "theme": "tacos"
         },
         {
           "day": "tue",
@@ -714,7 +738,8 @@
           "title": "Lunch 11 AM-3 PM Any Chimichanga $9.50; all day Tacos Al Pastor (3) $9.99; Another Burrito $16.95; El Dorado $16.95; Sangria $4.25",
           "time": "11 AM–3 PM",
           "price": null,
-          "notes": "Taco Tuesday dish verify separately."
+          "notes": "Taco Tuesday dish verify separately.",
+          "theme": "tacos"
         },
         {
           "day": "wed",
@@ -722,7 +747,8 @@
           "title": "Lunch 11 AM-3 PM Any Chimichanga $9.50; all day Chicken or Steak Fajitas $15.99",
           "time": "11 AM–3 PM",
           "price": null,
-          "notes": "Open regular hours all week."
+          "notes": "Open regular hours all week.",
+          "theme": "tacos"
         },
         {
           "day": "thu",
@@ -730,7 +756,8 @@
           "title": "Lunch 11 AM-3 PM Beef or Chicken Chimichanga $9.50; all day Burrito California $13.99",
           "time": "11 AM–3 PM",
           "price": null,
-          "notes": "New Year's Eve, regular hours."
+          "notes": "New Year's Eve, regular hours.",
+          "theme": "tacos"
         },
         {
           "day": "fri",
@@ -738,7 +765,8 @@
           "title": "Lunch 11 AM-3 PM Chimichanga $9.50; all day Tacos Al Pastor (3) $9.99",
           "time": "11 AM–3 PM",
           "price": null,
-          "notes": "New Year's Day, regular hours."
+          "notes": "New Year's Day, regular hours.",
+          "theme": "tacos"
         },
         {
           "day": "sat",
@@ -746,7 +774,8 @@
           "title": "Lunch 11 AM-3 PM Beef or Chicken Chimichanga $9.50; all day Chicken or Steak Fajitas $15.99",
           "time": "11 AM–3 PM",
           "price": null,
-          "notes": "Open regular hours all week."
+          "notes": "Open regular hours all week.",
+          "theme": "tacos"
         }
       ],
       "priceList": null,
@@ -773,7 +802,8 @@
           "title": "Wing Thursday: $9 lunch special 6 wings & fries; Wing Night wings, fries & drafts; $5 Yuengling & Sam Adams pints; $7 double smash burgers & fries",
           "time": null,
           "price": null,
-          "notes": "Recurring-named Thursday deal per venue post Thu Dec 17, 2026. No per-wing price stated beyond $9 lunch."
+          "notes": "Recurring-named Thursday deal per venue post Thu Dec 17, 2026. No per-wing price stated beyond $9 lunch.",
+          "theme": "wings"
         }
       ],
       "priceList": null,
@@ -800,7 +830,8 @@
           "title": "Surf & Turf New Year's Eve Special — $40, starts 4 PM",
           "time": null,
           "price": null,
-          "notes": "New York strip and jumbo lump crab cake with baked potato, green beans and house salad. Starts 4 PM; end time not stated. No wing special Thu Dec 31."
+          "notes": "New York strip and jumbo lump crab cake with baked potato, green beans and house salad. Starts 4 PM; end time not stated. No wing special Thu Dec 31.",
+          "theme": "steak"
         }
       ],
       "priceList": null,
@@ -827,7 +858,8 @@
           "title": "Surf & Turf — 65 (price as posted, no dollar sign)",
           "time": "5–9 PM",
           "price": null,
-          "notes": "New Year's Eve serving 5-9 PM."
+          "notes": "New Year's Eve serving 5-9 PM.",
+          "theme": "steak"
         },
         {
           "day": "thu",
@@ -835,7 +867,8 @@
           "title": "Ultimate seafood plate — 75 (price as posted, no dollar sign)",
           "time": "5–9 PM",
           "price": null,
-          "notes": "Snow crab legs, shrimp, oysters, clams, mussels, scallops and a lobster tail, as posted. Serving 5-9 PM."
+          "notes": "Snow crab legs, shrimp, oysters, clams, mussels, scallops and a lobster tail, as posted. Serving 5-9 PM.",
+          "theme": "seafood"
         }
       ],
       "priceList": null,
@@ -862,7 +895,8 @@
           "title": "Tuesday Burger & Beers, 12-8 PM",
           "time": "12–8 PM",
           "price": null,
-          "notes": "Burgers and beers — no price stated on the site listing"
+          "notes": "Burgers and beers — no price stated on the site listing",
+          "theme": "burgers"
         }
       ],
       "priceList": null,
@@ -889,7 +923,8 @@
           "title": "Saffron 75 brunch drink (twist on a French 75)",
           "time": "10 AM–2 PM",
           "price": null,
-          "notes": "Sundays only at brunch (Page Sunday hours 10 AM–2 PM). No price stated."
+          "notes": "Sundays only at brunch (Page Sunday hours 10 AM–2 PM). No price stated.",
+          "theme": "breakfast"
         }
       ],
       "priceList": null,
@@ -943,7 +978,8 @@
           "title": "Wing Night — open 5–9 PM",
           "time": "5–9 PM",
           "price": null,
-          "notes": "Wing Night tonight, open 5–9 PM. No price/deal stated."
+          "notes": "Wing Night tonight, open 5–9 PM. No price/deal stated.",
+          "theme": "wings"
         }
       ],
       "priceList": null,
@@ -1037,7 +1073,8 @@
           "title": "Local Night, 4-9 PM",
           "time": "4–9 PM",
           "price": null,
-          "notes": "No specific deal stated — ask about tonight's special"
+          "notes": "No specific deal stated — ask about tonight's special",
+          "theme": "locals"
         }
       ],
       "priceList": null,
@@ -1091,7 +1128,8 @@
           "title": "Wednesday Prime Rib — $25",
           "time": null,
           "price": null,
-          "notes": "4 PM until sold out. 10oz cut served with your choice of side."
+          "notes": "4 PM until sold out. 10oz cut served with your choice of side.",
+          "theme": "steak"
         }
       ],
       "priceList": null,
@@ -1223,7 +1261,8 @@
           "title": "Pizza Wednesday / Wednesday Pizza Night",
           "time": null,
           "price": null,
-          "notes": "No price or times stated. Post Dec 15, 2026 12:23 PM ET said no tacos Tue Dec 15, pizza Wednesday Dec 16; pinned What's Happening post lists Wednesday Pizza Night."
+          "notes": "No price or times stated. Post Dec 15, 2026 12:23 PM ET said no tacos Tue Dec 15, pizza Wednesday Dec 16; pinned What's Happening post lists Wednesday Pizza Night.",
+          "theme": "pizza"
         },
         {
           "day": "tue",
@@ -1293,7 +1332,8 @@
           "title": "Wing Night — $5 half dozen / $9 dozen",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": null,
+          "theme": "wings"
         },
         {
           "day": "wed",
@@ -1301,7 +1341,8 @@
           "title": "$1 Tacos & $5 Margaritas",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": null,
+          "theme": "tacos"
         },
         {
           "day": "thu",
@@ -1309,7 +1350,8 @@
           "title": "Surf & Turf — Ribeye with Fried Shrimp, Baked Potato and Green Beans — $30",
           "time": null,
           "price": null,
-          "notes": "Ribeye size not legible in flyer OCR (fragment '10'); not stated here."
+          "notes": "Ribeye size not legible in flyer OCR (fragment '10'); not stated here.",
+          "theme": "steak"
         },
         {
           "day": "thu",
@@ -1325,7 +1367,8 @@
           "title": "Full English Breakfast — $20",
           "time": null,
           "price": null,
-          "notes": "Serving times not stated."
+          "notes": "Serving times not stated.",
+          "theme": "breakfast"
         },
         {
           "day": "sat",
@@ -1333,7 +1376,8 @@
           "title": "Prime Rib",
           "time": null,
           "price": null,
-          "notes": "Price/sizes not stated in this flyer."
+          "notes": "Price/sizes not stated in this flyer.",
+          "theme": "steak"
         }
       ],
       "priceList": null,
@@ -1360,7 +1404,8 @@
           "title": "Grilled chicken fajita wrap and fresh cut fries $9.99",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": null,
+          "theme": "tacos"
         },
         {
           "day": "tue",
@@ -1384,7 +1429,8 @@
           "title": "Wing special: 12 Apple Butter BBQ, garlic parmesan or regular wings with fresh cut fries and coleslaw $18.99",
           "time": null,
           "price": null,
-          "notes": "Ring in the new year."
+          "notes": "Ring in the new year.",
+          "theme": "wings"
         }
       ],
       "priceList": null,
@@ -1411,7 +1457,8 @@
           "title": "Locals Night, 4-9 PM",
           "time": "4–9 PM",
           "price": null,
-          "notes": "No specific deal stated — ask about tonight's special"
+          "notes": "No specific deal stated — ask about tonight's special",
+          "theme": "locals"
         }
       ],
       "priceList": null,
@@ -1465,7 +1512,8 @@
           "title": "$10 bone-in wings (10pc) + $2 domestic pints",
           "time": null,
           "price": null,
-          "notes": "All day, dine-in only. Flavors from Blazing Hot to Honey Old Bay."
+          "notes": "All day, dine-in only. Flavors from Blazing Hot to Honey Old Bay.",
+          "theme": "wings"
         }
       ],
       "priceList": null,
@@ -1492,7 +1540,8 @@
           "title": "That's Amore Ravioli Night — build-your-own fresh ravioli",
           "time": null,
           "price": null,
-          "notes": "Choice of fresh ravioli (mushroom, lobster, four cheese, hearty meat) with housemade sauce (creamy pesto, creamy vodka, tavern marinara, classic alfredo), served with house salad; optional protein add-ons and kids cheese ravioli. No current price stated in latest venue posts; none invented."
+          "notes": "Choice of fresh ravioli (mushroom, lobster, four cheese, hearty meat) with housemade sauce (creamy pesto, creamy vodka, tavern marinara, classic alfredo), served with house salad; optional protein add-ons and kids cheese ravioli. No current price stated in latest venue posts; none invented.",
+          "theme": "pasta"
         }
       ],
       "priceList": null,
@@ -1519,7 +1568,8 @@
           "title": "Local Night + Wing Night, 4-9 PM",
           "time": "4–9 PM",
           "price": null,
-          "notes": "Food and drink specials"
+          "notes": "Food and drink specials",
+          "theme": "wings"
         }
       ],
       "priceList": null,
@@ -1597,7 +1647,8 @@
           "title": "Lunch: Sweet Chili Duck Sliders with slaw $12.99; Dinner: Locals Night Wing Night",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": null,
+          "theme": "wings"
         },
         {
           "day": "thu",
@@ -1605,7 +1656,8 @@
           "title": "Lunch: Chicken Enchiladas, beans, rice $12.99; Dinner: Chicken Parm over Spaghetti, garlic bread $12.99",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": null,
+          "theme": "pasta"
         },
         {
           "day": "fri",
@@ -1613,7 +1665,8 @@
           "title": "Lunch: Fish & Chips $11.99; Dinner: Chicken Chesapeake Casserole $19.99; Sauerkraut & Sausage $15.99",
           "time": null,
           "price": null,
-          "notes": "Weekend special Lobster Parm over Fettuccine listed, day/price unclear on flyer — omitted."
+          "notes": "Weekend special Lobster Parm over Fettuccine listed, day/price unclear on flyer — omitted.",
+          "theme": "seafood"
         }
       ],
       "priceList": null,
@@ -1694,7 +1747,8 @@
           "title": "NYE orders call ahead 240-488-4920 Tue & Wed; crab cakes $17.99 each, Gulf shrimp 26/30 $15.99/lb, 16/20 $17.99/lb, snow crab legs $24.99/lb, scallops $34.99/lb, oysters in shell",
           "time": "10 AM–5 PM",
           "price": null,
-          "notes": "Open Wed–Sat 10 AM–5 PM, Sun 11 AM–4 PM per flyer."
+          "notes": "Open Wed–Sat 10 AM–5 PM, Sun 11 AM–4 PM per flyer.",
+          "theme": "seafood"
         }
       ],
       "priceList": null,
@@ -1721,7 +1775,8 @@
           "title": "Burgers & Beer — 50% off any burger + $1.99 PBR",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": null,
+          "theme": "burgers"
         },
         {
           "day": "wed",
@@ -1729,7 +1784,8 @@
           "title": "Yuengs & Wings — 50% off wings + $2.49 Yuengling",
           "time": null,
           "price": null,
-          "notes": "Wings $7.99 as shown on flyer."
+          "notes": "Wings $7.99 as shown on flyer.",
+          "theme": "wings"
         },
         {
           "day": "thu",
@@ -1737,7 +1793,8 @@
           "title": "50% off pizza",
           "time": null,
           "price": null,
-          "notes": null
+          "notes": null,
+          "theme": "pizza"
         }
       ],
       "priceList": null,
@@ -1764,7 +1821,8 @@
           "title": "Wisp Resort Budget Nights — $19 Night Skiing",
           "time": "Evenings",
           "price": null,
-          "notes": "2026–27 Downhill Deals at Wisp (weather depending): $19 night lift tickets on Wednesdays, $19 college-night lift tickets on Thursdays, $24 4-hour snow tubing on Thursdays, and half-price pizza Thursdays at Wisp restaurants. Limited quantities; holiday blackout dates apply — check availability and bu"
+          "notes": "2026–27 Downhill Deals at Wisp (weather depending): $19 night lift tickets on Wednesdays, $19 college-night lift tickets on Thursdays, $24 4-hour snow tubing on Thursdays, and half-price pizza Thursdays at Wisp restaurants. Limited quantities; holiday blackout dates apply — check availability and bu",
+          "theme": "ski"
         },
         {
           "day": "thu",
@@ -1772,7 +1830,8 @@
           "title": "Wisp Resort Budget Nights — $19 Night Skiing",
           "time": "Evenings",
           "price": null,
-          "notes": "2026–27 Downhill Deals at Wisp (weather depending): $19 night lift tickets on Wednesdays, $19 college-night lift tickets on Thursdays, $24 4-hour snow tubing on Thursdays, and half-price pizza Thursdays at Wisp restaurants. Limited quantities; holiday blackout dates apply — check availability and bu"
+          "notes": "2026–27 Downhill Deals at Wisp (weather depending): $19 night lift tickets on Wednesdays, $19 college-night lift tickets on Thursdays, $24 4-hour snow tubing on Thursdays, and half-price pizza Thursdays at Wisp restaurants. Limited quantities; holiday blackout dates apply — check availability and bu",
+          "theme": "ski"
         }
       ],
       "audience": "everyone",
