@@ -733,7 +733,7 @@
       ],
       "priceLevel": "$",
       "dietary": {
-        "glutenFree": "kitchen",
+        "glutenFree": "available",
         "vegetarianVegan": "available",
         "dairyFree": "available"
       },

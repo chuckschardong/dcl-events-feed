@@ -733,7 +733,7 @@ window.HUB_DATA={
       ],
       "priceLevel": "$",
       "dietary": {
-        "glutenFree": "kitchen",
+        "glutenFree": "available",
         "vegetarianVegan": "available",
         "dairyFree": "available"
       },
