@@ -1624,6 +1624,18 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
      tiles as the website (loaded only when a guest opens a map). The house is shown as an approximate area (the guide only
      knows its rounded point), so guests see where places are in relation to where they're staying. */
   var GSM = { wait: null, maps: {} };
+  // GD61 (Dec 31): "Getting there", the host's own maps (engine/maps.js). Private: only once the house PIN has opened the guide.
+  function gsMapsUse(cb){ if (window.GuideMaps) return cb(true); loadScript(GS_ENGINE_BASE + 'maps.js' + (window.GS_V || ''), function(ok){ cb(ok && !!window.GuideMaps); }); }
+  function gsMaps(){
+    var V = window.GS_LIVE, d = V && V.open && V.data, had = d && d.maps && typeof d.maps.items === 'string'; if (!d || !had && !GUIDE_CONFIG.sample) return;
+    if (had && !d.maps.items) { if (window.GuideMaps) GuideMaps.show({ items: '', max: 0, sec: gsSec }); return; }
+    gsMapsUse(function(ok){
+      if (!ok) return; if (!had) d.maps = { items: GuideMaps.EXAMPLE };
+      GuideMaps.show({ items: d.maps.items, max: gsPremier() ? 5 : 1, sec: function(id){ return gsAvail(id) ? gsSec(id) : null; }, icon: function(n){ return gi(n, 18); }, leaflet: gsLeaflet, title: gsAvail('lake') ? gsTitle('lake') : '',
+        note: GUIDE_CONFIG.sample && d.maps.items === GuideMaps.EXAMPLE ? 'Example. A host draws the real way from their own house.' : '' });
+      gsSideNav(); if (/^#[a-z]+\/getting-there$/.test(location.hash)) gsRoute();
+    });
+  }
   function gsLeaflet(cb){
     if (window.L && L.map) return cb(true);
     if (GSM.wait) { GSM.wait.push(cb); return; }
@@ -2476,7 +2488,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     $('gsQ').addEventListener('input', function(){ gsSearchRun(this.value); });
     $('gsQ').addEventListener('keydown', function(e){ if (e.key === 'Enter') { var f = $('gsRes').querySelector('a'); if (f) f.click(); } });
     window.addEventListener('hashchange', gsRoute);
-    gsOffline();
+    gsOffline(); gsMaps();
   }
 
   /* =========================================================
@@ -2683,7 +2695,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
       var c = e.cloneNode(true); c.querySelectorAll('small, button, a').forEach(function(x){ x.remove(); });
       var t = gsClean(c.textContent), k = gsSlug(e.textContent); if (t && k && !seen[k]) { seen[k] = 1; out.push([k, t]); }
     });
-    return out.length > 1 ? out : [];
+    return out.length > 1 || seen['getting-there'] ? out : [];
   }
 
   /* ---------- For hosts: guest link with stay dates (#for-hosts; not in the menus) ---------- */
@@ -2701,7 +2713,8 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var need = [['HostCorner', 'host-corner.js'], ['GuideBuilder', 'build-guide.js']].filter(function(n){ return !window[n[0]]; }), left = need.length;
     var go = function(){ if (GS.area !== 'hosts') { box.removeAttribute('data-hosts'); return; }
       HostCorner.start({ box: box, key: key, guide: GS_GUIDE, live: gsLive, premier: gsPremier, limits: PRICING, voting: vtReady, sections: function(){ return state.sections; }, link: gsHostLink, pack: gsPack, insights: gsInsights,
-        places: function(){ return (HUB.list || []).filter(plOpen).map(function(l){ return { id: l.id, name: l.name, town: l.town || '' }; }); }, links: plLinks }); };
+        places: function(){ return (HUB.list || []).filter(plOpen).map(function(l){ return { id: l.id, name: l.name, town: l.town || '' }; }); }, links: plLinks,
+        maps: gsMapsUse, leaflet: gsLeaflet, center: function(){ var d = window.GS_LIVE && GS_LIVE.data || {}, p = d.location && d.location.lat != null ? d.location : GUIDE_CONFIG.rental || { lat: 39.51, lng: -79.32 }; return [+p.lat, +p.lng]; } }); };
     if (!left) return go();
     need.forEach(function(n){ var el = document.createElement('script'); el.src = GS_ENGINE_BASE + n[1] + (window.GS_V || ''); el.onload = function(){ if (!--left) go(); }; el.onerror = function(){ box.removeAttribute('data-hosts'); box.innerHTML = '<p class="gs-hp">Couldn\'t open the Host corner. Check your connection and reload.</p>'; }; document.head.appendChild(el); });
   }

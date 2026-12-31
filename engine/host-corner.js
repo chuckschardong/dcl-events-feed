@@ -19,7 +19,7 @@ window.HostCorner = (function () {
     ['house.details', 'house', 'How the house works', 10, 'Topics separated by a blank line. First line of each is its heading, then Item - details.'],
     ['outdoors.lead', 'outdoors', 'Hot tub and outdoors: intro', 2], ['outdoors.items', 'outdoors', 'Hot tub and outdoors', 6, 'One per line: Title - details'],
     ['community.lead', 'community', 'Community: intro', 2], ['community.rules', 'community', 'Community rules', 5, 'One per line: Title - details'],
-    ['lake.lead', 'lake', 'Lake access: intro', 2], ['winter.text', 'winter', 'Winter notes', 5, 'How steep is the road? Is it plowed, and by whom? Do guests need 4WD? Where should they park if they can\'t get up the hill?'],
+    ['lake.title', 'lake', 'What this page is called', 0, 'Pick what fits your house. Guests see it in the menu and at the top of the page.'], ['lake.lead', 'lake', 'Lake page: intro', 2], ['winter.text', 'winter', 'Winter notes', 5, 'How steep is the road? Is it plowed, and by whom? Do guests need 4WD? Where should they park if they can\'t get up the hill?'],
     ['cams.items', '', 'Webcam links', 4, 'Public webcams only, like one from your HOA. One per line: Name - https://link - page. Pages: Lake, Community, Outdoors, Roads, This week.'], ['pets.rules', 'pets', 'Pet rules', 5, 'One per line: Title - details'],
     ['checkout.items', 'checkout', 'Check-out list', 6, 'One per line: Title - details']
   ];
@@ -30,10 +30,12 @@ window.HostCorner = (function () {
     ['lake.directions', 'lake', 'Lake directions', 4], ['lake.details', 'lake', 'Lake details', 6],
     ['cams.own', '', 'Your own webcam', 3, 'Same format. Only guests with the house PIN see it. Point it at a view, like the lake or the road. Never show the house, doors, hot tub or people. Airbnb bans cameras indoors and asks you to list outdoor ones.']
   ];
+  var M = ['maps.items', '', 'Getting there maps'];   // GD61: a small map editor instead of a text box
+  var NAMES = ['Community lake access', 'Lake access', 'Lakefront'];   // Chuck, Dec 31: some houses share an HOA access, some have their own
   // Extras a host can switch on (Chuck, Dec 27: off until the host chooses). Live and Premier.
   var SW = [['extras.vote', 'Let guests vote on what to do', 'Adds "Vote with my group" to My list. A guest texts a private link, and friends tap 👍 on the places and events they\'d like. We count votes without names, and everything is deleted after the stay. If you switch this off, no new votes can start. Votes already running finish on their own.']];
   // What a Live host edits (Chuck, Dec 23). Premier edits everything above. We change the rest for Live hosts.
-  var BASIC = ['welcome.title', 'welcome.text', 'quick.checkout', 'quick.quiet', 'quick.trash', 'house.details', 'checkout.items', 'quick.wifi', 'quick.wifiPassword', 'arrival.wifiNotes'];
+  var BASIC = ['welcome.title', 'welcome.text', 'quick.checkout', 'quick.quiet', 'quick.trash', 'house.details', 'checkout.items', 'lake.title', 'maps.items', 'quick.wifi', 'quick.wifiPassword', 'arrival.wifiNotes'];
   var KIND = { problem: 'Something is wrong', idea: 'Idea', change: 'Change request', plan: 'Guest trip plan', attention: 'From DCL' };
   var ERR = {
     signin: 'This private link no longer works. Ask us for a new one.', conflict: 'Your guide was changed somewhere else since you opened this screen. Reload the page, then make your change again.',
@@ -47,7 +49,7 @@ window.HostCorner = (function () {
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function when(iso) { var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ', ' + d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }); }
   function at(d, p) { var k = p.split('.'), v = d && d[k[0]] && d[k[0]][k[1]]; return typeof v === 'string' ? v : ''; }
-  function label(f) { if (f === 'private') return 'Private details (locked)'; var m = F.concat(P).filter(function (x) { return x[0] === f; })[0] || SW.filter(function (x) { return x[0] === f; }).map(function (x) { return [f, '', x[1]]; })[0]; return m ? m[2] : f; }
+  function label(f) { if (f === 'private') return 'Private details (locked)'; var m = F.concat(P, [M]).filter(function (x) { return x[0] === f; })[0] || SW.filter(function (x) { return x[0] === f; }).map(function (x) { return [f, '', x[1]]; })[0]; return m ? m[2] : f; }
   function val(i) { return i.type === 'checkbox' ? (i.checked ? 'on' : at(window.GS_LIVE.data, i.getAttribute('data-f')) ? 'off' : '') : i.value; }
 
   function call(fn, args) {
@@ -246,10 +248,29 @@ window.HostCorner = (function () {
   }
   function field(f, priv) {
     var v = f[0] in draft ? draft[f[0]] : at(window.GS_LIVE && window.GS_LIVE.data, f[0]), a = ' data-f="' + f[0] + '" maxlength="' + (f[3] ? 12000 : 200) + '"' + (priv ? ' data-priv' : '');
+    if (f[0] === 'lake.title') {
+      v = v || 'Lake access'; var own = NAMES.indexOf(v) === -1;
+      return '<div class="hc-l"><label for="hcLake">' + esc(f[2]) + '</label><small>' + esc(f[4]) + '</small><select id="hcLake" data-hc-name>' + NAMES.map(function (n) { return '<option' + (n === v ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '<option value=""' + (own ? ' selected' : '') + '>My own words</option></select>'
+        + '<input type="text" aria-label="Your own words" data-f="lake.title" maxlength="40" value="' + esc(v) + '"' + (own ? '' : ' hidden') + '></div>';
+    }
     if (!f[3]) return '<label class="hc-l">' + esc(f[2]) + (f[4] ? '<small>' + esc(f[4]) + '</small>' : '') + '<input type="text"' + a + ' value="' + esc(v) + '"></label>';
     var id = 'hcf-' + f[0].replace('.', '-');
     return '<div class="hc-l hc-fw"><label for="' + id + '">' + esc(f[2]) + '</label>' + (f[4] ? '<small>' + esc(f[4]) + '</small>' : '') + tools(f[2]) + '<textarea id="' + id + '" rows="' + f[3] + '"' + a + '>' + esc(v) + '</textarea></div>';
   }
+  // The maps save with the other private details, so they are locked with the house PIN before they leave this device
+  function mapsFold() {
+    var L = window.GS_LIVE, n = 0; try { n = JSON.parse(M[0] in draft ? draft[M[0]] : at(L.data, M[0]) || '[]').length; } catch (e) {}
+    return fold('maps', '🗺️ Getting there: your maps', !L.open ? 'Locked with your house PIN' : n ? n + (n === 1 ? ' map' : ' maps') : 'Show guests the way to the lake', !L.open ? '<p class="gs-hp">Unlock your guide with the house PIN on this device to draw a map.</p><button type="button" class="gs-btn2" data-unlock>Enter the house PIN</button>'
+      : '<p class="gs-hp">Tap out the way from the house to your lake access, and type the steps. It works on private roads and paths that map apps don\'t know. Guests need the house PIN to see it. ' + (X.premier() ? 'Premier includes up to 5 maps, for places like overflow parking or a trailhead.' : 'Live includes 1 map. Premier includes up to 5.') + '</p><input type="hidden" data-priv data-f="' + M[0] + '"><div class="hc-maps"></div>');
+  }
+  function mapsOpen(d) {
+    var h = d.querySelector('input[data-f="maps.items"]'), el = d.querySelector('.hc-maps'); if (!h || !el || el._on) return; el._on = true; el.innerHTML = '<p class="gs-hp">Loading the map…</p>';
+    X.maps(function (ok) {
+      if (!ok) { el._on = false; el.innerHTML = '<p class="gs-hp">The map couldn\'t load. Check your connection, then close this and open it again.</p>'; return; }
+      window.GuideMaps.editor(el, { value: h.value, max: X.premier() ? 5 : 1, center: X.center(), leaflet: X.leaflet, sections: X.sections(), hasCode: window.GuideBuilder.hasCode, change: function (v) { h.value = v; typed({ target: h }); } });
+    });
+  }
+  function codeText(f, v) { return f === M[0] && window.GuideMaps ? window.GuideMaps.parse(v).map(function (m) { return [m.n, m.t, m.b].join('\n'); }).join('\n') : v; }
   function switches() {
     if (!S.extras) return '';   // nothing to switch on until Supabase has it
     return '<h2 class="gs-h2">Extras for your guests</h2><div class="gs-card hc-pad hc-rl">' + SW.map(function (f) {
@@ -258,7 +279,7 @@ window.HostCorner = (function () {
   }
   // The boxes, in topics that open one at a time. A topic shows what is in it, and whether it has typing that isn't saved.
   var TOPICS = [['Welcome', ['welcome.title', 'welcome.text']], ['Check-out time, quiet hours and trash day', ['quick.checkout', 'quick.quiet', 'quick.trash']], ['Check-out list', ['checkout.items']], ['House rules', ['rules.items', 'rules.important']], ['How the house works', ['house.details']],
-    ['Hot tub and outdoors', ['outdoors.lead', 'outdoors.items']], ['Your picks', ['picks.lead', 'picks.items']], ['Community and lake', ['community.lead', 'community.rules', 'lake.lead']], ['Winter', ['winter.text']], ['Pets', ['pets.rules']], ['Webcams', ['cams.items']]], openT = {};
+    ['Hot tub and outdoors', ['outdoors.lead', 'outdoors.items']], ['Your picks', ['picks.lead', 'picks.items']], ['Community and lake', ['community.lead', 'community.rules', 'lake.title', 'lake.lead']], ['Winter', ['winter.text']], ['Pets', ['pets.rules']], ['Webcams', ['cams.items']]], openT = {};
   function fold(k, title, sub, body) { return '<details class="gs-card hc-fold" data-top="' + esc(k) + '"' + (openT[k] ? ' open' : '') + '><summary><b>' + title + '</b><small>' + esc(sub) + '</small></summary><div class="hc-form">' + body + '</div></details>'; }
   function peek(keys) {   // the first words of what is there now
     var d = window.GS_LIVE.data, t = keys.map(function (k) { return k in draft ? draft[k] : at(d, k); }).filter(Boolean).join(' · ').replace(/\*\*|\[|\]\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
@@ -273,7 +294,7 @@ window.HostCorner = (function () {
     return n ? 'Your plan includes ' + n + ' changes a year made by us, then $' + L.change + ' each. Fixing our mistakes, safety fixes, closures, business hours, events and your first 30 days never count.' : 'Changes are $' + L.change + ' each. Fixing our mistakes never costs you.';
   }
   function drawEdit() {
-    var L = window.GS_LIVE, el = pane('edit'), on = X.sections(), all = X.premier(), has = function (f) { return (!f[1] || on.indexOf(f[1]) !== -1) && (all || BASIC.indexOf(f[0]) !== -1); };
+    var L = window.GS_LIVE, el = pane('edit'), on = X.sections(), all = X.premier(), has = function (f) { return (!f[1] || on.indexOf(f[1]) !== -1) && (all || BASIC.indexOf(f[0]) !== -1) && (f[0] !== 'lake.title' || S.demo || S.extras); };   // the page name needs group_vote.sql too
     if (!S.canEdit || !X.live()) { el.innerHTML = '<div class="gs-card hc-pad"><b>We make the changes for you</b><p class="gs-hp">' + (X.live() ? 'Editing is off for this guide right now. ' : 'Editing your guide yourself comes with Live and Premier. ') + 'Send us a change request and we\'ll do it. ' + allowance() + '</p><button type="button" class="gs-btn" data-hc="ask">Request a change</button></div>'; return; }
     if (!L || !L.data) { el.innerHTML = '<div class="gs-card hc-pad"><p class="gs-hp">This guide has no saved answers to edit yet. Send us a message under Help and we\'ll set it up.</p></div>'; return; }
     var locked = !!document.getElementById('guide-locked'), stale = L.open && L.live && L.live.locked && L.live.locked.rev > (+L.data.hostRev || 0) && !L.priv;
@@ -283,8 +304,9 @@ window.HostCorner = (function () {
       : '<p class="gs-hp">Unlock your guide with the house PIN on this device to change these.</p><button type="button" class="gs-btn2" data-unlock>Enter the house PIN</button>';
     el.innerHTML = (all ? '' : '<div class="gs-card hc-pad"><b>You can change the basics yourself</b><p class="gs-hp">Your welcome, Wi-Fi, house notes and check-out list, as often as you like. For anything else, ask us. ' + allowance() + ' Premier hosts can edit everything.</p><button type="button" class="gs-btn2" data-hc="ask">Request a change</button></div>') + '<p class="gs-hp">Open a topic, change what you like and save once. Guests see it the next time they open the guide. <b>Never enter door, gate or lock-box codes.</b></p>'
       + TOPICS.map(function (t) { var l = F.filter(function (f) { return t[1].indexOf(f[0]) !== -1 && has(f); }); return l.length ? fold(t[0], t[0], peek(l.map(function (f) { return f[0]; })), l.map(function (f) { return field(f); }).join('')) : ''; }).join('')
-      + fold('private', '🔒 Wi-Fi, check-in and other private details', L.open ? 'Unlocked on this device' : 'Locked with your house PIN', priv) + switches() + legend()
+      + (locked && !stale && has(M) ? mapsFold() : '') + fold('private', '🔒 Wi-Fi, check-in and other private details', L.open ? 'Unlocked on this device' : 'Locked with your house PIN', priv) + switches() + legend()
       + '<div class="hc-save"><button type="button" class="gs-btn" data-hc="save">Save and publish</button><span class="hc-msg" role="status"></span></div>';
+    var mh = el.querySelector('input[data-f="maps.items"]'); if (mh) { mh.value = M[0] in draft ? draft[M[0]] : at(L.data, M[0]); var md = mh.closest('details'); md.addEventListener('toggle', function () { if (md.open) mapsOpen(md); }); if (md.open) mapsOpen(md); }
     if (unsaved()) el.querySelector('.hc-save .hc-msg').textContent = 'You have changes that aren\'t saved yet.';
     marks();
   }
@@ -299,6 +321,7 @@ window.HostCorner = (function () {
   function unsaved() { return Object.keys(draft).some(function (k) { return k.charAt(0) !== '#'; }); }
   function typed(e) {
     if (e.target.hasAttribute && e.target.hasAttribute('data-pq')) return found(e.target.closest('.hc-ttx'));
+    if (e.target.hasAttribute && e.target.hasAttribute('data-hc-name')) { var own = e.target.parentNode.querySelector('input'); own.hidden = !!e.target.value; if (e.target.value) own.value = e.target.value; else own.focus(); return typed({ target: own }); }
     var f = e.target.getAttribute && e.target.getAttribute('data-f'), id = e.target.id;
     if (id === 'hcSub' || id === 'hcBody') { draft['#' + id] = e.target.value; return; }
     if (!f) return;
@@ -321,7 +344,7 @@ window.HostCorner = (function () {
     var L = window.GS_LIVE, msg = btn.parentNode.querySelector('.hc-msg'), ch = {}, pr = {}, bad = '';
     pane('edit').querySelectorAll('[data-f]').forEach(function (i) {
       var f = i.getAttribute('data-f'), v = val(i).replace(/\r\n/g, '\n').trim(); if (v === at(L.data, f).trim()) return;
-      if (f !== 'community.contactPhone' && f !== 'quick.wifiPassword' && f !== 'quick.wifi' && window.GuideBuilder.hasCode(v)) bad = bad || label(f);
+      if (f !== 'community.contactPhone' && f !== 'quick.wifiPassword' && f !== 'quick.wifi' && window.GuideBuilder.hasCode(codeText(f, v))) bad = bad || label(f);
       (i.hasAttribute('data-priv') ? pr : ch)[f] = v;
     });
     var pk = Object.keys(pr), ck = Object.keys(ch), say = function (t, k) { msg.className = 'hc-msg ' + (k || ''); msg.textContent = t; };

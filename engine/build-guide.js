@@ -29,9 +29,9 @@
   var CODE_RE = /\b(door|lock\s?box|lockbox|gate|keypad|alarm|garage|entry|key)\s*(code|combo|combination)?\s*(is|:|#|-)?\s*\d{3,8}\b(?!\s*(?:feet|ft|yards|yds|miles|steps)\b)/i;
   // GD19: the fields a host can change in the Host corner. Same list as dcl_host.field_ok in tools/supabase/host_corner.sql
   var HOST_FIELDS = ['welcome.title', 'welcome.text', 'quick.checkout', 'quick.quiet', 'quick.trash', 'rules.items', 'rules.important', 'house.details', 'outdoors.lead', 'outdoors.items',
-    'community.lead', 'community.rules', 'lake.lead', 'winter.text', 'pets.rules', 'checkout.items', 'picks.lead', 'picks.items', 'cams.items', 'extras.vote'];   // extras.*: 'on' or 'off' switches
+    'community.lead', 'community.rules', 'lake.title', 'lake.lead', 'winter.text', 'pets.rules', 'checkout.items', 'picks.lead', 'picks.items', 'cams.items', 'extras.vote'];   // extras.*: 'on' or 'off' switches
   // …and the private ones: always encrypted with the house PIN before they leave the host's browser
-  var HOST_PRIVATE = ['quick.wifi', 'quick.wifiPassword', 'arrival.steps', 'arrival.wifiNotes', 'arrival.parking', 'arrival.trash', 'community.contactName', 'community.contactPhone', 'lake.directions', 'lake.details', 'cams.own'];
+  var HOST_PRIVATE = ['quick.wifi', 'quick.wifiPassword', 'arrival.steps', 'arrival.wifiNotes', 'arrival.parking', 'arrival.trash', 'community.contactName', 'community.contactPhone', 'lake.directions', 'lake.details', 'cams.own', 'maps.items'];
 
   // ── House PIN (GS7) ──
   var LOCK = null;   // during build(): the private HTML blocks, in page order (null = no PIN)
@@ -222,7 +222,7 @@
     lake: function (d) {
       var l = d.lake || {};
       return section('lake', 'Lake access', l.title || 'Lake access', l.lead || '',
-        lock((clean(l.directions) ? '<div class="card">\n      <h3>🧭 Getting there</h3>\n      ' + paras(l.directions) + '\n    </div>\n' : '') + detailBlocks(blocks(l.details)), 'lake'));
+        lock((clean(l.directions) ? '<div class="card">\n      <h3>🧭 Getting there</h3>\n      ' + paras(l.directions) + '\n    </div>\n' : '') + detailBlocks(blocks(l.details)) || (clean((d.maps || {}).items) ? '<span hidden></span>' : ''), 'lake'));   // a guide with only a map (GD61) still needs the PIN box
     },
     winter: function (d) {
       var w = d.winter || {};
@@ -360,12 +360,12 @@
     // so the street address is left out and the map point is rounded (see roundLoc).
     var pub = JSON.parse(JSON.stringify(d)); delete pub.address; if (pub.location) pub.location = roundLoc(pub.location);
     var secret = null;
-    delete pub.pin;
+    delete pub.pin; if (!LOCK && pub.maps) { delete pub.maps; w.push('This guide has no house PIN, so its Getting there maps were left out. A map shows where the house is.'); }   // a route starts at the front door: without a PIN it stays out of the page (GD61)
     if (LOCK) {   // GS7: the private answers go inside the lock, not in the readable copy
       var take = function (sec, keys) { var o = {}; keys.forEach(function (k) { if (pub[sec] && pub[sec][k] != null) { o[k] = pub[sec][k]; delete pub[sec][k]; } }); if (Object.keys(o).length) secret[sec] = o; };
       secret = {};
       take('quick', ['wifi', 'wifiPassword']); take('host', ['phone']); take('arrival', ['steps', 'wifiNotes', 'parking', 'trash']);
-      take('community', ['contactName', 'contactPhone']); take('lake', ['directions', 'details']); take('cams', ['own']);
+      take('community', ['contactName', 'contactPhone']); take('lake', ['directions', 'details']); take('cams', ['own']); take('maps', ['items']);
       if (d.address) secret.address = d.address;   // the street address can live inside the lock (Dec 16)
       if (d.location && d.location.lat != null) secret.location = d.location;   // and the exact map point
       pub.locked = true;
