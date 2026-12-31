@@ -4696,7 +4696,7 @@ window.HUB_DATA={
       },
       "subcategory": "Pizza & Italian",
       "type": "Restaurant",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/foxspizzaoakland",
       "price": null,
       "menuUrl": "https://www.foxspizza.com/menu/sides/",
       "tags": [],
@@ -4710,7 +4710,10 @@ window.HUB_DATA={
       "costRank": 2,
       "vibes": [
         "family"
-      ]
+      ],
+      "dietary": {
+        "glutenFree": "available"
+      }
     },
     {
       "id": "din-mch17",
@@ -5777,7 +5780,7 @@ window.HUB_DATA={
         "tier": "free"
       },
       "googleBusiness": "https://maps.google.com/?cid=1902149183798547388",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/arrowheadmarket",
       "menuUrl": null,
       "dietary": {
         "glutenFree": "available",
@@ -7040,7 +7043,7 @@ window.HUB_DATA={
       "subcategory": "Ice Cream & Treats",
       "type": "Restaurant",
       "phone": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100063591759385",
       "hours": null,
       "price": null,
       "menuUrl": null,
@@ -8559,7 +8562,7 @@ window.HUB_DATA={
         "wheelchairSeating": true
       },
       "type": "Restaurant",
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100092709127921",
       "price": 1,
       "menuUrl": "https://order.dripos.com/Black-Hawk-Coffee-Co.",
       "tags": [],
@@ -9306,7 +9309,7 @@ window.HUB_DATA={
       },
       "subcategory": "Catering",
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100063983795708",
       "price": null,
       "businessType": "local",
       "menuUrl": "https://www.facebook.com/photo.php?fbid=1619082723567839&set=pb.100063983795708.-2207520000&type=3",
@@ -10050,7 +10053,7 @@ window.HUB_DATA={
       "indoor": true,
       "subcategory": null,
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/lazybearDCL",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
@@ -11870,7 +11873,7 @@ window.HUB_DATA={
         "wheelchairParking": true
       },
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100063577391498",
       "price": null,
       "indoor": true,
       "businessType": "local",
@@ -13711,7 +13714,8 @@ window.HUB_DATA={
       "menuUrl": "https://shorthornstavern.com/food-menu",
       "vibes": [
         "family"
-      ]
+      ],
+      "facebook": "https://www.facebook.com/profile.php?id=61573405748786"
     },
     {
       "id": "din-dwv02",
@@ -13752,7 +13756,7 @@ window.HUB_DATA={
       },
       "lastVerified": "2026-12-28",
       "type": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/Trailheadcoffeeshop",
       "price": 1,
       "costRank": 2,
       "indoor": true,
@@ -14644,7 +14648,7 @@ window.HUB_DATA={
       "address": "4008 National Pike, Grantsville, MD 21536",
       "phone": "301-746-8087",
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100071678791748",
       "description": "Homestyle diner at Keysers Ridge, right off I-68. Breakfast, hot dinners, homemade bread and milkshakes.",
       "businessType": "local",
       "sponsor": {
@@ -14710,7 +14714,7 @@ window.HUB_DATA={
       "address": "207 Morgantown St #2, Bruceton Mills, WV 26525",
       "phone": "304-413-2739",
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/BigSandyBrews",
       "description": "Pub and winery with West Virginia craft beer, house-made wine, live music and a full menu, including beef on weck. Families and pets welcome.",
       "businessType": "local",
       "sponsor": {
@@ -14753,7 +14757,7 @@ window.HUB_DATA={
       "address": "203 N Main St, Accident, MD 21520",
       "phone": "301-750-5650",
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/huckleberryscatering",
       "description": "Full-service caterer for weddings, parties and private dinners around Deep Creek Lake. Custom menus; no dining room.",
       "businessType": "local",
       "sponsor": {
@@ -14952,7 +14956,7 @@ window.HUB_DATA={
         ]
       },
       "priceLevel": "$",
-      "hours": "Monday: 10:30 AM – 10:00 PM | Tuesday: 10:30 AM – 10:00 PM | Wednesday: 10:30 AM – 10:00 PM | Thursday: 10:30 AM – 10:00 PM | Friday: 10:30 AM – 10:00 PM (call to confirm) | Saturday: 10:30 AM – 10:00 PM | Sunday: 10:30 AM – 10:00 PM"
+      "hours": "Monday: 10:30 AM – 10:00 PM | Tuesday: 10:30 AM – 10:00 PM | Wednesday: 10:30 AM – 10:00 PM | Thursday: 10:30 AM – 10:00 PM | Friday: 10:30 AM – 10:00 PM | Saturday: 10:30 AM – 10:00 PM | Sunday: 10:30 AM – 10:00 PM"
     },
     {
       "id": "svc-oak51",
@@ -15018,7 +15022,7 @@ window.HUB_DATA={
       "address": "8025 Friendsville Rd, Friendsville, MD 21531",
       "phone": "301-746-5677",
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/goodtogofriendsville",
       "description": "Gas, hot food and a big selection of Bigfoot souvenirs, just off I-68.",
       "businessType": "local",
       "sponsor": {
@@ -15045,7 +15049,7 @@ window.HUB_DATA={
       "address": "277 Maple St, Friendsville, MD 21531",
       "phone": "301-746-5639",
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100057096804467",
       "description": "Beer, wine and liquor on Maple Street in Friendsville.",
       "businessType": "local",
       "sponsor": {
@@ -15072,7 +15076,7 @@ window.HUB_DATA={
       "address": "435 N 3rd St, Oakland, MD 21550",
       "phone": "301-334-1199",
       "website": null,
-      "facebook": null,
+      "facebook": "https://www.facebook.com/profile.php?id=100064050765251",
       "description": "Beer, wine and liquor with gas and a convenience store in Oakland.",
       "businessType": "local",
       "sponsor": {
