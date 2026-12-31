@@ -3866,11 +3866,12 @@
       "date": "2026-12-31",
       "status": "open",
       "open": "11:00 AM",
-      "close": "8:00 PM",
       "why": "New Year's Eve",
       "phone": "301-387-7800",
-      "sourceUrl": "https://facebook.com/100064005133055/posts/pfbid02AGf95i8C9CqZLnbubuxPbPdBrneXu47eJVoEDMCaMYxfSQabUPmKz6AErtnVVHjRl/",
-      "verified": "2026-12-21"
+      "sourceUrl": "https://www.facebook.com/events/30023992850552212/",
+      "verified": "2026-12-31",
+      "hoursText": "Open from 11:00 AM; James Jones live 9:00 PM–midnight",
+      "note": "Dec 31, 2026: Chuck approved listing the venue's own New Year's Eve show (James Jones, 9 PM to midnight), which replaces the 8 PM close posted Dec 21. Bar close not posted."
     },
     {
       "listingId": "din-grn02",
