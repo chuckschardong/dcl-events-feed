@@ -3599,7 +3599,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "din-dwv03",
       "venue": "Hellbender Burritos",
       "town": "Davis",
       "date": "2026-12-31",
@@ -3607,10 +3607,10 @@ window.HUB_HOLIDAY = {
       "open": "12:00 PM",
       "close": "8:00 PM",
       "hoursText": "Open 12:00-20:00",
-      "note": "Holiday hours, venue post Dec 20, 2026.",
+      "note": "Holiday hours, venue post Dec 30, 2026.",
       "why": "New Year's Eve",
-      "sourceUrl": "https://facebook.com/100063503383463/posts/pfbid02ohebuByi5XY31ozvieMkuR9etM3CpB6iWpwZUMu2Zr3C3cJiz1CA8Wq74U3UbqSXl/",
-      "verified": "2026-12-26"
+      "sourceUrl": "https://www.facebook.com/HellbenderBurritos/posts/pfbid08Y5jeLEETkwz2WrCxV3SptdPb7EYysbFhjXS1oK1VTfE3bi2QQ1DWfQ4gAAzG3w7l",
+      "verified": "2026-12-31"
     },
     {
       "listingId": "din-fmd01",
@@ -4203,18 +4203,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-24"
     },
     {
-      "listingId": null,
+      "listingId": "din-dwv03",
       "venue": "Hellbender Burritos",
       "town": "Davis",
       "date": "2027-01-01",
       "status": "open",
-      "open": "12:00 PM",
+      "open": "2:00 PM",
       "close": "9:00 PM",
-      "hoursText": "Open 12:00-21:00",
-      "note": "Holiday hours, venue post Dec 20, 2026.",
+      "hoursText": "Open 2:00 PM-9:00 PM",
+      "note": "Holiday hours, venue post Dec 30, 2026.",
       "why": "New Year's Day",
-      "sourceUrl": "https://facebook.com/100063503383463/posts/pfbid02ohebuByi5XY31ozvieMkuR9etM3CpB6iWpwZUMu2Zr3C3cJiz1CA8Wq74U3UbqSXl/",
-      "verified": "2026-12-26"
+      "sourceUrl": "https://www.facebook.com/HellbenderBurritos/posts/pfbid08Y5jeLEETkwz2WrCxV3SptdPb7EYysbFhjXS1oK1VTfE3bi2QQ1DWfQ4gAAzG3w7l",
+      "verified": "2026-12-31"
     },
     {
       "listingId": "din-fmd01",
@@ -4622,7 +4622,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
-      "listingId": null,
+      "listingId": "din-dwv03",
       "venue": "Hellbender Burritos",
       "town": "Davis",
       "date": "2027-01-02",
@@ -4630,10 +4630,10 @@ window.HUB_HOLIDAY = {
       "open": "12:00 PM",
       "close": "9:00 PM",
       "hoursText": "Open 12:00-21:00",
-      "note": "Holiday hours, venue post Dec 20, 2026.",
+      "note": "Holiday hours, venue post Dec 30, 2026.",
       "why": "Holiday week",
-      "sourceUrl": "https://facebook.com/100063503383463/posts/pfbid02ohebuByi5XY31ozvieMkuR9etM3CpB6iWpwZUMu2Zr3C3cJiz1CA8Wq74U3UbqSXl/",
-      "verified": "2026-12-26"
+      "sourceUrl": "https://www.facebook.com/HellbenderBurritos/posts/pfbid08Y5jeLEETkwz2WrCxV3SptdPb7EYysbFhjXS1oK1VTfE3bi2QQ1DWfQ4gAAzG3w7l",
+      "verified": "2026-12-31"
     },
     {
       "listingId": "din-fmd01",
@@ -4777,7 +4777,7 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
-      "listingId": null,
+      "listingId": "din-dwv03",
       "venue": "Hellbender Burritos",
       "town": "Davis",
       "date": "2027-01-03",
@@ -4785,10 +4785,10 @@ window.HUB_HOLIDAY = {
       "open": "12:00 PM",
       "close": "8:00 PM",
       "hoursText": "Open 12:00-20:00",
-      "note": "Holiday hours, venue post Dec 20, 2026.",
+      "note": "Holiday hours, venue post Dec 30, 2026.",
       "why": "Holiday week",
-      "sourceUrl": "https://facebook.com/100063503383463/posts/pfbid02ohebuByi5XY31ozvieMkuR9etM3CpB6iWpwZUMu2Zr3C3cJiz1CA8Wq74U3UbqSXl/",
-      "verified": "2026-12-26"
+      "sourceUrl": "https://www.facebook.com/HellbenderBurritos/posts/pfbid08Y5jeLEETkwz2WrCxV3SptdPb7EYysbFhjXS1oK1VTfE3bi2QQ1DWfQ4gAAzG3w7l",
+      "verified": "2026-12-31"
     },
     {
       "listingId": "din-fmd01",
