@@ -41,7 +41,15 @@
       + tag(a, 'House', '#1a3a5c', up) + tag(z, (m.n || 'Destination').slice(0, 24), '#b5472a', !up) + '</svg>';
   }
   function pin(L, q, cls, text) { return L.marker(q, { icon: L.divIcon({ className: 'gm-pin ' + cls, html: '<span>' + esc(text) + '</span>', iconSize: [0, 0] }), keyboard: false, interactive: false }); }
-  function tiles(L, sat) { return L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/' + (sat ? 'World_Imagery' : 'World_Street_Map') + '/MapServer/tile/{z}/{y}/{x}', { maxZoom: 19, maxNativeZoom: 18, attribution: 'Tiles &copy; Esri' }); }
+  // OpenStreetMap knows the private community roads that Esri's street map leaves out (Chuck, Dec 31). If it can't load, Esri steps in.
+  function tiles(L, sat) {
+    var E = 'https://server.arcgisonline.com/ArcGIS/rest/services/', street = E + 'World_Street_Map/MapServer/tile/{z}/{y}/{x}', by = 'Tiles &copy; Esri';
+    if (sat) return L.tileLayer(E + 'World_Imagery/MapServer/tile/{z}/{y}/{x}', { maxZoom: 19, maxNativeZoom: 18, attribution: by });
+    var osm = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>', g = L.layerGroup(), bad = 0;
+    var t = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: osm, referrerPolicy: 'strict-origin-when-cross-origin' });
+    t.on('tileerror', function () { if (++bad === 3 && navigator.onLine !== false) { g.clearLayers(); g.addLayer(L.tileLayer(street, { maxZoom: 19, maxNativeZoom: 18, attribution: by })); } });
+    return g.addLayer(t);
+  }
 
   // ── What guests see ──
   function list(t) { var s = steps(t); return s.length ? '<ol class="gm-steps">' + s.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>' : ''; }
@@ -51,7 +59,7 @@
       + (m.p.length > 1 ? '<div class="gm-map">' + sketch(m) + '</div>' : '') + (bits.length ? '<p class="gm-far">' + esc(bits.join(' · ')) + '</p>' : '')
       + (both ? '<div class="tw-tabs gm-way" role="group" aria-label="Directions"><button type="button" data-gm-way="t" aria-pressed="true">Getting there</button><button type="button" data-gm-way="b" aria-pressed="false">Back to the house</button></div>' : '')
       + '<div data-gm-list="t">' + (both ? '<p class="gm-pr">Getting there</p>' : '') + list(m.t) + '</div>' + (steps(m.b).length ? '<div data-gm-list="b"' + (both ? ' class="gm-off"' : '') + '><p class="gm-pr' + (both ? '' : ' on') + '">Back to the house</p>' + list(m.b) + '</div>' : '')
-      + (z && m.p.length > 1 ? '<div class="gm-acts"><button type="button" class="gs-btn2" data-gm-me aria-pressed="false">Show where I am</button><a class="gs-btn2" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=' + z[0] + ',' + z[1] + '">Open the spot in Maps</a></div><p class="gm-msg" role="status"></p>' : '') + '</div>';
+      + (z && m.p.length > 1 ? '<div class="gm-acts"><button type="button" class="gs-btn2" data-gm-me aria-pressed="false">Show where I am</button><button type="button" class="gs-btn2" data-gm-photo aria-pressed="false">Satellite view</button><a class="gs-btn2" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=' + z[0] + ',' + z[1] + '">Open the spot in Maps</a></div><p class="gm-msg" role="status"></p>' : '') + '</div>';
   }
   var live = [];   // maps on the page: { el, map, me, watch }
   function stopMe(x) { if (x.watch != null) { navigator.geolocation.clearWatch(x.watch); x.watch = null; } if (x.me) { x.me.remove(); x.me = null; } var b = x.el.querySelector('[data-gm-me]'); if (b) { b.setAttribute('aria-pressed', 'false'); b.textContent = 'Show where I am'; } }
@@ -60,7 +68,7 @@
     o.leaflet(function (ok) {
       if (!ok || x.map || !document.body.contains(box)) { if (!ok && done) x.el.querySelector('.gm-msg').textContent = 'The map needs a signal. The steps and the route still work without one.'; return; }
       var L = window.L, el = document.createElement('div'); el.className = 'gm-lf'; box.innerHTML = ''; box.appendChild(el);
-      x.map = L.map(el, { scrollWheelZoom: false, dragging: !L.Browser.mobile, zoomControl: false }); L.control.zoom({ position: 'bottomleft' }).addTo(x.map); tiles(L).addTo(x.map);
+      x.map = L.map(el, { scrollWheelZoom: false, dragging: !L.Browser.mobile, zoomControl: false }); L.control.zoom({ position: 'bottomleft' }).addTo(x.map); x.base = tiles(L).addTo(x.map);
       x.map.on('click', function () { x.map.dragging.enable(); });   // on a phone, one finger scrolls the page until the guest taps the map
       var a = x.m.p[0], z = x.m.p[x.m.p.length - 1], west = z[1] < a[1], south = z[0] < a[0];   // labels lean inward, so long names stay on the map
       L.polyline(x.m.p, { color: '#fff', weight: 9, opacity: .9 }).addTo(x.map); L.polyline(x.m.p, { color: '#0f6e56', weight: 5 }).addTo(x.map);
@@ -91,6 +99,7 @@
       el.addEventListener('click', function (e) {
         var b = e.target.closest('button'); if (!b) return;
         if (b.hasAttribute('data-gm-way')) { var k = b.getAttribute('data-gm-way'); el.querySelectorAll('[data-gm-way]').forEach(function (q) { q.setAttribute('aria-pressed', String(q === b)); }); el.querySelectorAll('[data-gm-list]').forEach(function (q) { q.classList.toggle('gm-off', q.getAttribute('data-gm-list') !== k); }); return; }
+        if (b.hasAttribute('data-gm-photo')) return draw(x, o, function () { x.sat = !x.sat; b.setAttribute('aria-pressed', String(x.sat)); b.textContent = x.sat ? 'Map view' : 'Satellite view'; x.base.remove(); x.base = tiles(window.L, x.sat).addTo(x.map); });
         if (!b.hasAttribute('data-gm-me')) return;
         var msg = el.querySelector('.gm-msg'); msg.textContent = '';
         if (x.watch != null) return stopMe(x);

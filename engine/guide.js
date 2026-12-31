@@ -2507,7 +2507,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var m = document.querySelector('main'); if (m) m.insertBefore(b, m.firstChild);
   }
   function offSave(){
-    var sw = navigator.serviceWorker, urls = [location.href.split('#')[0]].concat((performance.getEntriesByType('resource') || []).map(function(r){ return r.name; }));
+    var sw = navigator.serviceWorker, urls = [location.href.split('#')[0]].concat((performance.getEntriesByType('resource') || []).map(function(r){ return r.name; }).filter(function(u){ return u.indexOf('tile.openstreetmap.org') === -1; }));
     if (!sw || !sw.controller && !OFF.reg || navigator.onLine === false || urls.length === OFF.n) return; OFF.n = urls.length;
     sw.ready.then(function(r){
       if (!r.active) return; var ch = new MessageChannel();
