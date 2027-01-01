@@ -4239,20 +4239,6 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-31"
     },
     {
-      "listingId": null,
-      "venue": "Hellbender Burritos",
-      "town": "Accident",
-      "date": "2027-01-01",
-      "status": "open",
-      "open": "2:00 PM",
-      "close": "9:00 PM",
-      "hoursText": "Open 2:00-9:00 PM New Year's Day (later opening)",
-      "note": "Venue Dec 30 post, logged Dec 31; Accident location row. Separate from the Davis, WV location row sent Dec 26 (12:00-9:00 PM).",
-      "why": "New Year's Day",
-      "sourceUrl": "https://www.facebook.com/HellbenderBurritos/posts/pfbid08Y5jeLEETkwz2WrCxV3SptdPb7EYysbFhjXS1oK1VTfE3bi2QQ1DWfQ4gAAzG3w7l",
-      "verified": "2026-12-31"
-    },
-    {
       "listingId": "din-fmd01",
       "venue": "Hen House Restaurant",
       "town": "Frostburg",
