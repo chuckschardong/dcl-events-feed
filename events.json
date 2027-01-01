@@ -6839,13 +6839,19 @@
           "date": "2026-11-28",
           "notes": null,
           "time": "7:00 PM"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "7:00 PM",
+          "notes": "Reservations 240-442-5542"
         }
       ],
       "tags": [
         "live music"
       ],
       "seasons": [
-        "Fall"
+        "Fall",
+        "Winter"
       ],
       "image": null,
       "sponsor": {
@@ -8996,12 +9002,12 @@
       "id": "evt-276",
       "type": "dated",
       "name": "Billy Breslin at MoonShadow",
-      "description": "Acoustic covers with Billy Breslin at MoonShadow in McHenry.",
+      "description": "Billy Breslin — solo covers — at MoonShadow, Saturday, January 23, 2027 at 7:00 PM. Reservations: (240) 442-5542.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by MoonShadow — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/reel/1770222054699615",
       "category": "Music",
       "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
-      "address": null,
+      "address": "145 Bumble Bee Rd, McHenry, MD",
       "town": "McHenry",
-      "website": "https://www.facebook.com/events/1465564961710942/",
+      "website": "https://www.moonshadow145.com",
       "phone": null,
       "lat": 39.560603199999996,
       "lng": -79.3460509,
@@ -9011,6 +9017,11 @@
           "date": "2026-12-06",
           "time": "11:00 AM",
           "notes": null
+        },
+        {
+          "date": "2027-01-23",
+          "time": "19:00",
+          "notes": "End time and price/cover not stated."
         }
       ],
       "tags": [
@@ -9032,12 +9043,12 @@
       "id": "evt-277",
       "type": "dated",
       "name": "Open Mic Night at MoonShadow",
-      "description": "Open Mic Night hosted by Trae Buckner at MoonShadow in McHenry.",
+      "description": "Open Mic Night hosted by Trae Buckner at MoonShadow, Thursday, January 28, 2027 at 6:00 PM. Reservations: (240) 442-5542.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by MoonShadow — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/reel/1770222054699615",
       "category": "Music",
       "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
-      "address": null,
+      "address": "145 Bumble Bee Rd, McHenry, MD",
       "town": "McHenry",
-      "website": "https://www.facebook.com/events/1785267525892225/",
+      "website": "https://www.moonshadow145.com",
       "phone": null,
       "lat": 39.560603199999996,
       "lng": -79.3460509,
@@ -9047,6 +9058,11 @@
           "date": "2026-12-10",
           "time": "7:00 PM",
           "notes": null
+        },
+        {
+          "date": "2027-01-28",
+          "time": "18:00",
+          "notes": "End time and price/cover not stated."
         }
       ],
       "tags": [
@@ -19827,6 +19843,16 @@
           "date": "2026-12-26",
           "time": "10:00 PM – 2:00 AM",
           "notes": null
+        },
+        {
+          "date": "2027-01-01",
+          "time": "10:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-02",
+          "time": "10:00 PM",
+          "notes": null
         }
       ],
       "tags": [
@@ -23460,79 +23486,6 @@
       "venueId": "lod-spc02"
     },
     {
-      "id": "evt-719",
-      "type": "dated",
-      "name": "DJ Thoro at The Black Bear Tavern",
-      "description": "DJ Thoro at Black Bear Tavern.",
-      "category": "Music",
-      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD 21541",
-      "address": null,
-      "town": "McHenry",
-      "website": "https://www.facebook.com/events/1159647993288875",
-      "phone": null,
-      "lat": 39.54991257247576,
-      "lng": -79.35087776194435,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-01",
-          "time": "10:00 PM",
-          "notes": ""
-        },
-        {
-          "date": "2027-01-02",
-          "time": "10:00 PM",
-          "notes": ""
-        }
-      ],
-      "tags": [],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "din-mch07"
-    },
-    {
-      "id": "evt-720",
-      "type": "dated",
-      "name": "Nick Dastardly Trio at MoonShadow",
-      "description": "Live music with the Nick Dastardly Trio at MoonShadow.",
-      "category": "Music",
-      "location": "MoonShadow, 145 Bumblebee Rd, McHenry, MD",
-      "address": null,
-      "town": "McHenry",
-      "website": "https://facebook.com/reel/1528359512564057/",
-      "phone": null,
-      "lat": 39.560603199999996,
-      "lng": -79.3460509,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-02",
-          "time": "7:00 PM",
-          "notes": "Reservations 240-442-5542"
-        }
-      ],
-      "tags": [],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "din-acc01"
-    },
-    {
       "type": "dated",
       "name": "Mountain Tours with General Manager Ron Hawkes at Wisp Resort",
       "description": "Join Wisp Resort General Manager Ron Hawkes for a morning of skiing, conversation, and plenty of laps as you experience the mountain together. Whether you want to swap stories, learn a little more about what makes Wisp tick, or simply enjoy some great turns, this is a unique opportunity to ski alongside the person who helps lead it all.  Open to advanced skiers and snowboarders who are comfortable on all terrain and most conditions. Expect lots of laps on various slopes, with lift rides to get to know each other. A pointer or two may be shared to help with technique, tactics, or the conditions",
@@ -23678,78 +23631,6 @@
       "venueId": "din-acc01"
     },
     {
-      "id": "evt-725",
-      "type": "dated",
-      "name": "Billy Breslin at MoonShadow",
-      "description": "Billy Breslin — solo covers — at MoonShadow, Saturday, January 23, 2027 at 7:00 PM. Reservations: (240) 442-5542.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by MoonShadow — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/reel/1770222054699615",
-      "category": "Music",
-      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
-      "address": "145 Bumble Bee Rd, McHenry, MD",
-      "town": "McHenry",
-      "website": "https://www.moonshadow145.com",
-      "phone": null,
-      "lat": 39.560603199999996,
-      "lng": -79.3460509,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-23",
-          "time": "19:00",
-          "notes": "End time and price/cover not stated."
-        }
-      ],
-      "tags": [
-        "live music"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "din-acc01"
-    },
-    {
-      "id": "evt-726",
-      "type": "dated",
-      "name": "Open Mic Night at MoonShadow",
-      "description": "Open Mic Night hosted by Trae Buckner at MoonShadow, Thursday, January 28, 2027 at 6:00 PM. Reservations: (240) 442-5542.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by MoonShadow — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/reel/1770222054699615",
-      "category": "Music",
-      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
-      "address": "145 Bumble Bee Rd, McHenry, MD",
-      "town": "McHenry",
-      "website": "https://www.moonshadow145.com",
-      "phone": null,
-      "lat": 39.560603199999996,
-      "lng": -79.3460509,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-28",
-          "time": "18:00",
-          "notes": "End time and price/cover not stated."
-        }
-      ],
-      "tags": [
-        "live music"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
-      "venueId": "din-acc01"
-    },
-    {
       "id": "evt-727",
       "type": "dated",
       "name": "Andy Benson at MoonShadow",
@@ -23784,6 +23665,40 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-acc01"
+    },
+    {
+      "id": "evt-728",
+      "type": "dated",
+      "name": "Goosebumps, Grapes & Growlers",
+      "description": "Wine and beer tasting to benefit Special Olympics Maryland to kick off Dunk weekend. Live music by the Honi House Band at 8:00 PM. Sample a variety of beer and wines from the comfort of a heated tent.",
+      "category": "Food & Drink",
+      "location": "Behind Honi Honi Bar, 19746 Garrett Highway, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.garrettheritage.com/events/details/goosebumps-grapes-growlers-47636",
+      "phone": null,
+      "lat": 39.504602,
+      "lng": -79.324923,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-19",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": "$20 donation to Special Olympics Maryland; Honi House Band at 8:00 PM"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak22"
     }
   ]
 }
