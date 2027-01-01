@@ -23699,6 +23699,119 @@
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak22"
+    },
+    {
+      "type": "dated",
+      "name": "A.J. Shawley Live at The Greene Turtle (Deep Creek)",
+      "description": "Join The Greene Turtle Deep Creek Lake for an evening of live music with A.J. Shawley on its waterfront four-season deck on Saturday, January 2, from 6:00 PM to 9:00 PM.  Whether you’re stopping by for dinner, meeting up with friends, or just soaking up an evening at the lake, this is the perfect way to spend your Saturday. Just good music, great vibes, and your favorite spot on the lake.  The Greene Turtle is at 75 Visitors Center Dr in McHenry.",
+      "category": "Music",
+      "location": "The Greene Turtle (Deep Creek)",
+      "address": "The Greene Turtle (Deep Creek), 75 Visitors Center Drive, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/a-j-shawley-live-at-the-greene-turtle-deep-creek/",
+      "phone": null,
+      "lat": 39.5606,
+      "lng": -79.35857,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Entertainment"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-729",
+      "sourceUrl": "https://deepcreektimes.com/event/a-j-shawley-live-at-the-greene-turtle-deep-creek/",
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-mch05"
+    },
+    {
+      "type": "dated",
+      "name": "1985 at Honi-Honi Bar",
+      "description": "The 1980s were a blur of neon soaked, dance-inducing, addictive pop tunes and some of the most foot stomping, fist pumping, riff-laden rock of all time. Enter ‘1985’, a premium events band who can take you all the way, capturing a unique blend of the fun and electricity of 80s pop as well as all the grit and edge of the most awesome rock music of the era.  Live music at Honi-Honi Bar on Saturday, January 2, 2027, at 8:00 PM.",
+      "category": "Music",
+      "location": "Honi-Honi Bar",
+      "address": "Honi-Honi Bar, 19745 Garrett Hwy, Oakland, Maryland, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/1985-at-honi-honi-bar-2/",
+      "phone": null,
+      "lat": 39.504602,
+      "lng": -79.324923,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "8:00 PM – 11:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Entertainment"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-730",
+      "sourceUrl": "https://deepcreektimes.com/event/1985-at-honi-honi-bar-2/",
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-oak22"
+    },
+    {
+      "type": "dated",
+      "name": "Fitness Hike at New Germany State Park",
+      "description": "Ranger Noah will lead a moderate-to-difficult 4.5-mile hike on the Turnpike and Dynamite Shack trails on Sunday, January 3, at 2:00 PM, followed by hot cocoa courtesy of the Friends of New Germany. This hike is weather-dependent, and the route may change if cross-country skiing is underway.  Meet at the Lake House. The program is free, donations are welcome, and children must be accompanied by an adult. For more information, call 301-895-5453 or visit the New Germany State Park Page.",
+      "category": "Community",
+      "location": "New Germany Lake House",
+      "address": "New Germany Lake House, 403 McAndrews Hill Road, Grantsville, MD, 21536, United States",
+      "town": "Grantsville",
+      "website": "https://deepcreektimes.com/event/fitness-hike-at-new-germany-state-park/",
+      "phone": null,
+      "lat": 39.630052704785456,
+      "lng": -79.12941320021368,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "time": "2:00 PM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Community",
+        "Outdoor",
+        "State Park"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-731",
+      "sourceUrl": "https://deepcreektimes.com/event/fitness-hike-at-new-germany-state-park/",
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "att-010"
     }
   ]
 }
