@@ -15478,7 +15478,15 @@
         "wheelchairParking": true,
         "wheelchairRestroom": true
       },
-      "businessType": "local"
+      "businessType": "local",
+      "type": "Restaurant",
+      "price": 3,
+      "costRank": 3,
+      "indoor": true,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "tags": [],
+      "lastVerified": null
     }
   ]
 }
