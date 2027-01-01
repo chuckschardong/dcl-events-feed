@@ -3671,7 +3671,7 @@ window.HUB_DATA={
       "address": "296 Marsh Hill Rd, McHenry, MD 21541",
       "phone": "855-990-0262",
       "website": "https://wispresort.com",
-      "description": "Maryland's only ski resort with 34 trails, 172 skiable acres, terrain parks, tubing, ski school, and rentals. Perfect for beginners through advanced riders.",
+      "description": "Maryland's only ski resort with 34 trails, 172 skiable acres, terrain parks, tubing, ski school, and rentals. Perfect for beginners through advanced riders. Ages 5 and under (one per ticketed adult) and 75 and over ski free with a $5 card, and ages 6 to 12 pay less.",
       "lat": 39.5581,
       "lng": -79.3631,
       "price": null,
@@ -3680,7 +3680,9 @@ window.HUB_DATA={
         "Skiing",
         "Snowboarding",
         "Tubing",
-        "Winter"
+        "Winter",
+        "Kids Discount",
+        "Senior Discount"
       ],
       "vibes": [],
       "amenities": [],
@@ -15228,7 +15230,8 @@ window.HUB_DATA={
         "Snow",
         "Winter",
         "Rentals",
-        "Family"
+        "Family",
+        "Kids Discount"
       ],
       "vibes": [],
       "amenities": [],

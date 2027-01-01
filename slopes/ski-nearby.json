@@ -1,7 +1,8 @@
 {
-  "_help": "Ski areas within a day trip (ROADMAP A66). Hand-kept facts: names, links, miles from McHenry and each resort's own posted hours. scripts/fetch_ski_nearby.py adds the daily report. schedule: the first row whose dates hold today wins; week = Sunday to Saturday, \"open-close\" on a 24-hour clock, \"\" = closed that day. tubing: the same, for snow tubing; only resorts whose own page posts it. No row = the site says \"See resort for hours\".",
+  "_help": "Ski areas within a day trip (ROADMAP A66). Hand-kept facts: names, links, miles from McHenry and each resort's own posted hours. scripts/fetch_ski_nearby.py adds the daily report. schedule: the first row whose dates hold today wins; week = Sunday to Saturday, \"open-close\" on a 24-hour clock, \"\" = closed that day. tubing: the same, for snow tubing; only resorts whose own page posts it. No row = the site says \"See resort for hours\". ages: who skis free (free) or pays less (less), only as the resort's own ticket page says it, with no prices; tickets = that page (ROADMAP A74). No ages = not confirmed yet, and nothing shows.",
   "schemaVersion": 1,
   "wisp": {
+    "ages": {"free": "5 and under (one per ticketed adult), and 75 and over, with a $5 card", "less": "6 to 12", "tickets": "https://www.wispresort.com/lift-tickets/", "checked": "2027-01-01"},
     "hoursFrom": "https://www.wispresort.com/hours/",
     "checked": "2026-12-30",
     "tubing": {
@@ -22,6 +23,7 @@
       "id": "timberline", "name": "Timberline Mountain", "place": "West Virginia", "miles": 49, "lat": 39.042, "lng": -79.401,
       "address": "254 Four Seasons Drive, Davis, WV 26260",
       "report": "https://timberlinemountain.com/snow-report/", "onTheSnow": "west-virginia/timberline-four-seasons",
+      "ages": {"less": "12 and under, 60 and over, and military", "tickets": "https://timberlinemountain.com/lift-tickets/", "checked": "2027-01-01"},
       "hoursFrom": "https://timberlinemountain.com/hours/", "checked": "2026-12-30", "note": "Summit closes 4:30 PM",
       "schedule": [
         { "from": "2026-12-31", "to": "2026-12-31", "week": ["", "", "", "", "9:00-22:45", "", ""] },
@@ -45,6 +47,7 @@
           { "from": "2027-01-04", "to": "2027-03-14", "week": ["9:00-20:00", "", "", "", "16:00-20:00", "13:00-20:00", "9:00-20:00"] }
         ]
       },
+      "ages": {"free": "4 and under, from the ticket window", "less": "5 to 12, and 65 and over", "tickets": "https://www.7springs.com/plan-your-trip/lift-access/tickets.aspx", "checked": "2027-01-01"},
       "hoursFrom": "https://www.7springs.com/explore-the-resort/about-the-resort/hours-of-operation.aspx", "checked": "2026-12-30",
       "schedule": [
         { "from": "2026-12-27", "to": "2027-04-15", "week": ["8:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "9:00-21:00", "8:00-21:00"] }

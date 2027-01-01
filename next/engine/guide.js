@@ -1237,7 +1237,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   }
   /* More skiing within a day trip (A66, Dec 30): always on, under the Wisp card. js/ski-nearby.js from the free feed; miles from this home. Fails quietly. */
   var SKIN = null;
-  function skiHours(){ if (SKIN && $('twSlopes')) window.DCLSkiNearby.wispHours($('twSlopes').querySelector('.slopes-card'), SKIN, SLOPES && SLOPES.status === 'open', SLOPES && SLOPES.tubing); }
+  function skiHours(){ if (SKIN && $('twSlopes')) window.DCLSkiNearby.wispHours($('twSlopes').querySelector('.slopes-card'), SKIN, SLOPES && SLOPES.status === 'open', SLOPES && SLOPES.tubing); if (SKIN && $('twSlopes') && DCLSkiNearby.wispAges) DCLSkiNearby.wispAges($('twSlopes').querySelector('.slopes-card'), SKIN); }
   function loadSkiNear(){
     var go = function(){ window.DCLSkiNearby.load().then(function(d){
       var at = $('twSlopes') || $('twRoad'), box = $('twSkiNear'); if (!d || !at) return; SKIN = d; skiHours();

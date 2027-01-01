@@ -44,6 +44,9 @@
     if (!t) return ''; if (t.status === 'closed') return 'Snow tubing: closed right now';
     const h = hours(t.schedule, now); return !h ? 'Snow tubing: see resort for hours' : h === 'Closed today' ? 'Snow tubing: closed today' : 'Snow tubing today: ' + h;
   }
+  // Ticket ages (A74, Jan 1, 2027): who skis free or pays less, from the resort's own ticket page. No prices: those change by date.
+  function ages(a) { return a && (a.free || a.less) ? [a.free && 'Ski free: ages ' + a.free, a.less && 'Lower ticket price: ages ' + a.less].filter(Boolean).join('. ') + '.' : ''; }
+  const agesHTML = (a, name) => ages(a) ? `${esc(ages(a))} <a href="${esc(a.tickets)}" target="_blank" rel="noopener" aria-label="${esc(name)} ticket prices">Ticket prices ↗</a>` : '';
   const SORT = { near: (a, b) => a.miles - b.miles, open: (a, b) => b.trailsOpen - a.trailsOpen, snow: (a, b) => b.newSnow - a.newSnow || a.miles - b.miles };
   // From a rental home: road miles from McHenry, scaled by how much nearer or farther the home is
   const HUB = { lat: 39.56, lng: -79.356 }, flat = (a, b) => 69 * Math.hypot(a.lat - b.lat, (a.lng - b.lng) * 0.77);
@@ -60,6 +63,7 @@
       + `<div class="sn-b"><b>${esc(r.trails)}</b>${r.bar == null ? '' : `<i aria-hidden="true"><s style="width:${r.bar}%"></s></i>`}${r.lifts ? `<small>${esc(r.lifts)}</small>` : ''}</div>`
       + `<div class="sn-c">${r.hours ? `<b>${esc(r.hours)}</b>` : ''}${r.note && /^Today .*[5-9](:\d\d)? PM|^Today .*1[01](:\d\d)? PM/.test(r.hours) ? `<small>${esc(r.note)}</small>` : ''}${r.verify && /^Today/.test(r.hours) ? '<small>Verify hours with resort</small>' : ''}${r.snow ? `<small>${esc(r.snow)}</small>` : ''}</div>`
       + (r.tubing ? `<div class="sn-t"><b>${esc(tube(r.tubing, now))}</b>${/today: /.test(tube(r.tubing, now)) ? `<small>${esc([r.tubing.note, r.tubing.verify ? 'verify with resort' : ''].filter(Boolean).join(', '))}</small>` : ''}</div>` : '')
+      + (r.ages ? `<div class="sn-t sn-g">${agesHTML(r.ages, r.name)}</div>` : '')
       + `<div class="sn-d"><a href="${esc(r.report)}" target="_blank" rel="noopener" aria-label="${esc(r.name)} full report">Full report ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=${encodeURIComponent(r.address)}" target="_blank" rel="noopener" aria-label="Directions to ${esc(r.name)}">Directions ↗</a>${r.when ? `<small>${esc(r.when)}</small>` : ''}</div></li>`).join('');
   }
   // Snow trails (A69, Dec 30): the two state parks' own cross-country and sledding reports. Older than 3 days: not shown as current.
@@ -114,7 +118,7 @@
 .sn ul{list-style:none;margin:0;padding:0}.sn li{display:grid;grid-template-columns:1.35fr 1.1fr 1.25fr auto;gap:.6rem 1.1rem;align-items:center;padding:.75rem 0;border-top:1px solid var(--sn-line)}
 .sn h3{margin:0;font-size:1.02rem;color:var(--sn-ink)}.sn li b{font-size:.96rem}.sn-c b{font-size:.9rem;font-weight:600}
 .sn i{display:block;height:6px;max-width:150px;border-radius:3px;background:var(--sn-line);margin:.25rem 0}.sn s{display:block;height:6px;border-radius:3px;background:#2e8b3a}
-.sn-t{grid-column:1/-1;order:5;font-size:.9rem}.sn-t b{font-size:.92rem!important;font-weight:600}.sn-t small{display:inline}.sn-t small::before{content:" · "}
+.sn-t{grid-column:1/-1;order:5;font-size:.9rem}.sn-t b{font-size:.92rem!important;font-weight:600}.sn-t small{display:inline}.sn-g a{display:inline-block;padding:.35rem 0}.sn-t small::before{content:" · "}
 .sn a{color:var(--sn-link);font-weight:600}.sn-d{min-width:112px}.sn-d a{display:flex;align-items:center;min-height:32px;font-size:.88rem}
 .sn-in>p{margin:0;padding-top:.8rem;border-top:1px solid var(--sn-line);font-size:.86rem;color:var(--sn-muted)}
 @media(max-width:700px){.sn-t{order:0;margin-top:.2rem}.sn li{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:.7rem 0 .2rem}.sn-b,.sn-c{margin-top:.2rem}.sn-b i{display:none}.sn-b b,.sn-b small,.sn-c b,.sn-c small{display:inline}.sn-b small::before,.sn-c b+small::before,.sn-c small+small::before{content:" · "}.sn-d{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.2rem}.sn-d a{min-height:44px}}`;
@@ -127,5 +131,9 @@
     const say = [h && (h === 'Closed today' ? 'Skiing: closed today' : 'Skiing today: ' + h), t].filter(Boolean); if (!say.length) return;
     const p = document.createElement('div'); p.className = 'slopes-sub sn-wisp'; p.textContent = say.join(' · '); card.querySelector('.slopes-h').after(p);
   }
-  w.DCLSkiNearby = { trail, trailsHTML, tube, wispHours, load, list, view, line, hours, season, mount };
+  function wispAges(card, d, now) {
+    if (!card || !d || !d.wisp || !ages(d.wisp.ages) || !season(now) || card.querySelector('.sn-wages')) return;
+    const p = document.createElement('div'); p.className = 'slopes-sub sn-wages'; p.innerHTML = agesHTML(d.wisp.ages, 'Wisp Resort'); (card.querySelector('.sn-wisp') || card.querySelector('.slopes-h')).after(p);
+  }
+  w.DCLSkiNearby = { ages, wispAges, trail, trailsHTML, tube, wispHours, load, list, view, line, hours, season, mount };
 })(window);
