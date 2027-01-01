@@ -4802,6 +4802,39 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-27"
     },
     {
+      "listingId": "din-oak30",
+      "venue": "Sprinkles & Sourdough",
+      "town": "Oakland",
+      "date": "2027-01-02",
+      "status": "open",
+      "open": "8:30 AM",
+      "close": "2:30 PM",
+      "sourceUrl": "https://www.facebook.com/SprinklesSourdough",
+      "verified": "2027-01-01"
+    },
+    {
+      "listingId": "din-dwv01",
+      "venue": "Stumptown Ales",
+      "town": "Davis",
+      "date": "2027-01-02",
+      "status": "open",
+      "open": "12:00 PM",
+      "close": "10:00 PM",
+      "sourceUrl": "https://www.facebook.com/profile.php?id=100063577391498",
+      "verified": "2027-01-01"
+    },
+    {
+      "listingId": "din-grn05",
+      "venue": "The Casselman Inn",
+      "town": "Grantsville",
+      "date": "2027-01-02",
+      "status": "open",
+      "open": "7:00 AM",
+      "close": "8:00 PM",
+      "sourceUrl": "https://www.facebook.com/thecasselman/posts/pfbid0KYdmmoSgKL6jnfT6tfJX9tTF6rqZH3xJbdbmS1zPgUh8JsPKgaXzm6vPhjCLREiEl",
+      "verified": "2027-01-01"
+    },
+    {
       "listingId": "din-acc02",
       "venue": "The Rolling Pin Bakery",
       "town": "Accident",

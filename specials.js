@@ -1283,6 +1283,33 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-6e5b6e3f54",
+      "listingId": "din-oak30",
+      "venue": "Sprinkles & Sourdough",
+      "title": "CORRECTION: OPEN Sat Jan 2 8:30 AM-2:30 PM, limited bread",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2027-01-02",
+      "validTo": "2027-01-02",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "OPEN 8:30 AM-2:30 PM, limited bread available",
+          "time": "8:30 AM–2:30 PM",
+          "price": null,
+          "notes": null
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/SprinklesSourdough",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2027-01-01"
+    },
+    {
       "id": "spc-857553cb18",
       "listingId": "din-dwv01",
       "venue": "Stumptown Ales",
@@ -1714,6 +1741,52 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "spc-c356e544e6",
+      "listingId": "din-oak10",
+      "venue": "The Rowdy Rooster Bar & Grille",
+      "title": "New Year's Day + weekend happenings Jan 1-2 (update)",
+      "kind": "happy-hour",
+      "standing": false,
+      "validFrom": "2027-01-01",
+      "validTo": "2027-01-02",
+      "items": [
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Lunch 11 AM-2 PM: Fish & Chips (potato wedges); all day: Sauerkraut & Sausage, Chicken Enchiladas w/ beans & rice; Happy Hour 4-7 PM",
+          "time": "11 AM–2 PM",
+          "price": null,
+          "notes": "Prices not stated on Jan 1 flyer.",
+          "theme": "seafood"
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Weekend dinner special from 4 PM: Lobster Parm over Fettuccine with red sauce + house side salad — $39.99",
+          "time": null,
+          "price": null,
+          "notes": "Flyer lists under Weekend Happenings; start day not separately stated beyond Friday listing.",
+          "theme": "pasta"
+        },
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Happy Hour 11 AM-2 PM",
+          "time": "11 AM–2 PM",
+          "price": null,
+          "notes": null,
+          "theme": "drinks"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid036nxBfTBhmLPD3sx1Tc38tssYg9qfBadBYgNXV9a98f15VQtgLGYJarDgnveHmWtal&id=61574083756889",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "spc-95cf0ef06a",
