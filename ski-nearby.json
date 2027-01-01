@@ -98,6 +98,11 @@
       "lng": -79.401,
       "address": "254 Four Seasons Drive, Davis, WV 26260",
       "report": "https://timberlinemountain.com/snow-report/",
+      "ages": {
+        "less": "12 and under, 60 and over, and military",
+        "tickets": "https://timberlinemountain.com/lift-tickets/",
+        "checked": "2027-01-01"
+      },
       "hoursFrom": "https://timberlinemountain.com/hours/",
       "checked": "2026-12-30",
       "note": "Summit closes 4:30 PM",
@@ -240,6 +245,12 @@
             ]
           }
         ]
+      },
+      "ages": {
+        "free": "4 and under, from the ticket window",
+        "less": "5 to 12, and 65 and over",
+        "tickets": "https://www.7springs.com/plan-your-trip/lift-access/tickets.aspx",
+        "checked": "2027-01-01"
       },
       "hoursFrom": "https://www.7springs.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
       "checked": "2026-12-30",
