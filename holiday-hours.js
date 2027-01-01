@@ -4034,6 +4034,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-30"
     },
     {
+      "listingId": null,
+      "venue": "Blackthorne Cellars",
+      "town": "McHenry",
+      "date": "2027-01-01",
+      "status": "closed",
+      "hoursText": "Closed New Year's Day",
+      "note": "Venue Dec 31 2:06 PM post, overnight read-once; also in specials log Wine Club entry.",
+      "why": "New Year's Day",
+      "sourceUrl": "https://www.facebook.com/blackthornecellars",
+      "verified": "2026-12-31"
+    },
+    {
       "listingId": "din-oak12",
       "venue": "Brenda's Pizzeria",
       "town": "Oakland",
@@ -4238,6 +4250,18 @@ window.HUB_HOLIDAY = {
       "phone": "301-689-5001",
       "sourceUrl": "https://facebook.com/100064865165340/posts/pfbid0uEWXV5vpu3WLbf2rVayM196Kh59fAkeeJULTFMc59YdxGKKWzSahaCCg184cyHrYl/",
       "verified": "2026-12-27"
+    },
+    {
+      "listingId": "din-mul02",
+      "venue": "High Ground Brewing",
+      "town": "Terra Alta",
+      "date": "2027-01-01",
+      "status": "closed",
+      "hoursText": "Closed New Year's Day",
+      "note": "Venue Dec 31 1:05 PM post, overnight read-once.",
+      "why": "New Year's Day",
+      "sourceUrl": "https://www.facebook.com/highgroundbrewingwv",
+      "verified": "2026-12-31"
     },
     {
       "listingId": "din-oak22",

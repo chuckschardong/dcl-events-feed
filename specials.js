@@ -244,33 +244,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-30"
     },
     {
-      "id": "spc-87df981939",
-      "listingId": "svc-004",
-      "venue": "Arrowhead Market",
-      "title": "Cheeseburger Thursday",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-31",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Cheeseburger, fries, drink",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid02Cn8bdikJeSdaqVuQuus5BsWKr79X6iTkZuYiqczGVPaxogy1jTeZp2vMKYjwgaDdl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-31"
-    },
-    {
       "id": "spc-c1b5fe3ea5",
       "listingId": "din-oak215",
       "venue": "Blackthorne Cellars",
@@ -389,34 +362,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-b780fb4260",
-      "listingId": "din-acc04",
-      "venue": "Brewery and the Beast",
-      "title": "Blackened Alligator $24, 25% off apps",
-      "kind": "daily",
-      "standing": false,
-      "validFrom": "2026-12-31",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "any",
-          "date": "2026-12-31",
-          "title": "Blackened alligator cheesy grits asparagus $24, 25% off apps",
-          "time": null,
-          "price": null,
-          "notes": null,
-          "theme": "apps"
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61555500653419/posts/pfbid0X2hx4dw2c3Frb7RQcuy4zjh3nyzWpRsdX6yLw16TGFAXJp9DCBxmrLeCCxXtNEpol/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-31"
     },
     {
       "id": "spc-7a6fb2a0bb",
@@ -925,43 +870,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2027-01-01"
     },
     {
-      "id": "spc-976f670e42",
-      "listingId": "din-fmd01",
-      "venue": "Hen House Restaurant",
-      "title": "New Year's Eve specials Dec 31 — Surf & Turf and ultimate seafood plate",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-31",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Surf & Turf — $65",
-          "time": "5–9 PM",
-          "price": null,
-          "notes": "New Year's Eve serving 5-9 PM.",
-          "theme": "steak"
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Ultimate seafood plate — $75",
-          "time": "5–9 PM",
-          "price": null,
-          "notes": "Snow crab legs, shrimp, oysters, clams, mussels, scallops and a lobster tail. Serving 5-9 PM.",
-          "theme": "seafood"
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/henhousefrostburg/posts/pfbid0JVhCRmk2vt7wPV6cgaBkUN8SRERpdZiTHmTcJKaWjKRZKWVNCKyrCeiJqg2xqs7zl",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-29"
-    },
-    {
       "id": "spc-f4abbbbb49",
       "listingId": "din-mch24",
       "venue": "Last Chair Bar + Bistro",
@@ -1016,33 +924,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-d4e0e5d5db",
-      "listingId": "din-grn02",
-      "venue": "Mountain Grape Tavern",
-      "title": "NYE Dec 31 seating update: only 5 PM or 9 PM slots remain",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-31",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "NYE dinner seating nearly full — only 5 PM or 9 PM slots remain, very few tables, no groups over 4; last food seating 9 PM; DJ Duo Harmony 7-9 PM, karaoke 9-11 PM, sparkling wine toast at midnight",
-          "time": "5–9 PM",
-          "price": null,
-          "notes": "Dinner 5-9 PM."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/mountaingrapetavern",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-31"
     },
     {
       "id": "spc-80c1846c72",
@@ -1168,33 +1049,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-2e699c18ea",
-      "listingId": "din-grn04",
-      "venue": "Penn Alps Restaurant & Craft Shop",
-      "title": "New Year's Eve roast pork and sauerkraut $11.99",
-      "kind": "daily",
-      "standing": false,
-      "validFrom": "2026-12-31",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Roast pork and sauerkraut, choice of potato $11.99",
-          "time": "11:00 AM – 7:00 PM",
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063508933491/posts/pfbid036c96mPU1rmbHEpLE5imwPfK8RKJSCRxiyCXW5BLF8doqYKbKmfghX4jpNLS9oA62l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-31"
-    },
-    {
       "id": "spc-4e3be546b4",
       "listingId": "din-mch04",
       "venue": "Pine Lodge Steakhouse",
@@ -1283,60 +1137,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-26"
-    },
-    {
-      "id": "spc-684fe3cf71",
-      "listingId": "att-oak02",
-      "venue": "Play Out Loud",
-      "title": "2027 Family Membership — $25 off through Dec 31",
-      "kind": "daily",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "any",
-          "date": "2026-12-23",
-          "title": "2027 Family Membership $225/year, $25 off through Dec 31",
-          "time": null,
-          "price": null,
-          "notes": "Unlimited 2027 visits; includes 2 adults and all children in home; access to member-only events; 10% off retail/snacks; 10% off base party packages; 50% off admission for up to 2 guests each visit; $50 tax-deductible receipt. Purchase in store or online at playoutloudgc.com. Ask about Museum for All and corporate membership pricing."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61581913984542/posts/pfbid02rNWNyddj9XvMCu7ymoY15GGRdusj6t5Ha2KiMaenFJkJdJTAH2EMFtVGgjcWFjrql/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
-    },
-    {
-      "id": "spc-ace8fc2f14",
-      "listingId": "din-mch23",
-      "venue": "Short Story Brewing at Deep Creek Lake",
-      "title": "NYE open noon-7 PM, closed Jan 1",
-      "kind": "daily",
-      "standing": false,
-      "validFrom": "2026-12-31",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "any",
-          "date": "2026-12-31",
-          "title": "Taproom noon-7 PM, closed Jan 1",
-          "time": null,
-          "price": null,
-          "notes": null
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063798420804/posts/pfbid02WmCSEdrsLm3amBz4V7LKLVGzaUjLWq55MjCTDFzJur9v1M6u3koXDhxvF9tkfyDvl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-31"
     },
     {
       "id": "spc-6bd31b8333",
@@ -1456,33 +1256,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-16"
     },
     {
-      "id": "spc-9fb0d25cf0",
-      "listingId": "act-mch03",
-      "venue": "The 19th Greene - Deep Creek",
-      "title": "Golf Simulators Between Christmas & New Year's",
-      "kind": "daily",
-      "standing": false,
-      "validFrom": "2026-12-26",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "any",
-          "date": "2026-12-26",
-          "title": "Golf simulators between Christmas & New Year's — Swing Into the New Year",
-          "time": null,
-          "price": null,
-          "notes": "Indoor golf with Trackman simulators inside The Greene Turtle at Deep Creek Lake; play world-class courses, gather with family and friends, food and drinks from The Greene Turtle. Book simulator time. Hours and price not stated."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/61566673931886/posts/pfbid024REfNTtMeZ6et3Z3UsXnTgr5tPvWK6sMUB5cs9CnM2N7sjihyhiZunTzkkXP11hKl/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-26"
-    },
-    {
       "id": "spc-394085ed39",
       "listingId": "din-mch07",
       "venue": "The Black Bear Tavern & Restaurant",
@@ -1561,61 +1334,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-27"
-    },
-    {
-      "id": "spc-d14b952d6b",
-      "listingId": "din-mch07",
-      "venue": "The Black Bear Tavern & Restaurant",
-      "title": "$8 Burger Night — Thu Dec 31",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-31",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "$8 Burger Night from 4:00 PM",
-          "time": null,
-          "price": null,
-          "notes": null,
-          "theme": "burgers"
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/events/1124719267034499",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "spc-9d2b29b5fa",
-      "listingId": "din-oak15",
-      "venue": "The Casselman Bakery & Cafe",
-      "title": "Rachel on rye special",
-      "kind": "daily",
-      "standing": false,
-      "validFrom": "2026-12-31",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Rachel on rye with chips, cookie and drink",
-          "time": null,
-          "price": null,
-          "notes": "Soups: Maryland crab, chicken noodle or tangy stuffed pepper."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid086xsbie4wCGoRZd1tAaG8hWGsvPriFuwiV1TVzjKrB1MA6rJq5YkJjV3Se1WhxD3l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-31"
     },
     {
       "id": "spc-6ba1fc5e3c",
@@ -1969,33 +1687,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-31"
     },
     {
-      "id": "spc-b949395ebc",
-      "listingId": "din-mchtrou",
-      "venue": "Trout's House Seafood",
-      "title": "Christmas Cash — redeem by Dec 31",
-      "kind": "daily",
-      "standing": false,
-      "validFrom": "2026-12-17",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "any",
-          "date": "2026-12-17",
-          "title": "Christmas Cash: spend $100 earn $10, $200 earn $25, $300 earn $50",
-          "time": null,
-          "price": null,
-          "notes": "Redeem by Dec 31, 2026."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/TroutsHouseSeafood",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-19"
-    },
-    {
       "id": "spc-a1c80e5197",
       "listingId": "din-mchtrou",
       "venue": "Trout's House Seafood",
@@ -2021,34 +1712,6 @@ window.HUB_SPECIALS = {
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-26"
-    },
-    {
-      "id": "spc-b2583f8903",
-      "listingId": "din-mchtrou",
-      "venue": "Trout's House Seafood",
-      "title": "New Year's Eve seafood orders — call ahead Tue & Wed",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-28",
-      "validTo": "2026-12-31",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "NYE orders call ahead 240-488-4920 Tue & Wed; crab cakes $17.99 each, Gulf shrimp 26/30 $15.99/lb, 16/20 $17.99/lb, snow crab legs $24.99/lb, scallops $34.99/lb, oysters in shell",
-          "time": "10 AM–5 PM",
-          "price": null,
-          "notes": "Open Wed–Sat 10 AM–5 PM, Sun 11 AM–4 PM.",
-          "theme": "seafood"
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/TroutsHouseSeafood/posts/1880689993579293",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-29"
     },
     {
       "id": "spc-a64471dd12",
@@ -2230,12 +1893,6 @@ window.HUB_SPECIALS = {
       {
         "date": "2027-01-01",
         "why": "New Year's Day"
-      }
-    ],
-    "din-oak22": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
       }
     ],
     "din-tw11103": [
