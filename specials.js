@@ -1058,34 +1058,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-29"
     },
     {
-      "id": "spc-9460a07950",
-      "listingId": "din-oak08",
-      "venue": "Pawn Run Bar + Kitchen",
-      "title": "Pawn Run Local Night",
-      "kind": "locals",
-      "standing": true,
-      "validFrom": null,
-      "validTo": null,
-      "items": [
-        {
-          "day": "mon",
-          "date": null,
-          "title": "Local Night, 4-9 PM",
-          "time": "4–9 PM",
-          "price": null,
-          "notes": "Ask about tonight's special.",
-          "theme": "locals"
-        }
-      ],
-      "priceList": null,
-      "audience": "locals",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/events/1502812525019157/1502812535019156/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-14"
-    },
-    {
       "id": "spc-a96c68534c",
       "listingId": "din-grn04",
       "venue": "Penn Alps Restaurant & Craft Shop",
