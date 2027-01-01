@@ -3491,10 +3491,10 @@ window.HUB_HOLIDAY = {
       "open": "6:00 AM",
       "close": "1:00 AM",
       "hoursText": "6:00 AM-1:00 AM",
-      "note": "Denny's Oakland store page: restaurants open 365 days a year even on Christmas Day and New Year's Day; listed hours 6 AM-1 AM daily",
+      "note": "Chain own location page checked Dec 31 morning: Today 6 AM-1 AM.",
       "why": "New Year's Eve",
       "sourceUrl": "https://locations.dennys.com/md/oakland/246460",
-      "verified": "2026-12-24"
+      "verified": "2026-12-31"
     },
     {
       "listingId": "din-oak04",
@@ -3902,11 +3902,11 @@ window.HUB_HOLIDAY = {
       "town": "Friendsville",
       "date": "2026-12-31",
       "status": "closed",
-      "hoursText": "Closed Dec 30-Jan 1; reopen Jan 2",
-      "note": "Venue Page post.",
+      "hoursText": "Closed Dec 30-Jan 1; reopen Jan 2 8:30 AM-2:00 PM",
+      "note": "Venue Dec 29 updated holiday hours; rechecked Dec 31, no newer post. Note: NYE/NYD guide holiday-hours line saying Root Cafe Dec 31 8 AM-2 PM is stale.",
       "why": "New Year's Eve",
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02mQdiFkYpMvQ3oEKibU9bRcZBcoE9cZDX6ykoYwerDgszbnNiEBfWYpi4prZDaHgBl&id=61550231191703",
-      "verified": "2026-12-30"
+      "verified": "2026-12-31"
     },
     {
       "listingId": null,
@@ -4048,6 +4048,16 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-30"
     },
     {
+      "listingId": "din-oak15",
+      "venue": "Casselman Bakery & Cafe",
+      "town": "Oakland",
+      "date": "2027-01-01",
+      "status": "closed",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid086xsbie4wCGoRZd1tAaG8hWGsvPriFuwiV1TVzjKrB1MA6rJq5YkJjV3Se1WhxD3l/",
+      "verified": "2026-12-31"
+    },
+    {
       "listingId": "din-oak24",
       "venue": "Copper Kettle Popcorn Factory",
       "town": "Oakland",
@@ -4098,10 +4108,10 @@ window.HUB_HOLIDAY = {
       "open": "6:00 AM",
       "close": "1:00 AM",
       "hoursText": "6:00 AM-1:00 AM",
-      "note": "Denny's Oakland store page: restaurants open 365 days a year even on Christmas Day and New Year's Day; listed hours 6 AM-1 AM daily",
+      "note": "Chain own location page checked Dec 31: Friday 6 AM-1 AM; site notes open New Year's Day, confirm local hours.",
       "why": "New Year's Day",
       "sourceUrl": "https://locations.dennys.com/md/oakland/246460",
-      "verified": "2026-12-24"
+      "verified": "2026-12-31"
     },
     {
       "listingId": "din-oak04",
@@ -4185,11 +4195,11 @@ window.HUB_HOLIDAY = {
       "town": "Friendsville",
       "date": "2027-01-01",
       "status": "closed",
-      "hoursText": "Closed all day",
-      "note": "Reconfirmed in venue post Tue Dec 29 evening: closed all day Jan 1. Rechecked Dec 30.",
+      "hoursText": "Closed all day New Year's Day",
+      "note": "Venue Dec 29 post; latest Dec 30 post makes no change.",
       "why": "New Year's Day",
-      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse",
-      "verified": "2026-12-30"
+      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse/posts/pfbid0uRS4wXbnw626kqswfTXBqwPaFhJ3HDHARapUeqqtLkNE3mpyK78wT1GmahEP1JGDl",
+      "verified": "2026-12-31"
     },
     {
       "listingId": "din-oakheid",
@@ -4421,6 +4431,16 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-30"
     },
     {
+      "listingId": "din-grn05",
+      "venue": "The Casselman Inn",
+      "town": "Grantsville",
+      "date": "2027-01-01",
+      "status": "closed",
+      "why": "New Year's Day",
+      "sourceUrl": "https://facebook.com/100063505242517/posts/pfbid0exhPps39riMgab9bdmytAZwjLAA4NPAuh6rWqszRV5ZtzTof9iyquDURVawGwKA6l/",
+      "verified": "2026-12-31"
+    },
+    {
       "listingId": "din-oak16",
       "venue": "The Green Room Lounge",
       "town": "Oakland",
@@ -4473,11 +4493,11 @@ window.HUB_HOLIDAY = {
       "town": "Friendsville",
       "date": "2027-01-01",
       "status": "closed",
-      "hoursText": "Closed Dec 30-Jan 1; reopen Jan 2",
-      "note": "Venue Page post.",
+      "hoursText": "Closed Dec 30-Jan 1; reopen Jan 2 8:30 AM-2:00 PM",
+      "note": "Venue Dec 29 updated holiday hours.",
       "why": "New Year's Day",
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02mQdiFkYpMvQ3oEKibU9bRcZBcoE9cZDX6ykoYwerDgszbnNiEBfWYpi4prZDaHgBl&id=61550231191703",
-      "verified": "2026-12-30"
+      "verified": "2026-12-31"
     },
     {
       "listingId": null,
@@ -4578,6 +4598,16 @@ window.HUB_HOLIDAY = {
       "phone": "301-387-1007",
       "sourceUrl": "https://www.facebook.com/brendaspizzeria/posts/pfbid0td1k2aANJSbEnnRtVqPCWrWiZxoWvNNDxnTAQkk6HrQLsTc7HjSL38DtVd83bUEdl",
       "verified": "2026-12-21"
+    },
+    {
+      "listingId": "din-oak15",
+      "venue": "Casselman Bakery & Cafe",
+      "town": "Oakland",
+      "date": "2027-01-02",
+      "status": "closed",
+      "why": "Holiday closure",
+      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid086xsbie4wCGoRZd1tAaG8hWGsvPriFuwiV1TVzjKrB1MA6rJq5YkJjV3Se1WhxD3l/",
+      "verified": "2026-12-31"
     },
     {
       "listingId": "svc-mch13",
@@ -4940,36 +4970,6 @@ window.HUB_HOLIDAY = {
       "why": "Reopening after holiday closure",
       "sourceUrl": "https://facebook.com/100063535514663/posts/pfbid06TqaG5WTmXVa5MuRoaSQR73F2MQV3YpYLtMhz3vtyJ91XeLdYzh9CK8u78FdKdmyl/",
       "verified": "2026-12-24"
-    },
-    {
-      "listingId": "din-oak15",
-      "venue": "Casselman Bakery & Cafe",
-      "town": "Oakland",
-      "date": "2027-01-01",
-      "status": "closed",
-      "why": "New Year's Day",
-      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid086xsbie4wCGoRZd1tAaG8hWGsvPriFuwiV1TVzjKrB1MA6rJq5YkJjV3Se1WhxD3l/",
-      "verified": "2026-12-31"
-    },
-    {
-      "listingId": "din-oak15",
-      "venue": "Casselman Bakery & Cafe",
-      "town": "Oakland",
-      "date": "2027-01-02",
-      "status": "closed",
-      "why": "Holiday closure",
-      "sourceUrl": "https://facebook.com/100028874815997/posts/pfbid086xsbie4wCGoRZd1tAaG8hWGsvPriFuwiV1TVzjKrB1MA6rJq5YkJjV3Se1WhxD3l/",
-      "verified": "2026-12-31"
-    },
-    {
-      "listingId": "din-grn05",
-      "venue": "The Casselman Inn",
-      "town": "Grantsville",
-      "date": "2027-01-01",
-      "status": "closed",
-      "why": "New Year's Day",
-      "sourceUrl": "https://facebook.com/100063505242517/posts/pfbid0exhPps39riMgab9bdmytAZwjLAA4NPAuh6rWqszRV5ZtzTof9iyquDURVawGwKA6l/",
-      "verified": "2026-12-31"
     }
   ]
 };
