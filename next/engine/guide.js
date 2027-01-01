@@ -1725,7 +1725,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   var DIR = { cat: 'dining', q: '', on: {}, shown: 20, open: null, view: 'list' }, DIR_FACTS = null, EV_MORE = {};
   try { var dv = localStorage.getItem('dclguide-dir-view'); if (/^(list|split|map)$/.test(dv)) DIR.view = dv; } catch (x) {}
   var DIR_CATS = {
-    dining:     { f: function(l){ return l.category === 'dining'; }, page: 'restaurants.html', word: 'restaurant' },
+    dining:     { f: function(l){ return l.category === 'dining' || !!(l.alsoIn && l.alsoIn.dining); }, page: 'restaurants.html', word: 'restaurant' },
     activities: { f: function(l){ return l.category === 'activities'; }, page: 'activities.html', word: 'thing to do', words: 'things to do' },
     sights:     { f: function(l){ return l.category === 'attractions'; }, page: 'activities.html?list=sights', word: 'park or sight', words: 'parks & sights' },
     services:   { f: function(l){ return l.category === 'services'; }, page: 'services.html', word: 'service' }
