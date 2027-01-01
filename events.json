@@ -17531,7 +17531,7 @@
       "id": "evt-532",
       "type": "dated",
       "name": "Off the Mountain Music Series — Last Chair",
-      "description": "Relax off the mountain after a long day on the slopes with live music, delicious apres eats, and cool drinks in Last Chair Bar + Bistro. 4:30-7:30 PM. Lineup TBA. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "description": "Relax off the mountain after a long day on the slopes with live music, delicious apres eats, and cool drinks in Last Chair Bar + Bistro. 4:30-7:30 PM. Friday, January 1: Kenny West. Other dates: see the lineup on Wisp's page. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
       "category": "Music",
       "location": "Last Chair, Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
       "address": null,
@@ -17579,7 +17579,8 @@
         },
         {
           "date": "2027-01-01",
-          "time": "4:30 PM"
+          "time": "4:30 PM – 7:30 PM",
+          "notes": "Kenny West"
         },
         {
           "date": "2027-01-02",
@@ -18812,7 +18813,7 @@
       "id": "evt-578",
       "type": "dated",
       "name": "Campfire Gypsies at Honi Honi Bar",
-      "description": "Campfire Gypsies live at Honi Honi Bar, Friday, January 15, 2027 at 8:00 PM. Acoustic duo playing favorites from America to Pearl Jam.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://facebook.com/100063648154706/posts/pfbid02vAtnurL2SHQuCxDSv7ohnbQpfMqxD1DqE7MyAk4jv6xXmdrHPJvqBQUDXLaU7jJcl/",
+      "description": "Campfire Gypsies live at Honi Honi Bar on Friday, January 1 and Friday, January 15, 2027, both at 8:00 PM. Acoustic duo playing favorites from America to Pearl Jam.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Honi Honi Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://facebook.com/100063648154706/posts/pfbid02vAtnurL2SHQuCxDSv7ohnbQpfMqxD1DqE7MyAk4jv6xXmdrHPJvqBQUDXLaU7jJcl/",
       "category": "Music",
       "location": "Honi Honi Bar, 19745 Garrett Hwy",
       "address": null,
