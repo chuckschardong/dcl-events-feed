@@ -1366,6 +1366,7 @@ dialog.trip::backdrop{background:rgba(15,23,32,.5)}
 .gm-acts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.gm-acts .gs-btn2{min-height:44px;display:inline-flex;align-items:center}
 .gm-msg{margin:4px 0;font-size:14px;color:var(--muted)}.gm-msg:empty{display:none}
 .gm-tip{margin:10px 0 4px;font-weight:600}
+.gm-auto{margin:10px 0}.gm-auto p{margin:0 0 6px}
 .gm-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}.gm-tabs [aria-pressed=true]{background:var(--btn-bg);color:var(--btn-ink)}
 .gm-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .gm-pin span{position:absolute;left:0;top:-14px;transform:translate(-50%,-100%);white-space:nowrap;background:#1a3a5c;color:#fff;font:700 13px/1 system-ui,sans-serif;padding:6px 9px;border-radius:8px;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35)}

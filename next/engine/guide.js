@@ -1627,7 +1627,13 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
   var GSM = { wait: null, maps: {} };
   // GD61 (Dec 31): "Getting there", the host's own maps (engine/maps.js). Private: only once the house PIN has opened the guide.
   function gsMapsUse(cb){ if (window.GuideMaps) return cb(true); loadScript(GS_ENGINE_BASE + 'maps.js' + (window.GS_V || ''), function(ok){ cb(ok && !!window.GuideMaps); }); }
+  function gsWayUse(cb){   // GD66 (Jan 1): steps and minutes from the host's route. Works without the road names too, just plainer.
+    if (window.GuideWay && window.GuideRoads) return cb(true); var v = window.GS_V || '';
+    loadScript(GS_ENGINE_BASE + 'way.js' + v, function(ok){ if (!ok || !window.GuideWay) return cb(false); loadScript(GS_ENGINE_BASE + 'road-names.js' + v, function(){ cb(true); }); });
+  }
   function gsMaps(){
+    var lk = document.querySelector('#lake [data-lock]');   // before the PIN, a guest should know what is behind it (Chuck, Jan 1)
+    if (lk && lk.querySelector('h3')) { lk.querySelector('h3').textContent = '🔒 Getting to the lake'; lk.querySelector('p').textContent = 'The directions, and your hosts\' map if they drew one, open with the house PIN. It\'s in your check-in message or on the card in the house.'; }
     var V = window.GS_LIVE, d = V && V.open && V.data, had = d && d.maps && typeof d.maps.items === 'string'; if (!d || !had && !GUIDE_CONFIG.sample) return;
     if (had && !d.maps.items) { if (window.GuideMaps) GuideMaps.show({ items: '', max: 0, sec: gsSec }); return; }
     gsMapsUse(function(ok){
@@ -2715,7 +2721,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     var go = function(){ if (GS.area !== 'hosts') { box.removeAttribute('data-hosts'); return; }
       HostCorner.start({ box: box, key: key, guide: GS_GUIDE, live: gsLive, premier: gsPremier, limits: PRICING, voting: vtReady, sections: function(){ return state.sections; }, link: gsHostLink, pack: gsPack, insights: gsInsights,
         places: function(){ return (HUB.list || []).filter(plOpen).map(function(l){ return { id: l.id, name: l.name, town: l.town || '' }; }); }, links: plLinks,
-        maps: gsMapsUse, leaflet: gsLeaflet, center: function(){ var d = window.GS_LIVE && GS_LIVE.data || {}, p = d.location && d.location.lat != null ? d.location : GUIDE_CONFIG.rental || { lat: 39.51, lng: -79.32 }; return [+p.lat, +p.lng]; } }); };
+        maps: gsMapsUse, way: gsWayUse, leaflet: gsLeaflet, center: function(){ var d = window.GS_LIVE && GS_LIVE.data || {}, p = d.location && d.location.lat != null ? d.location : GUIDE_CONFIG.rental || { lat: 39.51, lng: -79.32 }; return [+p.lat, +p.lng]; } }); };
     if (!left) return go();
     need.forEach(function(n){ var el = document.createElement('script'); el.src = GS_ENGINE_BASE + n[1] + (window.GS_V || ''); el.onload = function(){ if (!--left) go(); }; el.onerror = function(){ box.removeAttribute('data-hosts'); box.innerHTML = '<p class="gs-hp">Couldn\'t open the Host corner. Check your connection and reload.</p>'; }; document.head.appendChild(el); });
   }

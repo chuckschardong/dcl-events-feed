@@ -261,13 +261,13 @@ window.HostCorner = (function () {
   function mapsFold() {
     var L = window.GS_LIVE, n = 0; try { n = JSON.parse(M[0] in draft ? draft[M[0]] : at(L.data, M[0]) || '[]').length; } catch (e) {}
     return fold('maps', '🗺️ Getting there: your maps', !L.open ? 'Locked with your house PIN' : n ? n + (n === 1 ? ' map' : ' maps') : 'Show guests the way to the lake', !L.open ? '<p class="gs-hp">Unlock your guide with the house PIN on this device to draw a map.</p><button type="button" class="gs-btn2" data-unlock>Enter the house PIN</button>'
-      : '<p class="gs-hp">Tap out the way from the house to your lake access, and type the steps. It works on private roads and paths that map apps don\'t know. Guests need the house PIN to see it. ' + (X.premier() ? 'Premier includes up to 5 maps, for places like overflow parking or a trailhead.' : 'Live includes 1 map. Premier includes up to 5.') + '</p><input type="hidden" data-priv data-f="' + M[0] + '"><div class="hc-maps"></div>');
+      : '<p class="gs-hp">Tap out the way from the house to your lake access. We fill in the minutes and the turn-by-turn steps, and you check them. It works on private roads and paths that map apps don\'t know. Guests need the house PIN to see it. ' + (X.premier() ? 'Premier includes up to 5 maps, for places like overflow parking or a trailhead.' : 'Live includes 1 map. Premier includes up to 5.') + '</p><input type="hidden" data-priv data-f="' + M[0] + '"><div class="hc-maps"></div>');
   }
   function mapsOpen(d) {
     var h = d.querySelector('input[data-f="maps.items"]'), el = d.querySelector('.hc-maps'); if (!h || !el || el._on) return; el._on = true; el.innerHTML = '<p class="gs-hp">Loading the map…</p>';
     X.maps(function (ok) {
       if (!ok) { el._on = false; el.innerHTML = '<p class="gs-hp">The map couldn\'t load. Check your connection, then close this and open it again.</p>'; return; }
-      window.GuideMaps.editor(el, { value: h.value, max: X.premier() ? 5 : 1, center: X.center(), leaflet: X.leaflet, sections: X.sections(), hasCode: window.GuideBuilder.hasCode, change: function (v) { h.value = v; typed({ target: h }); } });
+      window.GuideMaps.editor(el, { value: h.value, max: X.premier() ? 5 : 1, center: X.center(), leaflet: X.leaflet, way: X.way, sections: X.sections(), hasCode: window.GuideBuilder.hasCode, change: function (v) { h.value = v; typed({ target: h }); } });
     });
   }
   function codeText(f, v) { return f === M[0] && window.GuideMaps ? window.GuideMaps.parse(v).map(function (m) { return [m.n, m.t, m.b].join('\n'); }).join('\n') : v; }

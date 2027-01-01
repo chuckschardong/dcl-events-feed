@@ -5,7 +5,8 @@
  *
  * A route starts at the front door, so it is private: it lives in the data locked with the house PIN (maps.items, never in the
  * readable page, see build-guide.js) and is drawn only once the guide is unlocked.
- *   maps.items = JSON text: [{ n: name, at: section id, p: [[lat, lng], …], w: minutes on foot, d: minutes by car, t: steps there, b: steps back }]
+ *   maps.items = JSON text: [{ n: name, at: section id, p: [[lat, lng], …], w: minutes on foot, d: minutes by car, t: steps there, b: steps back,
+ *                 a: which of w, d, t and b we filled in from the route (engine/way.js). Anything the host types is theirs and stays }]
  * "Show where I am" uses the phone's own location. It is never saved or sent.
  */
 (function () {
@@ -17,8 +18,9 @@
   function parse(v) {
     var a; try { a = typeof v === 'string' ? JSON.parse(v || '[]') : v; } catch (e) { a = []; }
     return (Array.isArray(a) ? a : []).filter(function (m) { return m && typeof m === 'object'; }).map(function (m) {
-      return { n: str(m.n, 40), at: AT.some(function (x) { return x[0] === m.at; }) ? m.at : 'lake', w: mins(m.w), d: mins(m.d), t: str(m.t, 1500), b: str(m.b, 1500),
+      var o = { n: str(m.n, 40), at: AT.some(function (x) { return x[0] === m.at; }) ? m.at : 'lake', w: mins(m.w), d: mins(m.d), t: str(m.t, 1500), b: str(m.b, 1500),
         p: (Array.isArray(m.p) ? m.p : []).filter(function (q) { return Array.isArray(q) && Math.abs(q[0]) <= 90 && Math.abs(q[1]) <= 180 && isFinite(q[0]) && isFinite(q[1]); }).slice(0, MAX_PTS).map(function (q) { return [+(+q[0]).toFixed(5), +(+q[1]).toFixed(5)]; }) };
+      if (typeof m.a === 'string') o.a = m.a.replace(/[^wdtb]/g, ''); return o;
     });
   }
   function steps(t) { return str(t, 1500).split('\n').map(function (l) { return l.replace(/^\s*(?:[-•*]|\d{1,2}[.)])\s+/, '').trim(); }).filter(Boolean); }
@@ -125,7 +127,24 @@
     var A = parse(o.value), cur = 0, map = null, layer = null, base = null, sat = false;
     if (!A.length) A = [{ n: '', at: 'lake', p: [], w: 0, d: 0, t: '', b: '' }];
     var at = AT.filter(function (x) { return o.sections.indexOf(x[0]) !== -1; });
-    function out() { var k = A.filter(function (m) { return m.p.length || m.t || m.b || m.n; }); o.change(k.length ? JSON.stringify(k) : ''); }
+    // Chuck, Jan 1: the minutes and the steps fill themselves in from the route. A box the host typed in is never changed.
+    var EMPTY = { w: 0, d: 0, t: '', b: '' }, wait = null;
+    function mine(m) { return typeof m.a === 'string' ? m.a : 'wdtb'.split('').filter(function (k) { return !m[k]; }).join(''); }
+    function fill(all) {
+      clearTimeout(wait); var m = A[cur]; if (!o.way || !all && !mine(m)) return hint();
+      if (m.p.length < 2) { if (typeof m.a === 'string') { mine(m).split('').forEach(function (k) { m[k] = EMPTY[k]; }); put(m); out(); } return hint(); }
+      wait = setTimeout(function () { o.way(function (ok) {
+        if (!ok || A[cur] !== m || !el.isConnected) return; var g = window.GuideWay.draft(m.p, { name: m.n }); if (!g) return; if (all) m.a = 'wdtb'; else m.a = mine(m);
+        m.a.split('').forEach(function (k) { m[k] = o.hasCode(g[k]) ? EMPTY[k] : typeof g[k] === 'string' ? str(g[k], 1500) : g[k]; }); m._path = g.path; put(m); out(); hint();
+      }); }, all ? 0 : 350);
+    }
+    function put(m) { 'wdtb'.split('').forEach(function (k) { var x = el.querySelector('[data-gm-f="' + k + '"]'); if (x && x !== document.activeElement) x.value = m[k] || ''; }); }
+    function hint() {
+      var h = el.querySelector('.gm-auto'), m = A[cur], a = mine(m); if (!h) return; h.hidden = !o.way || m.p.length < 2;
+      h.querySelector('p').textContent = a ? (a.length === 4 ? 'We filled in the minutes and steps from your route.' : 'We filled in what you haven\'t typed yourself.') + ' Please check them: maps can be wrong about private roads and paths.' + (m._path ? ' The end looks like a footpath, so the drive stops there. If guests can park nearby, add where.' : '') + ' Add a landmark if it helps.' : 'These are your own words. If you moved the route, check that they still fit.';
+      h.querySelector('button').hidden = a.length === 4;
+    }
+    function out() { var k = A.filter(function (m) { return m.p.length || m.t || m.b || m.n; }); o.change(k.length ? JSON.stringify(k, function (x, v) { return x.charAt(0) === '_' ? undefined : v; }) : ''); }
     function say(t) { var m = el.querySelector('.gm-tip'); if (m) m.textContent = t; }
     function tip() { var n = A[cur].p.length; say(!n ? 'Tap the map at the house to start.' : n === 1 ? 'House set. Now tap along the road or path, turn by turn.' : 'The last tap is always the destination. ' + far(A[cur].p) + ' so far. Drag a dot to move it.'); }
     function points() {
@@ -133,10 +152,10 @@
       var line = L.polyline(P, { color: '#0f6e56', weight: 5 }).addTo(layer);
       P.forEach(function (q, i) {
         var c = i === 0 ? 'home' : i === P.length - 1 ? 'to' : 'mid', mk = L.marker(q, { draggable: true, keyboard: false, icon: L.divIcon({ className: 'gm-dot ' + c, iconSize: c === 'mid' ? [16, 16] : [24, 24] }), zIndexOffset: c === 'mid' ? 0 : 500 }).addTo(layer);
-        mk.on('drag', function () { var g = mk.getLatLng(); P[i] = [+g.lat.toFixed(5), +g.lng.toFixed(5)]; line.setLatLngs(P); }); mk.on('dragend', function () { out(); tip(); });
+        mk.on('drag', function () { var g = mk.getLatLng(); P[i] = [+g.lat.toFixed(5), +g.lng.toFixed(5)]; line.setLatLngs(P); }); mk.on('dragend', function () { out(); tip(); fill(); });
       });
     }
-    function add(lat, lng) { if (A[cur].p.length >= MAX_PTS) return say('That\'s the most dots one map can hold.'); A[cur].p.push([+lat.toFixed(5), +lng.toFixed(5)]); points(); out(); tip(); }
+    function add(lat, lng) { if (A[cur].p.length >= MAX_PTS) return say('That\'s the most dots one map can hold.'); A[cur].p.push([+lat.toFixed(5), +lng.toFixed(5)]); points(); out(); tip(); fill(); }
     function frame() { if (!map) return; map.invalidateSize({ pan: false }); var P = A[cur].p; if (P.length > 1) map.fitBounds(window.L.latLngBounds(P), { padding: [40, 40], maxZoom: 17 }); else map.setView(P[0] || o.center, P.length ? 17 : 14); }
     function paint() {
       var m = A[cur], lab = function (t, h, x) { return '<label class="hc-l">' + t + (h ? '<small>' + h + '</small>' : '') + x + '</label>'; };
@@ -146,12 +165,12 @@
         + lab('Show it on', '', '<select data-gm-f="at">' + at.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === m.at ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select>')
         + '<p class="gm-tip" role="status"></p><div class="gm-ed"></div>'
         + '<div class="gm-acts"><button type="button" class="gs-btn2" data-gm-undo>Undo last tap</button><button type="button" class="gs-btn2" data-gm-clear>Start the route over</button><button type="button" class="gs-btn2" data-gm-sat aria-pressed="' + sat + '">Satellite view</button><button type="button" class="gs-btn2" data-gm-here>Add where I\'m standing</button></div>'
-        + '<div class="gm-two">' + lab('Minutes on foot', '', '<input type="number" min="0" max="599" inputmode="numeric" data-gm-f="w" value="' + (m.w || '') + '">') + lab('Minutes by car', '', '<input type="number" min="0" max="599" inputmode="numeric" data-gm-f="d" value="' + (m.d || '') + '">') + '</div>'
-        + lab('Steps to get there', 'One step per line. Never gate or door codes.', '<textarea rows="5" maxlength="1500" data-gm-f="t">' + esc(m.t) + '</textarea>')
-        + lab('Steps back to the house', 'One step per line. Turns are reversed, and signs look different from this side.', '<textarea rows="5" maxlength="1500" data-gm-f="b">' + esc(m.b) + '</textarea>')
+        + (o.way ? '<div class="gm-auto" hidden><p class="gs-hp" role="status"></p><button type="button" class="gs-btn2" data-gm-fill>Fill in from the map again</button></div>' : '') + '<div class="gm-two">' + lab('Minutes on foot', '', '<input type="number" min="0" max="599" inputmode="numeric" data-gm-f="w" value="' + (m.w || '') + '">') + lab('Minutes by car', '', '<input type="number" min="0" max="599" inputmode="numeric" data-gm-f="d" value="' + (m.d || '') + '">') + '</div>'
+        + lab('Steps to get there', 'One step per line. Never gate or door codes.', '<textarea rows="8" maxlength="1500" data-gm-f="t">' + esc(m.t) + '</textarea>')
+        + lab('Steps back to the house', 'One step per line. Turns are reversed, and signs look different from this side.', '<textarea rows="8" maxlength="1500" data-gm-f="b">' + esc(m.b) + '</textarea>')
         + '<p class="gs-hp">Only map places your guests are allowed to use. Some associations limit lake access to owners or registered guests.</p>'
         + '<div class="gm-acts"><button type="button" class="gs-btn2" data-gm-look>Preview</button><button type="button" class="gs-btn2" data-gm-del>Remove this map</button></div><div class="gm-prev"></div>';
-      tip();
+      tip(); hint(); if (m.p.length > 1 && mine(m).split('').some(function (k) { return !m[k] && k !== 'd'; })) fill();   // a map drawn before this existed gets its steps now
       o.leaflet(function (ok) {
         var box = el.querySelector('.gm-ed'); if (!box) return; if (!ok) { box.innerHTML = '<p class="gsm-off">The map couldn\'t load. Check your connection and open this again. You can still type the steps.</p>'; return; }
         if (map) return; var L = window.L; map = L.map(box, { scrollWheelZoom: false }); base = tiles(L, sat).addTo(map); layer = L.layerGroup().addTo(map);
@@ -160,7 +179,7 @@
     }
     el.addEventListener('input', function (e) {
       var k = e.target.getAttribute && e.target.getAttribute('data-gm-f'); if (!k) return; e.stopPropagation();
-      A[cur][k] = k === 'w' || k === 'd' ? mins(e.target.value) : e.target.value; out();
+      A[cur][k] = k === 'w' || k === 'd' ? mins(e.target.value) : e.target.value; if (k in EMPTY) { A[cur].a = mine(A[cur]).replace(k, ''); hint(); } if (k === 'n') fill(); out();
       if ((k === 't' || k === 'b' || k === 'n') && o.hasCode(e.target.value)) say('This looks like it has a gate or door code. Please take it out.');
       if (k === 'n') { var b = el.querySelector('[data-gm-go="' + cur + '"]'); if (b) b.textContent = e.target.value || 'Map ' + (cur + 1); }
     });
@@ -168,8 +187,9 @@
       var b = e.target.closest('button'); if (!b || !el.contains(b)) return; var h = function (a) { return b.hasAttribute('data-gm-' + a); };
       if (h('go')) { cur = +b.getAttribute('data-gm-go'); return paint(); }
       if (h('new')) { A.push({ n: '', at: at[0] ? at[0][0] : 'lake', p: A[0].p.slice(0, 1), w: 0, d: 0, t: '', b: '' }); cur = A.length - 1; return paint(); }   // the next map starts at the same house
-      if (h('undo')) { A[cur].p.pop(); points(); out(); return tip(); }
-      if (h('clear')) { A[cur].p = []; points(); out(); return tip(); }
+      if (h('undo')) { A[cur].p.pop(); points(); out(); fill(); return tip(); }
+      if (h('clear')) { A[cur].p = []; points(); out(); fill(); return tip(); }
+      if (h('fill')) return fill(true);
       if (h('sat')) { sat = !sat; b.setAttribute('aria-pressed', String(sat)); if (map) { base.remove(); base = tiles(window.L, sat).addTo(map); } return; }
       if (h('here')) { if (!navigator.geolocation) return say('This browser can\'t share your location.'); say('Finding you…'); navigator.geolocation.getCurrentPosition(function (p) { add(p.coords.latitude, p.coords.longitude); if (map) map.setView([p.coords.latitude, p.coords.longitude], 17); }, function () { say('We couldn\'t get your location. Tap the map instead.'); }, { enableHighAccuracy: true, timeout: 20000 }); return; }
       if (h('look')) { var m = parse([A[cur]])[0], v = el.querySelector('.gm-prev'); v.innerHTML = '<div class="hc-pvh"><b>Preview</b> <small>Not saved yet</small></div>' + (ready(m) ? card(m, 0, {}) : '<p class="gs-hp">Add a route or some steps first.</p>'); v.querySelectorAll('.gm-acts').forEach(function (x) { x.remove(); }); v.querySelectorAll('.gm-off').forEach(function (x) { x.classList.remove('gm-off'); }); v.querySelectorAll('.gm-way').forEach(function (x) { x.remove(); }); v.querySelectorAll('.gm-pr').forEach(function (x) { x.classList.add('on'); }); return; }
