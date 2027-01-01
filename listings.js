@@ -15433,6 +15433,52 @@ window.HUB_DATA={
       "ratings": null,
       "hours": null,
       "lastVerified": null
+    },
+    {
+      "id": "din-cpa01",
+      "category": "dining",
+      "subcategory": "Bar & Grill",
+      "name": "Pamela's Pints & Provisions",
+      "status": "open",
+      "town": "Confluence",
+      "address": "475 Latrobe Ave, Confluence, PA 15424",
+      "phone": "814-896-4017",
+      "website": "https://www.pamelaspintsandprovisions.com",
+      "facebook": "https://www.facebook.com/profile.php?id=61566574094394",
+      "description": "Local business on Latrobe Avenue in Confluence.",
+      "lat": 39.8126203,
+      "lng": -79.359214,
+      "sponsor": {
+        "tier": "free"
+      },
+      "hours": "Monday: Closed | Tuesday: Closed | Wednesday: Closed | Thursday: 5:00 – 10:00 PM | Friday: 5:00 – 10:00 PM | Saturday: 5:00 – 10:00 PM | Sunday: Closed",
+      "cuisines": [
+        "Pub",
+        "Bar"
+      ],
+      "features": {
+        "outdoorSeating": true,
+        "liveMusic": true,
+        "servesBeer": true,
+        "servesWine": true,
+        "servesCocktails": true,
+        "diningOptions": [
+          "dine-in",
+          "takeout"
+        ]
+      },
+      "priceLevel": "$$",
+      "googleBusiness": "https://maps.google.com/?cid=869897189174787863",
+      "ratings": {
+        "google": 5,
+        "googleCount": 59
+      },
+      "accessibility": {
+        "wheelchairEntrance": true,
+        "wheelchairParking": true,
+        "wheelchairRestroom": true
+      },
+      "businessType": "local"
     }
   ]
 };
