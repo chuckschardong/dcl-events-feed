@@ -870,6 +870,43 @@
       "lastVerified": "2027-01-01"
     },
     {
+      "id": "spc-983d3b04e3",
+      "listingId": "din-fmd01",
+      "venue": "Hen House Restaurant",
+      "title": "New Year's Day treats — Fri Jan 1, open at noon",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2027-01-01",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "New Year's Day tenderloin bagel with poached egg, hollandaise, taters + Bloody Mary or mimosa",
+          "time": null,
+          "price": null,
+          "notes": "Open at noon New Year's Day. Roasted tenderloin sliced on a bagel with smoked Gouda, poached egg and hollandaise, taters, plus a Bloody Mary or mimosa (guest's pick). Price not stated.",
+          "theme": "drinks"
+        },
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "New Year's Day French-cut pork chop over kraut and Yukon Gold mash + pint of 1812 brew",
+          "time": null,
+          "price": null,
+          "notes": "Thick French-cut pork chop over sauerkraut and Yukon Gold mash, with a pint of 1812 brew included per venue post. Price not stated.",
+          "theme": "drinks"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/henhousefrostburg/posts/pfbid02PCihiAEqn8ZguUCnrMPwaY68BvPjAWNL13YsH5RxytyjDAewRGfv5kv4ULTFwphGl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2027-01-01"
+    },
+    {
       "id": "spc-f4abbbbb49",
       "listingId": "din-mch24",
       "venue": "Last Chair Bar + Bistro",
@@ -1049,6 +1086,33 @@
       "lastVerified": "2026-12-14"
     },
     {
+      "id": "spc-a96c68534c",
+      "listingId": "din-grn04",
+      "venue": "Penn Alps Restaurant & Craft Shop",
+      "title": "New Year's Day — open 11 AM-8 PM, Friday Buffet + pork and sauerkraut (Fri Jan 1)",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2027-01-01",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "Friday Buffet + pork and sauerkraut",
+          "time": "11:00 AM–8:00 PM",
+          "price": null,
+          "notes": "Open today 11:00 AM-8:00 PM featuring Friday Buffet; traditional New Year's Day pork and sauerkraut available to order from menu. Buffet price not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/pennalps/posts/pfbid02T8Cp6KMPa8sXNxDGFm4RWQWV7iHi3hCnRKV7PQuMxYpneSDqfzjvR41HxAKyjrAUl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2027-01-01"
+    },
+    {
       "id": "spc-4e3be546b4",
       "listingId": "din-mch04",
       "venue": "Pine Lodge Steakhouse",
@@ -1139,6 +1203,33 @@
       "lastVerified": "2026-12-26"
     },
     {
+      "id": "spc-3e4dbf1a1c",
+      "listingId": "din-mul01",
+      "venue": "Screech Owl Brewing",
+      "title": "Closed Jan 1; Sat Jan 2 noon smorgasbord, then restaurant closed until Feb 5",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2027-01-01",
+      "validTo": "2027-01-02",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Saturday smorgasbord from noon — only restaurant day in January, reopening Feb 5",
+          "time": "6–8 PM",
+          "price": null,
+          "notes": "Opens at noon Sat Jan 2 with a kitchen smorgasbord: shrimp (until gone), pizza, sandwiches, crab legs (until gone), loaded nachos, appetizers, vanilla ice cream. Prices and closing time not stated. Team Trivia 6-8 PM same day (event, not a special). Venue says this is the only day the restaurant will be open in January, reopening February 5; beer to-go sales available all month."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Rn1WZyKf2BZNQ4W337Sfh3b7JCAeoNTYk6Pk86M32PSZZtTNhuJnhvZpAKDTE9kxl&id=100063519254996",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2027-01-01"
+    },
+    {
       "id": "spc-6bd31b8333",
       "listingId": "din-twv01",
       "venue": "Shorthorns Tavern & Grill",
@@ -1183,6 +1274,34 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "spc-83c5b6a09c",
+      "listingId": "din-twv01",
+      "venue": "Shorthorns Tavern & Grill",
+      "title": "Prime Rib night — Fri Jan 8",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2027-01-08",
+      "validTo": "2027-01-08",
+      "items": [
+        {
+          "day": "fri",
+          "date": "2027-01-08",
+          "title": "Prime Rib night",
+          "time": null,
+          "price": null,
+          "notes": "Prime Rib night next Friday Jan 8 (Dec 31 prime rib sold out; venue says twice the amount Jan 8). Price and hours not stated.",
+          "theme": "steak"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Z8auGpDWfMwEE5eGPAv22oG3mMM6ZwsYqWLWFKPLL6ogbZXYpuTFjbcPsJtBaQmTl&id=61573405748786",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "spc-37bd5a2cf5",
@@ -1334,6 +1453,34 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-27"
+    },
+    {
+      "id": "spc-391b0e2286",
+      "listingId": "din-mch07",
+      "venue": "The Black Bear Tavern & Restaurant",
+      "title": "New Year's Day — English breakfast from noon, surf and turf, bowl games (Fri Jan 1)",
+      "kind": "happy-hour",
+      "standing": false,
+      "validFrom": "2027-01-01",
+      "validTo": "2027-01-01",
+      "items": [
+        {
+          "day": "fri",
+          "date": "2027-01-01",
+          "title": "New Year's Day English breakfast + surf and turf",
+          "time": null,
+          "price": null,
+          "notes": "Open at noon; full English breakfast starting at noon, surf and turf, Happy Hour, college football bowl games. Prices not stated.",
+          "theme": "steak"
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://www.facebook.com/BlackBearDCL/posts/pfbid0MRqxaUBJgkSJa635McRbtJbteU6vqxNRNBfvwHAECxQxsUWA5sbSKb3CzDLPcrizl",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "spc-6ba1fc5e3c",
@@ -1883,6 +2030,12 @@
         "why": "New Year's Day"
       }
     ],
+    "din-acc05": [
+      {
+        "date": "2027-01-01",
+        "why": "New Year's Day"
+      }
+    ],
     "din-mch16": [
       {
         "date": "2026-12-25",
@@ -1914,6 +2067,12 @@
         "date": "2026-12-25",
         "why": "Christmas Day"
       },
+      {
+        "date": "2027-01-01",
+        "why": "New Year's Day"
+      }
+    ],
+    "din-mul01": [
       {
         "date": "2027-01-01",
         "why": "New Year's Day"

@@ -23458,6 +23458,332 @@ window.HUB_EVENTS = {
       "lastVerified": null,
       "sourceLabel": "Muse (Facebook)",
       "venueId": "lod-spc02"
+    },
+    {
+      "id": "evt-719",
+      "type": "dated",
+      "name": "DJ Thoro at The Black Bear Tavern",
+      "description": "DJ Thoro at Black Bear Tavern.",
+      "category": "Music",
+      "location": "The Black Bear Tavern & Restaurant, 102 Fort Dr, McHenry, MD 21541",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://www.facebook.com/events/1159647993288875",
+      "phone": null,
+      "lat": 39.54991257247576,
+      "lng": -79.35087776194435,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "10:00 PM",
+          "notes": ""
+        },
+        {
+          "date": "2027-01-02",
+          "time": "10:00 PM",
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mch07"
+    },
+    {
+      "id": "evt-720",
+      "type": "dated",
+      "name": "Nick Dastardly Trio at MoonShadow",
+      "description": "Live music with the Nick Dastardly Trio at MoonShadow.",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumblebee Rd, McHenry, MD",
+      "address": null,
+      "town": "McHenry",
+      "website": "https://facebook.com/reel/1528359512564057/",
+      "phone": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "7:00 PM",
+          "notes": "Reservations 240-442-5542"
+        }
+      ],
+      "tags": [],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
+    },
+    {
+      "type": "dated",
+      "name": "Mountain Tours with General Manager Ron Hawkes at Wisp Resort",
+      "description": "Join Wisp Resort General Manager Ron Hawkes for a morning of skiing, conversation, and plenty of laps as you experience the mountain together. Whether you want to swap stories, learn a little more about what makes Wisp tick, or simply enjoy some great turns, this is a unique opportunity to ski alongside the person who helps lead it all.  Open to advanced skiers and snowboarders who are comfortable on all terrain and most conditions. Expect lots of laps on various slopes, with lift rides to get to know each other. A pointer or two may be shared to help with technique, tactics, or the conditions",
+      "category": "Sports & Fitness",
+      "location": "Wisp Resort",
+      "address": "Wisp Resort, 296 Marsh Hill Rd, McHenry, MD, 21541, United States",
+      "town": "McHenry",
+      "website": "https://deepcreektimes.com/event/mountain-tours-with-general-manager-ron-hawkes-at-wisp-resort/",
+      "phone": null,
+      "lat": 39.55703727284126,
+      "lng": -79.36340368466048,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "8:30 AM – 10:00 AM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Outdoor"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-721",
+      "sourceUrl": "https://deepcreektimes.com/event/mountain-tours-with-general-manager-ron-hawkes-at-wisp-resort/",
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "lod-spc02"
+    },
+    {
+      "id": "evt-722",
+      "type": "dated",
+      "name": "Heart 2 Heart at MoonShadow",
+      "description": "Heart 2 Heart — acoustic duo — at MoonShadow, Saturday, January 9, 2027 at 7:00 PM. Reservations: (240) 442-5542.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by MoonShadow — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/reel/1770222054699615",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": "145 Bumble Bee Rd, McHenry, MD",
+      "town": "McHenry",
+      "website": "https://www.moonshadow145.com",
+      "phone": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "19:00",
+          "notes": "End time and price/cover not stated."
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
+    },
+    {
+      "id": "evt-723",
+      "type": "dated",
+      "name": "Byrne Klay at MoonShadow",
+      "description": "Byrne Klay — solo singer songwriter — at MoonShadow, Friday, January 15, 2027 at 7:00 PM. Reservations: (240) 442-5542.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by MoonShadow — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/reel/1770222054699615",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": "145 Bumble Bee Rd, McHenry, MD",
+      "town": "McHenry",
+      "website": "https://www.moonshadow145.com",
+      "phone": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "time": "19:00",
+          "notes": "End time and price/cover not stated."
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
+    },
+    {
+      "id": "evt-724",
+      "type": "dated",
+      "name": "Poets, Pirates, & Scribes at MoonShadow",
+      "description": "Poets, Pirates, & Scribes — local poetry night — at MoonShadow, Thursday, January 21, 2027 at 7:00 PM. Reservations: (240) 442-5542.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by MoonShadow — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/reel/1770222054699615",
+      "category": "Community",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": "145 Bumble Bee Rd, McHenry, MD",
+      "town": "McHenry",
+      "website": "https://www.moonshadow145.com",
+      "phone": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-21",
+          "time": "19:00",
+          "notes": "End time and price/cover not stated."
+        }
+      ],
+      "tags": [
+        "community"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
+    },
+    {
+      "id": "evt-725",
+      "type": "dated",
+      "name": "Billy Breslin at MoonShadow",
+      "description": "Billy Breslin — solo covers — at MoonShadow, Saturday, January 23, 2027 at 7:00 PM. Reservations: (240) 442-5542.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by MoonShadow — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/reel/1770222054699615",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": "145 Bumble Bee Rd, McHenry, MD",
+      "town": "McHenry",
+      "website": "https://www.moonshadow145.com",
+      "phone": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-23",
+          "time": "19:00",
+          "notes": "End time and price/cover not stated."
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
+    },
+    {
+      "id": "evt-726",
+      "type": "dated",
+      "name": "Open Mic Night at MoonShadow",
+      "description": "Open Mic Night hosted by Trae Buckner at MoonShadow, Thursday, January 28, 2027 at 6:00 PM. Reservations: (240) 442-5542.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by MoonShadow — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/reel/1770222054699615",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": "145 Bumble Bee Rd, McHenry, MD",
+      "town": "McHenry",
+      "website": "https://www.moonshadow145.com",
+      "phone": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-28",
+          "time": "18:00",
+          "notes": "End time and price/cover not stated."
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
+    },
+    {
+      "id": "evt-727",
+      "type": "dated",
+      "name": "Andy Benson at MoonShadow",
+      "description": "Andy Benson — country singer songwriter — at MoonShadow, Saturday, January 30, 2027 at 7:00 PM. Reservations: (240) 442-5542.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by MoonShadow — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\n\nSource: https://www.facebook.com/reel/1770222054699615",
+      "category": "Music",
+      "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
+      "address": "145 Bumble Bee Rd, McHenry, MD",
+      "town": "McHenry",
+      "website": "https://www.moonshadow145.com",
+      "phone": null,
+      "lat": 39.560603199999996,
+      "lng": -79.3460509,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-30",
+          "time": "19:00",
+          "notes": "End time and price/cover not stated."
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-acc01"
     }
   ]
 };
