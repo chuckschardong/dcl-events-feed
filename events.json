@@ -10459,15 +10459,14 @@
       "venueId": "din-tw101"
     },
     {
-      "id": "evt-323",
       "type": "dated",
       "name": "\"1985\" at Honi Honi Bar",
-      "description": "\"1985\" performs live at Honi Honi Bar, Oakland, MD.",
+      "description": "The 1980s were a blur of neon soaked, dance-inducing, addictive pop tunes and some of the most foot stomping, fist pumping, riff-laden rock of all time. Enter ‘1985’, a premium events band who can take you all the way, capturing a unique blend of the fun and electricity of 80s pop as well as all the grit and edge of the most awesome rock music of the era.  Live music at Honi-Honi Bar on Saturday, January 2, 2027, at 8:00 PM.",
       "category": "Music",
-      "location": "Honi Honi Bar, 19745 Garrett Hwy, Oakland, MD",
-      "address": null,
+      "location": "Honi-Honi Bar",
+      "address": "Honi-Honi Bar, 19745 Garrett Hwy, Oakland, Maryland, 21550, United States",
       "town": "Oakland",
-      "website": "https://www.facebook.com/events/2179360579618551/",
+      "website": "https://deepcreektimes.com/event/1985-at-honi-honi-bar-2/",
       "phone": null,
       "lat": 39.504602,
       "lng": -79.324923,
@@ -10477,10 +10476,16 @@
           "date": "2026-12-12",
           "notes": "8 PM",
           "time": "8:00 PM"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "8:00 PM – 11:00 PM",
+          "notes": null
         }
       ],
       "tags": [
-        "live music"
+        "live music",
+        "Entertainment"
       ],
       "seasons": [
         "Winter"
@@ -10491,7 +10496,9 @@
       },
       "status": "active",
       "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)",
+      "id": "evt-323",
+      "sourceUrl": "https://deepcreektimes.com/event/1985-at-honi-honi-bar-2/",
+      "sourceLabel": "Deep Creek Times",
       "venueId": "din-oak22"
     },
     {
@@ -23739,43 +23746,6 @@
     },
     {
       "type": "dated",
-      "name": "1985 at Honi-Honi Bar",
-      "description": "The 1980s were a blur of neon soaked, dance-inducing, addictive pop tunes and some of the most foot stomping, fist pumping, riff-laden rock of all time. Enter ‘1985’, a premium events band who can take you all the way, capturing a unique blend of the fun and electricity of 80s pop as well as all the grit and edge of the most awesome rock music of the era.  Live music at Honi-Honi Bar on Saturday, January 2, 2027, at 8:00 PM.",
-      "category": "Music",
-      "location": "Honi-Honi Bar",
-      "address": "Honi-Honi Bar, 19745 Garrett Hwy, Oakland, Maryland, 21550, United States",
-      "town": "Oakland",
-      "website": "https://deepcreektimes.com/event/1985-at-honi-honi-bar-2/",
-      "phone": null,
-      "lat": 39.504602,
-      "lng": -79.324923,
-      "schedule": null,
-      "dates": [
-        {
-          "date": "2027-01-02",
-          "time": "8:00 PM – 11:00 PM",
-          "notes": null
-        }
-      ],
-      "tags": [
-        "Entertainment"
-      ],
-      "seasons": [
-        "Winter"
-      ],
-      "image": null,
-      "sponsor": {
-        "tier": "free"
-      },
-      "status": "active",
-      "lastVerified": null,
-      "id": "evt-730",
-      "sourceUrl": "https://deepcreektimes.com/event/1985-at-honi-honi-bar-2/",
-      "sourceLabel": "Deep Creek Times",
-      "venueId": "din-oak22"
-    },
-    {
-      "type": "dated",
       "name": "Fitness Hike at New Germany State Park",
       "description": "Ranger Noah will lead a moderate-to-difficult 4.5-mile hike on the Turnpike and Dynamite Shack trails on Sunday, January 3, at 2:00 PM, followed by hot cocoa courtesy of the Friends of New Germany. This hike is weather-dependent, and the route may change if cross-country skiing is underway.  Meet at the Lake House. The program is free, donations are welcome, and children must be accompanied by an adult. For more information, call 301-895-5453 or visit the New Germany State Park Page.",
       "category": "Community",
@@ -23790,7 +23760,7 @@
       "dates": [
         {
           "date": "2027-01-03",
-          "time": "2:00 PM – 2:00 PM",
+          "time": "2:00 PM",
           "notes": null
         }
       ],
@@ -23812,6 +23782,114 @@
       "sourceUrl": "https://deepcreektimes.com/event/fitness-hike-at-new-germany-state-park/",
       "sourceLabel": "Deep Creek Times",
       "venueId": "att-010"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Girls Basketball - Home vs. Mountain Ridge",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-girls-basketball-home-vs-mountain-ridge-2/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "time": "5:30 PM – 7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-732",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-girls-basketball-home-vs-mountain-ridge-2/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Southern High Girls Basketball – Home vs. Fort Hill",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/girls-basketball-home-vs-fort-hill/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-04",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-733",
+      "sourceUrl": "https://deepcreektimes.com/event/girls-basketball-home-vs-fort-hill/",
+      "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "Northern High Wrestling – Home vs. Berlin",
+      "description": "",
+      "category": "Sports & Fitness",
+      "location": "MD",
+      "address": "MD",
+      "town": null,
+      "website": "https://deepcreektimes.com/event/northern-high-wrestling-home-vs-berlin/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-05",
+          "time": "6:00 PM – 7:30 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Local High School Event"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-734",
+      "sourceUrl": "https://deepcreektimes.com/event/northern-high-wrestling-home-vs-berlin/",
+      "sourceLabel": "Deep Creek Times"
     }
   ]
 }
