@@ -145,6 +145,15 @@ window.HUB_FAQ = {
       "reviewed": "2026-11",
       "answer": "• The Rowdy Rooster Bar & Grille @din-oak10 — 12+ TVs that includes NFL Sunday Ticket\n• The Greene Turtle-Deep Creek @din-mch05 — plenty of TVs, private TVs in many booths\n• The Black Bear Tavern & Restaurant @din-mch07 — deem themselves Game Day Headquarters with 13 TVs plus a 5x7 ft widescreen\n• Pawn Run Bar + Kitchen @din-oak08 — TVs with sports around the bar and restaurant areas\n• Honi Honi Bar @din-oak22 — TVs inside the bar area\n• Brewery and the Beast and its Social House @din-acc04 — streams live sports\n• MoonShadow @din-acc01 — screen/TVs for major sports events\n• Ace's Run at Will O' the Wisp @din-mchaces — TVs inside the bar area\n• JG's Pub @din-oak07 — TVs inside the bar area\n• Dutch's at Silver Tree @din-oak04 — has a few TVs inside the bar area\n• Pine Lodge Steakhouse @din-mch04 — TVs inside the bar area\n• Mountain State Brewing @din-mch03 — TVs inside the taproom\n• Short Story Brewing @din-mch23 — TVs inside the living-room seating\n• Last Chair Bar + Bistro @din-mch24 — TVs inside the bar area\n• The Friendsville Public House @din-fri04 — one TV, home team on it",
       "featured": 3
+    },
+    {
+      "id": "get-a-ride",
+      "cat": "Getting Around",
+      "q": "How do I get a ride around Deep Creek Lake — shuttle, taxi, Uber or Lyft?",
+      "tags": [],
+      "reviewed": "2026-12",
+      "answer": "• Deep Creek Shuttle @svc-mch07 — call 301-703-0234 or book in its app\n• County Caravan @svc-oak53 — call 240-442-5374; local rides, airport shuttles and group trips\n• Uber — use the app, or call 1-833-873-8237 from a cell phone (5 AM to 1 AM). Drivers can be scarce here, so don't count on one late at night\n• Lyft — app only. Drivers can be scarce here too",
+      "note": "Book ahead, especially on weekend nights and holidays, and ask how late they run. Save a local number before you go out."
     }
   ]
 };

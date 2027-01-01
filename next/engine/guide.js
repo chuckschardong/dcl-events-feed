@@ -1756,7 +1756,7 @@ var GUIDE_CONFIG = (function(def, own){ for (var k in own) if (own.hasOwnPropert
     dining:     [['special', 'Special today', function(l){ return dirSpecials(l).length > 0; }], ['takeout', 'Takeout', function(l){ return ((l.features || {}).diningOptions || []).indexOf('takeout') !== -1; }], ['kids', 'Good for kids', dirKids], ['water', 'On the water', function(l){ return dirFeat(l, 'lakefront') || dirFeat(l, 'waterfront') || dirFeat(l, 'boatAccessible'); }]],
     activities: [['kids', 'Good for kids', dirKids], ['indoor', 'Indoor', function(l){ return l.indoor === true; }], ['free', 'Free', function(l){ return (l.tags || []).indexOf('Free') !== -1; }]],
     sights:     [['kids', 'Good for kids', dirKids], ['indoor', 'Indoor', function(l){ return l.indoor === true; }], ['free', 'Free', function(l){ return (l.tags || []).indexOf('Free') !== -1; }]],
-    services:   [['grocery', 'Groceries', function(l){ return /grocery|food/i.test(l.subcategory || ''); }], ['marina', 'Marinas & boats', function(l){ return /marina|boat/i.test(l.subcategory || ''); }], ['gear', 'Gear & rentals', function(l){ return /gear|rental/i.test(l.subcategory || ''); }]]
+    services:   [['rides', '🚐 Rides', function(l){ return /shuttle|transportation|taxi/i.test(l.subcategory || ''); }], ['grocery', 'Groceries', function(l){ return /grocery|food/i.test(l.subcategory || ''); }], ['marina', 'Marinas & boats', function(l){ return /marina|boat/i.test(l.subcategory || ''); }], ['gear', 'Gear & rentals', function(l){ return /gear|rental/i.test(l.subcategory || ''); }]]
   };
   // "Open Christmas Eve" buttons, from a week before a holiday that places have posted hours for (GD44)
   function dirHolChips(cat){
