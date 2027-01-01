@@ -72,7 +72,7 @@ def trail_report(html):
 
 def build(cfg, old, read=get):
     was = {r['id']: r.get('now') for r in (old or {}).get('resorts', [])}
-    out = {'schemaVersion': 1, 'sourceLabel': 'OnTheSnow', 'wisp': {'schedule': cfg['wisp']['schedule'], 'hoursFrom': cfg['wisp']['hoursFrom'], 'tubing': cfg['wisp'].get('tubing')}, 'resorts': []}
+    out = {'schemaVersion': 1, 'sourceLabel': 'OnTheSnow', 'wisp': {'schedule': cfg['wisp']['schedule'], 'hoursFrom': cfg['wisp']['hoursFrom'], 'tubing': cfg['wisp'].get('tubing'), 'ages': cfg['wisp'].get('ages')}, 'resorts': []}
     for c in cfg['resorts']:
         r = {k: v for k, v in c.items() if not k.startswith('_') and k != 'onTheSnow'}
         if c.get('onTheSnow'):
