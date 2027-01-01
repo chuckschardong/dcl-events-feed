@@ -510,34 +510,6 @@ window.HUB_SPECIALS = {
       "lastVerified": "2026-12-29"
     },
     {
-      "id": "spc-da2d857c26",
-      "listingId": "att-fri02",
-      "venue": "Deep Creek Pottery",
-      "title": "Deep Creek Pottery — Local's Day Sundays, 20% off paint-your-own pottery & mosaics",
-      "kind": "locals",
-      "standing": true,
-      "validFrom": null,
-      "validTo": null,
-      "items": [
-        {
-          "day": "sun",
-          "date": null,
-          "title": "Local's Day — 20% off all paint-your-own pottery and mosaic tile creations",
-          "time": null,
-          "price": null,
-          "notes": "Standing weekly Sunday special; \"Local's day is back!!!\"",
-          "theme": "locals"
-        }
-      ],
-      "priceList": null,
-      "audience": "locals",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100042066445240/posts/pfbid02n5cNbzMjxeSCvUrzvHVR92DdchBSHuZETZPQKPg2dTDM5guVzBxK7V1QuzCvJB4ul/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-14"
-    },
-    {
       "id": "spc-00ca5a7fcc",
       "listingId": "att-fri02",
       "venue": "Deep Creek Pottery",
