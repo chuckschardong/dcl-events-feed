@@ -4725,6 +4725,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-21"
     },
     {
+      "listingId": "din-fri01",
+      "venue": "Harvest House",
+      "town": "Friendsville",
+      "date": "2027-01-02",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "9:00 PM",
+      "sourceUrl": "https://facebook.com/100078914986649/posts/pfbid027vooqMUAgf6g5f4YwaSGBm7BeZcbeJ7wXz3HvyPxabyTHbK2bVF7LVhAo1XmGDz2l/",
+      "verified": "2027-01-02"
+    },
+    {
       "listingId": "din-dwv03",
       "venue": "Hellbender Burritos",
       "town": "Davis",
@@ -4753,6 +4764,17 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-22"
     },
     {
+      "listingId": "svc-fri07",
+      "venue": "Herbal Earth Apothecary & Gardens",
+      "town": "Friendsville",
+      "date": "2027-01-02",
+      "status": "open",
+      "open": "10:00 AM",
+      "close": "2:00 PM",
+      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=1834284738741509&id=100064800018270",
+      "verified": "2027-01-02"
+    },
+    {
       "listingId": "svc-swall01",
       "venue": "Lake&Lure Country Store",
       "town": "Swanton",
@@ -4775,6 +4797,18 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-23",
       "open": "12:00 PM",
       "close": "9:00 PM"
+    },
+    {
+      "listingId": "din-cpa01",
+      "venue": "Pamela's Pints & Provisions",
+      "town": "Confluence",
+      "date": "2027-01-02",
+      "status": "closed",
+      "hoursText": "Closed Sat Jan 2 (New Year's Weekend Dec 31-Jan 2); reopening date not stated",
+      "note": "Venue post Dec 25, logged Jan 1.",
+      "why": "New Year's Weekend",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0JxTAxNDDjoojk6GUv9dmY3UzSauV5TMo3XLDkxj37GJT8M9asDguNJb2zh9gn5YWl&id=61566574094394",
+      "verified": "2027-01-02"
     },
     {
       "listingId": "din-mch04",
@@ -4802,6 +4836,19 @@ window.HUB_HOLIDAY = {
       "verified": "2026-12-27"
     },
     {
+      "listingId": "din-mul01",
+      "venue": "Screech Owl Brewing",
+      "town": "Bruceton Mills",
+      "date": "2027-01-02",
+      "status": "open",
+      "open": "12:00 PM",
+      "hoursText": "Opens noon Sat Jan 2, kitchen smorgasbord; close not posted",
+      "note": "Venue post Dec 30 9:31 PM, logged Jan 1. Seasonal closure noted for close-out.",
+      "why": "New Year's Weekend / seasonal",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02Rn1WZyKf2BZNQ4W337Sfh3b7JCAeoNTYk6Pk86M32PSZZtTNhuJnhvZpAKDTE9kxl&id=100063519254996",
+      "verified": "2027-01-02"
+    },
+    {
       "listingId": "din-oak30",
       "venue": "Sprinkles & Sourdough",
       "town": "Oakland",
@@ -4809,8 +4856,11 @@ window.HUB_HOLIDAY = {
       "status": "open",
       "open": "8:30 AM",
       "close": "2:30 PM",
+      "hoursText": "OPEN Sat Jan 2 8:30 AM-2:30 PM, limited bread",
+      "note": "CORRECTION: supersedes earlier listing of Sat closed. Venue featured updated-hours post, logged Jan 1 afternoon sweep; Fri Jan 1 was closed.",
+      "why": "New Year's Weekend",
       "sourceUrl": "https://www.facebook.com/SprinklesSourdough",
-      "verified": "2027-01-01"
+      "verified": "2027-01-02"
     },
     {
       "listingId": "din-dwv01",
@@ -4824,15 +4874,32 @@ window.HUB_HOLIDAY = {
       "verified": "2027-01-01"
     },
     {
+      "listingId": null,
+      "venue": "Stumptown Ales",
+      "town": "Davis, WV",
+      "date": "2027-01-02",
+      "status": "open",
+      "open": "12:00 PM",
+      "close": "10:00 PM",
+      "hoursText": "Open 12:00-10:00 PM Sat Jan 2",
+      "note": "Venue featured holiday-hours post, logged Jan 1 afternoon sweep. Jan 1 2-10 PM already sent Dec 30.",
+      "why": "New Year's Weekend",
+      "sourceUrl": "https://www.facebook.com/profile.php?id=100063577391498",
+      "verified": "2027-01-02"
+    },
+    {
       "listingId": "din-grn05",
-      "venue": "The Casselman Inn",
+      "venue": "The Casselman Inn and Restaurant",
       "town": "Grantsville",
       "date": "2027-01-02",
       "status": "open",
       "open": "7:00 AM",
       "close": "8:00 PM",
+      "hoursText": "Open 7:00 AM-8:00 PM Sat Jan 2",
+      "note": "Venue post Jan 1 4 AM.",
+      "why": "New Year's Weekend",
       "sourceUrl": "https://www.facebook.com/thecasselman/posts/pfbid0KYdmmoSgKL6jnfT6tfJX9tTF6rqZH3xJbdbmS1zPgUh8JsPKgaXzm6vPhjCLREiEl",
-      "verified": "2027-01-01"
+      "verified": "2027-01-02"
     },
     {
       "listingId": "din-acc02",
@@ -4850,14 +4917,12 @@ window.HUB_HOLIDAY = {
       "venue": "The Root Cafe",
       "town": "Friendsville",
       "date": "2027-01-02",
-      "status": "open",
-      "open": "8:30 AM",
-      "close": "2:00 PM",
-      "note": "Christmas Hours flyer",
-      "why": "Holiday week",
-      "phone": "301-746-5111",
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02nCc4KnLXTEUZv37PeFMDrC5Zh31jBP1pwwARdQNUvXpXyQrbPGC9Hsvti7TkRkkfl&id=61550231191703",
-      "verified": "2026-12-20"
+      "status": "closed",
+      "hoursText": "CLOSED Sat Jan 2 (employees sick); reopening with regular hours Jan 6-9",
+      "note": "CORRECTION: supersedes Jan 2 8:30 AM-2 PM reopening row sent Dec 23. Venue post Jan 1 5:47 PM, checked Jan 2 morning as Tourism Page.",
+      "why": "New Year's Weekend",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02z9zCiHPF73N97EreUbvgV1w4caTWq7UWXSecYo5MLZT2ZpxM1uXUo4GD25smJr5ql&id=61550231191703",
+      "verified": "2027-01-02"
     },
     {
       "listingId": "din-oak21",
@@ -4875,14 +4940,17 @@ window.HUB_HOLIDAY = {
     },
     {
       "listingId": "din-con01",
-      "venue": "Trailhead Brewing Company (Confluence)",
+      "venue": "Trailhead Brewing Company",
       "town": "Confluence, PA",
       "date": "2027-01-02",
       "status": "open",
       "open": "12:00 PM",
       "close": "10:00 PM",
+      "hoursText": "Open 12:00-10:00 PM Sat Jan 2; Jan 3 12:00-7:00 PM",
+      "note": "Venue post Dec 30, logged Dec 30. Taproom location not stated in post as read; town from log, address null. Jan 1 closed row already sent Dec 30.",
+      "why": "New Year's Weekend",
       "sourceUrl": "https://www.facebook.com/TrailheadBrewingCompany",
-      "verified": "2026-12-30"
+      "verified": "2027-01-02"
     },
     {
       "listingId": "svc-mch13",

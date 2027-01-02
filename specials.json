@@ -2,43 +2,6 @@
   "schemaVersion": 1,
   "dcl_specials": [
     {
-      "id": "spc-5a8555ea3e",
-      "listingId": "din-oak206",
-      "venue": "206 Alder Bistro and Bar",
-      "title": "Locals Day Dec 24 & Dec 31 — 15% off for locals",
-      "kind": "locals",
-      "standing": false,
-      "validFrom": "2026-12-24",
-      "validTo": "2027-01-01",
-      "items": [
-        {
-          "day": "thu",
-          "date": "2026-12-24",
-          "title": "Locals Day — 15% off for locals",
-          "time": "10 AM–3 PM",
-          "price": null,
-          "notes": "Locals Day; 15% off for locals. Christmas Eve open normal hours 10 AM-3 PM.",
-          "theme": "locals"
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Locals Day — 15% off for locals",
-          "time": "10 AM–3 PM",
-          "price": null,
-          "notes": "Locals Day; 15% off entire check for locals. New Year's Eve open 10 AM-3 PM. Brunch, bloodies & mimosas.",
-          "theme": "locals"
-        }
-      ],
-      "priceList": null,
-      "audience": "locals",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/groups/deepcreeklake/permalink/10165739107322287/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-24"
-    },
-    {
       "id": "spc-ae27660da5",
       "listingId": "din-oak18",
       "venue": "3rd Street Diner",
@@ -244,6 +207,33 @@
       "lastVerified": "2026-12-30"
     },
     {
+      "id": "spc-20e6b814ee",
+      "listingId": "svc-004",
+      "venue": "Arrowhead Market",
+      "title": "Saturday Chef's Choice from $11.29 — Jan 2",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2027-01-02",
+      "validTo": "2027-01-02",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Chef's Choice — from $11.29",
+          "time": null,
+          "price": null,
+          "notes": "Saturday special: Chef's Choice, beginning at $11.29. Serving hours not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100046401955156/posts/pfbid09bnboJw6fqJMv1qPuU8oZzVTEcBWjJ9o5SuqoBqKf98g9AE2BErrRTveRQ3wArPcl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2027-01-02"
+    },
+    {
       "id": "spc-c1b5fe3ea5",
       "listingId": "din-oak215",
       "venue": "Blackthorne Cellars",
@@ -364,40 +354,58 @@
       "lastVerified": "2026-12-14"
     },
     {
-      "id": "spc-7a6fb2a0bb",
-      "listingId": "din-oak14",
-      "venue": "Caddyshack Bar & Grill",
-      "title": "NYE specialty burger menu all day; Jan 1 Good Luck Dinner pork & sauerkraut $16.99",
+      "id": "spc-1b8fe6e7a4",
+      "listingId": "din-acc04",
+      "venue": "Brewery and the Beast",
+      "title": "Brisket and Thai Chicken Curry on the menu — Sat Jan 2",
       "kind": "weekly",
       "standing": false,
-      "validFrom": "2026-12-31",
-      "validTo": "2027-01-01",
+      "validFrom": "2027-01-02",
+      "validTo": "2027-01-02",
       "items": [
         {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Specialty Burger Menu available all day — New Year's Eve",
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Brisket; Thai Chicken Curry",
           "time": null,
           "price": null,
-          "notes": "Reuben Sandwich with homemade chips $16; $2 beers, $5 mixers.",
-          "theme": "burgers"
-        },
-        {
-          "day": "fri",
-          "date": "2027-01-01",
-          "title": "Good Luck Dinner: Slow-Roasted Pork & Sauerkraut — $16.99",
-          "time": null,
-          "price": null,
-          "notes": "Mashed potatoes, applesauce, dinner roll."
+          "notes": "Brisket and Thai Chicken Curry on the menu Saturday Jan 2, 2027. Prices/times not stated in caption."
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02HtXaZm6eEw35iP69CUcDQ8j5DApEW5LG5f7YXFiLqF54jKSwbMBZRFqouJgcBUdQl&id=100089754998935",
+      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122307795002183355&id=61555500653419",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "spc-0f9c31ca3d",
+      "listingId": "din-oak23",
+      "venue": "Brewery and the Beast Social House",
+      "title": "Brisket Day — Sat Jan 2",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2027-01-02",
+      "validTo": "2027-01-02",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Brisket Day",
+          "time": null,
+          "price": null,
+          "notes": "It's Brisket Day! Saturday Jan 2, 2027. Price/times not stated in caption."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61590770894481/posts/pfbid0EztmAq39z2rNZ1czFQKLniVpxoRbnetxs3cGnP9wErvSjaZXj4BBqgirvnvQf6uXl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2027-01-02"
     },
     {
       "id": "spc-f6a9984c62",
@@ -481,33 +489,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-21"
-    },
-    {
-      "id": "spc-0f7969b31a",
-      "listingId": "act-018",
-      "venue": "Deep Creek Funzone",
-      "title": "Holiday bonus hours Dec 28-Jan 1 — open Mon-Wed this week 11 AM-9 PM",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-28",
-      "validTo": "2027-01-01",
-      "items": [
-        {
-          "day": "tue",
-          "date": "2026-12-29",
-          "title": "Open 11 AM-9 PM (bonus hours, usually closed Mon-Wed)",
-          "time": "11 AM–9 PM",
-          "price": null,
-          "notes": "Thu Dec 31 11 AM-9 PM; Fri Jan 1 11 AM-10 PM"
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/deepcreekfunzone1/posts/pfbid0SX9UWJnPoQ9ArV6EWNe6jvYnNMgMnWCQ7cXaicBGtTizKAs6RJRyzXfQ8VzGKbEhl",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-29"
     },
     {
       "id": "spc-00ca5a7fcc",
@@ -814,69 +795,59 @@
       "lastVerified": "2026-12-19"
     },
     {
-      "id": "spc-9e1244229a",
-      "listingId": "din-fri04",
-      "venue": "Friendsville Public House",
-      "title": "New Year's Eve Surf & Turf Dinner Special — Dec 31, 2026",
+      "id": "spc-30109d2b92",
+      "listingId": "din-fri01",
+      "venue": "Harvest House",
+      "title": "Open Sat Jan 2 10 AM-9 PM; Sunday brunch 10 AM-3 PM",
       "kind": "weekly",
       "standing": false,
-      "validFrom": "2026-12-31",
-      "validTo": "2027-01-01",
+      "validFrom": "2027-01-02",
+      "validTo": "2027-01-03",
       "items": [
         {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Surf & Turf New Year's Eve Special — $40, starts 4 PM",
-          "time": null,
+          "day": "sun",
+          "date": "2027-01-03",
+          "title": "Sunday brunch 10 AM-3 PM",
+          "time": "10 AM–3 PM",
           "price": null,
-          "notes": "5oz filet and lobster tail with crab hollandaise, baby potatoes and grilled asparagus. No wings tonight.",
-          "theme": "steak"
+          "notes": "Venue post Jan 2, 2027: Sunday Brunch 10-3pm. Announcement, not a special.",
+          "theme": "breakfast"
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://www.facebook.com/FriendsvillePublicHouse/posts/pfbid0uRS4wXbnw626kqswfTXBqwPaFhJ3HDHARapUeqqtLkNE3mpyK78wT1GmahEP1JGDl",
+      "sourceUrl": "https://facebook.com/100078914986649/posts/pfbid027vooqMUAgf6g5f4YwaSGBm7BeZcbeJ7wXz3HvyPxabyTHbK2bVF7LVhAo1XmGDz2l/",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2027-01-01"
+      "lastVerified": "2027-01-02"
     },
     {
-      "id": "spc-983d3b04e3",
-      "listingId": "din-fmd01",
-      "venue": "Hen House Restaurant",
-      "title": "New Year's Day treats — Fri Jan 1, open at noon",
+      "id": "spc-72dd512a9e",
+      "listingId": "svc-fri07",
+      "venue": "Herbal Earth Apothecary & Gardens",
+      "title": "Open Sat Jan 2 10 AM-2 PM — clam chowder & pepperoni rolls",
       "kind": "weekly",
       "standing": false,
-      "validFrom": "2027-01-01",
-      "validTo": "2027-01-01",
+      "validFrom": "2027-01-02",
+      "validTo": "2027-01-02",
       "items": [
         {
-          "day": "fri",
-          "date": "2027-01-01",
-          "title": "New Year's Day tenderloin bagel with poached egg, hollandaise, taters + Bloody Mary or mimosa",
-          "time": null,
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "New England clam chowder; pepperoni rolls (open 10 AM-2 PM)",
+          "time": "10 AM–2 PM",
           "price": null,
-          "notes": "Open at noon New Year's Day. Roasted tenderloin sliced on a bagel with smoked Gouda, poached egg and hollandaise, taters, plus a Bloody Mary or mimosa (guest's pick). Price not stated.",
-          "theme": "drinks"
-        },
-        {
-          "day": "fri",
-          "date": "2027-01-01",
-          "title": "New Year's Day French-cut pork chop over kraut and Yukon Gold mash + pint of 1812 brew",
-          "time": null,
-          "price": null,
-          "notes": "Thick French-cut pork chop over sauerkraut and Yukon Gold mash, with a pint of 1812 brew included per venue post. Price not stated.",
-          "theme": "drinks"
+          "notes": "Open 10 AM-2 PM Sat Jan 2. Today's food offerings: New England clam chowder and pepperoni rolls. Prices not stated."
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://www.facebook.com/henhousefrostburg/posts/pfbid02PCihiAEqn8ZguUCnrMPwaY68BvPjAWNL13YsH5RxytyjDAewRGfv5kv4ULTFwphGl",
+      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=1834284738741509&id=100064800018270",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2027-01-01"
+      "lastVerified": "2027-01-02"
     },
     {
       "id": "spc-f4abbbbb49",
@@ -963,98 +934,31 @@
       "lastVerified": "2026-12-24"
     },
     {
-      "id": "spc-7e85118b3c",
-      "listingId": "din-mul04",
-      "venue": "Mt Top Convenience",
-      "title": "Daily Lunch Specials Dec 28–Jan 1 + Reuben Roll of the Week",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-28",
-      "validTo": "2027-01-01",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-28",
-          "title": "Jalapeno Sausage Sub with chips $9.99",
-          "time": null,
-          "price": null,
-          "notes": "Daily lunch special. No price on flyer."
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-29",
-          "title": "Stuffed Shells with garlic bread",
-          "time": null,
-          "price": null,
-          "notes": "Daily lunch special. No price on flyer."
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "Hot Pastrami Sandwich with curly fries",
-          "time": null,
-          "price": null,
-          "notes": "Daily lunch special. No price on flyer."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Meatball Sub OR Grilled Cheese and Soup",
-          "time": null,
-          "price": null,
-          "notes": "Daily lunch special."
-        },
-        {
-          "day": "fri",
-          "date": "2027-01-01",
-          "title": "Happy New Year",
-          "time": null,
-          "price": null,
-          "notes": "No lunch special listed for Friday."
-        },
-        {
-          "day": "any",
-          "date": null,
-          "title": "Roll of the Week: The Reuben Roll — corned beef, sauerkraut, Swiss, Thousand Island",
-          "time": null,
-          "price": null,
-          "notes": "Ask about daily homemade soups. Subject to change. Call to order."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/mttopconvenience/posts/pfbid07uAf5evuUQrhVS196GaX2mExFYEwSUCiEoejPVv1KmVBjCztp1ixvatAEE8yr6Qal",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-29"
-    },
-    {
-      "id": "spc-a96c68534c",
+      "id": "spc-8f6cda0376",
       "listingId": "din-grn04",
       "venue": "Penn Alps Restaurant & Craft Shop",
-      "title": "New Year's Day — open 11 AM-8 PM, Friday Buffet + pork and sauerkraut (Fri Jan 1)",
+      "title": "All-You-Can-Eat Buffet roast pork and sauerkraut $23.99, open 11 AM-8 PM — Sat Jan 2",
       "kind": "weekly",
       "standing": false,
-      "validFrom": "2027-01-01",
-      "validTo": "2027-01-01",
+      "validFrom": "2027-01-02",
+      "validTo": "2027-01-02",
       "items": [
         {
-          "day": "fri",
-          "date": "2027-01-01",
-          "title": "Friday Buffet + pork and sauerkraut",
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "All-You-Can-Eat Buffet featuring roast pork and sauerkraut — $23.99",
           "time": "11:00 AM–8:00 PM",
           "price": null,
-          "notes": "Open today 11:00 AM-8:00 PM featuring Friday Buffet; traditional New Year's Day pork and sauerkraut available to order from menu. Buffet price not stated."
+          "notes": "All-You-Can-Eat Buffet featuring roast pork and sauerkraut, $23.99. Open 11:00 AM-8:00 PM Saturday Jan 2, 2027."
         }
       ],
       "priceList": null,
       "audience": "everyone",
       "condition": null,
-      "sourceUrl": "https://www.facebook.com/pennalps/posts/pfbid02T8Cp6KMPa8sXNxDGFm4RWQWV7iHi3hCnRKV7PQuMxYpneSDqfzjvR41HxAKyjrAUl",
+      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=1806792134781067&id=100063508933491",
       "sourceLabel": "Facebook",
       "status": "active",
-      "lastVerified": "2027-01-01"
+      "lastVerified": "2027-01-02"
     },
     {
       "id": "spc-4e3be546b4",
@@ -1145,6 +1049,50 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "spc-544acaef0c",
+      "listingId": "din-oak217",
+      "venue": "Rolling Racks BBQ",
+      "title": "Saturday Full BBQ Menu + Soups; Sunday Dinners 11 AM-2 PM — Jan 2-3",
+      "kind": "weekly",
+      "standing": false,
+      "validFrom": "2027-01-02",
+      "validTo": "2027-01-03",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Full BBQ menu; Cream of Crab soup; Homemade Chili",
+          "time": null,
+          "price": null,
+          "notes": "Serving full BBQ menu Saturday Jan 2, 2027. Also soups: Cream of Crab and Homemade Chili. Serving times/prices not stated.",
+          "theme": "seafood"
+        },
+        {
+          "day": "sun",
+          "date": "2027-01-03",
+          "title": "Fried Chicken Dinners",
+          "time": "11:00 AM–2:00 PM",
+          "price": null,
+          "notes": "Sunday serving 11:00 AM-2:00 PM. Prices not stated."
+        },
+        {
+          "day": "sun",
+          "date": "2027-01-03",
+          "title": "Ham and Mashed or Scalloped Potatoes",
+          "time": "11:00 AM–2:00 PM",
+          "price": null,
+          "notes": "Sunday serving 11:00 AM-2:00 PM. Prices not stated."
+        }
+      ],
+      "priceList": null,
+      "audience": "everyone",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/100063701792404/posts/pfbid02FL1AFqaTB91nYGtvkKvKb4bEBk4ZXNCemUtDp7XrVecPyuQjX1a6P9YY8JvALL32l/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2027-01-02"
     },
     {
       "id": "spc-3e4dbf1a1c",
@@ -1426,87 +1374,6 @@
       "lastVerified": "2026-12-27"
     },
     {
-      "id": "spc-391b0e2286",
-      "listingId": "din-mch07",
-      "venue": "The Black Bear Tavern & Restaurant",
-      "title": "New Year's Day — English breakfast from noon, surf and turf, bowl games (Fri Jan 1)",
-      "kind": "happy-hour",
-      "standing": false,
-      "validFrom": "2027-01-01",
-      "validTo": "2027-01-01",
-      "items": [
-        {
-          "day": "fri",
-          "date": "2027-01-01",
-          "title": "New Year's Day English breakfast + surf and turf",
-          "time": null,
-          "price": null,
-          "notes": "Open at noon; full English breakfast starting at noon, surf and turf, Happy Hour, college football bowl games. Prices not stated.",
-          "theme": "steak"
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/BlackBearDCL/posts/pfbid0MRqxaUBJgkSJa635McRbtJbteU6vqxNRNBfvwHAECxQxsUWA5sbSKb3CzDLPcrizl",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2027-01-01"
-    },
-    {
-      "id": "spc-6ba1fc5e3c",
-      "listingId": "din-grn05",
-      "venue": "The Casselman Inn and Restaurant",
-      "title": "Weekly specials Dec 28–Jan 1 (closed Fri Jan 1)",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-28",
-      "validTo": "2027-01-01",
-      "items": [
-        {
-          "day": "mon",
-          "date": "2026-12-28",
-          "title": "Grilled chicken fajita wrap and fresh cut fries $9.99",
-          "time": null,
-          "price": null,
-          "notes": null,
-          "theme": "tacos"
-        },
-        {
-          "day": "tue",
-          "date": "2026-12-29",
-          "title": "Homemade bread bowl and broccoli cheddar soup $9.99",
-          "time": null,
-          "price": null,
-          "notes": null
-        },
-        {
-          "day": "wed",
-          "date": "2026-12-30",
-          "title": "AYCE hot soup and fresh salad bar with grilled cheese sandwiches and homemade rolls $11.99",
-          "time": null,
-          "price": null,
-          "notes": "Soups include tomato, chicken noodle and vegetable."
-        },
-        {
-          "day": "thu",
-          "date": "2026-12-31",
-          "title": "Wing special: 12 Apple Butter BBQ, garlic parmesan or regular wings with fresh cut fries and coleslaw $18.99",
-          "time": null,
-          "price": null,
-          "notes": "Ring in the new year.",
-          "theme": "wings"
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://facebook.com/100063505242517/posts/pfbid0exhPps39riMgab9bdmytAZwjLAA4NPAuh6rWqszRV5ZtzTof9iyquDURVawGwKA6l/",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-27"
-    },
-    {
       "id": "spc-3cf7738b88",
       "listingId": "din-oak16",
       "venue": "The Green Room Lounge",
@@ -1533,33 +1400,6 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-14"
-    },
-    {
-      "id": "spc-f74909a505",
-      "listingId": "din-oak16",
-      "venue": "The Green Room Lounge",
-      "title": "Holiday Hours - Dec 23-Jan 1",
-      "kind": "weekly",
-      "standing": false,
-      "validFrom": "2026-12-23",
-      "validTo": "2027-01-01",
-      "items": [
-        {
-          "day": "sat",
-          "date": "2026-12-26",
-          "title": "Open 4-10 PM, Team Trivia",
-          "time": "4–10 PM",
-          "price": null,
-          "notes": "Team Trivia."
-        }
-      ],
-      "priceList": null,
-      "audience": "everyone",
-      "condition": null,
-      "sourceUrl": "https://www.facebook.com/story.php?story_fbid=122203566602956628&id=61578698858556",
-      "sourceLabel": "Facebook",
-      "status": "active",
-      "lastVerified": "2026-12-23"
     },
     {
       "id": "spc-3437ce9c45",
@@ -1616,6 +1456,60 @@
       "sourceLabel": "Facebook",
       "status": "active",
       "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "spc-00708a2e89",
+      "listingId": "svc-grn09",
+      "venue": "The Mountain Grape Tavern",
+      "title": "Bacon-Wrapped Prawns, no Steak Night Jan 2; Sunday Crust Club; Locals Night Jan 14; January bonfires",
+      "kind": "locals",
+      "standing": false,
+      "validFrom": "2027-01-02",
+      "validTo": "2027-01-31",
+      "items": [
+        {
+          "day": "sat",
+          "date": "2027-01-02",
+          "title": "Bacon-Wrapped Prawns with peach chutney; no Steak Night Jan 2",
+          "time": null,
+          "price": null,
+          "notes": "Chef Andy's Bacon-Wrapped Prawns and peach chutney this weekend. NO Steak Night tonight Sat Jan 2 — sold out all steaks NYE (removes usual Saturday Steak Night for Jan 2). Price/time not stated.",
+          "theme": "steak"
+        },
+        {
+          "day": "sun",
+          "date": null,
+          "title": "Sunday Crust Club pizzas & wings (every Sunday)",
+          "time": null,
+          "price": null,
+          "notes": "Tomorrow Jan 3 and every Sunday: Sunday Crust Club pizzas & wings. Time/price not stated.",
+          "theme": "wings"
+        },
+        {
+          "day": "thu",
+          "date": "2027-01-14",
+          "title": "Locals Night",
+          "time": null,
+          "price": null,
+          "notes": "Locals Night Thu Jan 14 with live Nick Savage. Deal details/time not stated in post.",
+          "theme": "locals"
+        },
+        {
+          "day": "sat",
+          "date": null,
+          "title": "Bonfires most Saturdays in January",
+          "time": null,
+          "price": null,
+          "notes": "Bonfires most Saturdays in January. Which Saturdays/time not stated — flagged."
+        }
+      ],
+      "priceList": null,
+      "audience": "locals",
+      "condition": null,
+      "sourceUrl": "https://facebook.com/61574549902817/posts/pfbid0EAQMmcJ7wpkKptN4CUpqAGGfPfYLbpcMXgaTaMFCHnqvyojrwzagCRHJ1VRpKRmDl/",
+      "sourceLabel": "Facebook",
+      "status": "active",
+      "lastVerified": "2027-01-02"
     },
     {
       "id": "spc-18d4e4d484",
@@ -2019,47 +1913,7 @@
         "why": "Staff Appreciation Day"
       }
     ],
-    "din-oak206": [
-      {
-        "date": "2027-01-01",
-        "why": "New Year's Day"
-      }
-    ],
-    "din-mch26": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
-    "din-oak213": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      },
-      {
-        "date": "2027-01-01",
-        "why": "New Year's Day"
-      }
-    ],
     "din-oak215": [
-      {
-        "date": "2027-01-01",
-        "why": "New Year's Day"
-      }
-    ],
-    "din-acc05": [
-      {
-        "date": "2027-01-01",
-        "why": "New Year's Day"
-      }
-    ],
-    "din-mch16": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      }
-    ],
-    "din-fri04": [
       {
         "date": "2027-01-01",
         "why": "New Year's Day"
@@ -2077,16 +1931,6 @@
       {
         "date": "2026-12-25",
         "why": "Christmas Day"
-      }
-    ],
-    "din-oak08": [
-      {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
-      },
-      {
-        "date": "2027-01-01",
-        "why": "New Year's Day"
       }
     ],
     "din-mul01": [
@@ -2154,21 +1998,7 @@
     "din-grn05": [
       {
         "date": "2027-01-01",
-        "why": ""
-      }
-    ],
-    "din-oak16": [
-      {
-        "date": "2026-12-24",
-        "why": ""
-      },
-      {
-        "date": "2026-12-25",
-        "why": ""
-      },
-      {
-        "date": "2027-01-01",
-        "why": ""
+        "why": "New Year's Day"
       }
     ],
     "din-acc02": [
@@ -2183,22 +2013,16 @@
     ],
     "din-fri02": [
       {
-        "date": "2027-01-01",
-        "why": "New Year's Day"
-      },
-      {
         "date": "2026-12-30",
         "why": ""
       },
       {
         "date": "2026-12-31",
         "why": "New Year's Eve"
-      }
-    ],
-    "din-grn08": [
+      },
       {
-        "date": "2026-12-25",
-        "why": "Christmas Day"
+        "date": "2027-01-01",
+        "why": "New Year's Day"
       }
     ],
     "din-oak21": [
