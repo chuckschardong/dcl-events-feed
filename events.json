@@ -6824,12 +6824,12 @@
       "id": "evt-210",
       "type": "dated",
       "name": "Nick Dastardly Trio at MoonShadow",
-      "description": "The Nick Dastardly Trio plays at MoonShadow on Saturday, November 28, music starts at 7 PM. Singer-songwriter night; a rock, Americana and country band from Washington, DC. Reservations: 240-442-5542.",
+      "description": "The Nick Dastardly Trio, a rock, Americana and country band, plays MoonShadow on Saturday, January 2, music starts at 7 PM. Reservations: 240-442-5542.",
       "category": "Music",
       "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
       "address": null,
       "town": "McHenry",
-      "website": "https://www.facebook.com/events/1817606232722364/",
+      "website": "https://www.facebook.com/events/957006460736835/",
       "phone": null,
       "lat": 39.560603199999996,
       "lng": -79.3460509,
@@ -6858,7 +6858,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-acc01"
     },
@@ -9007,7 +9007,7 @@
       "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
       "address": "145 Bumble Bee Rd, McHenry, MD",
       "town": "McHenry",
-      "website": "https://www.moonshadow145.com",
+      "website": "https://www.facebook.com/events/4583199568614857/",
       "phone": null,
       "lat": 39.560603199999996,
       "lng": -79.3460509,
@@ -9035,7 +9035,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-acc01"
     },
@@ -9048,7 +9048,7 @@
       "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
       "address": "145 Bumble Bee Rd, McHenry, MD",
       "town": "McHenry",
-      "website": "https://www.moonshadow145.com",
+      "website": "https://www.facebook.com/events/4596614630652740/",
       "phone": null,
       "lat": 39.560603199999996,
       "lng": -79.3460509,
@@ -9077,7 +9077,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-acc01"
     },
@@ -10466,7 +10466,7 @@
       "location": "Honi-Honi Bar",
       "address": "Honi-Honi Bar, 19745 Garrett Hwy, Oakland, Maryland, 21550, United States",
       "town": "Oakland",
-      "website": "https://deepcreektimes.com/event/1985-at-honi-honi-bar-2/",
+      "website": "https://www.facebook.com/events/1181107661173058/",
       "phone": null,
       "lat": 39.504602,
       "lng": -79.324923,
@@ -10495,7 +10495,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "id": "evt-323",
       "sourceUrl": "https://deepcreektimes.com/event/1985-at-honi-honi-bar-2/",
       "sourceLabel": "Deep Creek Times",
@@ -13129,7 +13129,7 @@
       "location": "UMD Extension Office, 1916 Maryland Hwy, Suite A, Mt. Lake Park, MD 21550",
       "address": null,
       "town": "Mt. Lake Park",
-      "website": "https://extension.umd.edu/locations/garrett-county",
+      "website": "https://www.facebook.com/events/1310422294607327/",
       "phone": null,
       "lat": null,
       "lng": null,
@@ -13154,7 +13154,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)"
     },
     {
@@ -13673,7 +13673,7 @@
       "location": "Stumptown Ales, 390 William Ave, Davis, WV 26260",
       "address": null,
       "town": "Davis",
-      "website": "https://www.stumptownales.com/",
+      "website": "https://www.facebook.com/events/1667921878405422/",
       "phone": null,
       "lat": 39.129070999999996,
       "lng": -79.46474409999999,
@@ -13697,7 +13697,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-dwv01"
     },
@@ -15448,7 +15448,42 @@
         {
           "date": "2027-01-04",
           "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027",
-          "time": null
+          "time": "6:30 PM"
+        },
+        {
+          "date": "2027-01-11",
+          "time": "6:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-01-18",
+          "time": "6:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-01-25",
+          "time": "6:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-01",
+          "time": "6:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-08",
+          "time": "6:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-15",
+          "time": "6:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-22",
+          "time": "6:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
         }
       ],
       "tags": [
@@ -15484,7 +15519,42 @@
         {
           "date": "2027-01-05",
           "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027",
-          "time": null
+          "time": "5:30 PM"
+        },
+        {
+          "date": "2027-01-12",
+          "time": "5:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "5:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-01-26",
+          "time": "5:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-02",
+          "time": "5:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-09",
+          "time": "5:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-16",
+          "time": "5:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-23",
+          "time": "5:30 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
         }
       ],
       "tags": [
@@ -15521,7 +15591,42 @@
         {
           "date": "2027-01-07",
           "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027",
-          "time": null
+          "time": "8:00 AM"
+        },
+        {
+          "date": "2027-01-14",
+          "time": "8:00 AM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-01-21",
+          "time": "8:00 AM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-01-28",
+          "time": "8:00 AM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-04",
+          "time": "8:00 AM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-11",
+          "time": "8:00 AM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-18",
+          "time": "8:00 AM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-25",
+          "time": "8:00 AM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
         }
       ],
       "tags": [
@@ -15558,7 +15663,47 @@
         {
           "date": "2027-01-03",
           "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027",
-          "time": null
+          "time": "7:00 PM"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "7:00 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "7:00 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "7:00 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "7:00 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-07",
+          "time": "7:00 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-14",
+          "time": "7:00 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-21",
+          "time": "7:00 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
+        },
+        {
+          "date": "2027-02-28",
+          "time": "7:00 PM",
+          "notes": "Weekly series, Winter 2027 session Jan 3–Feb 28, 2027"
         }
       ],
       "tags": [
@@ -17554,7 +17699,7 @@
       "id": "evt-532",
       "type": "dated",
       "name": "Off the Mountain Music Series — Last Chair",
-      "description": "Relax off the mountain after a long day on the slopes with live music, delicious apres eats, and cool drinks in Last Chair Bar + Bistro. 4:30-7:30 PM. Friday, January 1: Kenny West. Other dates: see the lineup on Wisp's page. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "description": "Relax off the mountain after a long day on the slopes with live music, delicious apres eats, and cool drinks in Last Chair Bar + Bistro. 4:30-7:30 PM. January 2 and January 8: Jonathan Zinn. Other dates: see the lineup on Wisp's page. Community listing shared by Deep Creek Lake Tourism. This event is hosted by Wisp Resort — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
       "category": "Music",
       "location": "Last Chair, Wisp Resort, 296 Marsh Hill Rd, McHenry, MD",
       "address": null,
@@ -17607,11 +17752,13 @@
         },
         {
           "date": "2027-01-02",
-          "time": "4:30 PM"
+          "time": "4:30 PM – 7:30 PM",
+          "notes": "Jonathan Zinn"
         },
         {
           "date": "2027-01-08",
-          "time": "4:30 PM"
+          "time": "4:30 PM – 7:30 PM",
+          "notes": "Jonathan Zinn"
         }
       ],
       "tags": [
@@ -17895,7 +18042,7 @@
       "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
       "address": null,
       "town": "Oakland",
-      "website": "https://www.garrettheritage.com/events/details/team-trivia-with-thomas-vose-at-the-green-room-01-08-2027-47582",
+      "website": "https://www.facebook.com/events/2089943798387222/",
       "phone": null,
       "lat": 39.4086053,
       "lng": -79.40830360000001,
@@ -17903,10 +18050,6 @@
       "dates": [
         {
           "date": "2027-01-08",
-          "time": "7:00 PM"
-        },
-        {
-          "date": "2027-01-22",
           "time": "7:00 PM"
         }
       ],
@@ -17922,7 +18065,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak16"
     },
@@ -17935,7 +18078,7 @@
       "location": "The Green Room Lounge, 119 S. 2nd Street, Oakland, MD 21550",
       "address": null,
       "town": "Oakland",
-      "website": "https://www.garrettheritage.com/events/details/free-gentle-yoga-at-the-green-room-lounge-01-09-2027-47578",
+      "website": "https://www.facebook.com/events/4687810898194664/",
       "phone": null,
       "lat": 39.4086053,
       "lng": -79.40830360000001,
@@ -17958,7 +18101,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak16"
     },
@@ -18297,7 +18440,7 @@
       "location": "Ruth Enlow Library, Oakland, 6 N Second St, Oakland, MD 21550",
       "address": null,
       "town": "Oakland",
-      "website": "https://www.garrettheritage.com/events/details/friends-of-the-library-01-13-2027-25063",
+      "website": "https://www.facebook.com/events/2186295512276358/",
       "phone": null,
       "lat": 39.411226899999996,
       "lng": -79.40709799999999,
@@ -18320,7 +18463,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "svc-oak05"
     },
@@ -20754,7 +20897,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647100522384331/",
+      "website": "https://www.facebook.com/events/944276104961753/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -20774,11 +20917,6 @@
           "date": "2027-01-02",
           "time": "1:00 PM",
           "notes": "Free, tips appreciated"
-        },
-        {
-          "date": "2027-01-03",
-          "time": "1:00 PM",
-          "notes": "Free, tips appreciated"
         }
       ],
       "tags": [
@@ -20793,7 +20931,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -20848,7 +20986,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647106925717024/",
+      "website": "https://www.facebook.com/events/1617917926412677/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -20872,7 +21010,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -20885,7 +21023,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647109905716726/",
+      "website": "https://www.facebook.com/events/1595078562325195/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -20909,7 +21047,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -20922,7 +21060,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647111612383222/",
+      "website": "https://www.facebook.com/events/2167243914006410/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -20930,11 +21068,6 @@
       "dates": [
         {
           "date": "2027-01-09",
-          "time": "1:00 PM",
-          "notes": "Free, tips appreciated"
-        },
-        {
-          "date": "2027-01-10",
           "time": "1:00 PM",
           "notes": "Free, tips appreciated"
         }
@@ -20951,7 +21084,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -20964,7 +21097,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647113249049725/",
+      "website": "https://www.facebook.com/events/1103088555523370/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -20988,7 +21121,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -21001,7 +21134,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647116385716078/",
+      "website": "https://www.facebook.com/events/1670103124896629/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -21025,7 +21158,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -21038,7 +21171,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647118322382551/",
+      "website": "https://www.facebook.com/events/1415846119974440/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -21046,16 +21179,6 @@
       "dates": [
         {
           "date": "2027-01-16",
-          "time": "1:00 PM",
-          "notes": "Free, tips appreciated"
-        },
-        {
-          "date": "2027-01-17",
-          "time": "1:00 PM",
-          "notes": "Free, tips appreciated"
-        },
-        {
-          "date": "2027-01-18",
           "time": "1:00 PM",
           "notes": "Free, tips appreciated"
         }
@@ -21072,7 +21195,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -21085,7 +21208,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647123172382066/",
+      "website": "https://www.facebook.com/events/1124420770268859/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -21095,11 +21218,6 @@
           "date": "2027-01-16",
           "time": "8:30 PM",
           "notes": null
-        },
-        {
-          "date": "2027-01-17",
-          "time": "8:00 PM",
-          "notes": "$25"
         }
       ],
       "tags": [
@@ -21114,7 +21232,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -21127,7 +21245,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647126645715052/",
+      "website": "https://www.facebook.com/events/29279735741667438/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -21151,7 +21269,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -21164,7 +21282,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647131955714521/",
+      "website": "https://www.facebook.com/events/2004566197082642/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -21172,11 +21290,6 @@
       "dates": [
         {
           "date": "2027-01-22",
-          "time": "8:30 PM",
-          "notes": "$35"
-        },
-        {
-          "date": "2027-01-23",
           "time": "8:30 PM",
           "notes": "$35"
         }
@@ -21193,7 +21306,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -21206,7 +21319,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647130262381357/",
+      "website": "https://www.facebook.com/events/1929485538011819/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -21214,11 +21327,6 @@
       "dates": [
         {
           "date": "2027-01-23",
-          "time": "1:00 PM",
-          "notes": "Free, tips appreciated"
-        },
-        {
-          "date": "2027-01-24",
           "time": "1:00 PM",
           "notes": "Free, tips appreciated"
         }
@@ -21235,7 +21343,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -21248,7 +21356,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647135729047477/",
+      "website": "https://www.facebook.com/events/1167064962694548/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -21272,7 +21380,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -21285,7 +21393,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647137679047282/",
+      "website": "https://www.facebook.com/events/1502532408395355/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -21309,7 +21417,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -21322,7 +21430,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647139492380434/",
+      "website": "https://www.facebook.com/events/2396688524072298/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -21330,11 +21438,6 @@
       "dates": [
         {
           "date": "2027-01-30",
-          "time": "1:00 PM",
-          "notes": "Free, tips appreciated"
-        },
-        {
-          "date": "2027-01-31",
           "time": "1:00 PM",
           "notes": "Free, tips appreciated"
         }
@@ -21351,7 +21454,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -21364,7 +21467,7 @@
       "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
       "address": null,
       "town": "Thomas",
-      "website": "https://facebook.com/groups/dclevents/permalink/2647142295713487/",
+      "website": "https://www.facebook.com/events/1770778010595928/",
       "phone": null,
       "lat": 39.1483333,
       "lng": -79.49916669999999,
@@ -21388,7 +21491,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-tw101"
     },
@@ -22579,12 +22682,12 @@
       "id": "evt-690",
       "type": "dated",
       "name": "Phil & You Sing Karaoke! — The Green Room Lounge",
-      "description": "Phil & You Sing Karaoke! at The Green Room Lounge, Saturday, January 2, 2027, 6:00 PM. End time/price not stated on formal event.",
+      "description": "Phil & You Sing Karaoke! at The Green Room Lounge, Saturday, January 2, 6:00 PM.",
       "category": "Music",
       "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
       "address": null,
       "town": "Oakland",
-      "website": "https://www.facebook.com/groups/dclevents/posts/2652880971806286",
+      "website": "https://www.facebook.com/events/2181393825799665/",
       "phone": null,
       "lat": 39.4086053,
       "lng": -79.40830360000001,
@@ -22593,7 +22696,7 @@
         {
           "date": "2027-01-02",
           "time": "18:00",
-          "notes": "End time not stated"
+          "notes": null
         }
       ],
       "tags": [],
@@ -22605,7 +22708,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak16"
     },
@@ -22618,7 +22721,7 @@
       "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
       "address": null,
       "town": "Oakland",
-      "website": "https://www.facebook.com/groups/dclevents/posts/2652888608472189",
+      "website": "https://www.facebook.com/events/1534690855186075/",
       "phone": null,
       "lat": 39.4086053,
       "lng": -79.40830360000001,
@@ -22639,7 +22742,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak16"
     },
@@ -22652,7 +22755,7 @@
       "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
       "address": null,
       "town": "Oakland",
-      "website": "https://www.facebook.com/groups/dclevents/posts/2652889891805394",
+      "website": "https://www.facebook.com/events/2820016401771667/",
       "phone": null,
       "lat": 39.4086053,
       "lng": -79.40830360000001,
@@ -22673,7 +22776,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak16"
     },
@@ -22782,20 +22885,20 @@
       "id": "evt-696",
       "type": "dated",
       "name": "Team Trivia — Screech Owl Brewing",
-      "description": "",
+      "description": "Team Trivia at Screech Owl Brewing. Open noon to 8 PM; the kitchen closes at 7 PM. Children 12 and under eat free from the children's menu with the purchase of an adult entrée.",
       "category": "Community",
-      "location": null,
+      "location": "Screech Owl Brewing, 2323 Ralph Livengood Rd, Bruceton Mills, WV 26525",
       "address": null,
       "town": "Bruceton Mills, WV",
-      "website": null,
+      "website": "https://www.facebook.com/events/1224821390216995/",
       "phone": null,
-      "lat": null,
-      "lng": null,
+      "lat": 39.588882,
+      "lng": -79.565997,
       "schedule": null,
       "dates": [
         {
           "date": "2027-01-02",
-          "time": null,
+          "time": "6:00 PM – 8:00 PM",
           "notes": null
         }
       ],
@@ -22808,8 +22911,9 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
-      "sourceLabel": "Muse (Facebook)"
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-mul01"
     },
     {
       "type": "dated",
@@ -23041,7 +23145,7 @@
       "location": "The Black Bear Tavern & Restaurant",
       "address": null,
       "town": "McHenry",
-      "website": "https://m.facebook.com/story.php?story_fbid=1231962772503685&id=100070699223588",
+      "website": "https://www.facebook.com/BlackBearDCL/",
       "phone": null,
       "lat": 39.54991257247576,
       "lng": -79.35087776194435,
@@ -23113,7 +23217,7 @@
       "location": "Garrett 8 Cinemas, 19741 Garrett Hwy, Oakland, MD",
       "address": null,
       "town": "Oakland",
-      "website": "https://www.facebook.com/garrett8cinemas/posts/pfbid031zFGSYBZ3hZnFarsLVdqzaR5E3cZ6JKjVu1Q5fB4Gq7GuMqxwL89WB5ZBr9Dpb3Xl",
+      "website": "https://www.facebook.com/events/1843262597807471/",
       "phone": null,
       "lat": 39.5037346,
       "lng": -79.3274002,
@@ -23137,7 +23241,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "act-oak02"
     },
@@ -23330,7 +23434,7 @@
       "location": "Blackthorne Cellars, 2781 Sand Flat Rd, Oakland, MD",
       "address": null,
       "town": "Oakland",
-      "website": "https://facebook.com/61574834211139/posts/pfbid02ffDSZ1Lt3tnDBgqmPsajLw647t29gyGYqbNyh6Q3qnMWv8qX5s6ovUJM3jvEWUipl/",
+      "website": "https://www.facebook.com/events/3502515919936838/",
       "phone": null,
       "lat": 39.4606825,
       "lng": -79.3393212,
@@ -23353,7 +23457,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-oak215"
     },
@@ -23399,7 +23503,7 @@
       "location": "1812 Brewery, 311 Industrial Blvd, Cumberland, MD 21502",
       "address": null,
       "town": "Cumberland",
-      "website": "https://www.facebook.com/events/1394426249222524",
+      "website": "https://www.facebook.com/events/1760834528992365/",
       "phone": null,
       "lat": 39.702147499999995,
       "lng": -78.70085279999999,
@@ -23420,7 +23524,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-cmd01"
     },
@@ -23538,7 +23642,7 @@
       "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
       "address": "145 Bumble Bee Rd, McHenry, MD",
       "town": "McHenry",
-      "website": "https://www.moonshadow145.com",
+      "website": "https://www.facebook.com/events/1061050989640955/",
       "phone": null,
       "lat": 39.560603199999996,
       "lng": -79.3460509,
@@ -23561,7 +23665,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-acc01"
     },
@@ -23574,7 +23678,7 @@
       "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
       "address": "145 Bumble Bee Rd, McHenry, MD",
       "town": "McHenry",
-      "website": "https://www.moonshadow145.com",
+      "website": "https://www.facebook.com/events/2366268264229257/",
       "phone": null,
       "lat": 39.560603199999996,
       "lng": -79.3460509,
@@ -23597,7 +23701,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-acc01"
     },
@@ -23610,7 +23714,7 @@
       "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
       "address": "145 Bumble Bee Rd, McHenry, MD",
       "town": "McHenry",
-      "website": "https://www.moonshadow145.com",
+      "website": "https://www.facebook.com/events/1147232634983221/",
       "phone": null,
       "lat": 39.560603199999996,
       "lng": -79.3460509,
@@ -23633,7 +23737,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-acc01"
     },
@@ -23646,7 +23750,7 @@
       "location": "MoonShadow, 145 Bumble Bee Rd, McHenry, MD",
       "address": "145 Bumble Bee Rd, McHenry, MD",
       "town": "McHenry",
-      "website": "https://www.moonshadow145.com",
+      "website": "https://www.facebook.com/events/1753535853150664/",
       "phone": null,
       "lat": 39.560603199999996,
       "lng": -79.3460509,
@@ -23669,7 +23773,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "sourceLabel": "Muse (Facebook)",
       "venueId": "din-acc01"
     },
@@ -23715,7 +23819,7 @@
       "location": "The Greene Turtle (Deep Creek)",
       "address": "The Greene Turtle (Deep Creek), 75 Visitors Center Drive, McHenry, MD, 21541, United States",
       "town": "McHenry",
-      "website": "https://deepcreektimes.com/event/a-j-shawley-live-at-the-greene-turtle-deep-creek/",
+      "website": "https://www.facebook.com/events/4138894499752929/",
       "phone": null,
       "lat": 39.5606,
       "lng": -79.35857,
@@ -23738,7 +23842,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "id": "evt-729",
       "sourceUrl": "https://deepcreektimes.com/event/a-j-shawley-live-at-the-greene-turtle-deep-creek/",
       "sourceLabel": "Deep Creek Times",
@@ -23752,7 +23856,7 @@
       "location": "New Germany Lake House",
       "address": "New Germany Lake House, 403 McAndrews Hill Road, Grantsville, MD, 21536, United States",
       "town": "Grantsville",
-      "website": "https://deepcreektimes.com/event/fitness-hike-at-new-germany-state-park/",
+      "website": "https://www.facebook.com/events/1221611703945545/",
       "phone": null,
       "lat": 39.630052704785456,
       "lng": -79.12941320021368,
@@ -23777,7 +23881,7 @@
         "tier": "free"
       },
       "status": "active",
-      "lastVerified": null,
+      "lastVerified": "2027-01-02",
       "id": "evt-731",
       "sourceUrl": "https://deepcreektimes.com/event/fitness-hike-at-new-germany-state-park/",
       "sourceLabel": "Deep Creek Times",
@@ -23921,12 +24025,559 @@
       "sponsor": {
         "tier": "free"
       },
-      "status": "active",
+      "status": "removed",
       "lastVerified": null,
       "id": "evt-735",
       "sourceUrl": "https://deepcreektimes.com/event/1985-at-honi-honi-bar-2/",
       "sourceLabel": "Deep Creek Times",
       "venueId": "din-oak22"
+    },
+    {
+      "id": "evt-736",
+      "type": "dated",
+      "name": "June Star — Sunday show",
+      "description": "Dave Hadley with June Star, free afternoon show at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1096206026148581/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-737",
+      "type": "dated",
+      "name": "Caleb Stine — Sunday show",
+      "description": "Free afternoon show with Caleb Stine at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1592377219024319/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-738",
+      "type": "dated",
+      "name": "Mike Oregano — Sunday show",
+      "description": "Free afternoon show with Mike Oregano at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1107466025170305/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-17",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-739",
+      "type": "dated",
+      "name": "Mike Oregano — Monday show",
+      "description": "Free afternoon show with Mike Oregano at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1604620248067621/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-18",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-740",
+      "type": "dated",
+      "name": "Buffalo Wabs & The Price Hill Hustle — Sunday show",
+      "description": "Buffalo Wabs & The Price Hill Hustle, second night at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/2143187903072685/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-17",
+          "time": "8:30 PM",
+          "notes": "$25"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-741",
+      "type": "dated",
+      "name": "Dangermuffin — Saturday show",
+      "description": "Dangermuffin, second night at The Purple Fiddle in Thomas, WV.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1740536733888205/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-23",
+          "time": "8:30 PM",
+          "notes": "$35"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-742",
+      "type": "dated",
+      "name": "Brent Funkhouser — Sunday show",
+      "description": "Free afternoon show with Brent Funkhouser at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1101009669209328/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-24",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-743",
+      "type": "dated",
+      "name": "Gilbert Lee & the Ghost on the Radio — Sunday show",
+      "description": "Free afternoon show with Gilbert Lee & the Ghost on the Radio at The Purple Fiddle in Thomas, WV. Tips appreciated.",
+      "category": "Music",
+      "location": "The Purple Fiddle, 96 East Ave, Thomas, WV 26292",
+      "address": null,
+      "town": "Thomas",
+      "website": "https://www.facebook.com/events/1126820343205633/",
+      "phone": null,
+      "lat": 39.1483333,
+      "lng": -79.49916669999999,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-31",
+          "time": "1:00 PM",
+          "notes": "Free, tips appreciated"
+        }
+      ],
+      "tags": [
+        "live music",
+        "music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-tw101"
+    },
+    {
+      "id": "evt-744",
+      "type": "dated",
+      "name": "Team Trivia with Thomas Vose — The Green Room Lounge — Friday show",
+      "description": "Team Trivia with Thomas Vose, every other Friday at 7:00 PM. Community listing shared by Deep Creek Lake Tourism. This event is hosted by The Green Room Lounge — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1456714409954700/",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-22",
+          "time": "7:00 PM"
+        }
+      ],
+      "tags": [
+        "community",
+        "trivia"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
+    },
+    {
+      "id": "evt-745",
+      "type": "dated",
+      "name": "Michelle Fincham at 206 Alder Bistro and Bar (January 2)",
+      "description": "Live music with Michelle Fincham during brunch at 206 Alder Bistro & Bar, Saturday, January 2. Brunch runs 10 AM to 5 PM; the venue didn't post a music start time.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by 206 Alder Bistro & Bar — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "206 Alder Bistro & Bar, 206 E Alder St, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1066870079794574/",
+      "phone": null,
+      "lat": 39.408388,
+      "lng": -79.4078745,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": null,
+          "notes": "Brunch 10 AM–5 PM; music start time not posted"
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Our Facebook event",
+      "venueId": "din-oak206"
+    },
+    {
+      "id": "evt-746",
+      "type": "dated",
+      "name": "Karaoke Party at Trailhead Brewing Company",
+      "description": "Karaoke party at Trailhead Brewing Company in Confluence, Saturday, January 2, 6 to 9 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Trailhead Brewing Company — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "Trailhead Brewing Company, 606 Logan Pl, Confluence, PA 15424",
+      "address": null,
+      "town": "Confluence, PA",
+      "website": "https://www.facebook.com/events/1174490258689149/",
+      "phone": null,
+      "lat": 39.8115789,
+      "lng": -79.358787,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "6:00 PM – 9:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "karaoke"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Our Facebook event",
+      "venueId": "din-con01"
+    },
+    {
+      "id": "evt-747",
+      "type": "dated",
+      "name": "The Crooked Roots at Timberline Mountain",
+      "description": "The Crooked Roots play live at Timberline Mountain, Saturday, January 2, 7 PM.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Timberline Mountain — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Music",
+      "location": "Timberline Mountain, 254 Four Seasons Dr, Davis, WV 26260",
+      "address": null,
+      "town": "Davis, WV",
+      "website": "https://www.facebook.com/events/1238522121936335/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "live music"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Our Facebook event"
+    },
+    {
+      "id": "evt-748",
+      "type": "dated",
+      "name": "Southern Wrestling Spirit Night Fundraiser",
+      "description": "Spirit night at Caddyshack Bar & Grill, Friday, January 22, 5 to 8 PM. A portion of all sales, to-go orders included, goes to Southern High School wrestling. 50/50, raffles and a bake sale.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Caddyshack Bar & Grill — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "Caddyshack Bar & Grill, 433 N Bradley Ln, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1915429522874305/",
+      "phone": null,
+      "lat": 39.420205,
+      "lng": -79.4086955,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-22",
+          "time": "5:00 PM – 8:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "fundraiser"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Our Facebook event",
+      "venueId": "din-oak14"
+    },
+    {
+      "id": "evt-749",
+      "type": "dated",
+      "name": "Highlands Fat Bike Community Ride – Accident",
+      "description": "Free community fat bike ride at the Margraff Plantation Trails in Accident, Sunday, January 24. Ride the loop as many times as you like between 10 AM and 2 PM. Helmets and fat or plus tires (2.8\" or wider) are required. Sign up in advance through the event page.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by the Highlands Fat Bike Series — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Sports & Fitness",
+      "location": "Margraff Plantation Trails, Accident, MD",
+      "address": null,
+      "town": "Accident",
+      "website": "https://www.facebook.com/events/29204885815840761/",
+      "phone": null,
+      "lat": null,
+      "lng": null,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-24",
+          "time": "10:00 AM – 2:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "biking"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Our Facebook event"
+    },
+    {
+      "id": "evt-750",
+      "type": "dated",
+      "name": "Team Trivia with Thomas Vose — The Green Room Lounge — February 5",
+      "description": "Team Trivia with Thomas Vose, every other Friday at 7:00 PM. Community listing shared by Deep Creek Lake Tourism. This event is hosted by The Green Room Lounge — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.",
+      "category": "Community",
+      "location": "The Green Room Lounge, 119 S 2nd Street, Oakland, MD 21550",
+      "address": null,
+      "town": "Oakland",
+      "website": "https://www.facebook.com/events/1901426231277065/",
+      "phone": null,
+      "lat": 39.4086053,
+      "lng": -79.40830360000001,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-02-05",
+          "time": "7:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "community",
+        "trivia"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": "2027-01-02",
+      "sourceLabel": "Muse (Facebook)",
+      "venueId": "din-oak16"
     }
   ]
 }

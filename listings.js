@@ -15257,7 +15257,7 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "facebook": null,
+      "facebook": "https://www.facebook.com/OhiopyleSP",
       "googleBusiness": null,
       "activity": {
         "guess": true,
