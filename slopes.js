@@ -4,15 +4,15 @@ window.HUB_SLOPES = {
   "sourceLabel": "OnTheSnow (reported by Wisp Resort)",
   "details": "https://www.wispresort.com/mountain-report-cams/",
   "status": "open",
-  "reportedAt": "2027-01-01T16:14:05+00:00",
+  "reportedAt": "2027-01-02T12:26:10+00:00",
   "openingDate": "2026-12-27",
   "closingDate": "2027-03-14",
   "runs": {
-    "open": 9,
+    "open": 12,
     "total": 33
   },
   "lifts": {
-    "open": 4,
+    "open": 6,
     "total": 12
   },
   "byLevel": {
@@ -21,16 +21,16 @@ window.HUB_SLOPES = {
       "total": 9
     },
     "blue": {
-      "open": 2,
+      "open": 4,
       "total": 14
     },
     "black": {
-      "open": 2,
+      "open": 3,
       "total": 10
     }
   },
   "tubing": true,
-  "terrainPark": false,
+  "terrainPark": true,
   "nightDays": [],
   "hours": {
     "0": [
@@ -65,7 +65,7 @@ window.HUB_SLOPES = {
   "snow": {
     "last24": 0,
     "last48": 0,
-    "last72": 1,
+    "last72": 0,
     "base": 14,
     "summit": null
   },
