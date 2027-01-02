@@ -509,11 +509,10 @@
       "report": "https://dnr.maryland.gov/publiclands/pages/western/herrington.aspx",
       "phone": "301-334-9180",
       "now": {
-        "reportedAt": "2026-12-30",
-        "snow": 9,
+        "reportedAt": "2027-01-01",
+        "snow": 3,
         "groomed": false,
-        "sledding": true,
-        "rentals": true
+        "rentals": false
       }
     }
   ]
