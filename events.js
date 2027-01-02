@@ -20174,12 +20174,12 @@ window.HUB_EVENTS = {
       "id": "evt-611",
       "type": "dated",
       "name": "Team Bingo — Mountain State Brewing Co. in Deep Creek Lake",
-      "description": "Team Bingo at Mountain State Brewing Co. in Deep Creek Lake, Sunday, December 27, 2026, 1:00 PM. End time and price not stated.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Mountain State Brewing Co. in Deep Creek Lake — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\nSource: Deep Creek Times Dec 27, 2026 listing",
+      "description": "Team Bingo at Mountain State Brewing Co. in Deep Creek Lake, every Sunday at 1:00 PM. End time and price not stated.\n\nCommunity listing shared by Deep Creek Lake Tourism. This event is hosted by Mountain State Brewing Co. in Deep Creek Lake — they run the event, set the details, and handle tickets. Deep Creek Lake Tourism only shares the listing.\nSource: Mountain State Brewing Co. events page, https://www.msbcdeepcreek.com/events/team-bingo",
       "category": "Food & Drink",
       "location": "Mountain State Brewing Co. in Deep Creek Lake, 6690 Sang Run Road, McHenry, MD",
       "address": null,
       "town": "McHenry",
-      "website": "",
+      "website": "https://www.msbcdeepcreek.com/events/team-bingo",
       "phone": null,
       "lat": 39.5644479,
       "lng": -79.3813426,
@@ -20189,6 +20189,51 @@ window.HUB_EVENTS = {
           "date": "2026-12-27",
           "time": "1:00 PM",
           "notes": "Website events sync Dec 22 (evt-561); no formal found; created group event teal/nobody/disclaimer+Source. Mountain State site Cloudflare-blocked in browser check; verified via Deep Creek Times listing. End/price not stated."
+        },
+        {
+          "date": "2027-01-03",
+          "time": "1:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-10",
+          "time": "1:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-17",
+          "time": "1:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-24",
+          "time": "1:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-01-31",
+          "time": "1:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-02-07",
+          "time": "1:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-02-14",
+          "time": "1:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-02-21",
+          "time": "1:00 PM",
+          "notes": null
+        },
+        {
+          "date": "2027-02-28",
+          "time": "1:00 PM",
+          "notes": null
         }
       ],
       "tags": [

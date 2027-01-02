@@ -1374,7 +1374,7 @@ window.HUB_DATA={
       "sponsor": {
         "tier": "free"
       },
-      "facebook": "https://www.facebook.com/MSBCDeepCreekLake/",
+      "facebook": "https://www.facebook.com/profile.php?id=100085044258139",
       "googleBusiness": "https://maps.app.goo.gl/8osBUNvCA2y7Lem37",
       "businessType": "local",
       "features": {
@@ -13401,7 +13401,7 @@ window.HUB_DATA={
         "tier": "free"
       },
       "phone": "304-463-4500",
-      "website": "https://mountainstatebrewing.com",
+      "website": null,
       "hours": "Monday: 5:00 PM – 9:00 PM | Tuesday: 5:00 PM – 9:00 PM | Wednesday: Closed | Thursday: 5:00 PM – 9:00 PM | Friday: 12:00 PM – 9:00 PM | Saturday: 12:00 PM – 9:00 PM | Sunday: 12:00 PM – 7:00 PM",
       "cuisines": [
         "Pub",
@@ -13423,7 +13423,7 @@ window.HUB_DATA={
         "googleCount": 480
       },
       "type": "Brewery / Restaurant",
-      "facebook": "https://www.facebook.com/100041698970037",
+      "facebook": "https://www.facebook.com/MountainStateBrewing",
       "price": null,
       "businessType": "local",
       "menuUrl": null,
