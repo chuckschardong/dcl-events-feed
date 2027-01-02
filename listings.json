@@ -15221,6 +15221,65 @@
       "businessType": "local"
     },
     {
+      "id": "act-opa01",
+      "category": "activities",
+      "subcategory": "Skiing & Snow",
+      "name": "Ohiopyle State Park — Winter Trails",
+      "type": "Cross-Country Ski / Snowshoe / Sledding",
+      "town": "Ohiopyle, PA",
+      "address": "124 Main St, Ohiopyle, PA 15470",
+      "phone": "724-329-8591",
+      "website": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/ohiopyle-state-park/winter.html",
+      "description": "Nearly 34 miles of park trails recommended for cross-country skiing, just over the Pennsylvania line. Beginners can start with the flat Great Allegheny Passage, best after a deep snowfall, or the easy 1.5-mile Sproul Loop by Kentuck Campground. There's also a sledding hill in the Sugarloaf area, and the trails are open for snowshoeing. Plan to bring your own gear. If you're walking or snowshoeing, stay beside the ski tracks, not in them. Cell service is spotty, so save the trail map and call the park office for snow conditions before you go.",
+      "lat": 39.86813,
+      "lng": -79.4943,
+      "price": null,
+      "rate": null,
+      "tags": [
+        "Cross-Country Ski",
+        "Snowshoe",
+        "Sledding",
+        "Snow",
+        "Winter",
+        "Free"
+      ],
+      "vibes": [],
+      "amenities": [],
+      "seasons": [
+        "Winter"
+      ],
+      "ratings": null,
+      "status": "open",
+      "hours": null,
+      "seasonalDates": null,
+      "image": null,
+      "lastVerified": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "facebook": null,
+      "googleBusiness": null,
+      "activity": {
+        "guess": true,
+        "setting": "outdoor",
+        "cost": "free",
+        "time": "2–4 hrs",
+        "ages": "All ages",
+        "moods": [
+          "snow",
+          "trails",
+          "kids",
+          "free"
+        ],
+        "emoji": "🎿"
+      },
+      "imageCredit": null,
+      "menuUrl": null,
+      "specialFeatures": null,
+      "indoor": false,
+      "businessType": "local"
+    },
+    {
       "id": "act-dwv02",
       "category": "activities",
       "subcategory": "Skiing & Snow",
