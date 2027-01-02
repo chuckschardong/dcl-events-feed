@@ -23890,6 +23890,43 @@
       "id": "evt-734",
       "sourceUrl": "https://deepcreektimes.com/event/northern-high-wrestling-home-vs-berlin/",
       "sourceLabel": "Deep Creek Times"
+    },
+    {
+      "type": "dated",
+      "name": "1985 at Honi-Honi Bar",
+      "description": "The 1980s were a blur of neon soaked, dance-inducing, addictive pop tunes and some of the most foot stomping, fist pumping, riff-laden rock of all time. Enter ‘1985’, a premium events band who can take you all the way, capturing a unique blend of the fun and electricity of 80s pop as well as all the grit and edge of the most awesome rock music of the era.  Live music at Honi-Honi Bar on Saturday, January 2, 2027, at 8:00 PM.",
+      "category": "Music",
+      "location": "Honi-Honi Bar",
+      "address": "Honi-Honi Bar, 19745 Garrett Hwy, Oakland, Maryland, 21550, United States",
+      "town": "Oakland",
+      "website": "https://deepcreektimes.com/event/1985-at-honi-honi-bar-2/",
+      "phone": null,
+      "lat": 39.504602,
+      "lng": -79.324923,
+      "schedule": null,
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "8:00 PM – 11:00 PM",
+          "notes": null
+        }
+      ],
+      "tags": [
+        "Entertainment"
+      ],
+      "seasons": [
+        "Winter"
+      ],
+      "image": null,
+      "sponsor": {
+        "tier": "free"
+      },
+      "status": "active",
+      "lastVerified": null,
+      "id": "evt-735",
+      "sourceUrl": "https://deepcreektimes.com/event/1985-at-honi-honi-bar-2/",
+      "sourceLabel": "Deep Creek Times",
+      "venueId": "din-oak22"
     }
   ]
 }
